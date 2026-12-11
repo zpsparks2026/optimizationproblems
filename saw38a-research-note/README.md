@@ -62,3 +62,11 @@ Uniformly widen each lower and upper endpoint of every b/c bridge interval and b
 Primary computational proof and data: Ricardo Pinho, linked above. Prior same-scope refinement: Kairui Feng, https://github.com/kelvinfkr/tao-38a-certificate-20261207/tree/a29b014551f785912fda7d46ca1ec352afee3c98 . The transfer follows the classical irreducible bridge framework of Hammersley, Welsh, Kesten and subsequent bridge-enumeration literature; Numaro's earlier bound and Vit Planocka's code contributions should retain their original credit. See Pinho's source for its own credits and licensing.
 
 Tao catalogue: https://teorth.github.io/optimizationproblems/constants/38a.html . No catalogue entry is submitted by this note; independent computational review and human review of the exact contribution remain necessary. No third-party code or raw source data is republished here.
+
+### Exact integer sensitivity replay
+
+Run from this directory with the same pinned source checkout:
+
+    python3 replay.py math-certificates/c38/bridges-span18
+
+The resulting expected output is INTEGER_RESULTS.json. The checker uses only Python's standard library. Its exact integer arithmetic was executed on numerical projections of the 37 source rows retrieved from the pinned commit; the standalone hash-checking file loader itself was not executed in this run because a local network checkout was unavailable. This is distinct from the earlier fresh-checkout execution of verify.py. At the next widening integer, the exact strict numerator is -2305891738101729982. A fixed-seed run of 512 monotonic widening comparisons passed. A failing sufficient test is not an upper bound on mu.
