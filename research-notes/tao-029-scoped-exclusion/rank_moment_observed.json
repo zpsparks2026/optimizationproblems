@@ -1,0 +1,103 @@
+{
+  "integerSpectra": 17151,
+  "sharpUpperSpectrum": [
+    "20",
+    "60",
+    "260"
+  ],
+  "sharpLowerSpectrum": [
+    "30",
+    "30",
+    "210"
+  ],
+  "endpointChecks": [
+    {
+      "A": "5720",
+      "gap": "4118000"
+    },
+    {
+      "A": "2330",
+      "gap": "304500"
+    }
+  ],
+  "negativeControls": [
+    true,
+    true,
+    true
+  ],
+  "synthetic": {
+    "momentPSD": true,
+    "localizerPSD": true,
+    "sharpSeparate": true,
+    "jointGapNumerator": "-5050"
+  },
+  "capGapInteger": "169013560066090000",
+  "l48": {
+    "sharpLowerGapNumerator": "4181716845370179600",
+    "sharpUpperGapNumerator": "7432684586197937850",
+    "passes": true
+  },
+  "D5Pairs": 780,
+  "liftChecks": [
+    {
+      "n": 8,
+      "kind": "p2",
+      "scaledTotal": "96"
+    },
+    {
+      "n": 8,
+      "kind": "p3",
+      "scaledTotal": "640"
+    },
+    {
+      "n": 8,
+      "kind": "p4",
+      "scaledTotal": "4608"
+    },
+    {
+      "n": 8,
+      "kind": "p22",
+      "scaledTotal": "9216"
+    },
+    {
+      "n": 9,
+      "kind": "p2",
+      "scaledTotal": "116"
+    },
+    {
+      "n": 9,
+      "kind": "p3",
+      "scaledTotal": "888"
+    },
+    {
+      "n": 9,
+      "kind": "p4",
+      "scaledTotal": "7440"
+    },
+    {
+      "n": 9,
+      "kind": "p22",
+      "scaledTotal": "13456"
+    },
+    {
+      "n": 11,
+      "kind": "p2",
+      "scaledTotal": "164"
+    },
+    {
+      "n": 11,
+      "kind": "p3",
+      "scaledTotal": "1528"
+    },
+    {
+      "n": 11,
+      "kind": "p4",
+      "scaledTotal": "15888"
+    },
+    {
+      "n": 11,
+      "kind": "p22",
+      "scaledTotal": "26896"
+    }
+  ]
+}

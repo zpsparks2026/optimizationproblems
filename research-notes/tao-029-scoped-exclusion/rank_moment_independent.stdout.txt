@@ -1,0 +1,8 @@
+multiplicity 1 s^2 9/20 k 13/20
+multiplicity 2 s^2 1/30 k 7/30
+multiplicity 3 s^2 1/30 k 7/30
+multiplicity 4 s^2 9/20 k 13/20
+skew cap squared gap 16901356006609/16000000000000000
+q4 slope 125443498041323787/16000000000000000
+synthetic determinant 3/80 new joint gap -101/2000
+polynomial identities verified
