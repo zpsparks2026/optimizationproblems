@@ -1,0 +1,61 @@
+{
+  "scope": "Executed on local OS with Python and Node v22; synthetic fixture caps are expanded Uyar group ceilings, not original Peng panel values; no native evidence.",
+  "gate_self_test": {
+    "valid_schema_cases": 2,
+    "rejected_controls": 19,
+    "head_rows": 404,
+    "circle_rows": 2048,
+    "direct_near_caps": 768,
+    "Q4_checksum": true,
+    "head_checksum": true,
+    "original_gamma_checksum": true
+  },
+  "node_cli": {
+    "actual_os": true,
+    "elapsed_seconds": 26.77,
+    "max_rss_kb": 50944,
+    "output": {
+      "energy": "28566458074502978007276391711235448602837338940569193774562514686882049000555623/3879014314391041516503040000000000000000000000000000000000000000000000",
+      "near_out": "69217613/4000000000000",
+      "far_out": "28505329/50000000000000",
+      "far_sq": "650043019929382888680471311/2000000000000000000000000000000000000000",
+      "gamma": "211124556339804223026082174083373089715684439310430996049215091520690178949823154801068922806682266813061569510760746509007274151261847425644436578462432833600961190258580412188837061263759943519640587665182935421/239203286653190548679094257880939433814562098760833298888350368682437517886550304961641201601996201644714481920172066462010635962096048563722789129799452023233026178383099459014904994450458740051148800000000000000",
+      "slack": "234181839422623148296057671245866484131377434065642157537737052394802203171925155708467543210074593981237857620374387871646696604663595312349339371342684906710847114762782047853912808921787904994156986150392906505871/59800821663297637169773564470234858453640524690208324722087592170609379471637576240410300400499050411178620480043016615502658990524012140930697282449863005808256544595774864753726248612614685012787200000000000000000000000000",
+      "disks": 28,
+      "far_panels": 400,
+      "admissible_disk_panel_pairs": 10712,
+      "original_panel_weights": 768,
+      "telescope_groups": 48,
+      "scope": "Arithmetic from supplied per-panel ceilings and head; only the separate original-source hash gate establishes input identity. No producer or native validation asserted."
+    },
+    "source_git_blob": "4addd5bd7333a52bf0cf8a7bcd03b20dfa70018e",
+    "source_sha256": "b351ddd4b271c90585450c7c92c84e081691f54931be47519aa9d42e8a5935e4",
+    "output_sha256": "ec61c68e1610506dd30c808e47a927313168f6d532a13326436f0b014d6b1797"
+  },
+  "mutated_panel": {
+    "panel_index": 0,
+    "increase": 1000,
+    "endpoint_still_passes": true,
+    "near_before": "69217613/4000000000000",
+    "near_after": "346090993/20000000000000",
+    "far_unchanged": true,
+    "margin_before_approx": 3.9160304642829135e-9,
+    "margin_after_approx": 3.394932540777208e-9,
+    "strict_margin_after_exact": "203019755429943733836350138836597861784427563625731027364971040912048454833742658709503423528366035438285769918603377985621329660371514437685229856379674115109950251852699030416407068813970776244302870936204747857551/59800821663297637169773564470234858453640524690208324722087592170609379471637576240410300400499050411178620480043016615502658990524012140930697282449863005808256544595774864753726248612614685012787200000000000000000000000000000",
+    "elapsed_seconds": 22.86,
+    "max_rss_kb": 50964,
+    "cli_rejections": [
+      "no arguments",
+      "nonexistent path"
+    ]
+  },
+  "bound_subprocess": {
+    "actual_hash_bound_subprocess_replay": true,
+    "all_output_fields_match": 12,
+    "rejected_result_or_source_mutations": 7,
+    "source_gate_git_blob": "4045b5089d100e7f97a93d8dcaf9bce6b93c1697",
+    "source_gate_sha256": "54cab8fca5567dfe394d6d52c0ad5ecddaa1d97cd36b7267938cd99d646598de"
+  },
+  "failure": "curl -fL --connect-timeout 5 --max-time 15 https://arxiv.org/src/2610.24417v1/anc/physical.json -o physical.json exited 6, Could not resolve host: arxiv.org. No original source bytes acquired.",
+  "reproducibility": "Fixture uses P_DENOM, P_NUMERATORS, ENDPOINT_FOURTH from Uyar pinned blob c2a0719339b412f94b7851922b047c9b8b2ad3f3; expand each group cap sixteen times; exact head from DIRECT_ANCILLARY_1100/SOURCE_MANIFEST.json or Pinho independent_exact.json blob 80a6cedce5cde95b117ecbc78a9a47f6ac9cd68a. Actual local fixture raw upstream literals not redistributed. Run python source_gate.py --self-test, node direct_replay.mjs local_fixture.json, then source_gate.run_replay on that fixture; add 1000 to caps[0] for mutation."
+}
