@@ -1,0 +1,53 @@
+{
+  "scope": "actual OS Node v22.16.0 execution of exact public code and derived input; not original Peng files or a producer/native audit",
+  "source_sha256": "b351ddd4b271c90585450c7c92c84e081691f54931be47519aa9d42e8a5935e4",
+  "input_sha256": "e8ec486610568c67bc8afd804f8632a4fac42b9cbee5597c2fd3b68d52f17a24",
+  "output_sha256": "b437d2cd924ba7ef8dd42692feb451c9b61f1ea50abf0345d6fd97bfa0529844",
+  "wall_time_log": "elapsed=17.66 peak_kib=50664 exit=0",
+  "controls": [
+    {
+      "control": "missing_panel",
+      "exit": 1,
+      "error": "Error: input dimensions",
+      "seconds": 0.044
+    },
+    {
+      "control": "negative_cap",
+      "exit": 1,
+      "error": "Error: integer cap string",
+      "seconds": 0.038
+    },
+    {
+      "control": "wrong_mass",
+      "exit": 1,
+      "error": "Error: polynomial premises",
+      "seconds": 0.052
+    },
+    {
+      "control": "low_head",
+      "exit": 1,
+      "error": "Error: head floor",
+      "seconds": 0.036
+    },
+    {
+      "control": "inflated_caps_2pct",
+      "exit": 1,
+      "error": "Error: frozen endpoint not supported",
+      "seconds": 16.852
+    }
+  ],
+  "output": {
+    "energy": "98180053732363146107466854252971071673096752333804523150525982743444430267034388542911020184887985121400461754519716567852146697344311433/13696294210005252594215785762788549066644604653147151561662137690983578237833052160000000000000000000000000000000000000000000000",
+    "near_out": "1707258229/100000000000000",
+    "far_out": "28505329/50000000000000",
+    "far_sq": "3250215099521989616371550257/10000000000000000000000000000000000000000",
+    "gamma": "27581745262848239/31250000000000000",
+    "slack": "6477049593398742184789/7812500000000000000000000000",
+    "disks": 28,
+    "far_panels": 400,
+    "admissible_disk_panel_pairs": 10712,
+    "original_panel_weights": 768,
+    "telescope_groups": 48,
+    "scope": "Arithmetic from supplied per-panel ceilings and head; only the separate original-source hash gate establishes input identity. No producer or native validation asserted."
+  }
+}

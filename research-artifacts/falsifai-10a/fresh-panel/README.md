@@ -28,7 +28,7 @@ From this directory, with Node.js 18+:
 node ../direct-panel/direct_replay.mjs gate_input.json
 ```
 
-The exact direct replay function was executed on the actual derived input in an isolated JavaScript runtime; the prior OS CLI was tested on synthetic fixtures. This supplement does not assert a standalone actual-file OS run until that execution is separately recorded. The replay's internal scope string is intentionally conservative; these inputs are **reconstructed** and not accepted by the separate original-Peng-file hash gate.
+The exact direct replay function was executed on the actual derived input in an isolated JavaScript runtime, and the byte-identical published Node.js CLI and derived input were subsequently run as ordinary files in the local operating system (Node v22.16.0). All numerical output fields matched, exit 0, elapsed 17.66 s, peak RSS 50,664 KiB. Five OS adverse controls were rejected, including uniform 2% cap inflation at the final strict endpoint gate. See [OS_RECEIPT.json](OS_RECEIPT.json), whose bytes match the actual local receipt. This is not a native or producer certificate. The replay's internal scope string is intentionally conservative; these inputs are **reconstructed** and not accepted by the separate original-Peng-file hash gate.
 
 ## Remaining proof obligations
 
