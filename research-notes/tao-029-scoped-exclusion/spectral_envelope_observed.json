@@ -1,0 +1,68 @@
+{
+  "grid": 649,
+  "nonzero": 648,
+  "upperSharpBrackets": 20,
+  "lowerSharpBrackets": 56,
+  "negativeControls": [
+    {
+      "name": "zero_skew_upper",
+      "rejected": true,
+      "passes2015Upper": false
+    },
+    {
+      "name": "zero_skew_lower",
+      "rejected": true,
+      "passes2015Upper": true
+    },
+    {
+      "name": "strictly_beyond_2015_bound",
+      "rejected": true,
+      "passes2015Upper": true
+    },
+    {
+      "name": "small_skew_lower",
+      "rejected": true,
+      "passes2015Upper": true
+    }
+  ],
+  "rows": [
+    {
+      "squaredSkew": "0/1",
+      "lowerOutwardMillionths": "250000",
+      "upperOutwardMillionths": "500000"
+    },
+    {
+      "squaredSkew": "1/100",
+      "lowerOutwardMillionths": "245446",
+      "upperOutwardMillionths": "502968"
+    },
+    {
+      "squaredSkew": "1/30",
+      "lowerOutwardMillionths": "233333",
+      "upperOutwardMillionths": "509932"
+    },
+    {
+      "squaredSkew": "1/9",
+      "lowerOutwardMillionths": "375820",
+      "upperOutwardMillionths": "533574"
+    },
+    {
+      "squaredSkew": "1/4",
+      "lowerOutwardMillionths": "521437",
+      "upperOutwardMillionths": "577807"
+    },
+    {
+      "squaredSkew": "9/20",
+      "lowerOutwardMillionths": "650000",
+      "upperOutwardMillionths": "650000"
+    }
+  ],
+  "parameterChecks": 768,
+  "exampleBranch": {
+    "q2Lower": "4",
+    "absQ3OverQ2Upper": "1/5",
+    "lower": "245/1000",
+    "upper": "503/1000"
+  },
+  "denominator": "65970697666560"
+}
