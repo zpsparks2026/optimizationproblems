@@ -1,0 +1,10 @@
+{
+  "scope": "second same-actor exact implementation; no native observation",
+  "dyadicHeights": 34880,
+  "lastK": 9806,
+  "denominatorBands": 3011,
+  "rem": 315117,
+  "finiteGroupedBands": 1812,
+  "minSlack": 14,
+  "covered": 40000
+}
