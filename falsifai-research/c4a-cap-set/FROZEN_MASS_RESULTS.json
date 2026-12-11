@@ -1,0 +1,26 @@
+{
+  "scope": "integer mass algebra for corrected frozen graph; no rate admission or physical witness",
+  "rays": [
+    {
+      "b": 144,
+      "u": 138,
+      "v": 6,
+      "s": 135,
+      "t": 7,
+      "rate": "328092514121"
+    },
+    {
+      "b": 182,
+      "u": 6,
+      "v": 176,
+      "s": 3,
+      "t": 177,
+      "rate": "328035264355"
+    }
+  ],
+  "blockChecks": 160,
+  "checks": 80,
+  "depthChecks": 320,
+  "normalizedChecks": 80,
+  "controls": 10
+}
