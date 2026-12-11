@@ -1,0 +1,53 @@
+{
+  "scope": "Author-side exhaustive mathematical checker executed in JavaScript sandbox on retrieved pinned source; CLI raw-blob wrapper not separately executed here.",
+  "source": {
+    "repository": "AndreRoehrig/optimization-constants-certificates",
+    "commit": "812a0aa62e5ca32d6c3d09efa98045dca0bc6489",
+    "path": "certificates/c49.json",
+    "gitBlob": "38bd6333b242a63ee301e3c09f71071bdb4c0308"
+  },
+  "frozenCandidateGitBlob": "a6f2bb249b014977bea679db8b1fbd9106c3c61c",
+  "constructionMatch": "multiset of products after delta exactly matches frozen candidate (canonicalized box ordering); pendant dictionary unchanged",
+  "result": {
+    "products": 458,
+    "pendants": 20,
+    "halfPairs": 6142,
+    "halfTriples": 127190,
+    "productPairs": 104653,
+    "productTriples": 16116562,
+    "counts": [
+      "4397947596",
+      "7212127346",
+      "7211954490",
+      "11504691990"
+    ],
+    "total": "30326721422",
+    "q": "15678684781350837082",
+    "den": "10000000000000000000",
+    "squarings": 59,
+    "chainLength": "576460752303423489",
+    "scaledCountLower": "40468605334392659952695118451570827772971249141344799511615542031773225630164340527774301007655310794",
+    "strict": true,
+    "limitBracket": {
+      "lower": "1.5678684781350837082",
+      "upper": "1.5678684781350837083"
+    }
+  },
+  "controls": [
+    {
+      "name": "duplicate_product",
+      "rejected": true,
+      "reason": "product containment 428,457"
+    },
+    {
+      "name": "deleted_core_bit",
+      "rejected": true,
+      "reason": "bad core"
+    },
+    {
+      "name": "incorrect_port_count",
+      "rejected": true,
+      "reason": "port counts differ"
+    }
+  ]
+}
