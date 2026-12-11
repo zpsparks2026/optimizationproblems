@@ -1,0 +1,104 @@
+{
+  "sourceBlob": "c3223715044c50da299e9fd68ef2324bdf3784d5",
+  "sourceCommit": "b02fdbfeb1e138ff3fd74592439e645a3a11de69",
+  "execution": "certify function executed on connector-returned pinned source; CLI hash wrapper not executed",
+  "results": {
+    "sourcePoints": 512,
+    "sourcePairChecks": 130816,
+    "projectionFibers": 352,
+    "doubleFibers": 160,
+    "crossAlphabetChecks": 33124,
+    "ordinary": {
+      "size": 200,
+      "lines": 80,
+      "isolated": 64,
+      "activeFibers": [
+        64,
+        8,
+        64
+      ]
+    },
+    "marked": {
+      "size": 182,
+      "lines": 336,
+      "fibers": [
+        83,
+        16,
+        83
+      ],
+      "zero": {
+        "isolated": 4,
+        "active": 12,
+        "lines": 8,
+        "projectionFibers": [
+          4,
+          4,
+          4
+        ]
+      },
+      "sides": [
+        {
+          "color": -1,
+          "isolated": 24,
+          "active": 59,
+          "lines": 35,
+          "fibers": [
+            29,
+            1,
+            29
+          ],
+          "stars": [
+            {
+              "color": -1,
+              "isolated": 6,
+              "active": 23,
+              "lines": 11,
+              "center": 8
+            },
+            {
+              "color": 1,
+              "isolated": 6,
+              "active": 23,
+              "lines": 11,
+              "center": 1944
+            }
+          ]
+        },
+        {
+          "color": 1,
+          "isolated": 24,
+          "active": 59,
+          "lines": 35,
+          "fibers": [
+            29,
+            1,
+            29
+          ],
+          "stars": [
+            {
+              "color": -1,
+              "isolated": 6,
+              "active": 23,
+              "lines": 11,
+              "center": 4
+            },
+            {
+              "color": 1,
+              "isolated": 6,
+              "active": 23,
+              "lines": 11,
+              "center": 972
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "controls": {
+    "exclusion": "Error: cross alphabet exclusion",
+    "color": "Error: color not zero-sum preserving",
+    "projection": "Error: zero projection",
+    "star": "Error: star color",
+    "source_duplicate": "Error: source duplicates"
+  }
+}
