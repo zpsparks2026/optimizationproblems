@@ -1,0 +1,16 @@
+{
+  "scope": "supplementary local arithmetic; not native execution",
+  "oldFails": 1691,
+  "oldProductFails": 0,
+  "finiteBands": 1693,
+  "minSlack": 14,
+  "minRatioBits": 0,
+  "countMonotonicChecks": 32700,
+  "tail": {
+    "den": "3318801760256",
+    "slope": "218155307008",
+    "intercept": "5552132631920640",
+    "firstMargin": "1596380468117504",
+    "badSlope": "-37074808832"
+  }
+}

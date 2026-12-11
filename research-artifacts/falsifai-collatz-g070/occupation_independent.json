@@ -1,0 +1,59 @@
+{
+  "scope": "same-actor independent local implementation; not native",
+  "pointHeightChecks": 32700,
+  "pointMinSlack": 16,
+  "upperIndexChanges": 1705,
+  "remainderChecks": 24727,
+  "maskTests": 68264,
+  "traces": 17066,
+  "cyclic": 10737,
+  "sparse": [
+    {
+      "n": 68,
+      "b": 0,
+      "bits": 1
+    },
+    {
+      "n": 32767,
+      "b": 0,
+      "bits": 1
+    },
+    {
+      "n": 32768,
+      "b": 0,
+      "bits": 1
+    },
+    {
+      "n": 99998,
+      "b": 0,
+      "bits": 1
+    },
+    {
+      "n": 99999,
+      "b": 1,
+      "bits": 18
+    },
+    {
+      "n": 100000,
+      "b": 1,
+      "bits": 18
+    },
+    {
+      "n": 199999,
+      "b": 2,
+      "bits": 37
+    },
+    {
+      "n": 999999,
+      "b": 10,
+      "bits": 188
+    },
+    {
+      "n": 9999999,
+      "b": 100,
+      "bits": 1901
+    }
+  ],
+  "tailMargin": "1596380468117504",
+  "tailSlope": "218155307008"
+}

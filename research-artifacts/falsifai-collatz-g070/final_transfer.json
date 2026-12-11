@@ -1,0 +1,68 @@
+{
+  "scope": "supplementary exact local arithmetic only; no native receipt",
+  "maskDenominator": 40000,
+  "maskExponent": "1/2048",
+  "shortcutDensity": "1/100000",
+  "ordinaryDensity": "1/200000",
+  "tail": {
+    "den": "1659400880128",
+    "slope": "90846930944",
+    "intercept": "2776084546682880",
+    "firstMargin": "200787686490112"
+  },
+  "samples": [
+    {
+      "n": 68,
+      "b": 0,
+      "bits": 1
+    },
+    {
+      "n": 32767,
+      "b": 0,
+      "bits": 1
+    },
+    {
+      "n": 32768,
+      "b": 0,
+      "bits": 1
+    },
+    {
+      "n": 39998,
+      "b": 0,
+      "bits": 1
+    },
+    {
+      "n": 39999,
+      "b": 1,
+      "bits": 17
+    },
+    {
+      "n": 40000,
+      "b": 1,
+      "bits": 17
+    },
+    {
+      "n": 79999,
+      "b": 2,
+      "bits": 34
+    },
+    {
+      "n": 399999,
+      "b": 10,
+      "bits": 175
+    },
+    {
+      "n": 3999999,
+      "b": 100,
+      "bits": 1769
+    }
+  ],
+  "example": {
+    "n": 71,
+    "M": 14,
+    "B": "14254080",
+    "shortcutDeadline": "28508160",
+    "ordinaryDeadline": "57016320",
+    "distinctHighEvenAtLeast": "197973"
+  }
+}
