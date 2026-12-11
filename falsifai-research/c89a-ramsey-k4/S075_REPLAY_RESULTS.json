@@ -1,0 +1,168 @@
+{
+  "status": "Author-side full replay of the actual public refinement witness, not external independent verification",
+  "date": "2026-12-10",
+  "public_proof_commit": "8a761cd600d8e2c35b58de63694c29a09558df1c",
+  "original_evaluator": {
+    "source_blob": "e93c506b8b7f322b833e422082c35d22c89a7bec",
+    "replay": {
+      "mode_checks": 1920,
+      "center_matching_vertices": 3840,
+      "nonzero_amplitudes": 49417,
+      "capacity_edges": 47320,
+      "triangles": 23728,
+      "triangleBaseTerms": 91115520,
+      "quarticTerms": 557605,
+      "child_classes": "1859836",
+      "bit_histogram": {
+        "2": 3,
+        "3": 46,
+        "4": 176,
+        "5": 470,
+        "6": 823,
+        "7": 858,
+        "8": 629,
+        "9": 363,
+        "10": 223,
+        "11": 101,
+        "12": 113,
+        "13": 21,
+        "14": 12,
+        "15": 2
+      },
+      "cubic": "-177034822693551525242666830093682097307632",
+      "quartic": "21948297122338877985533052432270860722560",
+      "delta": "-155086525571212647257133777661411236585072",
+      "min_mode_delta": "-149241435601848450058542329849054194080",
+      "max_mode_delta": "-15479473077007476662526601558807805952",
+      "den": "289017657772956875914302908813522765117506191360000",
+      "base_raw": "8710655654591085075505175021339344468559841763840",
+      "candidate_raw": "8710655499504559504292527764205566807148605178768",
+      "candidate_fraction": [
+        "544415968719034969018282985262847925446787823673",
+        "18063603610809804744643931800845172819844136960000"
+      ],
+      "candidate_floor30": "0.030138834999304349628485106684",
+      "strict_rounded_upper": true,
+      "exact_improvement_vs_Iqbal": [
+        "1076989760911198939285651233759800254063",
+        "2007067067867756082738214644538352535538237440000"
+      ],
+      "improvement_floor30": "0.000000000536598790420769768381",
+      "improvement_vs_Sta": [
+        "14684888891306722833412274450688953177753",
+        "361272072216196094892878636016903456396882739200"
+      ],
+      "base_scope": "External base numerator remains conditional; no base full K4 recount here."
+    },
+    "controls": {
+      "even_masks": [
+        11,
+        21,
+        30,
+        38,
+        45,
+        51,
+        56
+      ],
+      "pairwise_intersections": 49,
+      "mode_label_assignments": 4096,
+      "survivors": 22,
+      "ordered_label_cases": 1134,
+      "repeated_label_cases": 1134,
+      "unequal_weight_graphons": 14,
+      "direct_sign_assignments": 291600,
+      "shared_sign_counterexamples": 81,
+      "inadmissible_capacity_rejected": 1,
+      "scope": "Exact finite controls support but do not substitute for universal analytic proof."
+    }
+  },
+  "separately_implemented_evaluator": {
+    "source_body_blob": "7d34115222b829b2fa6693f1ec2bec38cdb34840",
+    "modeMatches": 1920,
+    "centers": 3840,
+    "amplitudes": 49417,
+    "capacityEdgesIncludingZeroEntries": 47360,
+    "minSlack": 0,
+    "triangles": 23728,
+    "walks": 2713450,
+    "dotTerms": 91115520,
+    "cubic": "-177034822693551525242666830093682097307632",
+    "quartic": "21948297122338877985533052432270860722560",
+    "delta": "-155086525571212647257133777661411236585072",
+    "nonnegative": 0,
+    "children": "1859836",
+    "active": 27609,
+    "maxBits": 15,
+    "hist": {
+      "2": 3,
+      "3": 46,
+      "4": 176,
+      "5": 470,
+      "6": 823,
+      "7": 858,
+      "8": 629,
+      "9": 363,
+      "10": 223,
+      "11": 101,
+      "12": 113,
+      "13": 21,
+      "14": 12,
+      "15": 2
+    }
+  },
+  "digests": {
+    "base_sha256": "c343f8e85b8d6619e93d3a7320f89339619c7d56b2226ee35b69f17aacf8ff4e",
+    "aut_sha256": "37826c5a19b345c332c3c7c570da2d58328b0b78f8bd0b426af63463ad1d4fa7",
+    "base_blob": "76a649c113c3ea4dffb4eed46eac2ab4e37a6f04",
+    "aut_blob": "41d93092f490d4fcb0f438ecad99c5e8dbd897af",
+    "witness": [
+      {
+        "file": "book_witness_0.json",
+        "blob": "167e2796be511bd83ab33c692a3ff8f5c2f5ac71",
+        "sha256": "f2ccb3fad23deb839ec0f3a39300686e254b2fbec0a4b17e33d05e8e492bfde6"
+      },
+      {
+        "file": "book_witness_1.json",
+        "blob": "9a624f60902f264420228e68f7890706f41f60d8",
+        "sha256": "9e886958ce5c6fc9be475533aae38649c19458479a61e5aecab280485955bceb"
+      },
+      {
+        "file": "book_witness_2.json",
+        "blob": "18008991680a71eaa4b013a2b1dd3906565fd7db",
+        "sha256": "35955ecde9303b077af30f9218d9000d1f4b71310f56d872e61b8372d0d47213"
+      },
+      {
+        "file": "book_witness_3.json",
+        "blob": "ebf7241c84355cd219d209c9fe78359dcb49eb40",
+        "sha256": "9be39ec7e955d1cd6a7235d947ea1e7bb5a85c4b40bc3d6b00fb547e81fe14fe"
+      },
+      {
+        "file": "book_witness_4.json",
+        "blob": "5cc73f6060e82be44563165426ef68b7905ee763",
+        "sha256": "868246556670185bef5138655be87b628fbf92aa4c203d1790c13aa358d209a2"
+      },
+      {
+        "file": "book_witness_5.json",
+        "blob": "bef9feccca5b0c972668fc1dd7a3ab2ed3b0a04e",
+        "sha256": "2dda1dc8a349885a0ec5cd5c3ea29bc47dae5ecc54b1aa02671d4f6cbcc24272"
+      },
+      {
+        "file": "book_witness_6.json",
+        "blob": "fe69f2ca73ebb2f8ae565a515ba9c25a001ff731",
+        "sha256": "e6122b3d67cd3767e31e9d672d22cc71dd053ae0c5f7ecc5aaecafd3f053b714"
+      },
+      {
+        "file": "book_witness_7.json",
+        "blob": "3add27d21366b9217f16e779a46bcdcaf2e66c9f",
+        "sha256": "ec322e08687d529b6f50c161fee7ab3684bb686405a5b023ee89558daee79d31"
+      }
+    ],
+    "sha256_known_vector_controls": 2,
+    "scope": "Fresh actual byte digest computation via standalone SHA-256, not a native receipt; no raw upstream data redistribution."
+  },
+  "limits": [
+    "Both full refinement computations ran in a JS execution environment from the same pinned upstream decoded matrix. Public original function bodies were executed without changing their arithmetic; Node file I/O wrapper was not executed. New standalone independent Node wrapper is supplied but was not itself launched; its full computational body was executed.",
+    "No fresh full base K4 recount; use original public base recount and linked upstream integer/CRT checker. The prior full exact base recount is preserved.",
+    "Neither new execution is a native falsIF.ai receipt, full Lean proof, external independent review, or Governor release. Catalogue human-contributor review remains pending."
+  ]
+}
