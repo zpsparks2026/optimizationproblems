@@ -1,0 +1,169 @@
+{
+  "sourceBlob": "1d9d4ff8c875a97d1369a4a84d3115ce37a845ab",
+  "method": "full ordered triple transition graph, SCC closure, direct individual suffix-score reachability; no aggregate score bound or coefficient replay",
+  "triples": 19683,
+  "compatible": 807,
+  "scc": [
+    [
+      0,
+      7
+    ],
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      3,
+      5,
+      6
+    ]
+  ],
+  "cycleEdges": 22,
+  "nonuniformEdges": 315,
+  "liveRows": 26,
+  "headTypes": 18,
+  "headCases": 183,
+  "dpStates": 98208,
+  "closedSuffixWindowChecks": 90768,
+  "admissibleNonidenticalTriples": 0,
+  "nearestCounterexample": {
+    "gap": 2,
+    "portState": 1,
+    "heads": [
+      13,
+      4,
+      4
+    ],
+    "scores": [
+      42,
+      40,
+      42
+    ],
+    "violations": [
+      0,
+      0,
+      2
+    ],
+    "walkRowIndices": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        13
+      ],
+      [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      [
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        20,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        13,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        10
+      ]
+    ]
+  },
+  "negativeControlWindowEdits": [
+    {
+      "head": 4,
+      "old": [
+        18,
+        40
+      ],
+      "new": [
+        18,
+        42
+      ]
+    }
+  ]
+}
