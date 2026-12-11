@@ -1,0 +1,9 @@
+#define main endpoint_main
+#include "interval-direct.cpp"
+#undef main
+I point(const F&f){I a;a.l=f;a.h=f;return a;}
+I inter01(const I&a){I c=a;I zero(0L),one(1);if(mpfr_cmp_si(&c.l.x,0)<0)c.l=zero.l;if(mpfr_cmp_si(&c.h.x,1)>0)c.h=one.h;if(mpfr_cmp(&c.l.x,&c.h.x)>0)exit(7);return c;}
+I hazard(const I&t){return phi(t)/Q(t);}
+I hz(const I&t){return hull(hazard(point(t.l)),hazard(point(t.h)));}
+int main(){init();I a=hull(I("0.833078599"),I("0.833078600")),q=hull(I("0.56394907949"),I("0.56394908030")),s=I(1)-q,b=sqrt(q/s),db=b/(I(2)*q*s);I r(0L),dr(0L);for(int k=-1536;k<1536;k++){I z=hull(I(k)/I(128),I(k+1)/I(128));I t=b*z,H=hz(t),dh=inter01(H*(H-t));I w=phi(z);r=r+sq(H)*w;dr=dr+(sq(H)/sq(s)+I(2)*db*z*H*dh/s)*w;}I psi=a/s*(r/I(128)+err);dr=a*dr/I(128)+err;I A=sqrt(psi),dp(0L);for(int k=0;k<1536;k++){I z=hull(I(k)/I(128),I(k+1)/I(128)),t=A*z;dp=dp+z/A*tanh(t)/sq(cosh(t))*phi(z);}dp=I(2)*dp/I(128)+err;I slope=dr*dp;show("uniform psi",psi);show("uniform R_q",dr);show("uniform P_psi",dp);show("uniform composition slope",slope);if(mpfr_cmp_si(&dr.l.x,0)<=0||mpfr_cmp_si(&slope.l.x,-1)<=0||mpfr_cmp_si(&slope.h.x,1)>=0)return 8;
+const char* aa[]={"0.833078599","0.833078600"};const char* ql[]={"0.5639490794962162584271","0.5639490802917299114464"};const char* qh[]={"0.5639490794962162584276","0.5639490802917299114470"};I pubpsi=hull(I("2.5763513100"),I("2.5763513224"));for(int i=0;i<2;i++){I al(aa[i]),low(ql[i]),high(qh[i]);I fl=PC(RL(al,low,false)[0],false)[0]-low,fh=PC(RL(al,high,false)[0],false)[0]-high;I ps=RL(al,hull(low,high),false)[0];printf("published alpha=%s\n",aa[i]);show("F low",fl);show("F high",fh);show("psi root enclosure",ps);if(mpfr_cmp_si(&fl.l.x,0)<=0||mpfr_cmp_si(&fh.h.x,0)>=0||mpfr_cmp(&ps.l.x,&pubpsi.l.x)<0||mpfr_cmp(&ps.h.x,&pubpsi.h.x)>0||mpfr_cmp(&low.l.x,&q.l.x)<0||mpfr_cmp(&high.h.x,&q.h.x)>0)return 9;}puts("PASS uniform contraction, R_q positivity, outer-alpha q brackets and psi containment");}
