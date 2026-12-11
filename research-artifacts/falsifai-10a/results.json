@@ -1,0 +1,16 @@
+{
+  "energy": "28566458074502978007276391711235448602837338940569193774562514686882049000555623/3879014314391041516503040000000000000000000000000000000000000000000000",
+  "near_out": "69217613/4000000000000",
+  "far_out": "28505329/50000000000000",
+  "far_sq": "650043019929382888680471311/2000000000000000000000000000000000000000",
+  "gamma": "88261561549017/100000000000000",
+  "slack": "15715798793667/25000000000000000000000000",
+  "disks": 28,
+  "far_panels": 400,
+  "admissible_disk_panel_pairs": 10712,
+  "negative_controls": 3,
+  "scope": "Exact source-linked rational arithmetic; Peng head/panel validity and Uyar analytic continuation remain upstream premises.",
+  "source_commit": "f1705f2ac851a82d3098014261ec5cca8ad899a8",
+  "source_blob": "c2a0719339b412f94b7851922b047c9b8b2ad3f3",
+  "execution": "Exact BigInt replay function executed on connector-fetched pinned original; wrapper not separately run; independent Peng ancillary comparison not completed."
+}
