@@ -1,0 +1,30 @@
+{
+  "source_commit": "97bf27abfaec021f64261efa9eeb62ecc5b39d09",
+  "source_blob": "faafff792e244a6398fef1df91048093f02e699b",
+  "N": 6848,
+  "D": "1099511627776",
+  "delta_zero_based": [
+    [
+      174,
+      2
+    ],
+    [
+      6146,
+      -2
+    ]
+  ],
+  "old_peak": "1576496289984223177668478480",
+  "new_peak": "1576496289984218779621967380",
+  "old_runner_up": "1576496289984200087924295184",
+  "new_runner_up": "1576496289984200087924295188",
+  "peak_lag": 788,
+  "ties": 1,
+  "all_lags": 13695,
+  "direct_products": 46895104,
+  "mass": "3764727813505024",
+  "exact_new": "394124072496054694905491845/1034840501590122573548486656",
+  "exact_gain": "1099511627775/1034840501590122573548486656",
+  "strict_ceiling": "0.380854896856519171",
+  "wrong_ceiling_rejected": "0.380854896856519170",
+  "scope": "Actual coordinator JavaScript BigInt packed baseline and refined scan and separate direct refined scan. Python wrapper not executed. Native and independent outside review pending."
+}
