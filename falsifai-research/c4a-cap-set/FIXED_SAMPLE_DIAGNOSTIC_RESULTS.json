@@ -1,0 +1,55 @@
+{
+  "scope": "enumeration identity only; surrogate deterministic map, restricted sign support at actual arities; no source rate/recovery test",
+  "caseResults": [
+    {
+      "arities": [
+        3
+      ],
+      "depth": 2,
+      "leafCount": 8,
+      "nodeCount": 4,
+      "allSigns": true,
+      "originalPairs": 262144,
+      "successfulPairs": 61952
+    },
+    {
+      "arities": [
+        144
+      ],
+      "depth": 2,
+      "leafCount": 572,
+      "nodeCount": 4,
+      "allSigns": false,
+      "originalPairs": 5184,
+      "successfulPairs": 648
+    },
+    {
+      "arities": [
+        182
+      ],
+      "depth": 2,
+      "leafCount": 724,
+      "nodeCount": 4,
+      "allSigns": false,
+      "originalPairs": 5184,
+      "successfulPairs": 1152
+    },
+    {
+      "arities": [
+        144,
+        182
+      ],
+      "depth": 1,
+      "leafCount": 648,
+      "nodeCount": 4,
+      "allSigns": false,
+      "originalPairs": 5184,
+      "successfulPairs": 864
+    }
+  ],
+  "originalPairs": 277696,
+  "successfulPairs": 64616,
+  "comparisons": 64616,
+  "translationChecks": 11,
+  "controls": 12
+}
