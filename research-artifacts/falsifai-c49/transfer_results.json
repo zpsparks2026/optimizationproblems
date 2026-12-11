@@ -1,0 +1,314 @@
+{
+  "schema": "C49-S082-author-transfer-v1",
+  "exact": [
+    {
+      "arity": 2,
+      "seam": "opposite",
+      "local": "strong",
+      "boundary": "good",
+      "initial": [
+        0,
+        2,
+        3
+      ],
+      "states": [
+        "0/0",
+        "2/0",
+        "2/1",
+        "3/0"
+      ],
+      "candidates": 32,
+      "transitions": 8,
+      "acceptance": null
+    },
+    {
+      "arity": 3,
+      "seam": "opposite",
+      "local": "strong",
+      "boundary": "good",
+      "initial": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "states": [
+        "0/0",
+        "1/0",
+        "1/1",
+        "2/0",
+        "2/1",
+        "4/0",
+        "4/1",
+        "7/0"
+      ],
+      "candidates": 128,
+      "transitions": 28,
+      "acceptance": null
+    }
+  ],
+  "controls": [
+    {
+      "arity": 2,
+      "seam": "equal",
+      "local": "strong",
+      "boundary": "good",
+      "initial": [
+        0,
+        2,
+        3
+      ],
+      "states": [
+        "0/0",
+        "0/1",
+        "1/1",
+        "2/0",
+        "2/1",
+        "3/0",
+        "3/1"
+      ],
+      "candidates": 56,
+      "transitions": 18,
+      "acceptance": [
+        {
+          "l": 0,
+          "r": 1,
+          "different": true
+        },
+        {
+          "l": 1,
+          "r": 0,
+          "different": true
+        }
+      ]
+    },
+    {
+      "arity": 2,
+      "seam": "opposite",
+      "local": "weak",
+      "boundary": "good",
+      "initial": [
+        0,
+        2,
+        3
+      ],
+      "states": [
+        "0/0",
+        "0/1",
+        "1/1",
+        "2/0",
+        "2/1",
+        "3/0",
+        "3/1"
+      ],
+      "candidates": 56,
+      "transitions": 36,
+      "acceptance": [
+        {
+          "l": 0,
+          "r": 0,
+          "different": true
+        }
+      ]
+    },
+    {
+      "arity": 2,
+      "seam": "opposite",
+      "local": "strong",
+      "boundary": "any",
+      "initial": [
+        0,
+        2,
+        3
+      ],
+      "states": [
+        "0/0",
+        "2/0",
+        "2/1",
+        "3/0"
+      ],
+      "candidates": 32,
+      "transitions": 8,
+      "acceptance": [
+        {
+          "l": 0,
+          "r": 1,
+          "different": true
+        }
+      ]
+    },
+    {
+      "arity": 3,
+      "seam": "equal",
+      "local": "strong",
+      "boundary": "good",
+      "initial": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "states": [
+        "0/0",
+        "0/1",
+        "1/0",
+        "1/1",
+        "2/0",
+        "2/1",
+        "3/1",
+        "4/0",
+        "4/1",
+        "5/1",
+        "6/1",
+        "7/0",
+        "7/1"
+      ],
+      "candidates": 208,
+      "transitions": 62,
+      "acceptance": [
+        {
+          "l": 0,
+          "r": 3,
+          "different": true
+        },
+        {
+          "l": 3,
+          "r": 0,
+          "different": true
+        }
+      ]
+    },
+    {
+      "arity": 3,
+      "seam": "opposite",
+      "local": "weak",
+      "boundary": "good",
+      "initial": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "states": [
+        "0/0",
+        "0/1",
+        "1/0",
+        "1/1",
+        "2/0",
+        "2/1",
+        "3/1",
+        "4/0",
+        "4/1",
+        "5/1",
+        "6/1",
+        "7/0",
+        "7/1"
+      ],
+      "candidates": 208,
+      "transitions": 112,
+      "acceptance": [
+        {
+          "l": 0,
+          "r": 0,
+          "different": true
+        }
+      ]
+    },
+    {
+      "arity": 3,
+      "seam": "opposite",
+      "local": "strong",
+      "boundary": "any",
+      "initial": [
+        0,
+        1,
+        2,
+        4,
+        7
+      ],
+      "states": [
+        "0/0",
+        "1/0",
+        "1/1",
+        "2/0",
+        "2/1",
+        "4/0",
+        "4/1",
+        "7/0"
+      ],
+      "candidates": 128,
+      "transitions": 28,
+      "acceptance": [
+        {
+          "l": 0,
+          "r": 3,
+          "different": true
+        }
+      ]
+    }
+  ],
+  "matrixCases": 486,
+  "componentChecks": 972,
+  "frozen": [
+    {
+      "k": 1,
+      "coordinates": 54,
+      "leftCounts": [
+        "11610074942",
+        "18716646480"
+      ],
+      "size": "30326721422"
+    },
+    {
+      "k": 2,
+      "coordinates": 106,
+      "leftCounts": [
+        "166048169370205426012",
+        "268553938807705809780"
+      ],
+      "size": "434602108177911235792"
+    },
+    {
+      "k": 3,
+      "coordinates": 158,
+      "leftCounts": [
+        "2378646692643779022975909213032",
+        "3847131828898984870736750956080"
+      ],
+      "size": "6225778521542763893712660169112"
+    },
+    {
+      "k": 4,
+      "coordinates": 210,
+      "leftCounts": [
+        "34074587036890029567482781750664164356752",
+        "55110937218948822143912949351849402812880"
+      ],
+      "size": "89185524255838851711395731102513567169632"
+    },
+    {
+      "k": 5,
+      "coordinates": 262,
+      "leftCounts": [
+        "488125274827794591033244644283350612674510832776672",
+        "789475199670172628616886744916997079275336782647680"
+      ],
+      "size": "1277600474497967219650131389200347691949847615424352"
+    }
+  ],
+  "wrongMatrixControl": {
+    "expected": [
+      "166048169370205426012",
+      "268553938807705809780"
+    ],
+    "mutated": [
+      "186047339084371381512",
+      "299060584945311084780"
+    ],
+    "rejected": true
+  },
+  "scope": "Finite-state exhaustive abstract port-transition closure covers arbitrary open-chain lengths under the stated local hypotheses. Matrix assignment tests are finite corroboration of the general exact recurrence. No finite witness recheck, kernel, native receipt, external review or new bound."
+}
