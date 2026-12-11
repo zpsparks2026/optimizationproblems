@@ -1,0 +1,28 @@
+# Source-matched primitive compiler and range checks — 11 December 2026
+
+Zach Sparks · falsIF.ai · GPT-6.2 assisted. **Class C diagnostic supplement, not an established record, a catalogue submission, human review, kernel certification or Governor release.** Frozen candidate unchanged: $K_G^{\mathbb R}<1.779706022902$.
+
+The [conventional producer](https://github.com/zpsparks2026/optimizationproblems/tree/e6899677c7873604a19d02739eaa3164f0e6ab73/research-artifacts/falsifai-10a/conventional) has now been compiled unchanged using GCC 14.2.0 and GMP on x86-64 Linux. Its exact source and profile Git blobs were verified before compilation. The harness includes the actual source and renames its main (never calls it). UBSan is enabled and assertions remain active. We did not rerun the 295296 pairs or the 70 production mixed energies.
+
+## Universal range and indexing argument
+
+Write U=2^56. From the source's component seed guard, true unit-circle seed coordinates are contained between the quantized value and that value plus 2/U. Hence integer seed coordinates have magnitude at most U+2. Before every phase recurrence the previous guard (and initial state) guarantees |c|, |s| <= 2U. Each signed sum/difference of two products is bounded by 4U(U+2), strictly below 2^127. A signed long weight times a guarded phase component has magnitude at most 2^63*2U, also strictly below 2^127; the cumulative dot-product addition is explicitly checked by the producer. Dividing a signed 128-bit integer by positive U cannot approach the signed 128-bit endpoints before the one-unit floor correction. The conversion routine handles the minimum signed 128-bit word without negating it directly. Both signed extrema and the overflow-check builtin were tested. This establishes the pre-guard intermediate arithmetic safety on the required LP64/GCC profile, rather than merely checking that a wrapped final value looks plausible.
+
+Let z be an exact unit complex number, w its quantized seed, and v_n the computed phase divided by U. The seed error is at most 2sqrt(2)/U < 4/U; component floors in each update add Euclidean error at most sqrt(2)/U < 2/U. Thus e_(n+1) <= (1+4/U)e_n+6/U, e_0=0. The rational induction bound is e_n <= 6n/(U-4n), because substitution simplifies the right side to 6(n+1)/(U-4n), at most 6(n+1)/(U-4(n+1)). At n=2037 it is strictly less than 2^-40. The exact comparison was evaluated at every step. For each true local weight a_i and center c_i, the verified interval implies |a_i-c_i| <= d_i. Splitting a_i*z_i-c_i*v_i=(a_i-c_i)z_i+c_i(z_i-v_i) proves the dot error <= sum d_i + 2^-40 sum |c_i|; no independence or positivity of signed weights is required. The odd-profile zero mode vanishes by parity on the symmetric grid.
+
+The exact one-ulp Taylor allowances are valid since 2^80*4^49 < 49!, 2^80*4^50 < 50!, and 2*2^80 < 2^25*25!. The first two bound the cosine and sine remainders, and the last bounds the positive absolute tail of the exponential series on [-1/2,1/2]. These integer inequalities are checked separately. All actual reachable profile indices and exponents are checked from the source table, including all 4740 primary profile uses, 1440 local profile references and 2370 moment products across the 70 rows. The highest primary derivative is four; maximum moment degree is six; maximum local exponent is eight. This addresses nonnegative-power and array indexing premises. The 70 cap entries are positive and the table shape agrees with the loops.
+
+## Scope of executed tests
+
+The harness uses exact GMP rational oracles for signed floor/ceil, interval endpoint extrema and square roots; an independently longer alternating arctangent series, degree-70 trig Taylor enclosure, positive exponential Taylor/geometric tail and exact rational complex powers. It exercises the actual FFT on four signed synthetic impulses at the quarter-period points. The expected DFT depends only on k mod 4; all 2038 retained frequencies passed. This verifies the sign convention and wrap on that nontrivial synthetic input, not all arbitrary production samples. The universal FFT justification remains the radix-two even/odd induction in the conventional note. All six malformed domain/range inputs were refused by actual assertions. See RECEIPT.json for precise counts and command provenance. Two compiler warnings are disclosed: source loop indentation and the never-called renamed main's implicit-return warning; original main compiled successfully.
+
+## Reproduce
+
+In a new directory, place these two diagnostic files alongside the exact pinned conventional producer's integer_p4.cpp and profiles.inc. Do not disable assertions. Run:
+
+    python3 guard_proof.py
+    g++ -O2 -std=c++17 -g -fsanitize=undefined -fno-sanitize-recover=all -Wall diagnostic.cpp -lgmpxx -lgmp -o diagnostic
+    ./diagnostic
+    g++ -O3 -std=c++17 -Wall integer_p4.cpp -lgmpxx -lgmp -o producer
+
+The six control names are listed in the receipt; invoking each as the only argument to diagnostic should fail. The original producer is deliberately **not run** by these commands. The actual diagnostic and guard runs completed, unlike the still-unreplayed whole production pipeline. See the [review index](../robust-review/README.md) for the linked mathematical derivation, all actual energy and panel data, and exact downstream tail computation. Peng's published head lemma (arXiv:2610.24417v1, eq. 1.4), Ren's construction, Uyar's cutoff/Cauchy estimate and Pinho's reported head replay retain their original credit. No third-party input is republished by this supplement. Human contributor review under the current Tao CONTRIBUTING.md remains required; local diagnostic success is not a native receipt or a new record.

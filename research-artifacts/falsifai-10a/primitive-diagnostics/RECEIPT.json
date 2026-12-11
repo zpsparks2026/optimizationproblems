@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-11",
+  "scope": "Actual local OS compilation and execution of diagnostic with original hash-matched conventional C++ source; not full producer, Lean, native receipt, Governor release, human review or catalogue submission.",
+  "source": {
+    "commit": "e6899677c7873604a19d02739eaa3164f0e6ab73",
+    "integer_p4": {
+      "blob": "3915ddcb8e9b116e43f86b2458b52ff791e0620a",
+      "sha256": "66da5661f17546f261291a9247a5e6d6858571e91d432a5156097866c2210551",
+      "bytes": 8905
+    },
+    "profiles": {
+      "blob": "07c2e2f9e516786f821223895fb7db1c1e0f2e86",
+      "sha256": "a14cc9ba06c10644e48fd69859efa2e9e924716981eb74498d0c03622d032d4b",
+      "bytes": 1518
+    }
+  },
+  "platform": "Linux x86_64, GCC 14.2.0, GMP",
+  "compiler": {
+    "diagnostic": "g++ -O2 -std=c++17 -g -fsanitize=undefined -fno-sanitize-recover=all -Wall diagnostic.cpp -lgmpxx -lgmp -o diagnostic",
+    "producer": "g++ -O3 -std=c++17 -Wall integer_p4.cpp -lgmpxx -lgmp -o producer",
+    "diagnostic_compile_exit": 0,
+    "producer_compile_exit": 0,
+    "warning": [
+      "Misleading indentation at source line 55; two separate cap loops, scope checked.",
+      "Harness renames main, so source's implicit return from main is no longer special; renamed entrypoint is never invoked."
+    ],
+    "diagnostic_run": "elapsed=1.58 peak_kib=9220 exit=0"
+  },
+  "diagnostic": {
+    "rounding_checks": 13145,
+    "interval_checks": 19505,
+    "transcendental_checks": 308,
+    "phase_checks": 10190,
+    "signed_word_checks": 4,
+    "synthetic_fft_modes": 2038,
+    "production_pair_replay": false,
+    "production_energy_replay": false,
+    "native_receipt": false
+  },
+  "guards": {
+    "rows": 70,
+    "outer_profile_uses": 4740,
+    "local_profile_uses": 1440,
+    "moment_product_uses": 2370,
+    "max_primary_derivative": 4,
+    "max_nonnegative_local_power": 8,
+    "phase_sum_limit": "20769187434139311090582737620303872",
+    "phase_sum_limit_bits": 115,
+    "dot_product_limit": "1329227995784915872903807060280344576",
+    "dot_product_limit_bits": 121,
+    "machine_range_strict": true,
+    "taylor_one_unit_checks": 3,
+    "phase_error_strict": true
+  },
+  "adverse": [
+    [
+      "division",
+      -6,
+      "b.l>0||b.h<0"
+    ],
+    [
+      "root",
+      -6,
+      "a.l>=0"
+    ],
+    [
+      "wide_trig",
+      -6,
+      "absup(y)<4*S"
+    ],
+    [
+      "exp_range",
+      -6,
+      "absup(y)<=S/2"
+    ],
+    [
+      "quant_overflow",
+      -6,
+      "a.fits_slong_p()"
+    ],
+    [
+      "shift_overflow",
+      -6,
+      "z>=LONG_MIN&&z<=LONG_MAX"
+    ]
+  ],
+  "local_sha256": {
+    "diagnostic.cpp": "1f999a8bdc6e577ad426defa9fd917c3849437083f6a2602edcc7283a39a71cb",
+    "diagnostic.json": "86896f725fb7d1e1f6aed10c4efb654870a31bc9c05fe9df389a607b23ecf402",
+    "controls.json": "bde3003be4820c9a8db93655e8f73857f6a3bd7d843e16b93e082d70bf3bb776",
+    "build.log": "5d7c37540c05a7019259775eee564f3750d2a96ebbd53b22693fe784453c2da0",
+    "run.log": "02e2e2905a2fc360da6d22ba16e78c47c27f92594d5f079652253531006d782e",
+    "producer-build.log": "5c8e59c9e5215c5e3e5e9aa731586d425c8b3490c853a9169ada1c8d5c908a81",
+    "guard_proof.py": "c1115594457fcbc87be568db5c2677df59ac7d0f96b355afc3c57c18612bc1c2",
+    "guard-proof.json": "93f54604ca9ba747179b5bafae22ac562dffe63887eddbd141bea5f1305edaca",
+    "diagnostic": "85e16f11e0925466068af9f013258650a22bf40aa97495540097dd3b58eb3f48",
+    "producer": "e8e6c323801acc4f1568638b18759be8743312c1df4774c83784c80a60d1f48f"
+  }
+}
