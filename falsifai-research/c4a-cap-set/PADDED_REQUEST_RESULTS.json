@@ -1,0 +1,480 @@
+{
+  "matchingRows": 15828,
+  "profiles": 26103,
+  "localDeletionRequests": 132641,
+  "localAdditionRequests": 136451,
+  "maxDeletionRow": 32,
+  "maxAdditionRow": 27,
+  "maxRequestDepth": 11,
+  "paddedComparisons": 78309,
+  "readerRows": 207654,
+  "readerOccurrences": 807276,
+  "nonidealOccurrences": 599623,
+  "twoRowReaders": 1,
+  "maxRead": 31,
+  "deepIdeal": 63,
+  "deepNonideal": 9,
+  "deepAlwaysFail": 9,
+  "affectedProfileModes": 9,
+  "affected": [
+    {
+      "profile": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14,
+        16,
+        19,
+        21,
+        26
+      ],
+      "mode": "same",
+      "deep": [
+        {
+          "leg": 1,
+          "j": 10,
+          "h": 11,
+          "rhs": 1,
+          "vars": [],
+          "reader": [
+            26
+          ],
+          "key": "same,1,51689983"
+        }
+      ],
+      "constantFailures": 12,
+      "actual": {
+        "minimumFailures": 12,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      },
+      "dropDepth11Mutation": {
+        "minimumFailures": 11,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      }
+    },
+    {
+      "profile": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14,
+        16,
+        19,
+        21,
+        26
+      ],
+      "mode": "lower",
+      "deep": [
+        {
+          "leg": 0,
+          "j": 10,
+          "h": 11,
+          "rhs": 1,
+          "vars": [],
+          "reader": [
+            26
+          ],
+          "key": "lower,0,51689983"
+        }
+      ],
+      "constantFailures": 12,
+      "actual": {
+        "minimumFailures": 12,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      },
+      "dropDepth11Mutation": {
+        "minimumFailures": 11,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      }
+    },
+    {
+      "profile": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        16,
+        17,
+        18,
+        20,
+        25
+      ],
+      "mode": "same",
+      "deep": [
+        {
+          "leg": 1,
+          "j": 9,
+          "h": 11,
+          "rhs": 1,
+          "vars": [],
+          "reader": [
+            25
+          ],
+          "key": "same,1,25926143"
+        }
+      ],
+      "constantFailures": 13,
+      "actual": {
+        "minimumFailures": 13,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      },
+      "dropDepth11Mutation": {
+        "minimumFailures": 12,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      }
+    },
+    {
+      "profile": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        16,
+        17,
+        18,
+        20,
+        25
+      ],
+      "mode": "lower",
+      "deep": [
+        {
+          "leg": 0,
+          "j": 9,
+          "h": 11,
+          "rhs": 1,
+          "vars": [],
+          "reader": [
+            25
+          ],
+          "key": "lower,0,25926143"
+        }
+      ],
+      "constantFailures": 13,
+      "actual": {
+        "minimumFailures": 13,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      },
+      "dropDepth11Mutation": {
+        "minimumFailures": 12,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      }
+    },
+    {
+      "profile": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        14,
+        16,
+        17,
+        18,
+        20,
+        24
+      ],
+      "mode": "same",
+      "deep": [
+        {
+          "leg": 1,
+          "j": 7,
+          "h": 11,
+          "rhs": 1,
+          "vars": [],
+          "reader": [
+            24
+          ],
+          "key": "same,1,11250175"
+        }
+      ],
+      "constantFailures": 12,
+      "actual": {
+        "minimumFailures": 12,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      },
+      "dropDepth11Mutation": {
+        "minimumFailures": 11,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      }
+    },
+    {
+      "profile": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        12,
+        14,
+        16,
+        17,
+        18,
+        20,
+        24
+      ],
+      "mode": "lower",
+      "deep": [
+        {
+          "leg": 0,
+          "j": 7,
+          "h": 11,
+          "rhs": 1,
+          "vars": [],
+          "reader": [
+            24
+          ],
+          "key": "lower,0,11250175"
+        }
+      ],
+      "constantFailures": 11,
+      "actual": {
+        "minimumFailures": 11,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      },
+      "dropDepth11Mutation": {
+        "minimumFailures": 10,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      }
+    },
+    {
+      "profile": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14,
+        18,
+        20,
+        22,
+        23
+      ],
+      "mode": "lower",
+      "deep": [
+        {
+          "leg": 1,
+          "j": 7,
+          "h": 11,
+          "rhs": 1,
+          "vars": [],
+          "reader": [
+            24
+          ],
+          "key": "lower,1,11250175"
+        }
+      ],
+      "constantFailures": 11,
+      "actual": {
+        "minimumFailures": 11,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      },
+      "dropDepth11Mutation": {
+        "minimumFailures": 10,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      }
+    },
+    {
+      "profile": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        18,
+        19,
+        22,
+        23
+      ],
+      "mode": "lower",
+      "deep": [
+        {
+          "leg": 1,
+          "j": 9,
+          "h": 11,
+          "rhs": 1,
+          "vars": [],
+          "reader": [
+            25
+          ],
+          "key": "lower,1,25926143"
+        }
+      ],
+      "constantFailures": 13,
+      "actual": {
+        "minimumFailures": 13,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      },
+      "dropDepth11Mutation": {
+        "minimumFailures": 12,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      }
+    },
+    {
+      "profile": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        13,
+        15,
+        16,
+        18,
+        22,
+        23
+      ],
+      "mode": "lower",
+      "deep": [
+        {
+          "leg": 1,
+          "j": 10,
+          "h": 11,
+          "rhs": 1,
+          "vars": [],
+          "reader": [
+            26
+          ],
+          "key": "lower,1,51689983"
+        }
+      ],
+      "constantFailures": 12,
+      "actual": {
+        "minimumFailures": 12,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      },
+      "dropDepth11Mutation": {
+        "minimumFailures": 11,
+        "syndromeCount": 1,
+        "atMostTwo": 0,
+        "variables": 0
+      }
+    }
+  ],
+  "creditedBins": 1927,
+  "maxCreditedDepth": 10,
+  "cutoff31Misses": 1521,
+  "cutoff26Misses": 57,
+  "mutationWitness": {
+    "profile": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      32
+    ],
+    "mode": "same",
+    "leg": 0,
+    "request": [
+      15,
+      32,
+      2,
+      1
+    ],
+    "reader": [
+      16
+    ]
+  },
+  "scope": "Exact request and reader coverage of pinned mirror; affine image enumeration only for depth-11 exceptions; no native receipt or full source archive authentication."
+}
