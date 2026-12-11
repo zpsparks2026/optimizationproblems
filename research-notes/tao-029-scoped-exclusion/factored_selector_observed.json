@@ -1,0 +1,289 @@
+{
+  "L48": {
+    "source_ref": "1175b1312c99c94f7c60f8cb777c0f71dc18e651",
+    "source_blob": "29157efce8a3e6a09c9b1ed1e669bbe784e1ab59",
+    "lower": {
+      "tested": 59,
+      "minDegree": 9,
+      "found": [
+        {
+          "factor": "sum_upper_slacks",
+          "factor_degree": 1,
+          "square_root_degree": 4,
+          "total_weight_degree": 9,
+          "terms": [
+            {
+              "exponents": [
+                0,
+                0,
+                0
+              ],
+              "coefficient": "13"
+            },
+            {
+              "exponents": [
+                1,
+                0,
+                0
+              ],
+              "coefficient": "35"
+            },
+            {
+              "exponents": [
+                0,
+                1,
+                0
+              ],
+              "coefficient": "20"
+            },
+            {
+              "exponents": [
+                2,
+                0,
+                0
+              ],
+              "coefficient": "-86"
+            },
+            {
+              "exponents": [
+                0,
+                0,
+                1
+              ],
+              "coefficient": "-534"
+            },
+            {
+              "exponents": [
+                1,
+                1,
+                0
+              ],
+              "coefficient": "354"
+            },
+            {
+              "exponents": [
+                3,
+                0,
+                0
+              ],
+              "coefficient": "-121"
+            },
+            {
+              "exponents": [
+                0,
+                2,
+                0
+              ],
+              "coefficient": "-242"
+            },
+            {
+              "exponents": [
+                1,
+                0,
+                1
+              ],
+              "coefficient": "-1000"
+            },
+            {
+              "exponents": [
+                2,
+                1,
+                0
+              ],
+              "coefficient": "286"
+            }
+          ],
+          "gap": "-1508958923891801167042179/107374182400000000000000",
+          "conditional_gap": "-1508958923891801167042179/427063063732539402176631100",
+          "anchor_weight": "4270630637325394021766311/1073741824000000000000"
+        },
+        {
+          "factor": "product_upper_slacks",
+          "factor_degree": 3,
+          "square_root_degree": 3,
+          "total_weight_degree": 9,
+          "terms": [
+            {
+              "exponents": [
+                0,
+                0,
+                0
+              ],
+              "coefficient": "-4"
+            },
+            {
+              "exponents": [
+                1,
+                0,
+                0
+              ],
+              "coefficient": "-53"
+            },
+            {
+              "exponents": [
+                0,
+                1,
+                0
+              ],
+              "coefficient": "403"
+            },
+            {
+              "exponents": [
+                2,
+                0,
+                0
+              ],
+              "coefficient": "-124"
+            },
+            {
+              "exponents": [
+                0,
+                0,
+                1
+              ],
+              "coefficient": "1000"
+            }
+          ],
+          "gap": "-64177534819024627276881/1677721600000000000000",
+          "conditional_gap": "-64177534819024627276881/909881614628722053760400",
+          "anchor_weight": "2274704036571805134401/4194304000000000000"
+        }
+      ]
+    },
+    "upper": {
+      "tested": 29,
+      "minDegree": 5,
+      "found": [
+        {
+          "factor": "product_upper_slacks",
+          "factor_degree": 3,
+          "square_root_degree": 1,
+          "total_weight_degree": 5,
+          "terms": [
+            {
+              "exponents": [
+                0,
+                0,
+                0
+              ],
+              "coefficient": "9"
+            },
+            {
+              "exponents": [
+                1,
+                0,
+                0
+              ],
+              "coefficient": "10"
+            }
+          ],
+          "gap": "-378782295752009583989/26214400000000000000",
+          "conditional_gap": "-378782295752009583989/565950807655569516100",
+          "anchor_weight": "5659508076555695161/262144000000000000"
+        }
+      ]
+    }
+  },
+  "L49": {
+    "source_ref": "91ed4936a5914d9441115374bc6e628bdb3cdd30",
+    "source_blob": "a2aea7ede9825f2e1c5ccc1edd50b311f3550279",
+    "lower": {
+      "tested": 59,
+      "minDegree": 9,
+      "found": [
+        {
+          "factor": "product_upper_slacks",
+          "factor_degree": 3,
+          "square_root_degree": 3,
+          "total_weight_degree": 9,
+          "terms": [
+            {
+              "exponents": [
+                0,
+                0,
+                0
+              ],
+              "coefficient": "3"
+            },
+            {
+              "exponents": [
+                1,
+                0,
+                0
+              ],
+              "coefficient": "50"
+            },
+            {
+              "exponents": [
+                0,
+                1,
+                0
+              ],
+              "coefficient": "3"
+            },
+            {
+              "exponents": [
+                2,
+                0,
+                0
+              ],
+              "coefficient": "100"
+            },
+            {
+              "exponents": [
+                3,
+                0,
+                0
+              ],
+              "coefficient": "49"
+            }
+          ],
+          "gap": "-7534823781220598389317127/429496729600000000000000",
+          "conditional_gap": "-7534823781220598389317127/9006026285622370529399300",
+          "anchor_weight": "90060262856223705293993/4294967296000000000000"
+        }
+      ]
+    },
+    "upper": {
+      "tested": 44,
+      "minDegree": 7,
+      "found": [
+        {
+          "factor": "product_upper_slacks",
+          "factor_degree": 3,
+          "square_root_degree": 2,
+          "total_weight_degree": 7,
+          "terms": [
+            {
+              "exponents": [
+                0,
+                0,
+                0
+              ],
+              "coefficient": "34"
+            },
+            {
+              "exponents": [
+                1,
+                0,
+                0
+              ],
+              "coefficient": "100"
+            },
+            {
+              "exponents": [
+                2,
+                0,
+                0
+              ],
+              "coefficient": "67"
+            }
+          ],
+          "gap": "-166805377122866194134311/6710886400000000000000",
+          "conditional_gap": "-166805377122866194134311/1085214857689009874628900",
+          "anchor_weight": "10852148576890098746289/67108864000000000000"
+        }
+      ]
+    }
+  }
+}

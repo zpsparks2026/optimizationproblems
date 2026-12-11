@@ -1,0 +1,645 @@
+{
+  "L48": {
+    "source_ref": "1175b1312c99c94f7c60f8cb777c0f71dc18e651",
+    "source_blob": "29157efce8a3e6a09c9b1ed1e669bbe784e1ab59",
+    "lower": {
+      "trials": [
+        {
+          "degree": 0,
+          "dimension": 1,
+          "negative": false
+        },
+        {
+          "degree": 1,
+          "dimension": 2,
+          "negative": false
+        },
+        {
+          "degree": 2,
+          "dimension": 4,
+          "negative": false
+        },
+        {
+          "degree": 3,
+          "dimension": 7,
+          "negative": false
+        },
+        {
+          "degree": 4,
+          "dimension": 11,
+          "negative": false
+        },
+        {
+          "degree": 5,
+          "dimension": 16,
+          "negative": true
+        }
+      ],
+      "found": {
+        "degree": 5,
+        "terms": [
+          {
+            "exponents": [
+              1,
+              0,
+              0
+            ],
+            "coefficient": "1"
+          },
+          {
+            "exponents": [
+              0,
+              1,
+              0
+            ],
+            "coefficient": "3"
+          },
+          {
+            "exponents": [
+              2,
+              0,
+              0
+            ],
+            "coefficient": "-2"
+          },
+          {
+            "exponents": [
+              0,
+              0,
+              1
+            ],
+            "coefficient": "-32"
+          },
+          {
+            "exponents": [
+              1,
+              1,
+              0
+            ],
+            "coefficient": "-3"
+          },
+          {
+            "exponents": [
+              3,
+              0,
+              0
+            ],
+            "coefficient": "1"
+          },
+          {
+            "exponents": [
+              0,
+              2,
+              0
+            ],
+            "coefficient": "3"
+          },
+          {
+            "exponents": [
+              1,
+              0,
+              1
+            ],
+            "coefficient": "-55"
+          },
+          {
+            "exponents": [
+              2,
+              1,
+              0
+            ],
+            "coefficient": "1"
+          },
+          {
+            "exponents": [
+              4,
+              0,
+              0
+            ],
+            "coefficient": "1"
+          },
+          {
+            "exponents": [
+              0,
+              1,
+              1
+            ],
+            "coefficient": "63"
+          },
+          {
+            "exponents": [
+              1,
+              2,
+              0
+            ],
+            "coefficient": "-7"
+          },
+          {
+            "exponents": [
+              2,
+              0,
+              1
+            ],
+            "coefficient": "100"
+          },
+          {
+            "exponents": [
+              3,
+              1,
+              0
+            ],
+            "coefficient": "-3"
+          },
+          {
+            "exponents": [
+              5,
+              0,
+              0
+            ],
+            "coefficient": "-2"
+          }
+        ],
+        "method": "exact check of rounded Jacobi direction",
+        "exact_weighted_gap": "-10035342909423324340391423/1099511627776000000000000",
+        "exact_conditional_gap": "-10035342909423324340391423/24856657708423844301606700",
+        "exact_anchor_weight": "248566577084238443016067/10995116277760000000000",
+        "integer_quadratic": "-4014137163769329736156569200"
+      }
+    },
+    "upper": {
+      "trials": [
+        {
+          "degree": 0,
+          "dimension": 1,
+          "negative": false
+        },
+        {
+          "degree": 1,
+          "dimension": 2,
+          "negative": false
+        },
+        {
+          "degree": 2,
+          "dimension": 4,
+          "negative": false
+        },
+        {
+          "degree": 3,
+          "dimension": 7,
+          "negative": true
+        }
+      ],
+      "found": {
+        "degree": 3,
+        "terms": [
+          {
+            "exponents": [
+              0,
+              0,
+              0
+            ],
+            "coefficient": "13"
+          },
+          {
+            "exponents": [
+              1,
+              0,
+              0
+            ],
+            "coefficient": "6"
+          },
+          {
+            "exponents": [
+              0,
+              1,
+              0
+            ],
+            "coefficient": "58"
+          },
+          {
+            "exponents": [
+              2,
+              0,
+              0
+            ],
+            "coefficient": "-30"
+          },
+          {
+            "exponents": [
+              0,
+              0,
+              1
+            ],
+            "coefficient": "-59"
+          },
+          {
+            "exponents": [
+              1,
+              1,
+              0
+            ],
+            "coefficient": "100"
+          },
+          {
+            "exponents": [
+              3,
+              0,
+              0
+            ],
+            "coefficient": "-30"
+          }
+        ],
+        "method": "exact check of rounded Jacobi direction",
+        "exact_weighted_gap": "-107214856186601083145891/6710886400000000000000",
+        "exact_conditional_gap": "-107214856186601083145891/305382701915983906445900",
+        "exact_anchor_weight": "3053827019159839064459/67108864000000000000",
+        "integer_quadratic": "-1715437698985617330334256"
+      }
+    }
+  },
+  "L49": {
+    "source_ref": "91ed4936a5914d9441115374bc6e628bdb3cdd30",
+    "source_blob": "a2aea7ede9825f2e1c5ccc1edd50b311f3550279",
+    "lower": {
+      "trials": [
+        {
+          "degree": 0,
+          "dimension": 1,
+          "negative": false
+        },
+        {
+          "degree": 1,
+          "dimension": 2,
+          "negative": false
+        },
+        {
+          "degree": 2,
+          "dimension": 4,
+          "negative": false
+        },
+        {
+          "degree": 3,
+          "dimension": 7,
+          "negative": false
+        },
+        {
+          "degree": 4,
+          "dimension": 11,
+          "negative": false
+        },
+        {
+          "degree": 5,
+          "dimension": 16,
+          "negative": false
+        },
+        {
+          "degree": 6,
+          "dimension": 23,
+          "negative": true
+        }
+      ],
+      "found": {
+        "degree": 6,
+        "terms": [
+          {
+            "exponents": [
+              0,
+              1,
+              0
+            ],
+            "coefficient": "233"
+          },
+          {
+            "exponents": [
+              2,
+              0,
+              0
+            ],
+            "coefficient": "-3"
+          },
+          {
+            "exponents": [
+              0,
+              0,
+              1
+            ],
+            "coefficient": "1814"
+          },
+          {
+            "exponents": [
+              1,
+              1,
+              0
+            ],
+            "coefficient": "16"
+          },
+          {
+            "exponents": [
+              3,
+              0,
+              0
+            ],
+            "coefficient": "23"
+          },
+          {
+            "exponents": [
+              0,
+              2,
+              0
+            ],
+            "coefficient": "1061"
+          },
+          {
+            "exponents": [
+              1,
+              0,
+              1
+            ],
+            "coefficient": "-179"
+          },
+          {
+            "exponents": [
+              2,
+              1,
+              0
+            ],
+            "coefficient": "-437"
+          },
+          {
+            "exponents": [
+              4,
+              0,
+              0
+            ],
+            "coefficient": "-55"
+          },
+          {
+            "exponents": [
+              0,
+              1,
+              1
+            ],
+            "coefficient": "8151"
+          },
+          {
+            "exponents": [
+              1,
+              2,
+              0
+            ],
+            "coefficient": "1061"
+          },
+          {
+            "exponents": [
+              2,
+              0,
+              1
+            ],
+            "coefficient": "-5226"
+          },
+          {
+            "exponents": [
+              3,
+              1,
+              0
+            ],
+            "coefficient": "18"
+          },
+          {
+            "exponents": [
+              5,
+              0,
+              0
+            ],
+            "coefficient": "-91"
+          },
+          {
+            "exponents": [
+              0,
+              0,
+              2
+            ],
+            "coefficient": "-375"
+          },
+          {
+            "exponents": [
+              0,
+              3,
+              0
+            ],
+            "coefficient": "405"
+          },
+          {
+            "exponents": [
+              1,
+              1,
+              1
+            ],
+            "coefficient": "10000"
+          },
+          {
+            "exponents": [
+              2,
+              2,
+              0
+            ],
+            "coefficient": "-50"
+          },
+          {
+            "exponents": [
+              3,
+              0,
+              1
+            ],
+            "coefficient": "-2643"
+          },
+          {
+            "exponents": [
+              4,
+              1,
+              0
+            ],
+            "coefficient": "-100"
+          },
+          {
+            "exponents": [
+              6,
+              0,
+              0
+            ],
+            "coefficient": "36"
+          }
+        ],
+        "method": "exact check of rounded Jacobi direction",
+        "exact_weighted_gap": "-591968542345511686376432429147/1759218604441600000000000000",
+        "exact_conditional_gap": "-591968542345511686376432429147/1690464169454503404051496967300",
+        "exact_anchor_weight": "16904641694545034040514969673/17592186044416000000000000",
+        "integer_quadratic": "-9471496677528186982022918866352"
+      }
+    },
+    "upper": {
+      "trials": [
+        {
+          "degree": 0,
+          "dimension": 1,
+          "negative": false
+        },
+        {
+          "degree": 1,
+          "dimension": 2,
+          "negative": false
+        },
+        {
+          "degree": 2,
+          "dimension": 4,
+          "negative": false
+        },
+        {
+          "degree": 3,
+          "dimension": 7,
+          "negative": false
+        },
+        {
+          "degree": 4,
+          "dimension": 11,
+          "negative": false
+        },
+        {
+          "degree": 5,
+          "dimension": 16,
+          "negative": true
+        }
+      ],
+      "found": {
+        "degree": 5,
+        "terms": [
+          {
+            "exponents": [
+              0,
+              0,
+              0
+            ],
+            "coefficient": "4"
+          },
+          {
+            "exponents": [
+              1,
+              0,
+              0
+            ],
+            "coefficient": "2"
+          },
+          {
+            "exponents": [
+              0,
+              1,
+              0
+            ],
+            "coefficient": "26"
+          },
+          {
+            "exponents": [
+              2,
+              0,
+              0
+            ],
+            "coefficient": "-24"
+          },
+          {
+            "exponents": [
+              0,
+              0,
+              1
+            ],
+            "coefficient": "18"
+          },
+          {
+            "exponents": [
+              1,
+              1,
+              0
+            ],
+            "coefficient": "4"
+          },
+          {
+            "exponents": [
+              0,
+              2,
+              0
+            ],
+            "coefficient": "45"
+          },
+          {
+            "exponents": [
+              1,
+              0,
+              1
+            ],
+            "coefficient": "-100"
+          },
+          {
+            "exponents": [
+              2,
+              1,
+              0
+            ],
+            "coefficient": "17"
+          },
+          {
+            "exponents": [
+              4,
+              0,
+              0
+            ],
+            "coefficient": "8"
+          },
+          {
+            "exponents": [
+              0,
+              1,
+              1
+            ],
+            "coefficient": "-96"
+          },
+          {
+            "exponents": [
+              1,
+              2,
+              0
+            ],
+            "coefficient": "26"
+          },
+          {
+            "exponents": [
+              2,
+              0,
+              1
+            ],
+            "coefficient": "-74"
+          },
+          {
+            "exponents": [
+              3,
+              1,
+              0
+            ],
+            "coefficient": "-4"
+          },
+          {
+            "exponents": [
+              5,
+              0,
+              0
+            ],
+            "coefficient": "-5"
+          }
+        ],
+        "method": "exact check of rounded Jacobi direction",
+        "exact_weighted_gap": "-7656019464829572552238313/1099511627776000000000000",
+        "exact_conditional_gap": "-7656019464829572552238313/28194590906990338487008700",
+        "exact_anchor_weight": "281945909069903384870087/10995116277760000000000",
+        "integer_quadratic": "-3062407785931829020895325200"
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "L48": {
+    "source_blob": "29157efce8a3e6a09c9b1ed1e669bbe784e1ab59",
+    "checks": 576,
+    "results": [
+      {
+        "side": "lower",
+        "degree": 9,
+        "exact_gap": "-64177534819024627276881/1677721600000000000000",
+        "exact_conditional_gap": "-64177534819024627276881/909881614628722053760400"
+      },
+      {
+        "side": "upper",
+        "degree": 5,
+        "exact_gap": "-378782295752009583989/26214400000000000000",
+        "exact_conditional_gap": "-378782295752009583989/565950807655569516100"
+      }
+    ]
+  },
+  "L49": {
+    "source_blob": "a2aea7ede9825f2e1c5ccc1edd50b311f3550279",
+    "checks": 936,
+    "results": [
+      {
+        "side": "lower",
+        "degree": 9,
+        "exact_gap": "-7534823781220598389317127/429496729600000000000000",
+        "exact_conditional_gap": "-7534823781220598389317127/9006026285622370529399300"
+      },
+      {
+        "side": "upper",
+        "degree": 7,
+        "exact_gap": "-166805377122866194134311/6710886400000000000000",
+        "exact_conditional_gap": "-166805377122866194134311/1085214857689009874628900"
+      }
+    ]
+  },
+  "D5": {
+    "actual_D5_anchor_checks": 200,
+    "independent": 153,
+    "dependent": 47
+  }
+}
