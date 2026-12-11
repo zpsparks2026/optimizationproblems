@@ -1,0 +1,83 @@
+{
+  "profiles": 26103,
+  "selected": 327,
+  "cases": 10652,
+  "delCases": 5204,
+  "addCases": 5448,
+  "nonideal": 7922,
+  "xorCases": 9,
+  "deepCases": 72,
+  "wrongRejected": 3480,
+  "dualChecks": 330,
+  "paddedCases": 60,
+  "fullArityDuals": 3,
+  "actualPass": 3480,
+  "actualFail": 7172,
+  "examples": [
+    {
+      "n": 32,
+      "profile": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "mode": "same",
+      "leg": 0,
+      "pair": [
+        13,
+        14
+      ],
+      "reader": [
+        14
+      ],
+      "actual": 1,
+      "wrong": 0
+    },
+    {
+      "n": 32,
+      "profile": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "mode": "same",
+      "leg": 0,
+      "pair": [
+        14,
+        15
+      ],
+      "reader": [
+        15
+      ],
+      "actual": 1,
+      "wrong": 0
+    }
+  ],
+  "scope": "Actual pinned-source requests, direct ambient GF2 column elimination with coefficient masks, constructed witnesses per request; deterministic regression not universal proof or native evidence."
+}
