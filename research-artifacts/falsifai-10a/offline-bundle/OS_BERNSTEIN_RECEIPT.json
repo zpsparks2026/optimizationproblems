@@ -1,0 +1,67 @@
+{
+  "source_commit": "3ebffc6cd0af10e1bf79fa6fb37bf61895d61a70",
+  "python": "3.13.5",
+  "command": "python3 bernstein_near.py .",
+  "exit": 0,
+  "time_receipt": "exit=0 elapsed=0.79 maxrss_kib=95792",
+  "source_files": {
+    "fresh-panel/gate_input.json": {
+      "bytes": 13859,
+      "git_blob": "9420e0247d760b1b8afef48d1e40f041417590c6",
+      "sha256": "e8ec486610568c67bc8afd804f8632a4fac42b9cbee5597c2fd3b68d52f17a24"
+    },
+    "fresh-panel/results.json": {
+      "bytes": 1550,
+      "git_blob": "c551ecc298954b331a662ed82a7ce06c9b974936",
+      "sha256": "360f4136b695e902555c0f0d038b970da57030ccef7c3ce1536a6b901a2f4f0d"
+    },
+    "bernstein_near.py": {
+      "bytes": 2523,
+      "git_blob": "e996746bb7da032fcf1ac69363d5f35d842f3922",
+      "sha256": "63ef55a7866e53c2c4be17be698bea09a9b5679be1a9c37e2be54a5921fcb7db"
+    }
+  },
+  "results": {
+    "energy": "98180053732363146107466854252971071673096752333804523150525982743444430267034388542911020184887985121400461754519716567852146697344311433/13696294210005252594215785762788549066644604653147151561662137690983578237833052160000000000000000000000000000000000000000000000",
+    "weight_sum": "2286243541531/7937871675840",
+    "panels": 768,
+    "transition_panels": 320,
+    "common_denominator_bits": 471,
+    "near_bound": "1707258229/100000000000000",
+    "scope": "Independent exact integration of supplied panel ceilings only."
+  },
+  "optimized_python_same_output": true,
+  "controls": [
+    {
+      "control": "cap_byte",
+      "exit": 1,
+      "reason": "ValueError"
+    },
+    {
+      "control": "head_byte",
+      "exit": 1,
+      "reason": "ValueError"
+    },
+    {
+      "control": "result_byte",
+      "exit": 1,
+      "reason": "ValueError"
+    },
+    {
+      "control": "missing_gate",
+      "exit": 1,
+      "reason": "FileNotFoundError"
+    },
+    {
+      "control": "missing_result",
+      "exit": 1,
+      "reason": "FileNotFoundError"
+    },
+    {
+      "control": "trailing_space",
+      "exit": 1,
+      "reason": "ValueError"
+    }
+  ],
+  "limitations": "Manual transfer from exact pinned repository contents. Initial script line layout and denominator transcription did not match hashes and were corrected; actual successful run matches all three Git blobs. No full replay_archive.py invocation, no upstream producer or pair replay, no native receipt or independent review."
+}
