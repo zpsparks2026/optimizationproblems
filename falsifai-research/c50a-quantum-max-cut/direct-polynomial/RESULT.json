@@ -1,0 +1,43 @@
+{
+  "ideal": "6257/10000",
+  "candidate": "62569/100000",
+  "degree": 26,
+  "cells": [
+    {
+      "a": "0",
+      "b": "1/2",
+      "n": 27,
+      "min_floor_1e15": 1081928060,
+      "argmin": 0
+    },
+    {
+      "a": "1/2",
+      "b": "3/4",
+      "n": 27,
+      "min_floor_1e15": 24749024702,
+      "argmin": 25
+    },
+    {
+      "a": "3/4",
+      "b": "1",
+      "n": 27,
+      "min_floor_1e15": 162514811403,
+      "argmin": 0
+    }
+  ],
+  "exact_coefficient_matches": 81,
+  "other_region_margin_floor_1e15": [
+    1081928060,
+    315989920441291,
+    89644733629901,
+    257679840882583,
+    550046507549250,
+    784100000000000
+  ],
+  "negative_controls": {
+    "overshoot_0.62571_boundary": -18918071940,
+    "three_coeff_boundary": -4255700772
+  },
+  "perturbed_polynomial_rejected": true,
+  "scope": "conditional on prior Hermite coefficient enclosures and conventional operator/algorithm proof; local exact arithmetic, not native or kernel"
+}
