@@ -15,7 +15,7 @@ Bounds for which the level of available verification is currently at minimal lev
 | Number | Description | Best lower bound | Best upper bound |
 | ------ | ----------- | ---------------- | ---------------- |
 | [1a](https://teorth.github.io/optimizationproblems/constants/1a.html) | Sidon set autocorrelation constant | 1.38 | 1.502664613439360 (1.502664613353559*) |
-| [1b](https://teorth.github.io/optimizationproblems/constants/1b.html) | Erdős minimum overlap constant | 0.38063623 | 0.380855628332898537 (0.380854896856520233*) |
+| [1b](https://teorth.github.io/optimizationproblems/constants/1b.html) | Erdős minimum overlap constant | 0.38063623 | 0.380855628332898537 (0.380854896854032139438*) |
 | [1c](https://teorth.github.io/optimizationproblems/constants/1c.html) | Barnard–Steinerberger autocorrelation constant | 0.410378195 | 0.4107675 (0.410767175*) |
 | [1d](https://teorth.github.io/optimizationproblems/constants/1d.html) | Signed third autocorrelation constant | 1 (1.333333333441*) | 1.4513064006879361 (1.451299672123143*) |
 | [2](https://teorth.github.io/optimizationproblems/constants/2a.html) | Crouzeix constant | 2 | 2 |
@@ -156,6 +156,8 @@ Bounds for which the level of available verification is currently at minimal lev
 
 
 ## Recent progress
+
+- [1b](https://teorth.github.io/optimizationproblems/constants/1b.html) **improved upper bound (unverified):** $C_{1b} \le 0.380854896854032139438$* [Sparks2026c1b], Zach Sparks (falsIF.ai), 11 Dec 2026. Exact two-cell refinement of [Qua2026] on the same grid, checked at all 13,695 signed shifts. [Proof and exact checker](https://github.com/zpsparks2026/optimizationproblems/tree/7c252bd750b3fac5ef8fefe9f954cda41bc520cd/falsifai-research/c1b-qua-two-cell).
 
 - [1a](https://teorth.github.io/optimizationproblems/constants/1a.html) **improved upper bound (unverified):** $C\_{1a} \le 1.502664613353559$\* [Bal2026b] by `@BalAlperen`, 10 Dec 2026 (previously $1.502664613357146$\* [Geb2026xir], improvement $3.5871 \times 10^{-12}$): exact $N = 4{,}194{,}304$ step function, a derivative refinement that polishes the [Lin2026] heights at $N = 2{,}097{,}152$, block-sums and rescales them to $N = 262{,}144$ at a cost of $2.26 \times 10^{-15}$, and applies a variant of Gebendorfer's XI-R split on that coarse lattice ($262{,}144 \to 1{,}048{,}576$, gain $3.388 \times 10^{-12}$) and once more ($\to 4{,}194{,}304$, gain $1.65 \times 10^{-13}$); checked by the submission's own zero-float six-prime NTT verifier and a guarded float64 FFT cross-check ([certificate and verifier @ `3be301e`](https://github.com/BalAlperen/c1a-upper-bound/tree/3be301efa761995bafaf48f16ece17a89e31b926)), and independently replayed by W. Wei ([@weiwenlan](https://github.com/weiwenlan)) with FLINT and GMP Kronecker squaring ([#671](https://github.com/teorth/optimizationproblems/pull/671#issuecomment-7600325654)). Produced by an AI agent (Anthropic Claude) under the submitter's direction.
 - [1b](https://teorth.github.io/optimizationproblems/constants/1b.html) **replay recorded, marker kept**, 11 Dec 2026: the asterisked upper bound $C\_{1b} \le 0.380854896856520233$\* [Qua2026] now records W. Kirschenman's ([@willk30](https://github.com/willk30)) clean-room exact replay, posted in [#677](https://github.com/teorth/optimizationproblems/pull/677#issuecomment-7605921932) and verified here from the API; the replayer leaves the marker to the maintainer.
