@@ -1,0 +1,85 @@
+{
+  "inputBlobs": [
+    "a433193c06f45de389e13a50a155a2d18e3e4adc",
+    "5ac14565bbb83c857a56df1f42d30599a97d2e69",
+    "23b8b9605fcf339a99ed4fcb6bd2b99df88306bc"
+  ],
+  "out": {
+    "profiles": 26103,
+    "readers": 207654,
+    "rankChecks": 78309,
+    "rankSum": 108450,
+    "maxRank": 10,
+    "maxRows": 16,
+    "syndromes": 30496,
+    "total": 1927,
+    "discrepancyCount": 0,
+    "firstDiscrepancies": [],
+    "summary": {
+      "same": {
+        "bins": 671,
+        "zero": "1370133050418933090222080",
+        "mass": "1969725982354616453431296"
+      },
+      "upper": {
+        "bins": 611,
+        "zero": "1359607802008646048546816",
+        "mass": "2053708345971584530382848"
+      },
+      "lower": {
+        "bins": 645,
+        "zero": "1385606543351400544337920",
+        "mass": "1953162848840331265310720"
+      }
+    }
+  },
+  "negativeControl": {
+    "profiles": 26103,
+    "readers": 207654,
+    "rankChecks": 78309,
+    "rankSum": 127575,
+    "maxRank": 12,
+    "maxRows": 16,
+    "syndromes": 35154,
+    "total": 2266,
+    "discrepancyCount": 1522,
+    "firstDiscrepancies": [
+      [
+        "upper",
+        "",
+        "1359602767547212601753600",
+        "1359607802008646048546816"
+      ],
+      [
+        "upper",
+        "0,1,2;1,1,2",
+        "161650907988143900721152",
+        "308173486237611416616960"
+      ],
+      [
+        "upper",
+        "0,1,2;1,1,3",
+        "40260917197890524282880",
+        "79230344026776940838912"
+      ]
+    ],
+    "summary": {
+      "same": {
+        "bins": 671,
+        "zero": "1370133050418933090222080",
+        "mass": "1969725982354616453431296"
+      },
+      "upper": {
+        "bins": 773,
+        "zero": "1359602767547212601753600",
+        "mass": "1760160767124163860103168"
+      },
+      "lower": {
+        "bins": 822,
+        "zero": "1385085441408666712408064",
+        "mass": "1763430845274374505758720"
+      }
+    }
+  },
+  "scope": "row elimination via parity constraints, computed from actual pinned mirror and exact archived histogram; no original source bytes redistributed"
+}

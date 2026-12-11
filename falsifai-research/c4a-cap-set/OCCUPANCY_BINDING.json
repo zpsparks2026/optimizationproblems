@@ -1,0 +1,75 @@
+{
+  "sourceBindings": {
+    "histogram": "23b8b9605fcf339a99ed4fcb6bd2b99df88306bc",
+    "rates": "5f2c951e75ca596f8dddd93c5d6617c9f729efc1",
+    "positiveOccupancyResults": "46063a6d5fc4ce2269323fa6346f024087ea2d3d",
+    "positiveOccupancyChecker": "c8d4e0943ea79e5ef73a69c954f74d4ee651375d"
+  },
+  "maxDepth": 10,
+  "depthPairs": 3697,
+  "invalidDepth": 0,
+  "duplicateDepth": 0,
+  "rows": [
+    {
+      "b": 144,
+      "etaFloor": "313436531305",
+      "BFloor": "328092514121",
+      "orientationPairCounts": {
+        "10": 6,
+        "11": 56,
+        "00": 56,
+        "01": 9
+      },
+      "strictDominance": true
+    },
+    {
+      "b": 182,
+      "etaFloor": "313436531305",
+      "BFloor": "328035264355",
+      "orientationPairCounts": {
+        "10": 6,
+        "11": 75,
+        "00": 75,
+        "01": 9
+      },
+      "strictDominance": true
+    },
+    {
+      "b": 183,
+      "etaFloor": "313436531305",
+      "BFloor": "328032524173",
+      "orientationPairCounts": {
+        "10": 6,
+        "11": 75,
+        "00": 76,
+        "01": 9
+      },
+      "strictDominance": true
+    },
+    {
+      "b": 252,
+      "etaFloor": "313436531305",
+      "BFloor": "327984670844",
+      "orientationPairCounts": {
+        "10": 9,
+        "11": 107,
+        "00": 107,
+        "01": 12
+      },
+      "strictDominance": true
+    },
+    {
+      "b": 641,
+      "etaFloor": "313436531305",
+      "BFloor": "327904358794",
+      "orientationPairCounts": {
+        "10": 21,
+        "11": 289,
+        "00": 290,
+        "01": 24
+      },
+      "strictDominance": true
+    }
+  ],
+  "scope": "exact arithmetic on already executed positive occupancy result, input binding and depth/orientation checks; not a repeat occupancy execution"
+}
