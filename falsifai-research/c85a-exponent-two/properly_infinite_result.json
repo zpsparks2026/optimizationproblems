@@ -1,0 +1,10 @@
+{
+  "partition": 114,
+  "projections": 1748,
+  "orthogonality": 45087,
+  "partial_isometries": 1672,
+  "corner_isometries": 190,
+  "matrix_units": 23990,
+  "scalar": 1062,
+  "negative": 152
+}
