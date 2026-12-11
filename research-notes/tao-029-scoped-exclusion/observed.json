@@ -1,0 +1,14 @@
+{
+  "ternary_columns": 242,
+  "minimum_lower_ratio": "263/5000",
+  "ratio_1_over_16_rejected_by": 10,
+  "weighted_cut_vertices": 32,
+  "harmonic_tensor_traces": 375,
+  "harmonic_tensor_pair_identities": 225,
+  "wrong_trace_coefficient_rejected": true,
+  "exact_T": "1849/200000",
+  "exact_B": "2593959/500000",
+  "exact_C": "988863/500000",
+  "exact_gap": "102780509967231/20000000000000",
+  "local_only": true
+}
