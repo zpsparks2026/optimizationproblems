@@ -1,0 +1,6 @@
+{
+  "scalar": 11976,
+  "formal": 504,
+  "negative": 7,
+  "scope": "exact BigInt rational scalar checks n=3..1000, formal nonexhaustive two-isometry words n=3,4,5, degrees 0..6; not full universal/kernel/native validation"
+}
