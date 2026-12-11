@@ -1,0 +1,14 @@
+{
+  "bands": 179,
+  "convergents": 19239,
+  "by_method": {
+    "s": 126,
+    "t": 1,
+    "f": 52
+  },
+  "finite_end_height": 32768,
+  "min_scaled_gap": 16,
+  "word_count": 24589469950191200,
+  "denominator_floor": 72057431991,
+  "tail_margin_bits": "29282/175"
+}
