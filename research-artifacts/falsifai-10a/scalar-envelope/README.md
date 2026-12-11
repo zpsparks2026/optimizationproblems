@@ -10,13 +10,9 @@ For a real strip height $y\ge0$, set
 $$U=\sum_j|a_j|\cosh(2jy),\quad V=y+\sum_j|a_j|\sinh(2jy),$$
 and let $E$ be the product of the corresponding uniform derivative bounds with exponents $o_j$. On either boundary of the strip, $|\Re A(x\pm iy)-x|\le U$, $|\Im A(x\pm iy)|\le V$ and $|A(x\pm iy)|\le |x|+U+V$. Thus
 $$|f(x\pm iy)|\le E e^{V^2/a}(|x|+d)^h e^{-(\max(0,|x|-U))^2/a},\quad d=U+V.$$
-For $0\le x\le d$ discard the last exponential; for $x\ge d$ substitute $t=x-U\ge0$ and extend to zero. With $K=U+d$, the normalized strip integral is at most
-$$C_y=\frac{Ee^{V^2/a}}{\pi}\left[\frac{K_1^{h+1}-d^{h+1}}{h+1}+\sum_{j=0}^h {h\choose j}K^{h-j}M_j\right],$$
-where $K_1=2d$ and $M_j=\int_0^\infty t^j e^{-t^2/a}\,dt$.
-
-**A necessary clarification of the integration split:** the actual source uses $K=U+d$ for both polynomial terms, rather than $2d$ in the first term. This is valid by taking the split at $x=U$, not at $x=d$. On $0\le x\le U$ the first integral is exactly $((U+d)^{h+1}-d^{h+1})/(h+1)$, and on $x\ge U$ the substitution $t=x-U$ begins exactly at zero. This yields precisely the source formula
+By symmetry, split the positive half-line at $x=U$. On $0\le x\le U$ the polynomial integral is exactly $((U+d)^{h+1}-d^{h+1})/(h+1)$. On $x\ge U$ substitute $t=x-U$ and expand $(t+U+d)^h$. With $K=U+d$ and $M_j=\int_0^\infty t^j e^{-t^2/a}\,dt$, the normalized strip integral is at most exactly the source expression
 $$C_y=\frac{Ee^{V^2/a}}{\pi}\left[\frac{K^{h+1}-d^{h+1}}{h+1}+\sum_{j=0}^h {h\choose j}K^{h-j}M_j\right].$$
-The split at $U$ is the proof used here. The moments satisfy $M_0=\sqrt{\pi a}/2$, $M_1=a/2$, $M_j=a(j-1)M_{j-2}/2$. At $y=0$ this gives $C_0$. The normalization is $1/(2\pi)$ in the Fourier transform; the factor $1/\pi$ comes from the two symmetric half-lines. The proof does not assume that a finite collection of sampled strip values bounds the strip.
+The moments satisfy $M_0=\sqrt{\pi a}/2$, $M_1=a/2$, $M_j=a(j-1)M_{j-2}/2$. At $y=0$ this gives $C_0$. The normalization is $1/(2\pi)$ in the Fourier transform; the factor $1/\pi$ comes from the two symmetric half-lines. The proof does not assume that a finite collection of sampled strip values bounds the strip.
 
 ## 2. Spatial and frequency errors
 
