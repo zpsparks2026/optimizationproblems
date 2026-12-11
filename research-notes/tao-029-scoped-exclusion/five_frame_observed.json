@@ -1,0 +1,12 @@
+{
+  "asymmetric_anchor_pairs": 45,
+  "exact_antipodal_pairs": 0,
+  "negative_controls_rejected": 3,
+  "scalar_grid_checks": 10201,
+  "uniform_distance_squared_upper": "834/863",
+  "uniform_dot_lower": "446/863",
+  "uniform_gap": "29/1800",
+  "unweighted_gap": "-3226470441587644108079/104256712672336788041284",
+  "weighted_PSD_principal_minors": 31,
+  "weighted_gap": "53874589928216325769/11173330029332890333476"
+}
