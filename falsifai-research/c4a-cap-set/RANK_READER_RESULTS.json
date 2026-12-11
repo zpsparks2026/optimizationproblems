@@ -1,0 +1,60 @@
+{
+  "scope": "Exhaustive reduced GF(2) subspace/dual/quotient configurations n<=5. Diagnostic of independently derived universal reader and collapsed-image lemmas, not a native receipt or full probability certificate.",
+  "results": [
+    {
+      "n": 1,
+      "subspaces": 2,
+      "deletionPairs": 0,
+      "additionPairs": 0,
+      "readerIndices": 0,
+      "independentTriples": 0,
+      "collapsedTriples": 0,
+      "wrongDeletionReader": 0,
+      "wrongAdditionReader": 0
+    },
+    {
+      "n": 2,
+      "subspaces": 5,
+      "deletionPairs": 1,
+      "additionPairs": 1,
+      "readerIndices": 1,
+      "independentTriples": 0,
+      "collapsedTriples": 0,
+      "wrongDeletionReader": 1,
+      "wrongAdditionReader": 1
+    },
+    {
+      "n": 3,
+      "subspaces": 16,
+      "deletionPairs": 14,
+      "additionPairs": 14,
+      "readerIndices": 21,
+      "independentTriples": 28,
+      "collapsedTriples": 0,
+      "wrongDeletionReader": 14,
+      "wrongAdditionReader": 14
+    },
+    {
+      "n": 4,
+      "subspaces": 67,
+      "deletionPairs": 175,
+      "additionPairs": 175,
+      "readerIndices": 350,
+      "independentTriples": 840,
+      "collapsedTriples": 0,
+      "wrongDeletionReader": 175,
+      "wrongAdditionReader": 175
+    },
+    {
+      "n": 5,
+      "subspaces": 374,
+      "deletionPairs": 2480,
+      "additionPairs": 2480,
+      "readerIndices": 6200,
+      "independentTriples": 21700,
+      "collapsedTriples": 0,
+      "wrongDeletionReader": 2480,
+      "wrongAdditionReader": 2480
+    }
+  ]
+}

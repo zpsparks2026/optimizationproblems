@@ -1,0 +1,53 @@
+{
+  "source": {
+    "commit": "aa3817ccab34ad0864cd515dedffa8d03cd5c868",
+    "blob": "a433193c06f45de389e13a50a155a2d18e3e4adc",
+    "bytes": 196912,
+    "provenance": "pinned third-party mirror; no original archive authentication"
+  },
+  "tables": [
+    {
+      "key": "2/6",
+      "lower": 22,
+      "upper": 22,
+      "edges": 36,
+      "lengthTwoPaths": 66,
+      "triangles": 0
+    },
+    {
+      "key": "3/7",
+      "lower": 61,
+      "upper": 61,
+      "edges": 134,
+      "lengthTwoPaths": 316,
+      "triangles": 0
+    },
+    {
+      "key": "5/10",
+      "lower": 586,
+      "upper": 586,
+      "edges": 2052,
+      "lengthTwoPaths": 7433,
+      "triangles": 0
+    },
+    {
+      "key": "7/15",
+      "lower": 15828,
+      "upper": 15828,
+      "edges": 89288,
+      "lengthTwoPaths": 516973,
+      "triangles": 0
+    }
+  ],
+  "controls": [
+    {
+      "name": "cycle",
+      "error": "Error: alternating six-cycle"
+    },
+    {
+      "name": "duplicate-upper",
+      "error": "Error: duplicate upper"
+    }
+  ],
+  "execution": "computational function executed against actual connector-returned text; CLI wrapper not executed"
+}
