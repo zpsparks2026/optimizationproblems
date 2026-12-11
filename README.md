@@ -138,7 +138,7 @@ Bounds for which the level of available verification is currently at minimal lev
 | [88a](https://teorth.github.io/optimizationproblems/constants/88a.html) | Bounded prime gap constant | 2 | 186 |
 | [88b](https://teorth.github.io/optimizationproblems/constants/88b.html) | Exponent for bounded gaps between many primes | 0 | 3.8075 |
 | [90](https://teorth.github.io/optimizationproblems/constants/90a.html) | Maximum minimum modulus of a distinct covering system | 42 (44*) | 13999 |
-| [89a](https://teorth.github.io/optimizationproblems/constants/89a.html) | Ramsey multiplicity constant of $K\_4$ | 0.0296 | 0.0301388757 (0.0301388356*) |
+| [89a](https://teorth.github.io/optimizationproblems/constants/89a.html) | Ramsey multiplicity constant of $K\_4$ | 0.0296 | 0.0301388757 (0.0301388350*) |
 | [89b](https://teorth.github.io/optimizationproblems/constants/89b.html) | Ramsey multiplicity constant of $K\_5$ | 0.001524 | 0.001648970526 (0.001648779435*) |
 | [89c](https://teorth.github.io/optimizationproblems/constants/89c.html) | Ramsey multiplicity constant of $K\_6$ | $0.000033123924116$ | $0.7406877630 \cdot 2^{-14}$ |
 | [89d](https://teorth.github.io/optimizationproblems/constants/89d.html) | Ramsey multiplicity constant of $K\_7$ | $1/\binom{539}{6}$ ($1.69556 \times 10^{-9}$\*) | $0.6869 \cdot 2^{-20}$ ($0.661372438711 \cdot 2^{-20}$*) |
@@ -156,6 +156,8 @@ Bounds for which the level of available verification is currently at minimal lev
 
 
 ## Recent progress
+
+- [89a](https://teorth.github.io/optimizationproblems/constants/89a.html) **improved upper bound (unverified):** $C\_{89} < 0.0301388350$* [Sparks2026b] by Zach Sparks (falsIF.ai), 10 Dec 2026: independent sign-mode refinement of [Iqb2026], with $1920$ modes, exact joint capacity and density recount, and conventional realization proof ([certificate and replay](https://github.com/zpsparks2026/optimizationproblems/tree/ebca83c8717360222a0540e0a8b6d6b492bb9903/falsifai-research/c89a-ramsey-k4)). AI-assisted; full Lean and external verification pending.
 
 - [90](https://teorth.github.io/optimizationproblems/constants/90a.html) **marker removed, certified upper bound improved**, 10 Dec 2026: $C\_{90} \le 13999$ [DLLY2026] (X. Dai, H. Li, J. Li, S. Yi, [arXiv:2611.15110](https://arxiv.org/abs/2611.15110)) is no longer asterisked, on review of the paper's exact-arithmetic verification; the certified upper bound falls from $615999$ [BBMST2022] to $13999$.
 - [1d](https://teorth.github.io/optimizationproblems/constants/1d.html) **index corrected**, 10 Dec 2026: the maximising knot of [Can2026b] is $m = 28803$ in the page's knot formula (convolution index $28802$), as `@mfethe1`'s replay observed; rechecked here from the pinned certificate. The bound is unchanged.
