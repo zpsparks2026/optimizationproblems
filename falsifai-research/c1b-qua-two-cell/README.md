@@ -8,7 +8,7 @@ This refines the exact QUANTÆGIS witness from [PR 677](https://github.com/teort
 
 ## Reproduction
 
-Obtain the original construction.json lawfully from the [pinned upstream repository](https://github.com/quantaegis-research/erdos-minimum-overlap/blob/97bf27abfaec021f64261efa9eeb62ecc5b39d09/construction.json), SHA-256 5ebda505e14a5b4f1fa4601e7194c3c5dd2a340288978389ad2b713e413, Git blob faafff792e244a6398fef1df91048093f02e699b. Run:
+Obtain the original construction.json lawfully from the [pinned upstream repository](https://github.com/quantaegis-research/erdos-minimum-overlap/blob/97bf27abfaec021f64261efa9eeb62ecc5b39d09/construction.json), SHA-256 5ebda505e14a5b4f1fa4601e7194c3c5dd2a340288978389ad2b713e413178ce, Git blob faafff792e244a6398fef1df91048093f02e699b. Run:
 
     node QUA_TWO_CELL_20261211.cjs construction.json
 

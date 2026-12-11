@@ -2,7 +2,7 @@
 Zach Sparks (falsIF.ai), with GPT-6.2 assistance, 2026-12-11.
 Stage A exact upper bound for Erdős minimum overlap C1b.
 Pinned source QUANTÆGIS, https://github.com/quantaegis-research/erdos-minimum-overlap/tree/97bf27abfaec021f64261efa9eeb62ecc5b39d09
-construction.json SHA256 5ebda505e14a5b4f1fa4601e7194c3c5dd2a340288978389ad2b713e413
+construction.json SHA256 5ebda505e14a5b4f1fa4601e7194c3c5dd2a340288978389ad2b713e413178ce
 git blob faafff792e244a6398fef1df91048093f02e699b. Credits Corollary Labs original 6848-cell witness, MIT, a23da9839b1e706f9b3ef8c5906f1968a4d97d83.
 No source heights redistributed. Download from original pinned source and run:
   node QUA_TWO_CELL_20261211.cjs construction.json
@@ -31,7 +31,7 @@ No new paid resources, hosted dispatch, or change to protected H103/82a.
 const fs=require('node:fs'),crypto=require('node:crypto');
 const raw=fs.readFileSync(process.argv[2]);
 const req=(p,m)=>{if(!p)throw Error(m)};
-req(crypto.createHash('sha256').update(raw).digest('hex')==='5ebda505e14a5b4f1fa4601e7194c3c5dd2a340288978389ad2b713e413','source hash');
+req(crypto.createHash('sha256').update(raw).digest('hex')==='5ebda505e14a5b4f1fa4601e7194c3c5dd2a340288978389ad2b713e413178ce','source hash');
 const j=JSON.parse(raw),n=j.N,D=BigInt(j.D);
 req(n===6848&&D===1099511627776n&&j.H.length===n&&j.H.every(v=>typeof v==='string'&&/^[0-9]+$/.test(v)),'format');
 const h=j.H.map(BigInt),a=2349,b=976,s=4747n;
