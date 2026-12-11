@@ -1,0 +1,23 @@
+# Exact mesh and analytic-pad transfer — 11 December 2026
+
+Zach Sparks, falsIF.ai; GPT-6.2 assisted. Conditional supplement for the frozen upper-bound candidate 1.779706022902; not a catalogue submission, record, independent human review, or native release.
+
+## Direct-grid equivalence
+
+Peng, [arXiv:2610.24417v1, Appendix B (B.1)–(B.7)](https://arxiv.org/html/2610.24417v1), uses a frequency lattice with period 64 and spacing pi/32. Our public C++ producer at [immutable source](https://github.com/zpsparks2026/optimizationproblems/blob/e6899677c7873604a19d02739eaa3164f0e6ab73/research-artifacts/falsifai-10a/conventional/integer_p4.cpp) uses step 1/256 for both grids and 2037 positive frequencies. The scalar 16384-point array represents indices j=-8192,...,8191 in wrapped order j=i (i<8192) or i-16384. For every integer frequency n, exp(-2 pi i_complex n j/16384) equals exp(-2 pi i_complex n i/16384), because their phase difference is an integer multiple of 2 pi. Thus the radix-two DFT represents exactly the negative-sign trapezoidal transform, without a boundary phase factor. Its prefactor is 1/(512 pi). The omitted positive tail starts at +32 and negative tail beyond -32; bounding both from 31 is conservative for a decreasing envelope, by comparison of each mesh rectangle with the preceding interval. The 3585 nonnegative local points run from 0 to 14 inclusive, giving 7169 signed nodes; zero has weight one and other nodes weight two. B is odd, B' and B''' even, B'' and B'''' odd, hence local profile parity is (-1)^(lambda_2+lambda_4). Pairing opposite nodes leaves twice the real part for even profiles, twice i_complex times the imaginary part for odd profiles, and exactly zero for odd profiles at frequency zero. No phase binning is used, so the binning remainder in Peng (B.2) is absent, rather than silently discarded. The local omitted mesh rectangles are bounded by the Gaussian integral from 14, with Mills' ratio as an upper bound.
+
+The 4075 signed frequencies consist of zero once and 2037 conjugate pairs. With frequency spacing pi/32 and the mixed-energy prefactor 2/(pi sqrt(1-r^2)) from Peng (5.6), their combined factor is 1/(16 sqrt(1-r^2)), exactly the source divisor. Absolute convergence of the lattice follows from the scalar strip bound and bounded local Fourier factors. The Poisson alias period is 64 for both this lattice and the source's wrapped scalar mesh.
+
+## Uniform analytic guard
+
+The absolute sum A0 of the four outer amplitudes is less than 1 and ell<1 (exact rational checks in audit.mjs), so sigma^2=4 ell^2<4. On the five radii ar=1+r<2. J_m has degree m-1, and m<=4, so the products have degree h_degree<=6. For every such scalar profile the monotonicity hypotheses of Peng (B.4) hold from Z=31: Z>A0 and Z^2>A0^2+ar*h_degree/2, since the right-hand side is <7. For translates, kappa=1/(2(ar+sigma^2))>1/12; hence 3*kappa*64^2>1024 and exp(3*kappa*64^2)>1+1024>64>=2^h_degree. Thus the translate ratio is strictly less than one uniformly, not only for sampled inputs. These simple coarse guards complement, rather than replace, the archived outward numerical allowance computation.
+
+## Independent component sum
+
+Instead of trusting the archived aggregate upper/error pass field, sum the three separately outward rounded spatial, frequency and translate components as integers at scale 2^384. All 70 row keys match the archived energy table. The worst component sum is below 2.65e-17; the separately rounded sum differs from the reported aggregate by at most two units of 2^-384. The source adds a pad ceil(2^80/10^16) = 120892582 in each direction. The maximum needed pad from the three-component sum, rounded outward to scale 2^80, is 31988739; at least 88903843 units are unused. All archived padded intervals are wide enough to have had this pad on both sides. This is an exact independent finite check of archive consistency and error headroom, not a proof of the underlying transcendental enclosure by itself. It does not regenerate the energy values, pair calculations, or the full theorem.
+
+Run from this pinned checkout with Node 18+:
+```sh
+node audit.mjs ../offline-bundle
+```
+The pure audit function was executed directly on connector-fetched inputs; the new filesystem wrapper was not executed in the local OS because the environment cannot resolve raw.githubusercontent.com. Six input mutation controls rejected. The public package retains the previous conditional status, source links, model attribution, and pending actual human contributor review; no independent admission, new native receipt or Governor release is claimed.

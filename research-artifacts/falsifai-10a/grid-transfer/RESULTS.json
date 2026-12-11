@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-11",
+  "input_commit": "3ebffc6cd0af10e1bf79fa6fb37bf61895d61a70",
+  "report": {
+    "analytic_rows": 70,
+    "energy_rows": 70,
+    "expanded_terms": 7660,
+    "max_component_sum_key": "89,0,4",
+    "max_component_sum_numerator": "1042595376052737259453554724330290158638329025779203028830138606291724952921861320189417190986490828",
+    "component_scale": "39402006196394479212279040100143613805079739270465446667948293404245721771497210611414266254884915640806627990306816",
+    "max_absolute_difference_from_recorded_total": "2",
+    "production_pad_integer": "120892582",
+    "max_needed_integer": "31988739",
+    "minimum_unused_pad_integer": "88903843",
+    "scalar_nodes": 16384,
+    "local_nodes": 7169,
+    "signed_frequency_nodes": 4075,
+    "coarse_global_spatial_and_translate_guards": true,
+    "scope": "Exact archive-component/mesh audit; not a fresh energy computation or native certification."
+  },
+  "controls": {
+    "missing analytic row": "Error: analytic profile",
+    "duplicate energy row": "Error: energy coverage",
+    "negative component": "Error: negative error",
+    "oversize component": "Error: component sum exceeds pad",
+    "changed grid": "Error: grid profile",
+    "wrong energy scale": "Error: analytic profile"
+  },
+  "execution": "Pure exact JavaScript function in connector computation environment on Git-fetched inputs, not standalone CLI; no native execution."
+}
