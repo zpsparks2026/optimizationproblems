@@ -1,0 +1,431 @@
+{
+  "vectors": [
+    [
+      273,
+      13
+    ],
+    [
+      9,
+      353
+    ]
+  ],
+  "old": [
+    [
+      137,
+      6
+    ],
+    [
+      9,
+      718
+    ]
+  ],
+  "cases": 32,
+  "total": {
+    "nodes": 312,
+    "ports": 50856,
+    "leaves": 50544,
+    "seed": 48,
+    "internal": 264
+  },
+  "mutations": [
+    [
+      144,
+      "duplicate"
+    ],
+    [
+      144,
+      "slot-alias"
+    ],
+    [
+      144,
+      "wrong-composition",
+      1,
+      0
+    ],
+    [
+      144,
+      "wrong-composition",
+      0,
+      -1
+    ],
+    [
+      182,
+      "duplicate"
+    ],
+    [
+      182,
+      "slot-alias"
+    ],
+    [
+      182,
+      "wrong-composition",
+      1,
+      0
+    ],
+    [
+      182,
+      "wrong-composition",
+      0,
+      -1
+    ]
+  ],
+  "coneChecks": 19436,
+  "detail": {
+    "144": [
+      {
+        "c": 0,
+        "d": 1,
+        "nodes": 0,
+        "ports": 0,
+        "leaves": 0,
+        "seed": 0,
+        "internal": 0,
+        "marked": 0,
+        "ordinary": 0
+      },
+      {
+        "c": 0,
+        "d": 2,
+        "nodes": 0,
+        "ports": 0,
+        "leaves": 0,
+        "seed": 0,
+        "internal": 0,
+        "marked": 0,
+        "ordinary": 0
+      },
+      {
+        "c": 0,
+        "d": 3,
+        "nodes": 0,
+        "ports": 0,
+        "leaves": 0,
+        "seed": 0,
+        "internal": 0,
+        "marked": 0,
+        "ordinary": 0
+      },
+      {
+        "c": 0,
+        "d": 7,
+        "nodes": 0,
+        "ports": 0,
+        "leaves": 0,
+        "seed": 0,
+        "internal": 0,
+        "marked": 0,
+        "ordinary": 0
+      },
+      {
+        "c": 1,
+        "d": 1,
+        "nodes": 2,
+        "ports": 288,
+        "leaves": 286,
+        "seed": 1,
+        "internal": 1,
+        "marked": 273,
+        "ordinary": 13
+      },
+      {
+        "c": 1,
+        "d": 2,
+        "nodes": 4,
+        "ports": 576,
+        "leaves": 572,
+        "seed": 1,
+        "internal": 3,
+        "marked": 546,
+        "ordinary": 26
+      },
+      {
+        "c": 1,
+        "d": 3,
+        "nodes": 6,
+        "ports": 864,
+        "leaves": 858,
+        "seed": 1,
+        "internal": 5,
+        "marked": 819,
+        "ordinary": 39
+      },
+      {
+        "c": 1,
+        "d": 7,
+        "nodes": 14,
+        "ports": 2016,
+        "leaves": 2002,
+        "seed": 1,
+        "internal": 13,
+        "marked": 1911,
+        "ordinary": 91
+      },
+      {
+        "c": 2,
+        "d": 1,
+        "nodes": 4,
+        "ports": 576,
+        "leaves": 572,
+        "seed": 2,
+        "internal": 2,
+        "marked": 546,
+        "ordinary": 26
+      },
+      {
+        "c": 2,
+        "d": 2,
+        "nodes": 8,
+        "ports": 1152,
+        "leaves": 1144,
+        "seed": 2,
+        "internal": 6,
+        "marked": 1092,
+        "ordinary": 52
+      },
+      {
+        "c": 2,
+        "d": 3,
+        "nodes": 12,
+        "ports": 1728,
+        "leaves": 1716,
+        "seed": 2,
+        "internal": 10,
+        "marked": 1638,
+        "ordinary": 78
+      },
+      {
+        "c": 2,
+        "d": 7,
+        "nodes": 28,
+        "ports": 4032,
+        "leaves": 4004,
+        "seed": 2,
+        "internal": 26,
+        "marked": 3822,
+        "ordinary": 182
+      },
+      {
+        "c": 3,
+        "d": 1,
+        "nodes": 6,
+        "ports": 864,
+        "leaves": 858,
+        "seed": 3,
+        "internal": 3,
+        "marked": 819,
+        "ordinary": 39
+      },
+      {
+        "c": 3,
+        "d": 2,
+        "nodes": 12,
+        "ports": 1728,
+        "leaves": 1716,
+        "seed": 3,
+        "internal": 9,
+        "marked": 1638,
+        "ordinary": 78
+      },
+      {
+        "c": 3,
+        "d": 3,
+        "nodes": 18,
+        "ports": 2592,
+        "leaves": 2574,
+        "seed": 3,
+        "internal": 15,
+        "marked": 2457,
+        "ordinary": 117
+      },
+      {
+        "c": 3,
+        "d": 7,
+        "nodes": 42,
+        "ports": 6048,
+        "leaves": 6006,
+        "seed": 3,
+        "internal": 39,
+        "marked": 5733,
+        "ordinary": 273
+      }
+    ],
+    "182": [
+      {
+        "c": 0,
+        "d": 1,
+        "nodes": 0,
+        "ports": 0,
+        "leaves": 0,
+        "seed": 0,
+        "internal": 0,
+        "marked": 0,
+        "ordinary": 0
+      },
+      {
+        "c": 0,
+        "d": 2,
+        "nodes": 0,
+        "ports": 0,
+        "leaves": 0,
+        "seed": 0,
+        "internal": 0,
+        "marked": 0,
+        "ordinary": 0
+      },
+      {
+        "c": 0,
+        "d": 3,
+        "nodes": 0,
+        "ports": 0,
+        "leaves": 0,
+        "seed": 0,
+        "internal": 0,
+        "marked": 0,
+        "ordinary": 0
+      },
+      {
+        "c": 0,
+        "d": 7,
+        "nodes": 0,
+        "ports": 0,
+        "leaves": 0,
+        "seed": 0,
+        "internal": 0,
+        "marked": 0,
+        "ordinary": 0
+      },
+      {
+        "c": 1,
+        "d": 1,
+        "nodes": 2,
+        "ports": 364,
+        "leaves": 362,
+        "seed": 1,
+        "internal": 1,
+        "marked": 9,
+        "ordinary": 353
+      },
+      {
+        "c": 1,
+        "d": 2,
+        "nodes": 4,
+        "ports": 728,
+        "leaves": 724,
+        "seed": 1,
+        "internal": 3,
+        "marked": 18,
+        "ordinary": 706
+      },
+      {
+        "c": 1,
+        "d": 3,
+        "nodes": 6,
+        "ports": 1092,
+        "leaves": 1086,
+        "seed": 1,
+        "internal": 5,
+        "marked": 27,
+        "ordinary": 1059
+      },
+      {
+        "c": 1,
+        "d": 7,
+        "nodes": 14,
+        "ports": 2548,
+        "leaves": 2534,
+        "seed": 1,
+        "internal": 13,
+        "marked": 63,
+        "ordinary": 2471
+      },
+      {
+        "c": 2,
+        "d": 1,
+        "nodes": 4,
+        "ports": 728,
+        "leaves": 724,
+        "seed": 2,
+        "internal": 2,
+        "marked": 18,
+        "ordinary": 706
+      },
+      {
+        "c": 2,
+        "d": 2,
+        "nodes": 8,
+        "ports": 1456,
+        "leaves": 1448,
+        "seed": 2,
+        "internal": 6,
+        "marked": 36,
+        "ordinary": 1412
+      },
+      {
+        "c": 2,
+        "d": 3,
+        "nodes": 12,
+        "ports": 2184,
+        "leaves": 2172,
+        "seed": 2,
+        "internal": 10,
+        "marked": 54,
+        "ordinary": 2118
+      },
+      {
+        "c": 2,
+        "d": 7,
+        "nodes": 28,
+        "ports": 5096,
+        "leaves": 5068,
+        "seed": 2,
+        "internal": 26,
+        "marked": 126,
+        "ordinary": 4942
+      },
+      {
+        "c": 3,
+        "d": 1,
+        "nodes": 6,
+        "ports": 1092,
+        "leaves": 1086,
+        "seed": 3,
+        "internal": 3,
+        "marked": 27,
+        "ordinary": 1059
+      },
+      {
+        "c": 3,
+        "d": 2,
+        "nodes": 12,
+        "ports": 2184,
+        "leaves": 2172,
+        "seed": 3,
+        "internal": 9,
+        "marked": 54,
+        "ordinary": 2118
+      },
+      {
+        "c": 3,
+        "d": 3,
+        "nodes": 18,
+        "ports": 3276,
+        "leaves": 3258,
+        "seed": 3,
+        "internal": 15,
+        "marked": 81,
+        "ordinary": 3177
+      },
+      {
+        "c": 3,
+        "d": 7,
+        "nodes": 42,
+        "ports": 7644,
+        "leaves": 7602,
+        "seed": 3,
+        "internal": 39,
+        "marked": 189,
+        "ordinary": 7413
+      }
+    ]
+  }
+}
