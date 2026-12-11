@@ -104,7 +104,7 @@ Bounds for which the level of available verification is currently at minimal lev
 | [57b](https://teorth.github.io/optimizationproblems/constants/57b.html) | Landau's constant | $\frac{1}{2}+10^{-335}$ (0.51*) | $\dfrac{\Gamma(1/3)\Gamma(5/6)}{\Gamma(1/6)}\approx 0.5433$ |
 | [57c](https://teorth.github.io/optimizationproblems/constants/57c.html) | Univalent Bloch constant | 0.612242 (0.61230*) | 0.6562681 |
 | [58](https://teorth.github.io/optimizationproblems/constants/58a.html) | Zaremba’s conjecture constant | 5 | $\infty$ ($<\infty$*) |
-| [59](https://teorth.github.io/optimizationproblems/constants/59a.html) | Bohr radius for the bidisc | 0.3024 (0.302824532254*) | 0.302825279490988 (0.302825279490987594821834194063173855725667276928270628*) |
+| [59](https://teorth.github.io/optimizationproblems/constants/59a.html) | Bohr radius for the bidisc | 0.3024 (0.302824534795*) | 0.302825279490988 (0.302825279490987594821834194063173855725667276928270628*) |
 | [60](https://teorth.github.io/optimizationproblems/constants/60a.html) | Favard-length decay exponent | $\frac{1}{4}$ | 1 |
 | [61](https://teorth.github.io/optimizationproblems/constants/61a.html) | Selberg congruence spectral-gap constant | 0 | $\frac{7}{64}$ |
 | [62a](https://teorth.github.io/optimizationproblems/constants/62a.html) | Lindelof (pointwise growth) exponent for the Riemann zeta function | 0 | $\frac{13}{84}$ (0*) |
@@ -156,6 +156,8 @@ Bounds for which the level of available verification is currently at minimal lev
 
 
 ## Recent progress
+
+- [59](https://teorth.github.io/optimizationproblems/constants/59a.html) **improved lower bound (unverified):** $K\_2\ge 0.302824534795$\* [Sparks2026c59L] by Zach Sparks (falsIF.ai), 11 December 2026. Exact weighted radius extension of the independently replayed Kirschenman degree-ten certificate. [Complete proof and replay](https://github.com/zpsparks2026/optimizationproblems/tree/069aa2e28f6364489be6c663f10060eb5a5cf512/falsifai-research/c59a-bidisc-lower).
 
 - [59](https://teorth.github.io/optimizationproblems/constants/59a.html) **improved upper bound (unverified):** $K\_2<0.302825279490987594821834194063173855725667276928270628$\* [Sparks2026c59] by Zach Sparks (falsIF.ai), 10 December 2026. [Exact finite Schur proof and replay](https://github.com/zpsparks2026/optimizationproblems/tree/2c194c8b616f61670044a092a2da4518286746fb/falsifai-research/c59a-bidisc-upper).
 
