@@ -1,0 +1,19 @@
+{
+  "bands": 179,
+  "end": 32768,
+  "word_count": 24589469950191200,
+  "max_gap_numerator": 36087479086476,
+  "min_gap_numerator": 19550008653872,
+  "gap_denominator": 1000000000000000,
+  "min_ell": 46,
+  "min_b_minus_u": 39,
+  "minimum_scaled_bit_slack": 13,
+  "old_global_failed_bands": 8,
+  "limiting_row": [
+    36,
+    37,
+    78,
+    46,
+    13
+  ]
+}
