@@ -1,0 +1,27 @@
+{
+  "date_utc": "2026-12-11",
+  "endpoint": "1.779706022902",
+  "status": "public conventional proof candidate; contributor review pending, no catalogue submission or record",
+  "head": {
+    "ordered_intervals": 404,
+    "even_zero": 202,
+    "head_floor_1e18": "882633491100013648",
+    "head_exact_match": true,
+    "scope": "Exact recombination of Pinho's public source replay, relying on the cited Peng analytic enclosure and source provenance. Not a new independent external review of this bound."
+  },
+  "energy_rows": 70,
+  "energy_sha256": "28795237334f79254cea55fd1a1f1ea896a50280a0b2ec8767ad01cb5f48c16f",
+  "all_70_bit_identical_to_archived": true,
+  "adverse_energy_caps_rejected": 70,
+  "physical_constants": 11,
+  "preprocessing_constants": 41,
+  "profile_terms": 48,
+  "profile_mutations_rejected": 48,
+  "analytic_allowance_rows": 70,
+  "maximum_analytic_allowance": "<2.65e-17",
+  "continuum_panels": 768,
+  "maximum_panel_ratio_1e28": "9997788680494181188278145289",
+  "far_panels": 400,
+  "endpoint_margin": "15715798793667/25000000000000000000000000",
+  "qualification": "C++ pilot exited zero; remaining 56 rows complete and byte matched, outer tool timed out before exit-status receipt. Pure arithmetic functions executed against exact pinned inputs; shell wrappers not all separately run. Native prior scoped run 48388558285 is not full theorem certification or Governor release."
+}
