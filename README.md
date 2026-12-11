@@ -104,7 +104,7 @@ Bounds for which the level of available verification is currently at minimal lev
 | [57b](https://teorth.github.io/optimizationproblems/constants/57b.html) | Landau's constant | $\frac{1}{2}+10^{-335}$ (0.51*) | $\dfrac{\Gamma(1/3)\Gamma(5/6)}{\Gamma(1/6)}\approx 0.5433$ |
 | [57c](https://teorth.github.io/optimizationproblems/constants/57c.html) | Univalent Bloch constant | 0.612242 (0.61230*) | 0.6562681 |
 | [58](https://teorth.github.io/optimizationproblems/constants/58a.html) | Zaremba’s conjecture constant | 5 | $\infty$ ($<\infty$*) |
-| [59](https://teorth.github.io/optimizationproblems/constants/59a.html) | Bohr radius for the bidisc | 0.3024 (0.302824532254*) | 0.302825279490988 (0.302825279490987594821834194063173855726*) |
+| [59](https://teorth.github.io/optimizationproblems/constants/59a.html) | Bohr radius for the bidisc | 0.3024 (0.302824532254*) | 0.302825279490988 (0.302825279490987594821834194063173855725667276928270628*) |
 | [60](https://teorth.github.io/optimizationproblems/constants/60a.html) | Favard-length decay exponent | $\frac{1}{4}$ | 1 |
 | [61](https://teorth.github.io/optimizationproblems/constants/61a.html) | Selberg congruence spectral-gap constant | 0 | $\frac{7}{64}$ |
 | [62a](https://teorth.github.io/optimizationproblems/constants/62a.html) | Lindelof (pointwise growth) exponent for the Riemann zeta function | 0 | $\frac{13}{84}$ (0*) |
@@ -156,6 +156,8 @@ Bounds for which the level of available verification is currently at minimal lev
 
 
 ## Recent progress
+
+- [59](https://teorth.github.io/optimizationproblems/constants/59a.html) **improved upper bound (unverified):** $K\_2<0.302825279490987594821834194063173855725667276928270628$\* [Sparks2026c59] by Zach Sparks (falsIF.ai), 10 December 2026. [Exact finite Schur proof and replay](https://github.com/zpsparks2026/optimizationproblems/tree/2c194c8b616f61670044a092a2da4518286746fb/falsifai-research/c59a-bidisc-upper).
 
 - [90](https://teorth.github.io/optimizationproblems/constants/90a.html) **marker removed, certified upper bound improved**, 10 Dec 2026: $C\_{90} \le 13999$ [DLLY2026] (X. Dai, H. Li, J. Li, S. Yi, [arXiv:2611.15110](https://arxiv.org/abs/2611.15110)) is no longer asterisked, on review of the paper's exact-arithmetic verification; the certified upper bound falls from $615999$ [BBMST2022] to $13999$.
 - [1d](https://teorth.github.io/optimizationproblems/constants/1d.html) **index corrected**, 10 Dec 2026: the maximising knot of [Can2026b] is $m = 28803$ in the page's knot formula (convolution index $28802$), as `@mfethe1`'s replay observed; rechecked here from the pinned certificate. The bound is unchanged.
