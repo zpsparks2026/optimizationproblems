@@ -1,0 +1,7 @@
+{
+  "toom": 4356,
+  "online": 9963,
+  "coverage": 357760,
+  "negative": 3,
+  "scope": "Exact BigInt 2x2 noncommuting matrix controls and pair schedule; not universal proof or native execution"
+}
