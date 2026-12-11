@@ -1,0 +1,60 @@
+{
+  "modeCount": 1920,
+  "nonzeroAmplitudes": 49417,
+  "edgeCount": 47320,
+  "activeTriangles": 23728,
+  "orderedClosedWalks": 2713450,
+  "positiveModeDeltas": 0,
+  "zeroModeDeltas": 0,
+  "childClassCount": "1859836",
+  "maxLocalBits": 15,
+  "bitHistogram": {
+    "2": 3,
+    "3": 46,
+    "4": 176,
+    "5": 470,
+    "6": 823,
+    "7": 858,
+    "8": 629,
+    "9": 363,
+    "10": 223,
+    "11": 101,
+    "12": 113,
+    "13": 21,
+    "14": 12,
+    "15": 2
+  },
+  "cubic": "-177034822693551525242666830093682097307632",
+  "quartic": "21948297122338877985533052432270860722560",
+  "delta": "-155086525571212647257133777661411236585072",
+  "denominator": "289017657772956875914302908813522765117506191360000",
+  "candidateRaw": "8710655499504559504292527764205566807148605178768",
+  "reducedNumerator": "544415968719034969018282985262847925446787823673",
+  "reducedDenominator": "18063603610809804744643931800845172819844136960000",
+  "candidateFloor24": "0.030138834999304349628485",
+  "improvementFloor24": "0.000000000536598790420769",
+  "approxDelta": -5.365987904207698e-10,
+  "lessThan_0301388351": true,
+  "lessThan_0301388350": true,
+  "lessThan_0301388349": false,
+  "controls": [
+    {
+      "name": "duplicate_center",
+      "error": "Error: duplicate center"
+    },
+    {
+      "name": "infeasible",
+      "error": "Error: capacity exceeded"
+    },
+    {
+      "name": "bad_tip",
+      "error": "Error: bad tip"
+    },
+    {
+      "name": "noninteger",
+      "error": "Error: bad amplitude"
+    }
+  ],
+  "baseSha256": "c343f8e85b8d6619e93d3a7320f89339619c7d56b2226ee35b69f17aacf8ff4e",
+  "baseScope": "External base numerator, exact local receipt arithmetic; independent full count pending"
+}
