@@ -1,0 +1,11 @@
+{
+  "anchor_pair_checks": 45,
+  "exact_antipodal_pairs": 0,
+  "min_signed_gap": "4369/329476",
+  "negative_controls_rejected": 2,
+  "new_gap": "4369/329476",
+  "old_best_possible_gap": "-8309/43264",
+  "pair_inner_product": "-96719/97969",
+  "signed_cells": 32,
+  "uniform_propagated_cap": "156/287"
+}
