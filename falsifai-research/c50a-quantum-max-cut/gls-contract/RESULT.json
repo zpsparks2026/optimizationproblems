@@ -1,0 +1,12 @@
+{
+  "matrices": 16479,
+  "psd": 309,
+  "negative": 16170,
+  "negativeDiagonal": 12970,
+  "zeroPivotCross": 3200,
+  "positivePivot": 2327,
+  "zeroResidual": 203,
+  "principalMinorChecks": 120685,
+  "normalizedSeparators": 796,
+  "negativeControls": 3
+}

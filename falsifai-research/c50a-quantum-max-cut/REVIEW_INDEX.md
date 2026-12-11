@@ -17,3 +17,7 @@ As of December 11 the manuscript is publicly posted, author-side reproducible ev
 ## Optional simplified Gaussian transfer — December 11, 2026
 
 [Finite-projection proof](finite-gaussian-transfer/PROOF.md) replaces the infinite Hermite completeness dependency by conditional Gaussian independence and finite orthogonality; a density-ratio bound handles positive correlations. This changes neither the twelve coefficients nor the frozen endpoint. Exact author-side diagnostic: `node finite-gaussian-transfer/verify.cjs`. No new native or independent review.
+
+## Primary-source weak-optimization contract — December 11, 2026
+
+[GLS contract and exact rational PSD separator audit](gls-contract/PROOF.md) explicitly matches the manuscript's Section 6 to Grötschel–Lovász–Schrijver (1981), definition (5), theorem 2.4 and theorem 3.1. It explains rational separator normalization, singular pivots and polynomial bit length. Run `node gls-contract/verify.cjs`; 16,479 exact diagnostic matrices, 120,685 principal-minor checks, 796 normalized separating inequalities. This is author-side evidence for the unchanged 0.62569 endpoint, not human-contributor verification, independent certification or a native receipt.
