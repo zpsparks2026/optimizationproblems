@@ -1,0 +1,66 @@
+{
+  "orbits": 128,
+  "orbitRows": 256,
+  "modes": 1920,
+  "amp": 49417,
+  "tri": 23728,
+  "walk": 2713450,
+  "capacityKeys": 47360,
+  "children": "1859836",
+  "active": 27609,
+  "maxBits": 15,
+  "hist": {
+    "2": 3,
+    "3": 46,
+    "4": 176,
+    "5": 470,
+    "6": 823,
+    "7": 858,
+    "8": 629,
+    "9": 363,
+    "10": 223,
+    "11": 101,
+    "12": 113,
+    "13": 21,
+    "14": 12,
+    "15": 2
+  },
+  "cubic": "-177034822693551525242666830093682097307632",
+  "quartic": "21948297122338877985533052432270860722560",
+  "numerator": "8710655499504559504292527764205566807148605178768",
+  "denominator": "289017657772956875914302908813522765117506191360000",
+  "fraction": "544415968719034969018282985262847925446787823673/18063603610809804744643931800845172819844136960000",
+  "scope": "Archive support geometry, orbit coverage and exact aggregate arithmetic only. Not a fresh density recount, actual per-edge capacity check, external review, or native receipt.",
+  "sourceBlobs": [
+    "41d93092f490d4fcb0f438ecad99c5e8dbd897af",
+    "586f2092bdfcd6a4ab8e0efb472a8ae678ea962a",
+    "d207c1bd3701dafff1f95ed55ca79f9d3bddec57",
+    "21e0568105f4df851916316cdca24edcebec69de",
+    "167e2796be511bd83ab33c692a3ff8f5c2f5ac71",
+    "9a624f60902f264420228e68f7890706f41f60d8",
+    "18008991680a71eaa4b013a2b1dd3906565fd7db",
+    "ebf7241c84355cd219d209c9fe78359dcb49eb40",
+    "5cc73f6060e82be44563165426ef68b7905ee763",
+    "bef9feccca5b0c972668fc1dd7a3ab2ed3b0a04e",
+    "fe69f2ca73ebb2f8ae565a515ba9c25a001ff731",
+    "3add27d21366b9217f16e779a46bcdcaf2e66c9f"
+  ],
+  "negativeControls": [
+    [
+      "mode center identity",
+      "mode binding"
+    ],
+    [
+      "orbit mass",
+      "orbit binding"
+    ],
+    [
+      "removed nonzero central edge",
+      "support census"
+    ],
+    [
+      "walk census",
+      "support census"
+    ]
+  ]
+}
