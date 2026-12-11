@@ -1,0 +1,9 @@
+{
+  "scope": "exact comparison of reported formulas, not validation of external theorem",
+  "difference": "67405741/600000000",
+  "stronger_through": 65522,
+  "competitor_stronger_from": 65523,
+  "margin_low": "138133915291614326893346123445177181152964",
+  "margin_high": "211928812656570877190435013451149844970942",
+  "scale_bits": 128
+}
