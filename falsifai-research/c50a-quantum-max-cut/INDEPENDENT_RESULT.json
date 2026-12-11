@@ -1,0 +1,9 @@
+{
+  "contained_coefficients": 33,
+  "independent_phi_series_checks": 11,
+  "ternary_cells": 373,
+  "min_margin_floor_1e15": 654486819,
+  "middle_boundary_margin_floor_1e15": 1439396777,
+  "negative_overshoot_rejected": true,
+  "scope": "independent exact Fraction coefficient and scalar replay; not native or full theorem"
+}
