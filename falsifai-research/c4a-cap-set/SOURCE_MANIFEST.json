@@ -1,0 +1,250 @@
+{
+  "schema": "falsifai.cap-set-public-reproduction.v1",
+  "frozen": "11148248030014859/5000000000000000",
+  "archiveCommit": "0524d074aac537f55dcb2df2d87ddaa32e5b612d",
+  "archivePath": "falsifai-research/c4a-cap-set",
+  "scope": "Git metadata manifest, no external data redistribution. Byte checks performed by the reader-side verifier; Git metadata match alone does not establish mathematical correctness.",
+  "files": [
+    {
+      "file": "CLI_REPLAY_README.md",
+      "blob": "31e38b92243710719425ae4d6d6600254159c1e6",
+      "bytes": 3123
+    },
+    {
+      "file": "CLI_REPLAY_TIME.log",
+      "blob": "2c13cba51a90368997ed4437b003b2fd43b30a06",
+      "bytes": 758
+    },
+    {
+      "file": "CLI_REPLAY.json",
+      "blob": "f7a7e2f69237ae300408ab63de597870980432dd",
+      "bytes": 60771
+    },
+    {
+      "file": "COMBINED_REPLAY.md",
+      "blob": "18fb9617984cad46fb2d03c87c3114d5cd999d34",
+      "bytes": 7522
+    },
+    {
+      "file": "COORDINATOR_CLI_REPLAY.json",
+      "blob": "9485d5023bf755910b2a54b2860606113333539f",
+      "bytes": 408
+    },
+    {
+      "file": "COORDINATOR_CLI_TIME.log",
+      "blob": "800c62affb167fc0676c0c31c3e499a755b34934",
+      "bytes": 754
+    },
+    {
+      "file": "coordinator_replay.cjs",
+      "blob": "e602a1ff82ce3005067bd63f008c0f1e4290b2b6",
+      "bytes": 5928
+    },
+    {
+      "file": "COORDINATOR_REVIEW.md",
+      "blob": "694cd2b49f8acaed5ca6ff7fac5a0ff68fc3b957",
+      "bytes": 2682
+    },
+    {
+      "file": "FINITE_WITNESS_RESULTS.json",
+      "blob": "b10141825b6373f7763569a56fa42060e06e816c",
+      "bytes": 4334
+    },
+    {
+      "file": "FINITE_WITNESS.md",
+      "blob": "7e1716fa7686ba13baf8a6f85f7bd7c75a2da9cd",
+      "bytes": 5721
+    },
+    {
+      "file": "finite-witness.cjs",
+      "blob": "2a36191a2db42e711f92af39a8b10cdf735b60c7",
+      "bytes": 4126
+    },
+    {
+      "file": "GEOMETRY_CERTIFICATE.md",
+      "blob": "891692aa36f028545af1a1c98c6c012797b82c0f",
+      "bytes": 5687
+    },
+    {
+      "file": "GEOMETRY_RESULTS.json",
+      "blob": "68a06f416603ac66405471627955af5e852d2d04",
+      "bytes": 2247
+    },
+    {
+      "file": "geometry-certificate.cjs",
+      "blob": "eab388233d84bd53c90d20e8bbea3ffde7cbfafe",
+      "bytes": 6202
+    },
+    {
+      "file": "INDEPENDENT_COUNT_RESULTS.json",
+      "blob": "1216c9f69b6493bd74c209e8a320edbf7bbf39be",
+      "bytes": 25628
+    },
+    {
+      "file": "independent-count.cjs",
+      "blob": "b34426a786f315c4951b377784b2a70fb5ee4f0e",
+      "bytes": 5475
+    },
+    {
+      "file": "MATCHING_GRAPH_RESULTS.json",
+      "blob": "a724f0d5b15a8288d821777ca298a91cbcd324d2",
+      "bytes": 1139
+    },
+    {
+      "file": "matching-graph-audit.cjs",
+      "blob": "6fcb5019bb0a9c02fcbb0a2e5d6844241cc9701f",
+      "bytes": 1768
+    },
+    {
+      "file": "MINIMAL_CERTIFICATE_RESULTS.json",
+      "blob": "26fd19c316787944ce9efdaf4aa892cde38f6fcb",
+      "bytes": 35079
+    },
+    {
+      "file": "minimal-certificate.cjs",
+      "blob": "e807ec4a95bcbfac0e8d6428b420085814fcc63e",
+      "bytes": 6946
+    },
+    {
+      "file": "OCCUPANCY_BINDING.json",
+      "blob": "3162729bfc920cf12905c5b81846c6a680bb438d",
+      "bytes": 1740
+    },
+    {
+      "file": "ORIENTATION_FREE_ETA_RESULTS.json",
+      "blob": "aebeb53ceade27272e14bc62170bdf709027f386",
+      "bytes": 2775
+    },
+    {
+      "file": "ORIENTATION_FREE_ETA.md",
+      "blob": "1be45c44dc0addd460ae7ef43346a7111c154f25",
+      "bytes": 7320
+    },
+    {
+      "file": "ORIENTATION_PATHS.json",
+      "blob": "89fd395508f3ff8efa3e5939033eaacc2ff0a635",
+      "bytes": 3584
+    },
+    {
+      "file": "orientation-free-eta.cjs",
+      "blob": "bca4424be479e32ef39a7468129ea64fe2e327cf",
+      "bytes": 3631
+    },
+    {
+      "file": "POSITIVE_OCCUPANCY_RESULTS.json",
+      "blob": "46063a6d5fc4ce2269323fa6346f024087ea2d3d",
+      "bytes": 2806
+    },
+    {
+      "file": "positive-occupancy-count.cjs",
+      "blob": "c8d4e0943ea79e5ef73a69c954f74d4ee651375d",
+      "bytes": 5130
+    },
+    {
+      "file": "RANK_READER_RESULTS.json",
+      "blob": "f35607bbab76fcba0c69b857cc0603500daa9bf4",
+      "bytes": 1531
+    },
+    {
+      "file": "rank-reader-audit.cjs",
+      "blob": "d13c462981537d96002ef8514846edb283d783d1",
+      "bytes": 3024
+    },
+    {
+      "file": "README.md",
+      "blob": "75cf2a3b63cf3268ec09cf4f2d74855b1c0e60b3",
+      "bytes": 18052
+    },
+    {
+      "file": "reconstruct_fixture.py",
+      "blob": "a267d7f406914e165f7bccbfe04bc8fd0dd61b20",
+      "bytes": 2259
+    },
+    {
+      "file": "RECOVERY_AND_JOINT_LAW.md",
+      "blob": "ef423d7e74930bb196c6ae5fa75f22fb589a208c",
+      "bytes": 11991
+    },
+    {
+      "file": "REPLAY_STATUS.txt",
+      "blob": "47432b56a2971e97474c273513dda7759a066109",
+      "bytes": 101
+    },
+    {
+      "file": "ROW_NULLSPACE_RESULTS.json",
+      "blob": "7965e6518bf66b339a931d7e86e20d6936b1d668",
+      "bytes": 2072
+    },
+    {
+      "file": "SOURCE_RATE_BINDING.md",
+      "blob": "5d017bfa933a93aa5ab8b552d9e2ba5353c9e051",
+      "bytes": 4487
+    },
+    {
+      "file": "source-syndrome.cjs",
+      "blob": "f50bde1037996e8b62c3e9acc7192565844d0fcf",
+      "bytes": 5126
+    },
+    {
+      "file": "SYNC_AUTOMATON_RESULTS.json",
+      "blob": "ce2437b00e6f5446c8c299b2caa5dbe7b5fa4ae2",
+      "bytes": 2201
+    },
+    {
+      "file": "SYNC_AUTOMATON.md",
+      "blob": "821a4d3b4928663a2a1dbaa57a7cea6210554860",
+      "bytes": 5005
+    },
+    {
+      "file": "sync-automaton.cjs",
+      "blob": "5ba3e3892b3d690f781a7b74fd9d711886fe1a88",
+      "bytes": 5910
+    }
+  ],
+  "sources": [
+    {
+      "key": "gadget",
+      "file": "c3.json",
+      "repo": "Jacklinge12/capset-capacity-bound",
+      "commit": "9e6632aea4ba76622e99885651350e9079aebe4c",
+      "path": "certs/c3.json",
+      "blob": "1d9d4ff8c875a97d1369a4a84d3115ce37a845ab",
+      "bytes": 4359,
+      "url": "https://github.com/Jacklinge12/capset-capacity-bound/blob/9e6632aea4ba76622e99885651350e9079aebe4c/certs/c3.json",
+      "provenance": "pinned upstream file"
+    },
+    {
+      "key": "geometry",
+      "file": "n8_size512.txt",
+      "repo": "google-deepmind/funsearch",
+      "commit": "b02fdbfeb1e138ff3fd74592439e645a3a11de69",
+      "path": "cap_set/n8_size512.txt",
+      "blob": "c3223715044c50da299e9fd68ef2324bdf3784d5",
+      "bytes": 12800,
+      "url": "https://github.com/google-deepmind/funsearch/blob/b02fdbfeb1e138ff3fd74592439e645a3a11de69/cap_set/n8_size512.txt",
+      "provenance": "pinned upstream file"
+    },
+    {
+      "key": "matching",
+      "file": "matching.tsv",
+      "repo": "alexanderlvdi/capset-lower-bound-",
+      "commit": "aa3817ccab34ad0864cd515dedffa8d03cd5c868",
+      "path": "verify/appendix_c_data/matching.tsv",
+      "blob": "a433193c06f45de389e13a50a155a2d18e3e4adc",
+      "bytes": 196912,
+      "url": "https://github.com/alexanderlvdi/capset-lower-bound-/blob/aa3817ccab34ad0864cd515dedffa8d03cd5c868/verify/appendix_c_data/matching.tsv",
+      "provenance": "third-party mirror; original ancillary identity not authenticated"
+    },
+    {
+      "key": "readers",
+      "file": "reader_rows.tsv",
+      "repo": "alexanderlvdi/capset-lower-bound-",
+      "commit": "aa3817ccab34ad0864cd515dedffa8d03cd5c868",
+      "path": "verify/appendix_c_data/reader_rows.tsv",
+      "blob": "5ac14565bbb83c857a56df1f42d30599a97d2e69",
+      "bytes": 3780011,
+      "url": "https://github.com/alexanderlvdi/capset-lower-bound-/blob/aa3817ccab34ad0864cd515dedffa8d03cd5c868/verify/appendix_c_data/reader_rows.tsv",
+      "provenance": "third-party mirror; original ancillary identity not authenticated"
+    }
+  ]
+}
