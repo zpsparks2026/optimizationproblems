@@ -1,0 +1,25 @@
+{
+  "verifier_blob": "ac77ae6f715765aeaa4d8f329800c9cb410cd751",
+  "controls": [
+    {
+      "name": "changed literal byte",
+      "rejected": true,
+      "diagnostic": "hash mismatch e0f7dd8dee2c4211a31d9a5dc6875c9c6e7e38bd8013043689df1c164c72a6c1"
+    },
+    {
+      "name": "asymmetric P block",
+      "rejected": true,
+      "diagnostic": "asymmetric"
+    },
+    {
+      "name": "nonzero reserved border",
+      "rejected": true,
+      "diagnostic": "Z0 reserved"
+    },
+    {
+      "name": "symmetry-preserving negative pivot",
+      "rejected": true,
+      "diagnostic": "nonpositive pivot 0 lower=-115792089237316195423570985008687907853269984665640564039457584007913129639936"
+    }
+  ]
+}

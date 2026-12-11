@@ -1,0 +1,13 @@
+{
+  "source_sha256": "14c7022055fd112a59956d3bcee7db0478631e3667b594b3d3105ffbcc2b27c4",
+  "bits": 256,
+  "axis": 0,
+  "main": {
+    "dimension": 66,
+    "minimum_pivot_lower_grid": "53015913580098278719128605347029961736084439877598600327270765935158",
+    "maximum_pivot_error_grid": "236216580615"
+  },
+  "structural": "all source matrices integer/shape, reserved borders, symmetry and both-axis swap congruence checked",
+  "covered_by_swap": "63 second-axis cubes and second main",
+  "elapsed_ms": 52310
+}

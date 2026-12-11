@@ -1,0 +1,79 @@
+{
+  "source_blob": "6146bf93d886915f436cd1d47746cba722d50b74",
+  "source_sha256": "14c7022055fd112a59956d3bcee7db0478631e3667b594b3d3105ffbcc2b27c4",
+  "bits": 256,
+  "axis": 0,
+  "rows": [
+    {
+      "m": 45,
+      "monomial": [
+        9,
+        0
+      ],
+      "dimension": 132,
+      "minimum_pivot_lower_grid": "313002779885158973230121397530277844087127693997645410203315184742",
+      "maximum_pivot_error_grid": "1828943652494714243"
+    },
+    {
+      "m": 46,
+      "monomial": [
+        8,
+        1
+      ],
+      "dimension": 132,
+      "minimum_pivot_lower_grid": "314389104951943123645542520137786293691206962258512065835973184552",
+      "maximum_pivot_error_grid": "323199965338976832"
+    },
+    {
+      "m": 47,
+      "monomial": [
+        7,
+        2
+      ],
+      "dimension": 132,
+      "minimum_pivot_lower_grid": "318639646391833496728245266916406215338196170753295030762820654501",
+      "maximum_pivot_error_grid": "339352142057629469"
+    },
+    {
+      "m": 48,
+      "monomial": [
+        6,
+        3
+      ],
+      "dimension": 132,
+      "minimum_pivot_lower_grid": "304551236962151916826083186886285477097703858160407258340602069818",
+      "maximum_pivot_error_grid": "778210307576537860"
+    },
+    {
+      "m": 49,
+      "monomial": [
+        5,
+        4
+      ],
+      "dimension": 132,
+      "minimum_pivot_lower_grid": "296940983536743032800031235624864322516417630936891462814961598670",
+      "maximum_pivot_error_grid": "4457575577300279891"
+    },
+    {
+      "m": 50,
+      "monomial": [
+        4,
+        5
+      ],
+      "dimension": 132,
+      "minimum_pivot_lower_grid": "273510288985531344474978402101035898362864424438640559271036757502",
+      "maximum_pivot_error_grid": "1790039435915802048"
+    },
+    {
+      "m": 51,
+      "monomial": [
+        3,
+        6
+      ],
+      "dimension": 132,
+      "minimum_pivot_lower_grid": "289298138054700977033628354228594962721977113798956759971665450562",
+      "maximum_pivot_error_grid": "1318256509868976486"
+    }
+  ],
+  "elapsed_ms": 38700
+}
