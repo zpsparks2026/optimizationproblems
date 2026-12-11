@@ -1,0 +1,79 @@
+{
+  "profileCount": 26103,
+  "flags": 33,
+  "orientationFlags": 66,
+  "pairs": 15840,
+  "deletionPairs": 7920,
+  "additionPairs": 7920,
+  "sharedEndpointPairs": 5260,
+  "selectedPairs": 1194,
+  "readerComparisons": 2388,
+  "readerGood": 568,
+  "readerBad": 1820,
+  "wrongReaderDetected": 568,
+  "examples": [
+    {
+      "P": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "del": true,
+      "i": 0,
+      "j": 6,
+      "a": 15,
+      "d": 16,
+      "key": "same,0,32767",
+      "rs": [
+        16
+      ],
+      "actual": 1,
+      "wrong": 0
+    },
+    {
+      "P": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "del": true,
+      "i": 0,
+      "j": 6,
+      "a": 15,
+      "d": 16,
+      "key": "upper,0,32767",
+      "rs": [
+        16
+      ],
+      "actual": 1,
+      "wrong": 0
+    }
+  ],
+  "scope": "Deterministic nonuniform shared invertible flags on actual priced profiles; all actual column pairs on each flag in both orientations, no statistical or native claim."
+}
