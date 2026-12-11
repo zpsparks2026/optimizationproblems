@@ -1,0 +1,28 @@
+{
+  "good": {
+    "p": "9",
+    "q": "125",
+    "rounds": 8,
+    "boxes": 243,
+    "feasible_boxes": 46,
+    "vertex_candidates": 3680,
+    "unique_lower_vertices": 525,
+    "pair_checks": 138075,
+    "lower_dot_numerator": "5004698232265212",
+    "denominator": "10000000000000000",
+    "passes": true
+  },
+  "bad": {
+    "p": "9",
+    "q": "125",
+    "rounds": 8,
+    "boxes": 243,
+    "feasible_boxes": 46,
+    "vertex_candidates": 3680,
+    "unique_lower_vertices": 525,
+    "pair_checks": 138075,
+    "lower_dot_numerator": "4999064334316290",
+    "denominator": "10000000000000000",
+    "passes": false
+  }
+}
