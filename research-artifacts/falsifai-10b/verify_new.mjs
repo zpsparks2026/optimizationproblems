@@ -1,0 +1,10 @@
+import fs from "node:fs";
+import {createHash} from "node:crypto";
+import {extractR3} from "./extract-r3-nodes.mjs";
+import {replayFrozenCover} from "./replay-frozen-cover.mjs";
+import {auditMajorants} from "./audit-r3-majorants.mjs";
+import {verifyNew} from "./composition.mjs";
+const src=fs.readFileSync(process.argv[2],"utf8");
+const read=n=>JSON.parse(fs.readFileSync(new URL(n,import.meta.url),"utf8"));
+const out=verifyNew(src,read("./packet.json"),[...read("./leaves-a.json"),...read("./leaves-b.json")],{extractR3,replayFrozenCover,auditMajorants,sha256:s=>createHash("sha256").update(s,"utf8").digest("hex")});
+console.log(JSON.stringify(out,null,2));
