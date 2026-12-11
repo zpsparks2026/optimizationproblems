@@ -24,7 +24,7 @@ Bounds for which the level of available verification is currently at minimal lev
 | [3c](https://teorth.github.io/optimizationproblems/constants/3c.html) | 4-slope Kakeya-type sum-difference constant | 1.674894211307116 (1.6748942113071162302168908054267773235*) | 1.75 |
 | [3d](https://teorth.github.io/optimizationproblems/constants/3d.html) | Single-set sum-difference exponent | 2 | 2 |
 | [3e](https://teorth.github.io/optimizationproblems/constants/3e.html) | Unnormalized single-set sum-difference exponent | 1.2725583638973 | 1.33334 |
-| [4a](https://teorth.github.io/optimizationproblems/constants/4a.html) | Cap set constant | 2.2292 (2.22964*) | 2.756 |
+| [4a](https://teorth.github.io/optimizationproblems/constants/4a.html) | Cap set constant | 2.2292 (2.2296496060029718*) | 2.756 |
 | [4b](https://teorth.github.io/optimizationproblems/constants/4b.html) | Furstenberg–Sárközy square-difference constant | 0.7580758 (0.75807646554*) | $<1$ |
 | [4c](https://teorth.github.io/optimizationproblems/constants/4c.html) | Behrend constant for three-term progression-free sets | 0 | 2.60685 (2.5857265253*) |
 | [5a](https://teorth.github.io/optimizationproblems/constants/5a.html) | Sidon set size constant | 0 | $\frac{2\sqrt{2}}{3} \approx 0.9428090416$ |
@@ -156,6 +156,8 @@ Bounds for which the level of available verification is currently at minimal lev
 
 
 ## Recent progress
+
+- [4a](https://teorth.github.io/optimizationproblems/constants/4a.html) **improved lower bound (unverified, source-dependent):** $C_{4}>2.2296496060029718$\* [Sparks2026cap] by Zach Sparks (falsIF.ai), 11 Dec 2026 (previous Linge certified endpoint $2.2296496059$\*). Six exact amplification rounds using Lu's cited grouped-node theorem and Linge's 27-row gadget; independently reconstructed 660 coefficients and passed 42 price/spectral tests. [Public proof and verification](https://github.com/zpsparks2026/optimizationproblems/tree/45ca6d302cdbdca29ca7c763b647c5ae6bd156d4/falsifai-research/c4a-cap-set). GPT-6.2 and Claude assistance; human contributor and external review pending. 
 
 - [90](https://teorth.github.io/optimizationproblems/constants/90a.html) **marker removed, certified upper bound improved**, 10 Dec 2026: $C\_{90} \le 13999$ [DLLY2026] (X. Dai, H. Li, J. Li, S. Yi, [arXiv:2611.15110](https://arxiv.org/abs/2611.15110)) is no longer asterisked, on review of the paper's exact-arithmetic verification; the certified upper bound falls from $615999$ [BBMST2022] to $13999$.
 - [1d](https://teorth.github.io/optimizationproblems/constants/1d.html) **index corrected**, 10 Dec 2026: the maximising knot of [Can2026b] is $m = 28803$ in the page's knot formula (convolution index $28802$), as `@mfethe1`'s replay observed; rechecked here from the pinned certificate. The bound is unchanged.
