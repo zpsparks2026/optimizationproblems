@@ -1,0 +1,23 @@
+{
+  "execution": "real-host Node v22.16.0 via container; original script and source bytes verified by git hash-object; no upstream data redistributed",
+  "sourceBytes": 4359,
+  "sourceBlob": "1d9d4ff8c875a97d1369a4a84d3115ce37a845ab",
+  "checkerBlob": "285e015cca1af3af4d4bd84a7d6c950fcc1a8924",
+  "command": "node physical-index.cjs sources/c3.json",
+  "exit": 0,
+  "wallSeconds": 0.21,
+  "maxRSSKiB": 30708,
+  "depthOneCoordinates": 1180,
+  "freshSevenDimensionalSlots": 164,
+  "retainedScalarSlots": 32,
+  "rowTimeCases": 891,
+  "localIsolationCoefficientChecks": 2859,
+  "negativeControls": {
+    "deletedScalarDoubleCounting": 16,
+    "embeddedSlotCountedAsFresh": 27,
+    "outputColourNotComplemented": 27,
+    "wrongIsolatedMultiplicity": 857,
+    "appendedSourceByteExit": 1
+  },
+  "limitations": "Four formula disagreements are not full mutated program runs; hash mutation rejected. Ten-program real-host replay not executed. No kernel/native certification."
+}
