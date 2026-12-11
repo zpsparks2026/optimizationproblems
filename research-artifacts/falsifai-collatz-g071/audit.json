@@ -1,0 +1,76 @@
+{
+  "scope": "supplementary local exact arithmetic; not native",
+  "exponent": "17/4",
+  "cauchy": "73122192/9025",
+  "denBands": 3011,
+  "denLastBits": 5122,
+  "tilingBands": 5659,
+  "first": {
+    "k": 1256,
+    "lo": 4990,
+    "hi": 5121,
+    "from": 5120
+  },
+  "lastBand": {
+    "k": 9806,
+    "lo": 38929,
+    "hi": 40004,
+    "from": 39998
+  },
+  "hnext": 40005,
+  "minWidth": 89,
+  "tailSlope": "263",
+  "tailMargin": "7794729228",
+  "amplitude": "369/100",
+  "ordinary": "369/50",
+  "c": 4660,
+  "caps": [
+    [
+      24727,
+      4660
+    ],
+    [
+      1054,
+      199
+    ],
+    [
+      485,
+      92
+    ],
+    [
+      84,
+      16
+    ],
+    [
+      19,
+      4
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "maxExcess": 315117,
+  "E": 13,
+  "amplitudeTailSlope": "33821597",
+  "amplitudeTailMargin": "543553159168",
+  "finiteHeights": 32700,
+  "minSlack": 16,
+  "at71": {
+    "M": 15,
+    "C": "28508160",
+    "F": "171928773"
+  }
+}
