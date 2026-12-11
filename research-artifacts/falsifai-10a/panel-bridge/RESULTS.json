@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-11",
+  "scope": "Conditional exact bridge from existing finite energy intervals and analytical allowances to 768 individually rounded public panel ceilings; not an upstream producer replay or native receipt",
+  "source_blob": "24bb7c4c568ba9c99159e9d7ea8b04ed37c63ac9",
+  "input_blobs": {
+    "gate": "9420e0247d760b1b8afef48d1e40f041417590c6",
+    "energy": "81846e984b1c2f2a72be554a9899988bc96b775d",
+    "allowance": "8ed6c8ee21080cc6670bd18af07d62c13dc45c91",
+    "prior_scaled_panels": "dd597ed09f964be58476c948295d15d867d9eb0d"
+  },
+  "exact_cap_matches": 768,
+  "scaled_radius_and_bound_matches": 768,
+  "combined_guards": 70,
+  "negative_controls_rejected": 6,
+  "producer_rerun": false,
+  "execution": "actual V8 core; OS wrapper untested",
+  "out_summary": {
+    "scale": "10000000000000000000000000000",
+    "conditional_only": true,
+    "panels": 768,
+    "passes": 768,
+    "fail": 0,
+    "worstPanel": 426,
+    "worstRatioUpper": "9999999998064266604139277260",
+    "minRatioUpper": "9999922210381869654866922063",
+    "maxRadiusUpper": "8738646898314958120572574856",
+    "piLower": "31415926535897932384626433560",
+    "piUpper": "31415926535897932384626434132"
+  },
+  "failure_repaired": "structuredClone unavailable in tool isolate, replaced with JSON clone; no change to arithmetic"
+}
