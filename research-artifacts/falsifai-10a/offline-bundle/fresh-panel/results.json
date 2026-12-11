@@ -1,0 +1,25 @@
+{
+  "scope": "Existing reconstructed 768 panel enclosures; original Peng bytes not obtained. Direct replay on fresh caps (no Uyar numerical ceilings), Pinho head rounded downward; no new producer or native check.",
+  "source_blobs": {
+    "fresh_panels": "dd597ed09f964be58476c948295d15d867d9eb0d",
+    "uyar_polynomial": "c2a0719339b412f94b7851922b047c9b8b2ad3f3",
+    "pinho_head": "6a6d7b7193a7d785686f0f36d2a7d7d2e9e7c72a",
+    "direct_replay": "4addd5bd7333a52bf0cf8a7bcd03b20dfa70018e"
+  },
+  "result": {
+    "energy": "98180053732363146107466854252971071673096752333804523150525982743444430267034388542911020184887985121400461754519716567852146697344311433/13696294210005252594215785762788549066644604653147151561662137690983578237833052160000000000000000000000000000000000000000000000",
+    "near_out": "1707258229/100000000000000",
+    "far_out": "28505329/50000000000000",
+    "far_sq": "3250215099521989616371550257/10000000000000000000000000000000000000000",
+    "gamma": "27581745262848239/31250000000000000",
+    "slack": "6477049593398742184789/7812500000000000000000000000",
+    "disks": 28,
+    "far_panels": 400,
+    "admissible_disk_panel_pairs": 10712,
+    "original_panel_weights": 768,
+    "telescope_groups": 48,
+    "scope": "Arithmetic from supplied per-panel ceilings and head; only the separate original-source hash gate establishes input identity. No producer or native validation asserted."
+  },
+  "head_used": "882633491100013648/1000000000000000000",
+  "public_input_blob": "9420e0247d760b1b8afef48d1e40f041417590c6"
+}

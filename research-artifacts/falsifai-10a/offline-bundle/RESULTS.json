@@ -1,0 +1,31 @@
+{
+  "energy": "98180053732363146107466854252971071673096752333804523150525982743444430267034388542911020184887985121400461754519716567852146697344311433/13696294210005252594215785762788549066644604653147151561662137690983578237833052160000000000000000000000000000000000000000000000",
+  "weight_sum": "2286243541531/7937871675840",
+  "panels": 768,
+  "transition_panels": 320,
+  "common_denominator_bits": 471,
+  "near_bound": "1707258229/100000000000000",
+  "controls": [
+    [
+      "missing panel",
+      "positive 768 caps"
+    ],
+    [
+      "negative cap",
+      "positive 768 caps"
+    ],
+    [
+      "single cap perturbation",
+      "independent near energy mismatch"
+    ],
+    [
+      "inflated caps",
+      "near bound"
+    ]
+  ],
+  "wall_seconds": 0.02454439299998512,
+  "python_source_sha256": "63ef55a7866e53c2c4be17be698bea09a9b5679be1a9c37e2be54a5921fcb7db",
+  "python_source_git_blob": "e996746bb7da032fcf1ac69363d5f35d842f3922",
+  "local_cap_input": "Manual transfer corrected using four source group excerpts; exact expected rational energy matched after correcting denominator transcription. Original gate bytes not present locally. Git-fetched exact array also checked independently in JS.",
+  "scope": "Archived near integration; not a full producer or native proof."
+}
