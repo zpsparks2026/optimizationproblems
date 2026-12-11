@@ -1,0 +1,10 @@
+{
+  "graphs": 108,
+  "checks": 6795,
+  "maxCut": 8,
+  "maxTerms": 256,
+  "signReversalNegativeControls": 770,
+  "dropYYNegativeControls": 380,
+  "arithmetic": "BigInt exact; state vector vs cut-boundary expansion vs four closed formulas",
+  "scope": "finite diagnostics only; no quantum backend or native receipt"
+}
