@@ -1,0 +1,16 @@
+{
+  "orderedNonconstantTriples": 19656,
+  "live": 26,
+  "headTypes": 18,
+  "maxU": 122,
+  "minL": 64,
+  "dpStates": 186825,
+  "coefficientsCompared": 660,
+  "priceChecks": 24,
+  "spectralChecks": 18,
+  "lingeRateEnclosure": [
+    "222964960591276843043191/100000000000000000000000",
+    "222964960591276843043192/100000000000000000000000"
+  ],
+  "strictGainLower": "9020336956808/100000000000000000000000"
+}
