@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-11",
+  "source_commit": "e6899677c7873604a19d02739eaa3164f0e6ab73",
+  "input_blobs": {
+    "integer_p4.cpp": "3915ddcb8e9b116e43f86b2458b52ff791e0620a",
+    "profiles.inc": "07c2e2f9e516786f821223895fb7db1c1e0f2e86",
+    "analytic_allowance.cjs": "dc53a0161ad979b9dcfced6b8a0fa331494bfb6f",
+    "analytic-results.json": "8ed6c8ee21080cc6670bd18af07d62c13dc45c91"
+  },
+  "actual_execution": "JavaScript core on Git-fetched source; OS wrapper not separately executed",
+  "orders": 14,
+  "checks": 70,
+  "analyticTerms": 7660,
+  "rationalProfiles": 3125,
+  "wordPairs": 43886,
+  "absoluteCoverageKeys": 942,
+  "signControls": 10,
+  "varianceControls": 12,
+  "allowanceControls": 14,
+  "parityKeys": 942,
+  "zeroFrequencyKeys": 273,
+  "detail": [
+    {
+      "p": 0,
+      "q": 1,
+      "orderedPairs": 4,
+      "signedPre": 1,
+      "signedPost": 1,
+      "absoluteTerms": 1,
+      "absoluteKeys": 1
+    },
+    {
+      "p": 0,
+      "q": 2,
+      "orderedPairs": 84,
+      "signedPre": 9,
+      "signedPost": 11,
+      "absoluteTerms": 13,
+      "absoluteKeys": 11
+    },
+    {
+      "p": 0,
+      "q": 3,
+      "orderedPairs": 1876,
+      "signedPre": 57,
+      "signedPost": 82,
+      "absoluteTerms": 115,
+      "absoluteKeys": 82
+    },
+    {
+      "p": 0,
+      "q": 4,
+      "orderedPairs": 38140,
+      "signedPre": 340,
+      "signedPost": 552,
+      "absoluteTerms": 954,
+      "absoluteKeys": 552
+    },
+    {
+      "p": 1,
+      "q": 0,
+      "orderedPairs": 1,
+      "signedPre": 1,
+      "signedPost": 1,
+      "absoluteTerms": 1,
+      "absoluteKeys": 1
+    },
+    {
+      "p": 1,
+      "q": 1,
+      "orderedPairs": 4,
+      "signedPre": 1,
+      "signedPost": 2,
+      "absoluteTerms": 2,
+      "absoluteKeys": 2
+    },
+    {
+      "p": 1,
+      "q": 2,
+      "orderedPairs": 172,
+      "signedPre": 16,
+      "signedPost": 29,
+      "absoluteTerms": 39,
+      "absoluteKeys": 29
+    },
+    {
+      "p": 1,
+      "q": 3,
+      "orderedPairs": 3228,
+      "signedPre": 85,
+      "signedPost": 172,
+      "absoluteTerms": 269,
+      "absoluteKeys": 172
+    },
+    {
+      "p": 2,
+      "q": 0,
+      "orderedPairs": 1,
+      "signedPre": 1,
+      "signedPost": 2,
+      "absoluteTerms": 2,
+      "absoluteKeys": 2
+    },
+    {
+      "p": 2,
+      "q": 1,
+      "orderedPairs": 16,
+      "signedPre": 3,
+      "signedPost": 6,
+      "absoluteTerms": 8,
+      "absoluteKeys": 6
+    },
+    {
+      "p": 2,
+      "q": 2,
+      "orderedPairs": 336,
+      "signedPre": 27,
+      "signedPost": 60,
+      "absoluteTerms": 96,
+      "absoluteKeys": 60
+    },
+    {
+      "p": 3,
+      "q": 0,
+      "orderedPairs": 4,
+      "signedPre": 3,
+      "signedPost": 6,
+      "absoluteTerms": 8,
+      "absoluteKeys": 6
+    },
+    {
+      "p": 3,
+      "q": 1,
+      "orderedPairs": 16,
+      "signedPre": 3,
+      "signedPost": 9,
+      "absoluteTerms": 12,
+      "absoluteKeys": 9
+    },
+    {
+      "p": 4,
+      "q": 0,
+      "orderedPairs": 4,
+      "signedPre": 3,
+      "signedPost": 9,
+      "absoluteTerms": 12,
+      "absoluteKeys": 9
+    }
+  ]
+}
