@@ -21,3 +21,7 @@ As of December 11 the manuscript is publicly posted, author-side reproducible ev
 ## Primary-source weak-optimization contract — December 11, 2026
 
 [GLS contract and exact rational PSD separator audit](gls-contract/PROOF.md) explicitly matches the manuscript's Section 6 to Grötschel–Lovász–Schrijver (1981), definition (5), theorem 2.4 and theorem 3.1. It explains rational separator normalization, singular pivots and polynomial bit length. Run `node gls-contract/verify.cjs`; 16,479 exact diagnostic matrices, 120,685 principal-minor checks, 796 normalized separating inequalities. This is author-side evidence for the unchanged 0.62569 endpoint, not human-contributor verification, independent certification or a native receipt.
+
+## Shorter, weaker competitive fallback — December 11, 2026
+
+[Seven-coefficient proof](short-fallback/PROOF.md) and standalone `python3 short-fallback/verify.py` give a proposed 0.62319 general-graph bound via the same operator and finite algorithm theorem, using seven coarsely enclosed Hermite coefficients, 32 binomial terms and 76 positive exact Bernstein coefficients. It is not a separate record or a replacement for the stronger 0.62569 candidate. Human-contributor verification, candidate-specific native admission/execution, full kernel certification and external review remain pending. This supplement is a review aid, not an upstream submission.
