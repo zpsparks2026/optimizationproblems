@@ -1,0 +1,192 @@
+{
+  "ct": {
+    "slopes": 29,
+    "masks": 8326,
+    "physical": 7410,
+    "edges": 101010,
+    "seams": 14820,
+    "zeroRuns": 56578,
+    "compressed": 44432,
+    "positiveGapCycles": 1042,
+    "nonpositiveGapCycles": 6368,
+    "unscaledSeamFailures": 7410,
+    "wrongClockFailures": 14820,
+    "wrongSignFailures": 44432,
+    "inverse": 101010,
+    "coreChecks": 44432,
+    "intermediate": 56578
+  },
+  "sample": {
+    "m": 3,
+    "k": 5,
+    "mask": 0,
+    "den": "5",
+    "G": [
+      "8",
+      "6",
+      "9"
+    ],
+    "eps": [
+      0,
+      0,
+      1
+    ]
+  },
+  "stats": {
+    "slopes": 17,
+    "patterns": 884871,
+    "net": 121770,
+    "integer": 6,
+    "positive": 6,
+    "narrow": 6,
+    "alternating": 1
+  },
+  "examples": [
+    {
+      "m": 3,
+      "k": 5,
+      "G": [
+        "1",
+        "1",
+        "1"
+      ],
+      "E": [
+        1,
+        -1,
+        1
+      ],
+      "alt": false,
+      "physical": null,
+      "lo": "1",
+      "hi": "1"
+    },
+    {
+      "m": 5,
+      "k": 8,
+      "G": [
+        "9",
+        "8",
+        "7",
+        "6",
+        "11"
+      ],
+      "E": [
+        1,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "alt": false,
+      "physical": null,
+      "lo": "6",
+      "hi": "11"
+    },
+    {
+      "m": 5,
+      "k": 8,
+      "G": [
+        "11",
+        "9",
+        "8",
+        "7",
+        "12"
+      ],
+      "E": [
+        -1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "alt": false,
+      "physical": null,
+      "lo": "7",
+      "hi": "12"
+    },
+    {
+      "m": 5,
+      "k": 8,
+      "G": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "E": [
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "alt": false,
+      "physical": null,
+      "lo": "1",
+      "hi": "1"
+    },
+    {
+      "m": 5,
+      "k": 8,
+      "G": [
+        "4",
+        "4",
+        "3",
+        "3",
+        "5"
+      ],
+      "E": [
+        0,
+        0,
+        1,
+        -1,
+        1
+      ],
+      "alt": false,
+      "physical": null,
+      "lo": "3",
+      "hi": "5"
+    },
+    {
+      "m": 5,
+      "k": 8,
+      "G": [
+        "8",
+        "7",
+        "6",
+        "5",
+        "9"
+      ],
+      "E": [
+        0,
+        -1,
+        0,
+        1,
+        1
+      ],
+      "alt": true,
+      "physical": [
+        3,
+        3,
+        1,
+        0,
+        1
+      ],
+      "lo": "5",
+      "hi": "9"
+    }
+  ],
+  "scalars": {
+    "exponent": true,
+    "gap_ratio": true,
+    "positive": true,
+    "multiplicity": true,
+    "log3": true,
+    "rhin_count": true,
+    "sharper_count": true,
+    "rhin_core_count": true,
+    "sharper_core_count": true,
+    "monotonicity": true
+  }
+}
