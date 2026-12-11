@@ -1,0 +1,21 @@
+{
+  "conditionalHermiteDegrees": 8,
+  "nonzeroMonomials": 20,
+  "chiSquareIdentity": [
+    "0",
+    "1",
+    "-9",
+    "11",
+    "-4"
+  ],
+  "exactRationalGridChecks": 617,
+  "positiveSEndpointMargins": [
+    "2503/10000",
+    "157/750"
+  ],
+  "negativeControls": {
+    "chiSquareAtT1over4": "37/27 > 1",
+    "negativeCorrelationOddResidual": "-1/2"
+  },
+  "scope": "Finite symbolic checks support the analytic proof; not a native or kernel receipt."
+}
