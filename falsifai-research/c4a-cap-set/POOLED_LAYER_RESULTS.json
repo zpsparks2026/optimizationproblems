@@ -1,0 +1,23 @@
+{
+  "scope": "finite regression only; not a universal proof, native receipt or Lean execution",
+  "totals": {
+    "cases": 200,
+    "nodes": 7200,
+    "edges": 6400,
+    "ports": 1173600,
+    "leaves": 1166400,
+    "marked": 507600,
+    "ordinary": 658800,
+    "layers": 1056
+  },
+  "negatives": {
+    "bottomPerTime": "inverse",
+    "firstMainWithBottom": "chart collision",
+    "reverseMain": "inverse",
+    "wrongSplit": "chart collision"
+  },
+  "translationControl": {
+    "vectors": 1093,
+    "translations": 597871
+  }
+}
