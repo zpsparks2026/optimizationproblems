@@ -1,0 +1,9 @@
+{
+  "word_count": 24589469950191200,
+  "exhaustive_controls_through_length": 15,
+  "tail_grid": 20007,
+  "minimum_tail_bits_floor": 637,
+  "finite_bands": 75,
+  "convergents": 19239,
+  "minimum_finite_gap_in_50ths": 171
+}
