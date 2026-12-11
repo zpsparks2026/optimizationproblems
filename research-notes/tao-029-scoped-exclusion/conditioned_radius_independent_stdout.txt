@@ -1,0 +1,2 @@
+{"D5_pairs": 780, "component_envelopes": 4830, "frame_branch_controls": 105, "radius_pair_PSD": 36890, "secant_pair_PSD": 18243, "signed_components": 1566, "signed_frame_controls": 52, "small_skew_components": 1690, "spectra": 966}
+radius_square 341547361/625000000 bracket 73923/100000 18481/25000 positive_gap 329289500638727556881/19531250000000000000000000
