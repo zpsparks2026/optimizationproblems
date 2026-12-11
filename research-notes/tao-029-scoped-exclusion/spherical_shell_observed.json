@@ -1,0 +1,41 @@
+{
+  "good": {
+    "p": "9",
+    "q": "125",
+    "rounds": 8,
+    "boxes": 243,
+    "feasible_boxes": 46,
+    "vertex_candidates": 3680,
+    "unique_lower_vertices": 525,
+    "pair_checks": 138075,
+    "lower_dot_numerator": "5010308873970760",
+    "denominator": "10000000000000000",
+    "passes": true
+  },
+  "bad": {
+    "p": "73",
+    "q": "1000",
+    "rounds": 8,
+    "boxes": 243,
+    "feasible_boxes": 46,
+    "vertex_candidates": 3680,
+    "unique_lower_vertices": 525,
+    "pair_checks": 138075,
+    "lower_dot_numerator": "4888275292473610",
+    "denominator": "10000000000000000",
+    "passes": false
+  },
+  "unprop": {
+    "p": "9",
+    "q": "125",
+    "rounds": 0,
+    "boxes": 243,
+    "feasible_boxes": 51,
+    "vertex_candidates": 4080,
+    "unique_lower_vertices": 270,
+    "pair_checks": 36585,
+    "lower_dot_numerator": "3021053827804996",
+    "denominator": "10000000000000000",
+    "passes": false
+  }
+}
