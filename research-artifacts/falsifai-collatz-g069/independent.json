@@ -1,0 +1,11 @@
+{
+  "directedLogBits": 14000,
+  "denominatorBands": 3011,
+  "heightBands": 1693,
+  "capMethod": "sorted duplicated arc rather than range-add",
+  "arcCaps": 9,
+  "minSlack": 14,
+  "physicalSlotBound": 6,
+  "mutantFiveRejected": true,
+  "scope": "supplementary independently implemented arithmetic, same research actor; not external verification or native execution"
+}
