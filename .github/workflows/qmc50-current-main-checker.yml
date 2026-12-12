@@ -1,0 +1,26 @@
+name: QMC 50 current-main draft structural checker
+# Isolated free public runner; no native falsIF.ai implication, no secrets or schedules.
+on:
+  push:
+    branches:
+      - 'evidence/qmc50-current-main-checker-20261212'
+    paths:
+      - '.github/workflows/qmc50-current-main-checker.yml'
+permissions: {}
+jobs:
+  checker:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Pinned draft structural check
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init draft
+          git -C draft remote add origin https://github.com/zpsparks2026/optimizationproblems.git
+          git -C draft fetch --depth=1 origin 0940303b497dade2d787ae099154f9341c03006e
+          git -C draft checkout --detach FETCH_HEAD
+          test "$(git -C draft rev-parse HEAD)" = 0940303b497dade2d787ae099154f9341c03006e
+          test "$(git -C draft hash-object scripts/check_pages.py)" = ef12de7341cd0e01cd2d0c4465b15ecdcae69176
+          cd draft
+          python3 scripts/check_pages.py
