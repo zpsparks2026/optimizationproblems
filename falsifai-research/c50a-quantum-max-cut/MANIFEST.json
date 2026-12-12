@@ -1,0 +1,331 @@
+{
+  "schema": "falsifai.qmc-public-replay.v1",
+  "candidate": "62569/100000",
+  "fallback": "62319/100000 (same theorem dependencies; not another record)",
+  "base": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a",
+  "scope": "Author-side public reproduction, not independent human review, full theorem/kernel, native validation or upstream submission",
+  "files": [
+    {
+      "path": "bitmodel-compiler/PROOF.md",
+      "git_blob_sha1": "b4484699fd4bfdad1901897ae558659e8ff64a05",
+      "bytes": 5275,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "bitmodel-compiler/RESULT.json",
+      "git_blob_sha1": "ff64d6a42c30b22f7e397057074c2917b5bcf701",
+      "bytes": 306,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "bitmodel-compiler/verify.cjs",
+      "git_blob_sha1": "5f5d37ac8bcc01c81ff4f89677eaa26bbef6b602",
+      "bytes": 3028,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "circuit-binding/PROOF.md",
+      "git_blob_sha1": "9d1dba1afa0888834d14a0d58069b0cfb9fcd637",
+      "bytes": 4469,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "circuit-binding/RESULT.json",
+      "git_blob_sha1": "3ea49587c8c22b70e70fe3ff926ee635894ff726",
+      "bytes": 316,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "circuit-binding/verify.cjs",
+      "git_blob_sha1": "080ed7872371b255b3d902f832715e6cb51a0bdc",
+      "bytes": 3268,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "direct-polynomial/qmc_coeff.py",
+      "git_blob_sha1": "949125cd698024ce1732011c1259fc599fdad991",
+      "bytes": 2218,
+      "source_commit": "e44884543186df41489ef8dad97a0a07e0fc9271"
+    },
+    {
+      "path": "direct-polynomial/qmc_independent.py",
+      "git_blob_sha1": "23bc500128d504f79d907fbb80e5e274855f8890",
+      "bytes": 2201,
+      "source_commit": "e44884543186df41489ef8dad97a0a07e0fc9271"
+    },
+    {
+      "path": "direct-polynomial/README.md",
+      "git_blob_sha1": "b396ead92b92643e24faa6002e177ac0b8769778",
+      "bytes": 4339,
+      "source_commit": "e44884543186df41489ef8dad97a0a07e0fc9271"
+    },
+    {
+      "path": "direct-polynomial/RESULT.json",
+      "git_blob_sha1": "5081d5e5e22e1ce059b1d2a2c3e759a25fb43713",
+      "bytes": 956,
+      "source_commit": "e44884543186df41489ef8dad97a0a07e0fc9271"
+    },
+    {
+      "path": "direct-polynomial/verify.py",
+      "git_blob_sha1": "3f76a06091b9bcdcffae6316aa563053ad62bc16",
+      "bytes": 3882,
+      "source_commit": "e44884543186df41489ef8dad97a0a07e0fc9271"
+    },
+    {
+      "path": "EXACT_RESULT.json",
+      "git_blob_sha1": "f0836410bea46b30a1a61209cbcef0e69c34fc99",
+      "bytes": 5661,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "exact.py",
+      "git_blob_sha1": "293d6a8defefe467056f8d5afc696150c05c2ee8",
+      "bytes": 5986,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "finite-gaussian-transfer/PROOF.md",
+      "git_blob_sha1": "d87730a68eb28c87c4f4c1c29723f00039824e37",
+      "bytes": 6568,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "finite-gaussian-transfer/RESULT.json",
+      "git_blob_sha1": "8dddd7605ed72754233e6ad390bda179db045b99",
+      "bytes": 453,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "finite-gaussian-transfer/verify.cjs",
+      "git_blob_sha1": "bb00303153b8ecb78262584c114ec219f32778be",
+      "bytes": 2204,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "gls-contract/PROOF.md",
+      "git_blob_sha1": "2b9fd1fb2cf1d8b4bb4b31e964621b38f97a94c8",
+      "bytes": 5667,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "gls-contract/RESULT.json",
+      "git_blob_sha1": "90de5f5e2662e614e437750b2b47c76997d1db90",
+      "bytes": 252,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "gls-contract/verify.cjs",
+      "git_blob_sha1": "4440dcb8861174387c7ce5c948f3078850f1d58e",
+      "bytes": 3818,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "grid-optimization/grid_audit.cjs",
+      "git_blob_sha1": "58d50d133eaf78b924fb1c77d33d51e718176d3d",
+      "bytes": 6731,
+      "source_commit": "6464ea298c8effc829805f23b42b84c1d6f32b15"
+    },
+    {
+      "path": "grid-optimization/PROOF.md",
+      "git_blob_sha1": "db1d56cc726abcaa1914e39ab5182703c28dfc71",
+      "bytes": 7687,
+      "source_commit": "6464ea298c8effc829805f23b42b84c1d6f32b15"
+    },
+    {
+      "path": "grid-optimization/RESULT.json",
+      "git_blob_sha1": "17c2d9fa4897245965573797a210a9a01de73451",
+      "bytes": 1406,
+      "source_commit": "6464ea298c8effc829805f23b42b84c1d6f32b15"
+    },
+    {
+      "path": "harmonic-coefficients/PROOF.md",
+      "git_blob_sha1": "6a41e8f1e0b352a293bb2c4aced1e26c5d0d8bde",
+      "bytes": 8147,
+      "source_commit": "12550b3f47717ceaa5fb62f18442e5b0114d2e69"
+    },
+    {
+      "path": "harmonic-coefficients/RESULT.json",
+      "git_blob_sha1": "a169a041719dcdbd9f6e119e5168b56ed2e84fca",
+      "bytes": 5953,
+      "source_commit": "12550b3f47717ceaa5fb62f18442e5b0114d2e69"
+    },
+    {
+      "path": "harmonic-coefficients/verify.cjs",
+      "git_blob_sha1": "4925a329f2e41132b91cac8104c1e7aa0fc95d90",
+      "bytes": 4412,
+      "source_commit": "12550b3f47717ceaa5fb62f18442e5b0114d2e69"
+    },
+    {
+      "path": "INDEPENDENT_RESULT.json",
+      "git_blob_sha1": "66f71731830ef3740258dc8ab575c3c9d236d704",
+      "bytes": 325,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "independent.py",
+      "git_blob_sha1": "11506542aafd959e5e2a7cb416cea0fed599316e",
+      "bytes": 5442,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "laplace-coefficients/PROOF.md",
+      "git_blob_sha1": "55642833349bcc89751df157f32f2a00bb012c0b",
+      "bytes": 7605,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "laplace-coefficients/RESULT.json",
+      "git_blob_sha1": "0601ced6ae4ad3c60b2bda05350b763bf8364f66",
+      "bytes": 3141,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "laplace-coefficients/verify.py",
+      "git_blob_sha1": "db8dc17e94ab595a282abcb7feed78b3d5786149",
+      "bytes": 4814,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "PROOF.md",
+      "git_blob_sha1": "69dba73572072faa027d5138f12caa7544c6459e",
+      "bytes": 25177,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "git_blob_sha1": "8e14cd68a102c26c87ab359f6ee7f43589665863",
+      "bytes": 1324,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "RESULT.json",
+      "git_blob_sha1": "3c0b78676eb884b600cf7275692d8cf0f5069299",
+      "bytes": 1485,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "REVIEW_INDEX.md",
+      "git_blob_sha1": "e7b9a5d2690dfbd9984abda250c3ca8f541f4562",
+      "bytes": 7947,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "short-fallback/PROOF.md",
+      "git_blob_sha1": "250e42c890f14864b493777ef977ef3f9aa8e48a",
+      "bytes": 4748,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "short-fallback/RESULT.json",
+      "git_blob_sha1": "09a2729141428cafdd17843b6eec086050c95ade",
+      "bytes": 828,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "short-fallback/verify.py",
+      "git_blob_sha1": "9f0e460b41a39a3d5920d4e3f4fcfe34050ecb07",
+      "bytes": 4094,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "verify.cjs",
+      "git_blob_sha1": "613d03318085d24efd61e18ed9b777107eb357bd",
+      "bytes": 6892,
+      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    }
+  ],
+  "replay": [
+    {
+      "argv": [
+        "python3",
+        "exact.py"
+      ],
+      "file": "EXACT_RESULT.json"
+    },
+    {
+      "argv": [
+        "python3",
+        "independent.py"
+      ],
+      "file": "INDEPENDENT_RESULT.json"
+    },
+    {
+      "argv": [
+        "node",
+        "verify.cjs",
+        "EXACT_RESULT.json"
+      ],
+      "stdout": "RESULT.json"
+    },
+    {
+      "argv": [
+        "node",
+        "circuit-binding/verify.cjs"
+      ],
+      "stdout": "circuit-binding/RESULT.json"
+    },
+    {
+      "argv": [
+        "node",
+        "finite-gaussian-transfer/verify.cjs"
+      ],
+      "stdout": "finite-gaussian-transfer/RESULT.json"
+    },
+    {
+      "argv": [
+        "node",
+        "gls-contract/verify.cjs"
+      ],
+      "stdout": "gls-contract/RESULT.json"
+    },
+    {
+      "argv": [
+        "node",
+        "bitmodel-compiler/verify.cjs"
+      ],
+      "stdout": "bitmodel-compiler/RESULT.json"
+    },
+    {
+      "argv": [
+        "node",
+        "grid-optimization/grid_audit.cjs"
+      ],
+      "stdout": "grid-optimization/RESULT.json"
+    },
+    {
+      "argv": [
+        "node",
+        "harmonic-coefficients/verify.cjs"
+      ],
+      "stdout": "harmonic-coefficients/RESULT.json"
+    },
+    {
+      "argv": [
+        "python3",
+        "direct-polynomial/qmc_coeff.py"
+      ],
+      "enclosed": 12
+    },
+    {
+      "argv": [
+        "python3",
+        "direct-polynomial/verify.py"
+      ],
+      "stdout": "direct-polynomial/RESULT.json"
+    },
+    {
+      "argv": [
+        "python3",
+        "laplace-coefficients/verify.py"
+      ],
+      "stdout": "laplace-coefficients/RESULT.json"
+    },
+    {
+      "argv": [
+        "python3",
+        "short-fallback/verify.py"
+      ],
+      "stdout": "short-fallback/RESULT.json"
+    }
+  ]
+}

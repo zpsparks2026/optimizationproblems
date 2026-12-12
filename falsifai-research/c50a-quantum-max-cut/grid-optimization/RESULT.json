@@ -1,0 +1,64 @@
+{
+  "descentChecks": 3883,
+  "clippingChecks": 1227,
+  "multiCoordinateChecks": 3761,
+  "graphControls": [
+    {
+      "n": 2,
+      "threshold": "3/2",
+      "iterations": 148,
+      "grid": "65536",
+      "cuts": {
+        "linear": 47,
+        "psd": 0,
+        "objective": 101
+      },
+      "objective": "198517/131072",
+      "feasible": true
+    },
+    {
+      "n": 3,
+      "threshold": "9/10",
+      "iterations": 64,
+      "grid": "1048576",
+      "cuts": {
+        "linear": 0,
+        "psd": 0,
+        "objective": 64
+      },
+      "objective": "14747/16384",
+      "feasible": true
+    },
+    {
+      "n": 5,
+      "threshold": "11/10",
+      "iterations": 377,
+      "grid": "2097152",
+      "cuts": {
+        "linear": 186,
+        "psd": 0,
+        "objective": 191
+      },
+      "objective": "4613885/4194304",
+      "feasible": true
+    },
+    {
+      "n": 3,
+      "threshold": "11/10",
+      "limit": 100,
+      "cuts": {
+        "linear": 30,
+        "psd": 0,
+        "objective": 70
+      },
+      "feasible": false,
+      "scope": "diagnostic iteration cap, not mathematical infeasibility"
+    }
+  ],
+  "negativeControls": [
+    "coarse grid stagnation",
+    "infeasible triangle threshold not accepted in capped diagnostic"
+  ],
+  "singularAndIndefiniteControls": 2,
+  "scope": "local exact rational controls only; no native execution or universal proof inferred from tests"
+}
