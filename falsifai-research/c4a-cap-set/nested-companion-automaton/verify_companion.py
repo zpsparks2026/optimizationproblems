@@ -56,8 +56,7 @@ def tensor(X,Y,upper,extra=None):
     nd=defaultdict(int)
     for (port,g,h),z in dp.items():
      for (end,e,k),a in tr[port].items():
-      key=(end,-1,0) if g==-1 or e==-1 else (end,g+e,h+k)
-      nd[key]+=z*a
+      key=(end,-1,0) if g==-1 or e==-1 else (end,g+e,h+k);nd[key]+=z*a
     dp=nd;peak=max(peak,len(dp))
    for r,u in product(v.R,repeat=2):
     if v.dst(r)!=v.src(u) or v.dst(u)!=st or r not in weights[0] or u not in weights[1]:continue
