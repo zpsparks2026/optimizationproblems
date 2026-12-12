@@ -1,0 +1,85 @@
+{
+  "N": 10,
+  "subsets": 210,
+  "fullCodeEqualities": [
+    {
+      "k": 0,
+      "type": 0,
+      "v": [
+        1,
+        "-1/3"
+      ],
+      "full": "0/1",
+      "lifted": "0/1"
+    },
+    {
+      "k": 1,
+      "type": 1,
+      "v": [
+        1,
+        "-1/3"
+      ],
+      "full": "0/1",
+      "lifted": "0/1"
+    },
+    {
+      "k": 2,
+      "type": 6,
+      "v": [
+        1
+      ],
+      "full": "0/1",
+      "lifted": "0/1"
+    },
+    {
+      "k": 2,
+      "type": 7,
+      "v": [
+        1,
+        "1/2"
+      ],
+      "full": "659071732050/2081951752609",
+      "lifted": "659071732050/2081951752609"
+    },
+    {
+      "k": 1,
+      "type": 7,
+      "v": [
+        1,
+        2
+      ],
+      "full": "107657102/163047361",
+      "lifted": "107657102/163047361"
+    },
+    {
+      "k": 0,
+      "type": 0,
+      "v": [
+        1
+      ],
+      "full": "0/1",
+      "lifted": "0/1"
+    }
+  ],
+  "polynomialCache": 22,
+  "singletonChecks": 36,
+  "offgridChecks": 180,
+  "centeredStrictImprovements": 10,
+  "invalidPSDControl": {
+    "ids": [
+      0,
+      1,
+      2
+    ],
+    "upper": "-243/125"
+  },
+  "negativeControls": 3,
+  "profileCount": 7075,
+  "profileMinimum": "0/1",
+  "thresholdStates": 15,
+  "maskChecks": 240,
+  "syntheticPricing": {
+    "strict": "-3/2",
+    "rejected": "1/1"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "N": 10,
+  "quartets": 210,
+  "mixedSingletonExact": 210,
+  "graphProfile": [
+    2,
+    2,
+    0,
+    0,
+    4,
+    4,
+    4
+  ],
+  "graphLift": [
+    "2/1",
+    "2/1",
+    "0/1",
+    "0/1",
+    "4/1",
+    "4/1",
+    "4/1"
+  ],
+  "nonzeroPathGraphLift": [
+    "6/1",
+    "1/1",
+    "3/1",
+    "1/1",
+    "36/1",
+    "6/1",
+    "1/1"
+  ],
+  "cacheIsolation": true,
+  "fullBV": "6824/9",
+  "fullWeightedCutSum": "6307/1",
+  "profileBeta": "326/105",
+  "mixedMean": "498557/630",
+  "boxes": 7,
+  "substatesPriced": 4767,
+  "substatesPruned": 336,
+  "PSDOffgridChecks": 40,
+  "negativePSDWeightRejected": true,
+  "wholeDomainBudgetControl": {
+    "status": "UNRESOLVED_STATE_BUDGET",
+    "count": "117649",
+    "minimum": "0/1"
+  },
+  "cache": 11
+}
