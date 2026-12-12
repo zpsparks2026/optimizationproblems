@@ -1,0 +1,16 @@
+{
+  "points": 360,
+  "pairRows": 39600,
+  "triangles": 13200,
+  "starRows": 2160,
+  "gramNorm": 360,
+  "starSubsetChecks": 81840,
+  "starCuts": 238,
+  "capChecks": 4095,
+  "centeredRadius": "1/3",
+  "thresholdRadius": "epsilon/48",
+  "thresholdCap": "floor(18432*d/epsilon^2)+1",
+  "dimension": "n(n-1)/2",
+  "negativeControls": 1,
+  "sharpQ": "0"
+}
