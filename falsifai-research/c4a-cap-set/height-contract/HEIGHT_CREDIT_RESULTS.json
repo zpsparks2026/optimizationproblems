@@ -1,0 +1,90 @@
+{
+  "coefficientChecks": 2809,
+  "rangeChecks": 2809,
+  "endpointChecks": 10,
+  "raisedRejected": 10,
+  "denominatorRejected": 10,
+  "rows": [
+    {
+      "b": 144,
+      "kind": "B",
+      "strict": true,
+      "credits": 145,
+      "raisedRejected": true,
+      "wrongDoubleDenRejected": true
+    },
+    {
+      "b": 144,
+      "kind": "eta",
+      "strict": true,
+      "credits": 144,
+      "raisedRejected": true,
+      "wrongDoubleDenRejected": true
+    },
+    {
+      "b": 182,
+      "kind": "B",
+      "strict": true,
+      "credits": 183,
+      "raisedRejected": true,
+      "wrongDoubleDenRejected": true
+    },
+    {
+      "b": 182,
+      "kind": "eta",
+      "strict": true,
+      "credits": 182,
+      "raisedRejected": true,
+      "wrongDoubleDenRejected": true
+    },
+    {
+      "b": 183,
+      "kind": "B",
+      "strict": true,
+      "credits": 184,
+      "raisedRejected": true,
+      "wrongDoubleDenRejected": true
+    },
+    {
+      "b": 183,
+      "kind": "eta",
+      "strict": true,
+      "credits": 183,
+      "raisedRejected": true,
+      "wrongDoubleDenRejected": true
+    },
+    {
+      "b": 252,
+      "kind": "B",
+      "strict": true,
+      "credits": 253,
+      "raisedRejected": true,
+      "wrongDoubleDenRejected": true
+    },
+    {
+      "b": 252,
+      "kind": "eta",
+      "strict": true,
+      "credits": 252,
+      "raisedRejected": true,
+      "wrongDoubleDenRejected": true
+    },
+    {
+      "b": 641,
+      "kind": "B",
+      "strict": true,
+      "credits": 642,
+      "raisedRejected": true,
+      "wrongDoubleDenRejected": true
+    },
+    {
+      "b": 641,
+      "kind": "eta",
+      "strict": true,
+      "credits": 641,
+      "raisedRejected": true,
+      "wrongDoubleDenRejected": true
+    }
+  ],
+  "scope": "Actual pinned per-height credit arrays, independent Pascal and multiplicative binomial agreement; not exact GL counts, Lean execution, or native receipt."
+}
