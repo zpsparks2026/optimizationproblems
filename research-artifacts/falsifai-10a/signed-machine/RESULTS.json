@@ -1,0 +1,30 @@
+{
+  "source_blob": "3915ddcb8e9b116e43f86b2458b52ff791e0620a",
+  "excerpt_blob": "0a2a9eea4da3a697266a0bb1fa8e6da6568c1736",
+  "harness_blob": "a6228fbf7653e4a08bb683fc9f1ccd4af1428deb",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "gmp": "6.3.0+dfsg-3",
+  "platform": "Linux x86_64 LP64",
+  "command": "g++ -std=c++17 -O2 -Wall -Wextra -fsanitize=undefined -fno-sanitize-recover=all test.cpp -lgmpxx -lgmp -o test",
+  "stdout": {
+    "floor_ceil_pairs": 40501,
+    "interval_add_sub": 8712,
+    "interval_products": 4356,
+    "interval_divisions": 1980,
+    "interval_squares": 66,
+    "interval_roots": 21,
+    "signed_128_import": 20007,
+    "signed_floor_shift": 40036,
+    "signed_quant": 40036
+  },
+  "stderr": "elapsed=0.04 max_rss_kib=2544 exit=0",
+  "exit": 0,
+  "negative_controls": {
+    "zero-divisor": -6,
+    "negative-root": -6,
+    "shift-overflow": -6,
+    "quant-overflow": -6,
+    "negative-denominator": -6
+  },
+  "scope": "Actual compiled source excerpt, local only; no native receipt"
+}
