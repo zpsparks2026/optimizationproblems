@@ -1,0 +1,60 @@
+{
+  "scope": "Executed exact JS assembly core on actual fetched archived bytes reconstructed into raw producer order. No fresh producer or Node CLI execution.",
+  "pins": {
+    "energy": "81846e984b1c2f2a72be554a9899988bc96b775d",
+    "allowance": "8ed6c8ee21080cc6670bd18af07d62c13dc45c91"
+  },
+  "canonical_energy_bytes": 5364,
+  "canonical_allowance_bytes": 32384,
+  "rows": 70,
+  "shard_rows": [
+    14,
+    56
+  ],
+  "reverse_shard_order_identical": true,
+  "exact_archived_bytes_both": true,
+  "controls": [
+    {
+      "label": "missing row",
+      "error": "Error: missing energy rows"
+    },
+    {
+      "label": "duplicate shard",
+      "error": "Error: unknown or duplicate key 81,0,1"
+    },
+    {
+      "label": "truncated final newline",
+      "error": "Error: incomplete shard line"
+    },
+    {
+      "label": "invalid row grammar",
+      "error": "Error: malformed row"
+    },
+    {
+      "label": "unknown radius",
+      "error": "Error: unknown or duplicate key 80,0,1"
+    },
+    {
+      "label": "energy flag",
+      "error": "Error: energy guard 81,0,1"
+    },
+    {
+      "label": "false source metadata",
+      "error": "Error: allowance source metadata"
+    },
+    {
+      "label": "duplicate analytic key",
+      "error": "Error: allowance row 81,1,0"
+    },
+    {
+      "label": "negative allowance",
+      "error": "Error: allowance row 81,1,0"
+    },
+    {
+      "label": "excess allowance",
+      "error": "Error: allowance pad 81,1,0"
+    }
+  ],
+  "cli_hash_guard_present": true,
+  "cli_os_executed": false
+}
