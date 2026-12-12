@@ -1,0 +1,126 @@
+{
+  "clock": {
+    "m": 8,
+    "k": 13,
+    "s": 3,
+    "ell": 6,
+    "t": 2,
+    "B": 4,
+    "M": "9",
+    "S": "7"
+  },
+  "integerControl": {
+    "label": "relaxed integer forcing",
+    "Y": [
+      "11097",
+      "11097",
+      "9801",
+      "9801",
+      "8019",
+      "8019",
+      "6561",
+      "6561"
+    ],
+    "den": "1",
+    "h": [
+      "3969",
+      "3969",
+      "3969",
+      "3969",
+      "3969",
+      "3969",
+      "3969",
+      "3969"
+    ],
+    "f": [
+      "5913",
+      "-1215",
+      "2673",
+      "-3159",
+      "2187",
+      "-1863",
+      "2511",
+      "-81"
+    ],
+    "N": [
+      "543753",
+      "543753",
+      "480249",
+      "480249",
+      "392931",
+      "392931",
+      "321489",
+      "321489"
+    ],
+    "passed": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "mutantRejected": true,
+    "binary": false
+  },
+  "rationalControl": {
+    "label": "relaxed rational forcing",
+    "Y": [
+      "77680",
+      "77684",
+      "68611",
+      "68613",
+      "56135",
+      "56136",
+      "45928",
+      "45932"
+    ],
+    "den": "7",
+    "h": [
+      "3968",
+      "3968",
+      "3969",
+      "3971",
+      "3969",
+      "3968",
+      "3970",
+      "3970"
+    ],
+    "f": [
+      "5916",
+      "-1216",
+      "2673",
+      "-3161",
+      "2189",
+      "-1864",
+      "2512",
+      "-82"
+    ],
+    "N": [
+      "543760",
+      "543788",
+      "480277",
+      "480291",
+      "392945",
+      "392952",
+      "321496",
+      "321524"
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "mutantRejected": false,
+    "binary": false
+  },
+  "scope": "Both forcing vectors intentionally nonbinary: arithmetic congruence controls, NOT physical rational/positive integer Collatz cycles.",
+  "initialFailure": "Initial JS parse failed (unparenthesized unary minus before exponentiation); fixed parentheses before any assertion ran."
+}

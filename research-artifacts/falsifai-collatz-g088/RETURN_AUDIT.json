@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "clocks": 17,
+    "masks": 12184,
+    "physicalMasks": 6648,
+    "shifts": 114304,
+    "positiveSignals": 44510,
+    "positivePhysicalSignals": 22084,
+    "firstReturnIdentities": 1202032,
+    "secondReturnIdentities": 1202032,
+    "positiveReturnChecks": 613528,
+    "negativeReturnChecks": 588504,
+    "scaledCongruences": 1202032,
+    "integerCongruences": 0,
+    "integerCongruencePasses": 0,
+    "mutatedCongruencesRejected": 0
+  },
+  "firstNegative": null,
+  "firstNontrivialCongruence": null,
+  "limitation": "Integer h full-vector nontrivial acceptance is not presumed; the scaled congruence checks include rational inverses and are exact per coordinate."
+}

@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "denominators": 33,
+    "seeds": 29911,
+    "steps": 879358,
+    "cycles": 90,
+    "primitiveClocks": 29,
+    "binaryLifts": 36,
+    "shifts": 120,
+    "positiveIntegerSecond": 0,
+    "nonpositiveIntegerSecond": 0
+  },
+  "witness": null,
+  "nonpositive": null,
+  "scope": "Finite toy rational-map countercontrol search only. Missing a witness does not establish impossibility."
+}

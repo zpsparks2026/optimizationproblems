@@ -1,0 +1,87 @@
+{
+  "counts": {
+    "clocks": 17,
+    "masks": 12184,
+    "physicalMasks": 6648,
+    "nonphysicalMasks": 5536,
+    "shiftCases": 114304,
+    "commutation": 1202032,
+    "parityDecode": 1202032,
+    "exactForcing": 1202032,
+    "positivePhysical": 22084,
+    "positiveInvalidValuation": 22426,
+    "positiveGapCases": 99549,
+    "zeroRunStarts": 387250,
+    "zeroRunEdges": 618661,
+    "homogeneousDivisibility": 774500,
+    "randomPositiveSignals": 960,
+    "randomAccepted": 0,
+    "randomRejected": 960,
+    "integerSignalRationalInverse": 0,
+    "positiveStrictSecond": 230
+  },
+  "invalidValuation": {
+    "m": 3,
+    "k": 5,
+    "l": 2,
+    "mask": 4,
+    "y": [
+      "53",
+      "41",
+      "32"
+    ],
+    "D": "5",
+    "h": [
+      "17",
+      "19",
+      "8"
+    ],
+    "e": [
+      0,
+      0,
+      1
+    ],
+    "vals": [
+      2,
+      3,
+      0
+    ]
+  },
+  "relaxedCounter": {
+    "e": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "force": false,
+    "physical": true,
+    "actualE": [
+      "-1",
+      "-2",
+      "0",
+      "1",
+      "2"
+    ],
+    "binaryE": [
+      "-1",
+      "2",
+      "-2",
+      "1",
+      "0"
+    ]
+  },
+  "rationalIntegerSignal": null,
+  "rationalUnscaledFailure": {
+    "m": 3,
+    "k": 5,
+    "l": 1,
+    "mask": 0,
+    "j": 1,
+    "n": 2,
+    "denom": "5",
+    "endNumerator": "9",
+    "threePower": "9"
+  }
+}

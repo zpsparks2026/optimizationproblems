@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "clocks": 17,
+    "masks": 12184,
+    "physicalMasks": 6648,
+    "strictPositiveSignals": 231,
+    "physicalStrictSignals": 145,
+    "anchorWindows": 58869,
+    "repeatClasses": 3487,
+    "twoSidedRepeatClasses": 1601,
+    "repeatPairs": 5184,
+    "localPackingChecks": 3487,
+    "zeroWindows": 228,
+    "twoSidedZeroWindows": 6,
+    "zeroCapacityChecks": 7901,
+    "relaxedIntegerControls": 1
+  },
+  "repeat": {
+    "m": 5,
+    "k": 8,
+    "l": 3,
+    "mask": 0,
+    "phys": true,
+    "den": "13",
+    "a": 1,
+    "b": 1,
+    "js": [
+      3,
+      4
+    ],
+    "M": "6",
+    "H": [
+      "95",
+      "83"
+    ]
+  },
+  "zero": {
+    "m": 5,
+    "k": 8,
+    "l": 2,
+    "mask": 2,
+    "phys": true,
+    "den": "13",
+    "a": 1,
+    "b": 1,
+    "j": 1,
+    "H": "60",
+    "M": "12"
+  },
+  "limitation": "Small clocks do not meet exceptional-rate geometry. Packing uses exact integer-scaled states and actual diameter, not extrapolated G087B estimates."
+}
