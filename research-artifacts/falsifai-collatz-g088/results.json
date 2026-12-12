@@ -1,0 +1,12 @@
+{
+  "clocks": 18,
+  "recurrences": 4520,
+  "denominators": 4520,
+  "syntheticClockBits": 4097,
+  "trajectoryEdges": 78976,
+  "stencilZeros": 260,
+  "distinctRanks": 80210,
+  "corrections": 4,
+  "checks": 328737,
+  "scope": "Exact algebra on small physical rational clocks and synthetic nonexceptional finite integer paths; no exceptional clock, full integer cycle or geometric estimate tested."
+}
