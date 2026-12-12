@@ -1,0 +1,36 @@
+{
+  "scope": "Exact independent source-parameter, analytic remainder and omitted-domain proof checks; no energy replay, no independent native admission",
+  "matched_physical_parameters": 11,
+  "derivative_bounds": {
+    "b": [
+      "1387582793702795501459/400000000000000000000",
+      "5768706701343551101461/1600000000000000000000",
+      "43715356630415623304127/6400000000000000000000",
+      "426637360044067427504181/25600000000000000000000",
+      "4919325276060619072149519/102400000000000000000000"
+    ],
+    "a": [
+      "248550273001170381/125000000000000000",
+      "275497069676397719/62500000000000000",
+      "735076060486574161/31250000000000000",
+      "2212867847667249599/15625000000000000",
+      "7210663291434197161/7812500000000000"
+    ]
+  },
+  "raw_tilted_moment_majorants": [
+    "1",
+    "1",
+    "2",
+    "4",
+    "10",
+    "26",
+    "76"
+  ],
+  "omitted_region_upper": "2^-47 (strict), source adds 2^-35",
+  "source_guard_checks": 12,
+  "energy_coverage": 70,
+  "profile_count": 25,
+  "convolutions": 46,
+  "bin_support": "4*0.0056 < 24/1024, with half-cell and extra bin coverage; source exact endpoint dev smaller",
+  "machine_premises": "IEEE correctly-rounded elementary binary64 arithmetic, sqrt, gradual underflow; correct maximum filter indexing, Python/NumPy/SciPy semantics; actual producer receipt not a kernel proof"
+}

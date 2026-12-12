@@ -1,0 +1,60 @@
+{
+  "result": {
+    "scope": "Conditional source-bound far and scalar bridge; panel enclosures and lowhead validity not independently certified by this arithmetic; no record",
+    "candidate_mass": "999998991214846427/1000000000000000000",
+    "r": "6/125",
+    "exp_upper": "1049171/1000000",
+    "m_upper": "1060353/1000000",
+    "Ra": "435869/500000",
+    "Rb": "495359/500000",
+    "d0_primary_upper": "1124242661/500000000",
+    "d0_aux_four_upper": "1426652641/1000000",
+    "kernel_M_upper": "5039/1",
+    "G_upper": "7085249074940637461897754111707146637447/1",
+    "previous_G": "84905869626413546734234950286325953286296",
+    "panels": 768,
+    "cutoff_brackets": 320,
+    "weighted_numerator": "244468235413506666097422272184289783081186240586059071823987694423232952406458367199123104988599577297533370061876593225729309531630854280105510758400",
+    "weighted_denominator": "7638863959186136290796362612814091536033915305214881435540470669541748979869295468085248000000000000000000000000000000000000000000000000",
+    "near": "324589422727/1000000000000000000",
+    "far": "135133553/1000000000000000000",
+    "tail": "8118113907/25000000000000000",
+    "tail_approx": 3.2472455628e-7,
+    "target": "1.77966890",
+    "normalized_error_upper": "310291435081965618725299/11805916207174113034240000000000",
+    "normalized_error_approx": 2.628270687652437e-8,
+    "raw_full_head_min_Q62": "2591317930427582545",
+    "conditional_direct_lowhead": "0.88263549958282",
+    "raw_high_abs_sum_max_Q62": "3250657183448",
+    "raw_high_scaled_max_approx": 0.000001107213358200561,
+    "gate_conditions": "Raw coefficients; no composition correction applied beforehand. Full or hybrid routes alternative. Actual production, direct lowhead and panel source assumptions, independent review required."
+  },
+  "controls": [
+    [
+      "wrong_p",
+      true,
+      "Error: candidate bind"
+    ],
+    [
+      "missing_row",
+      true,
+      "Error: panel shape"
+    ],
+    [
+      "cap_down",
+      true,
+      "Error: panel 0"
+    ],
+    [
+      "radius",
+      true,
+      "Error: panel 0"
+    ]
+  ],
+  "source_pins": {
+    "candidate": "989bdcf45db679a4c6e2d73a10dab8bda9c8558d",
+    "panel": "175ef99fb30669783919f62b74cc591feae282f3",
+    "lowhead": "35f04e9380f762ea748e843b0d1c0316d7b8a800"
+  },
+  "execution": "actual BigInt rational function bodies in JS tool isolate; standalone OS wrapper not yet run"
+}
