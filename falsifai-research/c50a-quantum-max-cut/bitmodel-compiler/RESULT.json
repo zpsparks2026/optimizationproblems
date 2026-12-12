@@ -1,0 +1,10 @@
+{
+  "collisionChecks": 577,
+  "nonidenticalCollisions": 33,
+  "wordReachabilityChecks": 8184,
+  "peakRepresentatives": 209,
+  "exactGateIdentities": 2,
+  "budgetChecks": 21,
+  "negativeControls": 1,
+  "scope": "exact small H/T word diagnostic; universal proof in PROOF.md; no native or kernel execution"
+}
