@@ -67,6 +67,8 @@ def main():
             elif "enclosed" in step:
                 lines = [line for line in result.stdout.decode().splitlines() if line.endswith(" enclosed")]
                 need(len(lines) == step["enclosed"] and len(set(lines)) == step["enclosed"], "coefficient replay count mismatch")
+                expected = [line for line in sources[step["lines_file"]].decode().splitlines() if line.endswith(" enclosed")]
+                need(lines == expected, "coefficient replay values/order mismatch")
             else:
                 raise RuntimeError("unchecked replay step")
             passed += 1

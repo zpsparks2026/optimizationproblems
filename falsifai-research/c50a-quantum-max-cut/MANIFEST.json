@@ -2,7 +2,7 @@
   "schema": "falsifai.qmc-public-replay.v1",
   "candidate": "62569/100000",
   "fallback": "62319/100000 (same theorem dependencies; not another record)",
-  "base": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a",
+  "base": "1daf3a1e53b741d36e4eee2755161f8b2902eb81",
   "scope": "Author-side public reproduction, not independent human review, full theorem/kernel, native validation or upstream submission",
   "files": [
     {
@@ -40,6 +40,18 @@
       "git_blob_sha1": "080ed7872371b255b3d902f832715e6cb51a0bdc",
       "bytes": 3268,
       "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "CPYTHON_COEFF_STDOUT.txt",
+      "git_blob_sha1": "0021e7959c88244d50b48127175cd84c3f626bb2",
+      "bytes": 459,
+      "source_commit": "1daf3a1e53b741d36e4eee2755161f8b2902eb81"
+    },
+    {
+      "path": "CPYTHON_REPLAY.md",
+      "git_blob_sha1": "f8250b89c4b7dbbe1e0feca2fe322932dcf1db2f",
+      "bytes": 2944,
+      "source_commit": "1daf3a1e53b741d36e4eee2755161f8b2902eb81"
     },
     {
       "path": "direct-polynomial/qmc_coeff.py",
@@ -100,6 +112,24 @@
       "git_blob_sha1": "bb00303153b8ecb78262584c114ec219f32778be",
       "bytes": 2204,
       "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "frame-bit-interval/PROOF.md",
+      "git_blob_sha1": "dbeb957e7fa0178fd6b73cc141fcf78db9593145",
+      "bytes": 4677,
+      "source_commit": "1daf3a1e53b741d36e4eee2755161f8b2902eb81"
+    },
+    {
+      "path": "frame-bit-interval/RESULT.json",
+      "git_blob_sha1": "cf188d238db2f4b2801347107b094f91019038c0",
+      "bytes": 328,
+      "source_commit": "1daf3a1e53b741d36e4eee2755161f8b2902eb81"
+    },
+    {
+      "path": "frame-bit-interval/verify.cjs",
+      "git_blob_sha1": "e72931319f116e176019270432c2c447a3ec77cc",
+      "bytes": 3585,
+      "source_commit": "1daf3a1e53b741d36e4eee2755161f8b2902eb81"
     },
     {
       "path": "gls-contract/PROOF.md",
@@ -205,9 +235,9 @@
     },
     {
       "path": "REVIEW_INDEX.md",
-      "git_blob_sha1": "e7b9a5d2690dfbd9984abda250c3ca8f541f4562",
-      "bytes": 7947,
-      "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+      "git_blob_sha1": "f3275fb5e7a7803fe12790f4a30a70f6396a78e4",
+      "bytes": 9839,
+      "source_commit": "1daf3a1e53b741d36e4eee2755161f8b2902eb81"
     },
     {
       "path": "short-fallback/PROOF.md",
@@ -226,6 +256,42 @@
       "git_blob_sha1": "9f0e460b41a39a3d5920d4e3f4fcfe34050ecb07",
       "bytes": 4094,
       "source_commit": "ca7b4b391ffa9cab6fe9f95aa3c7d4effa17848a"
+    },
+    {
+      "path": "spectral-operator/PROOF.md",
+      "git_blob_sha1": "348f67a5f403d36d4b2fa75d72b7b6b7c22f7fb5",
+      "bytes": 2646,
+      "source_commit": "1daf3a1e53b741d36e4eee2755161f8b2902eb81"
+    },
+    {
+      "path": "spectral-operator/RESULT.json",
+      "git_blob_sha1": "0feb985775f1a9252db3e45f80a27a8d169769c1",
+      "bytes": 1301,
+      "source_commit": "1daf3a1e53b741d36e4eee2755161f8b2902eb81"
+    },
+    {
+      "path": "spectral-operator/verify.cjs",
+      "git_blob_sha1": "d0d1f83ec23e3d3380a4ff1896812ecc1ff96093",
+      "bytes": 2953,
+      "source_commit": "1daf3a1e53b741d36e4eee2755161f8b2902eb81"
+    },
+    {
+      "path": "universal-sos/PROOF.md",
+      "git_blob_sha1": "5f294d9eaca5d25dc8a08953eaa36ec4a31cc21a",
+      "bytes": 4327,
+      "source_commit": "1daf3a1e53b741d36e4eee2755161f8b2902eb81"
+    },
+    {
+      "path": "universal-sos/RESULT.json",
+      "git_blob_sha1": "2fb448580ec1aa88ff3478bd3049af4bdd1d1868",
+      "bytes": 1202,
+      "source_commit": "1daf3a1e53b741d36e4eee2755161f8b2902eb81"
+    },
+    {
+      "path": "universal-sos/verify.cjs",
+      "git_blob_sha1": "8817d2ffd20bf21d41d11957d8e15938757cdd06",
+      "bytes": 2808,
+      "source_commit": "1daf3a1e53b741d36e4eee2755161f8b2902eb81"
     },
     {
       "path": "verify.cjs",
@@ -304,7 +370,8 @@
         "python3",
         "direct-polynomial/qmc_coeff.py"
       ],
-      "enclosed": 12
+      "enclosed": 12,
+      "lines_file": "CPYTHON_COEFF_STDOUT.txt"
     },
     {
       "argv": [
@@ -326,6 +393,27 @@
         "short-fallback/verify.py"
       ],
       "stdout": "short-fallback/RESULT.json"
+    },
+    {
+      "argv": [
+        "node",
+        "spectral-operator/verify.cjs"
+      ],
+      "stdout": "spectral-operator/RESULT.json"
+    },
+    {
+      "argv": [
+        "node",
+        "frame-bit-interval/verify.cjs"
+      ],
+      "stdout": "frame-bit-interval/RESULT.json"
+    },
+    {
+      "argv": [
+        "node",
+        "universal-sos/verify.cjs"
+      ],
+      "stdout": "universal-sos/RESULT.json"
     }
   ]
 }
