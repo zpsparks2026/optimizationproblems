@@ -1,0 +1,14 @@
+# Successful hosted replay of the complete public QMC proof archive — 12 December 2026
+
+Zach Sparks (falsIF.ai); GPT-6.2 author-side research and reproducibility assistance. Proposed general weighted-graph bound 62569/100000, unchanged. This is a public author-side computational replay, not independent human review, native falsIF.ai execution, Governor release, full Lean/kernel certification, or upstream submission.
+
+The complete original immutable archive is [aa55de27443cece02055c1c319b74a828cb6213d](https://github.com/zpsparks2026/optimizationproblems/blob/aa55de27443cece02055c1c319b74a828cb6213d/falsifai-research/c50a-quantum-max-cut/UNIFIED_REVIEW.md). The isolated workflow at [e58928d618eb846e513fb377b81b7ddac774776d](https://github.com/zpsparks2026/optimizationproblems/blob/e58928d618eb846e513fb377b81b7ddac774776d/.github/workflows/qmc50-public-replay.yml) successfully executed on a standard Ubuntu 24.04 GitHub-hosted public runner, Python 3.12.3, Node v22.23.5. No paid larger runner, repository credentials, custom deployment, or artifact storage requested. The workflow is restricted to its exact evidence branch and workflow-file change; no schedule or main/protected edits.
+
+- Actual run [48983235430](https://github.com/zpsparks2026/optimizationproblems/actions/runs/48983235430), job [150660721457](https://github.com/zpsparks2026/optimizationproblems/actions/runs/48983235430/job/150660721457), conclusion success.
+- Pinned catalogue draft 3c65b516f950807a52e501fcf3ecc8ad834f81bd, using the upstream checker blob ef12de7341cd0e01cd2d0c4465b15ecdcae69176: **0 errors, 0 warnings, 0 notes**. The draft remains unsubmitted and human review pending; the checker is structural rather than mathematical.
+- Archive pinned manifest 4adc746c12470327c3ef5e54468d4df99504e60e and runner 4c59dea87a38c0241327fbff3a6efd3ea496dd66.
+- Actual `python3 replay_all.py --hash-only`: Verified 49 pinned Git blobs.
+- Actual `python3 replay_all.py`: verified 49 pinned Git blobs, and **all 16 diagnostic commands passed** (six CPython, ten Node).
+- All 49 archive blob/size pairs independently cross-checked against their five original source-commit Git trees; no missing/duplicate manifest paths or replay inputs.
+
+The job output explicitly concluded “Replayed 16 diagnostic commands. No native/kernel or human verification implied.” Canonical JSON equality and all twelve ordered coefficient lines were checked by the pinned runner. Earlier individual byte-for-byte comparisons are separate evidence. This resolves the outstanding full unified replay and full upstream checker execution obligations, not human verification or the native/full formal theorem obligation. Catalogue policy still requires actual human-contributor review before submission. The corrected archive remains unchanged, as does the numerical endpoint; no new mathematical record is claimed.
