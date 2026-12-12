@@ -1,0 +1,17 @@
+{
+  "coefficientChecks": 1156,
+  "linearChecks": 3936,
+  "localizerChecks": 3936,
+  "strictChecks": 7488,
+  "outsideCapRejected": 192,
+  "degenerateZero": true,
+  "illustrativeBranch": {
+    "interval": [
+      "4",
+      "9"
+    ],
+    "linearMinimum": "27/35",
+    "localizerMinimum": "27/8",
+    "combinedMinimum": "1161/280"
+  }
+}
