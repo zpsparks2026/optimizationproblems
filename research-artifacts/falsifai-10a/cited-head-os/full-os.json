@@ -1,0 +1,12 @@
+{
+  "source_blob_matches": 8,
+  "producer_bridge_links": 2,
+  "panel_pass": 768,
+  "tail_matches": 11,
+  "near": "1707258229/100000000000000",
+  "far": "28505329/50000000000000",
+  "published_head": "88263349/100000000",
+  "gamma": "88261584731113/100000000000000",
+  "strict_margin": "20628673653144974963/25000000000000000000000000",
+  "scope": "Archived outputs through exact downstream arithmetic; not a new energy producer run, independent review, or native certification."
+}
