@@ -1,0 +1,12 @@
+{
+  "cases": 288,
+  "rootChecks": 4034,
+  "ratioChecks": 1728,
+  "coordChecks": 4608,
+  "nestedChecks": 2304,
+  "negativeControls": 3,
+  "maxInputBitExponent": 256,
+  "maxTargetPrecision": 64,
+  "maxEndpointBits": 2025,
+  "scope": "exact rational dyadic interval diagnostics; general bound supplied by proof, not Lean/native"
+}

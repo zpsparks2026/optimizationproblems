@@ -1,0 +1,101 @@
+{
+  "five": [
+    {
+      "weight": 0,
+      "dimension": 1,
+      "ranks": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "weight": 1,
+      "dimension": 5,
+      "ranks": [
+        1,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "weight": 2,
+      "dimension": 10,
+      "ranks": [
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "weight": 3,
+      "dimension": 10,
+      "ranks": [
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "weight": 4,
+      "dimension": 5,
+      "ranks": [
+        1,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "weight": 5,
+      "dimension": 1,
+      "ranks": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "three": [
+    {
+      "weight": 0,
+      "dimension": 1,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "weight": 1,
+      "dimension": 3,
+      "ranks": [
+        2,
+        1
+      ]
+    },
+    {
+      "weight": 2,
+      "dimension": 3,
+      "ranks": [
+        2,
+        1
+      ]
+    },
+    {
+      "weight": 3,
+      "dimension": 1,
+      "ranks": [
+        0,
+        1
+      ]
+    }
+  ],
+  "sandwich": 4,
+  "negative": 2,
+  "scope": "exact integer finite physical operators, not complete theorem or native validation"
+}
