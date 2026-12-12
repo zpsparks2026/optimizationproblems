@@ -1,0 +1,8 @@
+{
+  "paramChecks": 32,
+  "intervals": 272,
+  "direct": 272,
+  "toyIdentityChecks": 1715,
+  "negativeControls": 3,
+  "scope": "exact finite author-side diagnostic; no sampling, native receipt or kernel proof"
+}
