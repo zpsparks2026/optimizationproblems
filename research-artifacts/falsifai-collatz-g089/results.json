@@ -1,0 +1,51 @@
+{
+  "scope": "exact local relaxed-alphabet regression; no physical cycles/native validation",
+  "cert": [
+    {
+      "momentNumerator": "5000000",
+      "denominator": "1000000",
+      "entropyLower1e4": 20000
+    },
+    {
+      "momentNumerator": "11",
+      "denominator": "3",
+      "entropyLower1e4": 15849
+    },
+    {
+      "momentNumerator": "12995888",
+      "denominator": "1000000",
+      "entropyLower1e4": 28467
+    },
+    {
+      "momentNumerator": "12995184",
+      "denominator": "1000000",
+      "entropyLower1e4": 28707
+    },
+    {
+      "momentNumerator": "12992256",
+      "denominator": "1000000",
+      "entropyLower1e4": 28967
+    }
+  ],
+  "ratesLowerNumerators": [
+    "12301154756754338346",
+    "12279491417914672252"
+  ],
+  "ratesDenominator": "10000000000000000000",
+  "targetUpper": "1.227074",
+  "clocks": 11,
+  "frequencyChecks": 280,
+  "windows": 329,
+  "words": [
+    80880,
+    83166
+  ],
+  "maps": [
+    80880,
+    80880,
+    83166
+  ],
+  "unroll": 164046,
+  "negatives": 4,
+  "checks": 409400
+}

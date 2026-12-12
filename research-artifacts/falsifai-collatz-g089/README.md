@@ -1,0 +1,12 @@
+# Collatz G089 — full-return entropy limitations (research note)
+
+Zach Sparks, falsIF.ai, with GPT-6.2 assistance. 2026-12-12. **Conditional / relaxed-model research note, not a cycle-amplitude record or a proof of the Collatz conjecture.** Local exact arithmetic only; new native falsIF.ai execution, independent verification, and Governor release have not occurred.
+
+Under the four-level entropy architecture of the earlier G073 candidate and its worst-height cap p=31/6, the target rate is 24 log2(3)/31 < 1.227074 bits per clock. G089 constructs explicit relaxed distributions satisfying rotation eligibility, clock gaps, support and moment bounds whose full-return entropy exceeds 1.2301 bits/clock for the integer/dyadic return and 1.2279 for the ternary return. The signed-level relaxation additionally preserves abstract independent symmetric level marginals and variances, with full ternary entropy rate exceeding 1.2300. These are obstructions to deriving a sufficiently small bound from those relaxed assumptions alone, not counterexamples to actual Collatz trajectories, to G073, or to the Woods conjectural span comparison. In particular a single shared deterministic binary field, actual kernel sampling, the terminal range, and inter-time constraints are not imposed in these relaxed models.
+
+The eligibility interval is translated by one rank for counting. Although this can shift an intermediate seam, cumulative dyadic clocks between eligible endpoints are unchanged (both endpoints translate without crossing the seam); only cumulative clocks are used in the injection and block residue arguments. The first/last boundary slots have bounded entropy cost.
+
+## Reproduce
+Run `node audit.cjs` and `node signed_level_audit.cjs`. The recorded outputs are included. Exact integer and directed rational logarithm comparisons, 433999 total assertions, 164046 direct return-sum/recurrence comparisons, and 1005 disjoint pairing checks. Small clocks are regression controls, not evidence of physical large cycles. The proof text supplies the limiting rate calculation; finite tests alone do not establish it.
+
+The cited comparator is Woods et al., aiXiv:2612.00005v1, reported span >1.435618; its external dependencies are not independently qualified by this note. G060 independent candidate remains separate from externally dependent G064/G065; G073 and finite-period G077 are not superseded. No catalogue record, submission, or NSF record count is asserted. See the derivations for exact scope and limitations.
