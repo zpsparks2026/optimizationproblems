@@ -1,0 +1,87 @@
+{
+  "wrapper_blob": "2f120a0053e9e6fdae68cb90286a86f26ed019a9",
+  "controls_rejected": 16,
+  "controls": [
+    {
+      "path": "conventional/energy.tsv",
+      "kind": "mutation",
+      "exit": 1
+    },
+    {
+      "path": "conventional/energy.tsv",
+      "kind": "missing",
+      "exit": 1
+    },
+    {
+      "path": "conventional/analytic-results.json",
+      "kind": "mutation",
+      "exit": 1
+    },
+    {
+      "path": "conventional/analytic-results.json",
+      "kind": "missing",
+      "exit": 1
+    },
+    {
+      "path": "panel-bridge/fresh_all70.tsv",
+      "kind": "mutation",
+      "exit": 1
+    },
+    {
+      "path": "panel-bridge/fresh_all70.tsv",
+      "kind": "missing",
+      "exit": 1
+    },
+    {
+      "path": "panel-bridge/FRESH_ANALYTIC_ALLOWANCE.json",
+      "kind": "mutation",
+      "exit": 1
+    },
+    {
+      "path": "panel-bridge/FRESH_ANALYTIC_ALLOWANCE.json",
+      "kind": "missing",
+      "exit": 1
+    },
+    {
+      "path": "panel-bridge/panel_bridge.mjs",
+      "kind": "mutation",
+      "exit": 1
+    },
+    {
+      "path": "panel-bridge/panel_bridge.mjs",
+      "kind": "missing",
+      "exit": 1
+    },
+    {
+      "path": "fresh-panel/gate_input.json",
+      "kind": "mutation",
+      "exit": 1
+    },
+    {
+      "path": "fresh-panel/gate_input.json",
+      "kind": "missing",
+      "exit": 1
+    },
+    {
+      "path": "direct-panel/direct_replay.mjs",
+      "kind": "mutation",
+      "exit": 1
+    },
+    {
+      "path": "direct-panel/direct_replay.mjs",
+      "kind": "missing",
+      "exit": 1
+    },
+    {
+      "path": "fresh-panel/results.json",
+      "kind": "mutation",
+      "exit": 1
+    },
+    {
+      "path": "fresh-panel/results.json",
+      "kind": "missing",
+      "exit": 1
+    }
+  ],
+  "scope": "Actual unchanged Python OS CLI rejects mutated or missing input before Node arithmetic; archived files restored and rehashed."
+}
