@@ -1,0 +1,212 @@
+{
+  "witnesses": [
+    {
+      "name": "L48",
+      "weightDen": "1000000000000",
+      "atoms": 72,
+      "results": [
+        {
+          "radius": "16/160000",
+          "negativeGroups": 29,
+          "totalGroups": 332,
+          "checks": 23904,
+          "tv": [
+            "2939778474057",
+            "130000000000000"
+          ],
+          "tvApprox": 0.02261368056966923,
+          "gap": "-2939778474057",
+          "globalUpper": "72",
+          "minimumCell": "-58",
+          "range": "130",
+          "rowGroup": [
+            {
+              "row": {
+                "a": -30000,
+                "b": -10000,
+                "l": 72000,
+                "h": 78400,
+                "kind": "union",
+                "form": "F"
+              },
+              "weight": 1
+            }
+          ],
+          "control": {
+            "transferNumerator": "22613680569",
+            "upperAfterTransfer": "-87"
+          }
+        },
+        {
+          "radius": "160/160000",
+          "negativeGroups": 24,
+          "totalGroups": 332,
+          "checks": 23904,
+          "tv": [
+            "2939778474057",
+            "130000000000000"
+          ],
+          "tvApprox": 0.02261368056966923,
+          "gap": "-2939778474057",
+          "globalUpper": "72",
+          "minimumCell": "-58",
+          "range": "130",
+          "rowGroup": [
+            {
+              "row": {
+                "a": -30000,
+                "b": -10000,
+                "l": 72000,
+                "h": 78400,
+                "kind": "union",
+                "form": "F"
+              },
+              "weight": 1
+            }
+          ],
+          "control": {
+            "transferNumerator": "22613680569",
+            "upperAfterTransfer": "-87"
+          }
+        },
+        {
+          "radius": "1600/160000",
+          "negativeGroups": 24,
+          "totalGroups": 332,
+          "checks": 23904,
+          "tv": [
+            "952636334697",
+            "118000000000000"
+          ],
+          "tvApprox": 0.00807318927709322,
+          "gap": "-952636334697",
+          "globalUpper": "72",
+          "minimumCell": "-46",
+          "range": "118",
+          "rowGroup": [
+            {
+              "row": {
+                "a": -30000,
+                "b": -10000,
+                "l": 64000,
+                "h": 78400,
+                "kind": "union",
+                "form": "F"
+              },
+              "weight": 1
+            }
+          ],
+          "control": {
+            "transferNumerator": "8073189277",
+            "upperAfterTransfer": "-11"
+          }
+        }
+      ]
+    },
+    {
+      "name": "L49",
+      "weightDen": "1000000000000",
+      "atoms": 117,
+      "results": [
+        {
+          "radius": "16/160000",
+          "negativeGroups": 23,
+          "totalGroups": 332,
+          "checks": 38844,
+          "tv": [
+            "1326327014777",
+            "83000000000000"
+          ],
+          "tvApprox": 0.01597984355153012,
+          "gap": "-1326327014777",
+          "globalUpper": "9",
+          "minimumCell": "-74",
+          "range": "83",
+          "rowGroup": [
+            {
+              "row": {
+                "a": -50000,
+                "b": -30000,
+                "l": 72000,
+                "h": 78400,
+                "kind": "union",
+                "form": "G"
+              },
+              "weight": 1
+            }
+          ],
+          "control": {
+            "transferNumerator": "15979843551",
+            "upperAfterTransfer": "-44"
+          }
+        },
+        {
+          "radius": "160/160000",
+          "negativeGroups": 19,
+          "totalGroups": 332,
+          "checks": 38844,
+          "tv": [
+            "1326327014777",
+            "83000000000000"
+          ],
+          "tvApprox": 0.01597984355153012,
+          "gap": "-1326327014777",
+          "globalUpper": "9",
+          "minimumCell": "-74",
+          "range": "83",
+          "rowGroup": [
+            {
+              "row": {
+                "a": -50000,
+                "b": -30000,
+                "l": 72000,
+                "h": 78400,
+                "kind": "union",
+                "form": "G"
+              },
+              "weight": 1
+            }
+          ],
+          "control": {
+            "transferNumerator": "15979843551",
+            "upperAfterTransfer": "-44"
+          }
+        },
+        {
+          "radius": "1600/160000",
+          "negativeGroups": 15,
+          "totalGroups": 332,
+          "checks": 38844,
+          "tv": [
+            "1326327014777",
+            "83000000000000"
+          ],
+          "tvApprox": 0.01597984355153012,
+          "gap": "-1326327014777",
+          "globalUpper": "9",
+          "minimumCell": "-74",
+          "range": "83",
+          "rowGroup": [
+            {
+              "row": {
+                "a": -50000,
+                "b": -30000,
+                "l": 72000,
+                "h": 78400,
+                "kind": "union",
+                "form": "G"
+              },
+              "weight": 1
+            }
+          ],
+          "control": {
+            "transferNumerator": "15979843551",
+            "upperAfterTransfer": "-44"
+          }
+        }
+      ]
+    }
+  ],
+  "controls": 6,
+  "invalidWeightControls": 4
+}

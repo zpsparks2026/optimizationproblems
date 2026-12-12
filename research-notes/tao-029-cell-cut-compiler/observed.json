@@ -1,0 +1,232 @@
+{
+  "monotonicityChecks": 19932,
+  "D5": {
+    "quartets": 91390,
+    "distinctOrderedAtoms": 533,
+    "rows": 72,
+    "singletonChecks": 38376,
+    "boxChecks": 38376,
+    "enumeratedStates": 85160
+  },
+  "stressChecks": 7200,
+  "jointTighterCases": 20,
+  "negativeControl": {
+    "row": {
+      "a": 5000,
+      "b": 10000,
+      "l": 9000,
+      "h": 9800,
+      "kind": "union",
+      "form": "F"
+    },
+    "box": [
+      [
+        236,
+        4736
+      ],
+      [
+        -20000,
+        -16822
+      ],
+      [
+        -6335,
+        -675
+      ],
+      [
+        6561,
+        10000
+      ],
+      [
+        1098,
+        6894
+      ],
+      [
+        9018,
+        9058
+      ]
+    ],
+    "mid": [
+      2486,
+      -18411,
+      -3505,
+      8280,
+      3996,
+      9038
+    ],
+    "midValue": 32,
+    "point": [
+      3934,
+      -17995,
+      -4070,
+      9643,
+      5044,
+      9042
+    ],
+    "pointValue": 46,
+    "upper": 46
+  },
+  "historical": [
+    {
+      "name": "L48",
+      "atoms": 72,
+      "weightDen": 1000000000000,
+      "results": [
+        {
+          "radius": "0/160000",
+          "rows": 224,
+          "negativeJoint": 40,
+          "negativeSeparate": 40,
+          "worst": "-8783527864080",
+          "worstRow": {
+            "a": 70000,
+            "b": 80000,
+            "l": 79984,
+            "h": 79984,
+            "kind": "robust",
+            "c": [
+              10,
+              8,
+              3
+            ]
+          },
+          "cells": 4376,
+          "gains": 0
+        },
+        {
+          "radius": "8/160000",
+          "rows": 224,
+          "negativeJoint": 20,
+          "negativeSeparate": 20,
+          "worst": "-8783527864080",
+          "worstRow": {
+            "a": 70000,
+            "b": 80000,
+            "l": 79984,
+            "h": 79984,
+            "kind": "robust",
+            "c": [
+              10,
+              8,
+              3
+            ]
+          },
+          "cells": 4376,
+          "gains": 10
+        },
+        {
+          "radius": "16/160000",
+          "rows": 224,
+          "negativeJoint": 20,
+          "negativeSeparate": 20,
+          "worst": "-8783527864080",
+          "worstRow": {
+            "a": 70000,
+            "b": 80000,
+            "l": 79984,
+            "h": 79984,
+            "kind": "robust",
+            "c": [
+              10,
+              8,
+              3
+            ]
+          },
+          "cells": 4376,
+          "gains": 10
+        },
+        {
+          "radius": "160/160000",
+          "rows": 224,
+          "negativeJoint": 16,
+          "negativeSeparate": 16,
+          "worst": "-5879556948114",
+          "worstRow": {
+            "a": -30000,
+            "b": -10000,
+            "l": 72000,
+            "h": 78400,
+            "kind": "oriented",
+            "form": "F"
+          },
+          "cells": 4376,
+          "gains": 14
+        }
+      ]
+    },
+    {
+      "name": "L49",
+      "atoms": 117,
+      "weightDen": 1000000000000,
+      "results": [
+        {
+          "radius": "0/160000",
+          "rows": 224,
+          "negativeJoint": 32,
+          "negativeSeparate": 32,
+          "worst": "-3916823983150",
+          "worstRow": {
+            "a": -30000,
+            "b": -10000,
+            "l": 72000,
+            "h": 78400,
+            "kind": "oriented",
+            "form": "F"
+          },
+          "cells": 7336,
+          "gains": 0
+        },
+        {
+          "radius": "8/160000",
+          "rows": 224,
+          "negativeJoint": 16,
+          "negativeSeparate": 16,
+          "worst": "-3916823983150",
+          "worstRow": {
+            "a": -30000,
+            "b": -10000,
+            "l": 72000,
+            "h": 78400,
+            "kind": "oriented",
+            "form": "F"
+          },
+          "cells": 7336,
+          "gains": 10
+        },
+        {
+          "radius": "16/160000",
+          "rows": 224,
+          "negativeJoint": 16,
+          "negativeSeparate": 16,
+          "worst": "-3916823983150",
+          "worstRow": {
+            "a": -30000,
+            "b": -10000,
+            "l": 72000,
+            "h": 78400,
+            "kind": "oriented",
+            "form": "F"
+          },
+          "cells": 7336,
+          "gains": 10
+        },
+        {
+          "radius": "160/160000",
+          "rows": 224,
+          "negativeJoint": 13,
+          "negativeSeparate": 13,
+          "worst": "-3916823983150",
+          "worstRow": {
+            "a": -30000,
+            "b": -10000,
+            "l": 72000,
+            "h": 78400,
+            "kind": "oriented",
+            "form": "F"
+          },
+          "cells": 7336,
+          "gains": 14
+        }
+      ]
+    }
+  ]
+}

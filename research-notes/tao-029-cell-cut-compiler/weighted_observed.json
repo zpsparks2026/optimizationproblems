@@ -1,0 +1,176 @@
+{
+  "stress": 7200,
+  "exact": 600,
+  "improved": 187,
+  "maxGain": "568",
+  "example": {
+    "box": [
+      [
+        -5687,
+        10000
+      ],
+      [
+        -11186,
+        -2736
+      ],
+      [
+        -7964,
+        3098
+      ],
+      [
+        1435,
+        10000
+      ],
+      [
+        -20000,
+        -13946
+      ],
+      [
+        -6451,
+        8879
+      ]
+    ],
+    "items": [
+      {
+        "row": {
+          "a": -5000,
+          "b": 5000,
+          "l": 8000,
+          "h": 10000,
+          "kind": "oriented",
+          "form": "F"
+        },
+        "weight": 9
+      },
+      {
+        "row": {
+          "a": -15000,
+          "b": -5000,
+          "l": 9000,
+          "h": 9800,
+          "kind": "union",
+          "form": "F"
+        },
+        "weight": 6
+      },
+      {
+        "row": {
+          "a": -15000,
+          "b": -5000,
+          "l": 8000,
+          "h": 9800,
+          "kind": "oriented",
+          "form": "F"
+        },
+        "weight": 2
+      },
+      {
+        "row": {
+          "a": 5000,
+          "b": 10000,
+          "l": 9000,
+          "h": 10000,
+          "kind": "union",
+          "form": "F"
+        },
+        "weight": 6
+      },
+      {
+        "row": {
+          "a": -15000,
+          "b": -5000,
+          "l": 9000,
+          "h": 10000,
+          "kind": "oriented",
+          "form": "F"
+        },
+        "weight": 6
+      }
+    ],
+    "upper": "1648",
+    "separate": "2216",
+    "states": "6804"
+  },
+  "fallbackChecks": 600,
+  "fallbackTriggered": 593,
+  "negativeWeightRejected": true,
+  "D5": 6396,
+  "history": [
+    {
+      "name": "L48",
+      "stats": [
+        {
+          "radius": "16/160000",
+          "groups": 108,
+          "jointNeg": 9,
+          "separateNeg": 9,
+          "newRejections": 0,
+          "improvements": 20,
+          "maxGain": "7363681399452",
+          "worst": "-22416894449460",
+          "checks": 7776
+        },
+        {
+          "radius": "160/160000",
+          "groups": 108,
+          "jointNeg": 8,
+          "separateNeg": 8,
+          "newRejections": 0,
+          "improvements": 20,
+          "maxGain": "7363681399452",
+          "worst": "-4867742886732",
+          "checks": 7776
+        },
+        {
+          "radius": "1600/160000",
+          "groups": 108,
+          "jointNeg": 8,
+          "separateNeg": 8,
+          "newRejections": 0,
+          "improvements": 20,
+          "maxGain": "7363681399452",
+          "worst": "-589228707948",
+          "checks": 7776
+        }
+      ]
+    },
+    {
+      "name": "L49",
+      "stats": [
+        {
+          "radius": "16/160000",
+          "groups": 108,
+          "jointNeg": 7,
+          "separateNeg": 7,
+          "newRejections": 0,
+          "improvements": 16,
+          "maxGain": "7472278053296",
+          "worst": "-8028006489420",
+          "checks": 12636
+        },
+        {
+          "radius": "160/160000",
+          "groups": 108,
+          "jointNeg": 6,
+          "separateNeg": 6,
+          "newRejections": 0,
+          "improvements": 16,
+          "maxGain": "7472278053296",
+          "worst": "-2941473957988",
+          "checks": 12636
+        },
+        {
+          "radius": "1600/160000",
+          "groups": 108,
+          "jointNeg": 4,
+          "separateNeg": 4,
+          "newRejections": 0,
+          "improvements": 16,
+          "maxGain": "7472278053296",
+          "worst": "-1258550971974",
+          "checks": 12636
+        }
+      ]
+    }
+  ]
+}
