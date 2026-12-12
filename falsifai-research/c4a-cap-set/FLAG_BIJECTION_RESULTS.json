@@ -1,0 +1,59 @@
+{
+  "dimensions": [
+    {
+      "n": 1,
+      "flags": 1,
+      "subsets": 2,
+      "charts": 2,
+      "profiles": 2,
+      "basisPairs": 2,
+      "wrongNoReverse": 0,
+      "wrongNoDual": 0,
+      "wrongLift": 0
+    },
+    {
+      "n": 2,
+      "flags": 6,
+      "subsets": 24,
+      "charts": 8,
+      "profiles": 6,
+      "basisPairs": 18,
+      "wrongNoReverse": 6,
+      "wrongNoDual": 4,
+      "wrongLift": 6
+    },
+    {
+      "n": 3,
+      "flags": 168,
+      "subsets": 1344,
+      "charts": 44,
+      "profiles": 20,
+      "basisPairs": 588,
+      "wrongNoReverse": 672,
+      "wrongNoDual": 498,
+      "wrongLift": 756
+    },
+    {
+      "n": 4,
+      "flags": 20160,
+      "subsets": 322560,
+      "charts": 332,
+      "profiles": 70,
+      "basisPairs": 68040,
+      "wrongNoReverse": 221760,
+      "wrongNoDual": 178512,
+      "wrongLift": 254520
+    }
+  ],
+  "totals": {
+    "flags": 20335,
+    "subsets": 323930,
+    "charts": 386,
+    "basisPairs": 68648,
+    "wrongNoReverse": 222438,
+    "wrongNoDual": 179014,
+    "wrongLift": 255282
+  },
+  "runtime": "v22.16.0",
+  "source_sha256": "872396f3581661ced2395e3c152eaf117f5bd355664747212ba6e244ac7d0e8e"
+}
