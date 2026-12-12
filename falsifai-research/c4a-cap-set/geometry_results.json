@@ -1,0 +1,61 @@
+{
+  "M": 182,
+  "M_lines": 336,
+  "T0": 160,
+  "U": 200,
+  "U_isolated": 64,
+  "U_lines": 80,
+  "controls": [
+    {
+      "mutation": "seed bit",
+      "reason": "marked geometry sizes or overlaps",
+      "rejected": true
+    },
+    {
+      "mutation": "wrong second-level center",
+      "reason": "inconsistent parity",
+      "rejected": true
+    }
+  ],
+  "input_sha256": "e1c16d5573832f495ed94da6d528f50a765a85913d59c05ea7a84e404b7d673a",
+  "marked_components": 5,
+  "nested": {
+    "-1": {
+      "active": 59,
+      "components": 7,
+      "isolated": 24,
+      "stars": {
+        "-1": {
+          "center": 8,
+          "isolated": 6,
+          "star_lines": 11
+        },
+        "1": {
+          "center": 1944,
+          "isolated": 6,
+          "star_lines": 11
+        }
+      }
+    },
+    "1": {
+      "active": 59,
+      "components": 7,
+      "isolated": 24,
+      "stars": {
+        "-1": {
+          "center": 4,
+          "isolated": 6,
+          "star_lines": 11
+        },
+        "1": {
+          "center": 972,
+          "isolated": 6,
+          "star_lines": 11
+        }
+      }
+    }
+  },
+  "ordinary_components": 56,
+  "pair_checks_with_repetition": 33124,
+  "source_geometry_pass": true
+}
