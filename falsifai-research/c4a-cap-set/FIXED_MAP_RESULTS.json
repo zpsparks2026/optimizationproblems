@@ -1,0 +1,313 @@
+{
+  "roles": 2804,
+  "priced": 2634,
+  "flagCount": 12,
+  "pairs": 76352,
+  "selected": 1492,
+  "failed": 326,
+  "checked": 1492,
+  "skippedChecks": 72,
+  "accepted": 8,
+  "rejected": 4,
+  "onezero": 48,
+  "onezeroAccepted": 18,
+  "literal": [
+    {
+      "mode": "01",
+      "k": 72,
+      "color": 0,
+      "pairs": 5112,
+      "selected": 324,
+      "failed": 0
+    },
+    {
+      "mode": "00",
+      "k": 9,
+      "color": 0,
+      "pairs": 9081,
+      "selected": 59,
+      "failed": 0
+    }
+  ],
+  "cycles": 144,
+  "boundaryRejects": 72,
+  "results": [
+    {
+      "mode": "10",
+      "k": 70,
+      "central": true,
+      "rep": 0,
+      "color": 0,
+      "legs": [
+        {
+          "pairs": 2415,
+          "selected": 126,
+          "failed": 0,
+          "checked": 126,
+          "skippedChecks": 3
+        },
+        {
+          "pairs": 2701,
+          "selected": 0,
+          "failed": 0,
+          "checked": 0,
+          "skippedChecks": 3
+        }
+      ]
+    },
+    {
+      "mode": "10",
+      "k": 70,
+      "central": true,
+      "rep": 1,
+      "color": null,
+      "legs": [
+        {
+          "pairs": 2415,
+          "selected": 15,
+          "failed": 15,
+          "checked": 15,
+          "skippedChecks": 3
+        },
+        {
+          "pairs": 2701,
+          "selected": 18,
+          "failed": 18,
+          "checked": 18,
+          "skippedChecks": 3
+        }
+      ]
+    },
+    {
+      "mode": "11",
+      "k": 67,
+      "central": true,
+      "rep": 0,
+      "color": 0,
+      "legs": [
+        {
+          "pairs": 2211,
+          "selected": 10,
+          "failed": 0,
+          "checked": 10,
+          "skippedChecks": 3
+        },
+        {
+          "pairs": 2926,
+          "selected": 0,
+          "failed": 0,
+          "checked": 0,
+          "skippedChecks": 3
+        }
+      ]
+    },
+    {
+      "mode": "11",
+      "k": 67,
+      "central": true,
+      "rep": 1,
+      "color": null,
+      "legs": [
+        {
+          "pairs": 2211,
+          "selected": 0,
+          "failed": 0,
+          "checked": 0,
+          "skippedChecks": 3
+        },
+        {
+          "pairs": 2926,
+          "selected": 18,
+          "failed": 12,
+          "checked": 18,
+          "skippedChecks": 3
+        }
+      ]
+    },
+    {
+      "mode": "01",
+      "k": 72,
+      "central": true,
+      "rep": 0,
+      "color": 0,
+      "legs": [
+        {
+          "pairs": 2556,
+          "selected": 78,
+          "failed": 0,
+          "checked": 78,
+          "skippedChecks": 3
+        },
+        {
+          "pairs": 2556,
+          "selected": 246,
+          "failed": 0,
+          "checked": 246,
+          "skippedChecks": 3
+        }
+      ]
+    },
+    {
+      "mode": "01",
+      "k": 72,
+      "central": true,
+      "rep": 1,
+      "color": null,
+      "legs": [
+        {
+          "pairs": 2556,
+          "selected": 28,
+          "failed": 28,
+          "checked": 28,
+          "skippedChecks": 3
+        },
+        {
+          "pairs": 2556,
+          "selected": 0,
+          "failed": 0,
+          "checked": 0,
+          "skippedChecks": 3
+        }
+      ]
+    },
+    {
+      "mode": "00",
+      "k": 77,
+      "central": true,
+      "rep": 0,
+      "color": 0,
+      "legs": [
+        {
+          "pairs": 2926,
+          "selected": 96,
+          "failed": 0,
+          "checked": 96,
+          "skippedChecks": 3
+        },
+        {
+          "pairs": 2211,
+          "selected": 166,
+          "failed": 0,
+          "checked": 166,
+          "skippedChecks": 3
+        }
+      ]
+    },
+    {
+      "mode": "00",
+      "k": 77,
+      "central": true,
+      "rep": 1,
+      "color": null,
+      "legs": [
+        {
+          "pairs": 2926,
+          "selected": 159,
+          "failed": 159,
+          "checked": 159,
+          "skippedChecks": 3
+        },
+        {
+          "pairs": 2211,
+          "selected": 96,
+          "failed": 94,
+          "checked": 96,
+          "skippedChecks": 3
+        }
+      ]
+    },
+    {
+      "mode": "00",
+      "k": 9,
+      "central": false,
+      "rep": 0,
+      "color": 0,
+      "legs": [
+        {
+          "pairs": 36,
+          "selected": 3,
+          "failed": 0,
+          "checked": 3,
+          "skippedChecks": 3
+        },
+        {
+          "pairs": 9045,
+          "selected": 56,
+          "failed": 0,
+          "checked": 56,
+          "skippedChecks": 3
+        }
+      ]
+    },
+    {
+      "mode": "00",
+      "k": 9,
+      "central": false,
+      "rep": 1,
+      "color": 0,
+      "legs": [
+        {
+          "pairs": 36,
+          "selected": 3,
+          "failed": 0,
+          "checked": 3,
+          "skippedChecks": 3
+        },
+        {
+          "pairs": 9045,
+          "selected": 4,
+          "failed": 0,
+          "checked": 4,
+          "skippedChecks": 3
+        }
+      ]
+    },
+    {
+      "mode": "01",
+      "k": 13,
+      "central": false,
+      "rep": 0,
+      "color": 0,
+      "legs": [
+        {
+          "pairs": 78,
+          "selected": 9,
+          "failed": 0,
+          "checked": 9,
+          "skippedChecks": 3
+        },
+        {
+          "pairs": 8515,
+          "selected": 240,
+          "failed": 0,
+          "checked": 240,
+          "skippedChecks": 3
+        }
+      ]
+    },
+    {
+      "mode": "01",
+      "k": 13,
+      "central": false,
+      "rep": 1,
+      "color": 0,
+      "legs": [
+        {
+          "pairs": 78,
+          "selected": 22,
+          "failed": 0,
+          "checked": 22,
+          "skippedChecks": 3
+        },
+        {
+          "pairs": 8515,
+          "selected": 99,
+          "failed": 0,
+          "checked": 99,
+          "skippedChecks": 3
+        }
+      ]
+    }
+  ],
+  "scope": "Actual fixed source-path and matching/readers, deterministic nonuniform flags; exact per-pair evaluation cross-check, not rate estimation."
+}
