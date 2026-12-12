@@ -1,0 +1,7 @@
+{
+  "assembly_blob": "2e747f1119ad414446930638c6a395c926f3953a",
+  "combined_guard_control": "Error: combined guard 81,1,0",
+  "repeated_header_across_shards_pass": true,
+  "byte_exact": true,
+  "first_control_note": "Actual (81,1,0) allowance is smaller than residual cap rounding gap, so moving only the energy upper endpoint to the last admissible integer legitimately passed. Combined-guard control additionally sets a synthetic allowance to 10^-17, below the generic pad, then rejects at combined guard. This is a diagnostic, not altered production evidence."
+}
