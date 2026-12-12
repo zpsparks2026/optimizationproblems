@@ -1,0 +1,57 @@
+{
+  "small": [
+    {
+      "n": 2,
+      "adjacent": 0,
+      "indices": 6
+    },
+    {
+      "n": 3,
+      "adjacent": 0,
+      "indices": 168
+    },
+    {
+      "n": 3,
+      "adjacent": 1,
+      "indices": 168
+    },
+    {
+      "n": 4,
+      "adjacent": 0,
+      "indices": 20160
+    },
+    {
+      "n": 4,
+      "adjacent": 1,
+      "indices": 20160
+    },
+    {
+      "n": 4,
+      "adjacent": 2,
+      "indices": 20160
+    }
+  ],
+  "large": [
+    {
+      "n": 144,
+      "checks": 4
+    },
+    {
+      "n": 182,
+      "checks": 4
+    },
+    {
+      "n": 183,
+      "checks": 4
+    },
+    {
+      "n": 252,
+      "checks": 4
+    },
+    {
+      "n": 641,
+      "checks": 4
+    }
+  ],
+  "scope": "Exact codec relabeling transport regression, not exhaustive GL at actual arities"
+}
