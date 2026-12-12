@@ -1,0 +1,98 @@
+{
+  "matchingRows": 16497,
+  "readerRows": 207654,
+  "profilePopulation": 26103,
+  "regressionProfileCount": 10,
+  "allRoles": 2804,
+  "pricedRoles": 2634,
+  "centralHeights": 1247,
+  "shortHeights": 70,
+  "actualCtx": 24940,
+  "centralRequests": 99919,
+  "shortRequests": 380,
+  "nonconstant": 39631,
+  "constantFail": 43804,
+  "ideal": 16484,
+  "wrongLeg": 94627,
+  "wrongTranspose": 1119,
+  "offByOne": 99919,
+  "results": [
+    {
+      "b": 144,
+      "roles": 288,
+      "priced": 254,
+      "central": 113,
+      "short": 14,
+      "requests": 9061,
+      "shortRequests": 76,
+      "modes": {
+        "10": 6,
+        "11": 56,
+        "00": 56,
+        "01": 9
+      }
+    },
+    {
+      "b": 182,
+      "roles": 364,
+      "priced": 330,
+      "central": 151,
+      "short": 14,
+      "requests": 12101,
+      "shortRequests": 76,
+      "modes": {
+        "10": 6,
+        "11": 75,
+        "00": 75,
+        "01": 9
+      }
+    },
+    {
+      "b": 183,
+      "roles": 366,
+      "priced": 332,
+      "central": 152,
+      "short": 14,
+      "requests": 12181,
+      "shortRequests": 76,
+      "modes": {
+        "10": 6,
+        "11": 75,
+        "00": 76,
+        "01": 9
+      }
+    },
+    {
+      "b": 252,
+      "roles": 504,
+      "priced": 470,
+      "central": 221,
+      "short": 14,
+      "requests": 17710,
+      "shortRequests": 76,
+      "modes": {
+        "10": 9,
+        "11": 107,
+        "00": 107,
+        "01": 12
+      }
+    },
+    {
+      "b": 641,
+      "roles": 1282,
+      "priced": 1248,
+      "central": 610,
+      "short": 14,
+      "requests": 48866,
+      "shortRequests": 76,
+      "modes": {
+        "10": 21,
+        "11": 289,
+        "00": 290,
+        "01": 24
+      }
+    }
+  ],
+  "scope": "actual orientation paths, all priced role inversions and dimensions, full ambient matching/reader/affine equation regression across a fixed profile spread; universal transfer is algebraic, not a claim of exhaustive GL sampling",
+  "elapsed_ms": 33094
+}

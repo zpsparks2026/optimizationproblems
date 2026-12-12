@@ -1,0 +1,65 @@
+{
+  "profiles": 26103,
+  "readerKeys": 207654,
+  "comparisons": 2598,
+  "stats": {
+    "10": {
+      "mode": "lower",
+      "k": 70,
+      "requests": 272902,
+      "nonideal": 201988,
+      "rankSum": 35985,
+      "maxRank": 9,
+      "maxRows": 16,
+      "acceptedSyndromes": 9874,
+      "images": 240515,
+      "bins": 645,
+      "mass": "1953162848840331265310720",
+      "zero": "1385606543351400544337920"
+    },
+    "11": {
+      "mode": "same",
+      "k": 67,
+      "requests": 269092,
+      "nonideal": 199875,
+      "rankSum": 36848,
+      "maxRank": 10,
+      "maxRows": 16,
+      "acceptedSyndromes": 9996,
+      "images": 248346,
+      "bins": 671,
+      "mass": "1969725982354616453431296",
+      "zero": "1370133050418933090222080"
+    },
+    "00": {
+      "mode": "same",
+      "k": 77,
+      "requests": 269092,
+      "nonideal": 199875,
+      "rankSum": 36848,
+      "maxRank": 10,
+      "maxRows": 16,
+      "acceptedSyndromes": 9996,
+      "images": 248346,
+      "bins": 671,
+      "mass": "1969725982354616453431296",
+      "zero": "1370133050418933090222080"
+    },
+    "01": {
+      "mode": "upper",
+      "k": 72,
+      "requests": 265282,
+      "nonideal": 197760,
+      "rankSum": 35617,
+      "maxRank": 9,
+      "maxRows": 15,
+      "acceptedSyndromes": 10626,
+      "images": 237986,
+      "bins": 611,
+      "mass": "2053708345971584530382848",
+      "zero": "1359607802008646048546816"
+    }
+  },
+  "scope": "All central local profiles replayed through actual fixed reader roles, physical padded endpoint matching and actual affine chart at four actual b=144 orientation contexts; direct enumeration of affine image; exact equality to pinned occupancy input for all modes including both same orientations. General arity transport is algebraic.",
+  "elapsed_ms": 50062
+}
