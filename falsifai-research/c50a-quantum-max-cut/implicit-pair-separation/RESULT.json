@@ -1,0 +1,28 @@
+{
+  "matrices": 480,
+  "pairChecks": 7200,
+  "subsetChecks": 445380,
+  "violations": 5966,
+  "feasible": 1234,
+  "empty": 194,
+  "ties": 78,
+  "witness": {
+    "n": 7,
+    "tri": 35,
+    "triple": 210,
+    "stars": 7,
+    "schur": "1529/5250",
+    "oldCommonExcess": "11/10",
+    "requiredCommonUpper": "1",
+    "newLhs": "47/20",
+    "newRhs": "3/2"
+  },
+  "scalar": {
+    "coarseUAtThird": "62239381/218700000",
+    "endpointMargin": "1052339683429/136687500000000000",
+    "derivativeUpper": "-156817/200000",
+    "normalizedEnergyMargin": "7/5000000",
+    "derivativeControls": 256
+  },
+  "negativeControls": 3
+}
