@@ -1,0 +1,42 @@
+{
+  "result": {
+    "matrixChecks": 3993600,
+    "weightSum": 503316504,
+    "m": 7680,
+    "D": 16777216,
+    "minDegree": 76,
+    "minRoot": 3258,
+    "maxDegree": 171,
+    "maxRoot": 2502,
+    "fractionalOrderedEntries": 870772,
+    "B": "43133078093193858132940512814247320603077851983207056817218843229588995277024",
+    "H": "1431146395439970836160557304038589125760067298740361308753163627285517220970496",
+    "results": [
+      {
+        "root": 800,
+        "degree": 94,
+        "rootedPairs": 4465,
+        "terms": 5458560,
+        "literal": 3,
+        "eigenScaled": null,
+        "krylov": 0,
+        "bestK": null,
+        "L": "-148995127968210906887064121142003113201754814045505124743249920",
+        "M": "138614427901870727349578992541625936482843454612927676416000",
+        "delta": "-148856513540309036159714542149461487265271970590892197066833920",
+        "deltaApprox": -1.0401208011605741e-16,
+        "numerator": "43133078093193709276426972505211160888535702521719791545248252337391928443104",
+        "denominator": "1431146395439970836160557304038589125760067298740361308753163627285517220970496",
+        "strictImprovement": true,
+        "amplitudesCount": 94
+      }
+    ]
+  },
+  "sourcePin": "7a90379e6ccdb4b74fc9b5367e3d151960dbc837",
+  "sourceSHA256": "e4d5bdc7354c459ba86031847f290802dabd7769ef77b91ee63004b6ac0e8222",
+  "verifierBlob": "28c2bdb7121c05b382dce7100afe9213a365ac3c",
+  "witnessBlob": "b8d1fdbb69b1615aac113f03f8f9502905502cb1",
+  "verifyMs": 1406,
+  "totalMs": 16905,
+  "scope": "Exact grouped limb evaluator of the frozen vector, no numeric search. Author-side; no full base recount, native receipt or third party review."
+}

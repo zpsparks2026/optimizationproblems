@@ -1,0 +1,59 @@
+{
+  "result": {
+    "matrixChecks": 3993600,
+    "root": 800,
+    "amplitudes": 94,
+    "pairs": 4465,
+    "literalTerms": 34291200,
+    "nonbinaryProducts": 665522,
+    "L": "-148995127968210906887064121142003113201754814045505124743249920",
+    "M": "138614427901870727349578992541625936482843454612927676416000",
+    "delta": "-148856513540309036159714542149461487265271970590892197066833920",
+    "rawNumerator": "43133078093193709276426972505211160888535702521719791545248252337391928443104",
+    "rawDenominator": "1431146395439970836160557304038589125760067298740361308753163627285517220970496",
+    "reducedNumerator": "1347908690412303414888342890787848777766740703803743485789007885543497763847",
+    "reducedDenominator": "44723324857499088630017415751205910180002103085636290898536363352672413155328",
+    "outwardNumerator": "301388301229194",
+    "outwardDenominator": "10000000000000000",
+    "exactImprovementNumerator": "6657358212217952781755474939576154756741956977693931331017864998814538017526776867329221328746075126473325495964170012206904022646139125760",
+    "exactImprovementDenominator": "64005625161900668042069024700103484219648469213180752928695531165422079859476251376775224176240849807787367540641973521686762389164204317771845025753202688",
+    "sourceBaseRecount": false,
+    "strictImprovement": true
+  },
+  "controls": {
+    "tested": 40,
+    "tuples": 163840,
+    "nonzero": 38
+  },
+  "negativeControls": [
+    [
+      "duplicate amplitude",
+      "Error: amplitude id"
+    ],
+    [
+      "invalid capacity",
+      "Error: capacity"
+    ],
+    [
+      "source hash pin",
+      "Error: candidate identity"
+    ],
+    [
+      "changed amplitude",
+      "Error: correction mismatch"
+    ],
+    [
+      "false endpoint",
+      "Error: endpoint mismatch"
+    ]
+  ],
+  "sourcePin": "7a90379e6ccdb4b74fc9b5367e3d151960dbc837",
+  "sourceSHA256": "e4d5bdc7354c459ba86031847f290802dabd7769ef77b91ee63004b6ac0e8222",
+  "sourceBlob": "1c7a8a7f1277c7c61ddb53f8a0c137675174b095",
+  "verifierBlob": "5ec3d2f31bca143bfeff8d992ccbf61e22272629",
+  "witnessBlob": "b8d1fdbb69b1615aac113f03f8f9502905502cb1",
+  "loaderBlob": "ef64fd1cde69d20513b51f335f5145b2d7695c22",
+  "verifyMs": 11320,
+  "totalMs": 26879,
+  "independentScope": "Second separately implemented author-side arithmetic engine; full literal weighted coefficient sum; inherited exact Du base density; actual source pin verified and actual witness replayed. No external independent review of new split, native receipt or Governor release."
+}
