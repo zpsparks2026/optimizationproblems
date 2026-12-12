@@ -1,0 +1,19 @@
+{
+  "cases": 27,
+  "retained_slots_compared": 493982,
+  "separate_producer_shards": 69,
+  "large_n1401_output_sha256": "075e5c7eb815968d36d582e27ffbda25d40edaed810d65f0fb1ff8e6e8048c6a",
+  "controls": [
+    "bad pin",
+    "missing shard",
+    "reversed",
+    "plan mutation",
+    "profile mutation",
+    "shard mutation",
+    "partial producer",
+    "poisoned ordinal",
+    "false pair digest",
+    "bad producer digest"
+  ],
+  "scope": "synthetic C++ producer transport only; no production pairs"
+}

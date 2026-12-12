@@ -1,0 +1,12 @@
+{
+  "N": 1401,
+  "M": 2100,
+  "structural_pairs": 2208151,
+  "retained_slots": 492102,
+  "shards": 8,
+  "profile_bytes": 120747982,
+  "shard_bytes": 112201764,
+  "output_sha256": "3176b795891aa074f28287c20e2d5c5aa7c6c99c1ce3a881627ff706531cbae4",
+  "late_corruption_rejected": true,
+  "status": "SYNTHETIC STRUCTURE ONLY; no computed pair evidence"
+}
