@@ -1,0 +1,8 @@
+# Observed local results
+G090 original five exact blobs recovered (see REVIEW.md and commit d4067076b534345019a936c04871034e7bff8700). Replayed constants.py and original amplitude.py (12 endpoint checks min242 bits). Original greedy mesh regeneration tool-timeout after partial prefix; new direct frozen-row check complete, no assertion failures.
+```
+rows=1161 max_n=2089461 sieve_limit=58504911 primes=3478587 direct_prime_predicates=512719528 deletions=29539154 tighter_rows=739 minimum_integer_margin=20120 end=118142989
+```
+G091 exact endpoints: [r,p,integer floor margin] = [1,1,23874],[1,2,15006],[1,5/2,10572],[2,5/2,8907],[2,3,17256],[2,19/5,4401],[3,19/5,9096],[3,4,11306],[3,112/25,882],[4,112/25,2917],[4,5,2328],[4,1017/200,143].
+Control: 636 modular residue zeros; 4425 nondeletion nonzero controls; first bad unconditional deletion [1,11,0,5]; 103423 primitive return checks; 202785 rational surrogate shift checks; tiny-gap control [80,79,39,1,-1]. Not a physical cycle test at extreme m.
+SHA256 replay_mesh.cpp 410522d5dd422e2e4660a9eb7cba92661516ab3d01ac27d20d07ddb476cd18ef; amplitude_near_return.py 2e0f4f55575852d777dccd0e8bb0354631ea0590334e69de6c6a948b269957b9. Actual local output SHA256 amplitude_results.json 3d1a01f7b30311bcdcd5ca2a7a0a0dc4f1157932d159675c402fe753cc6c4fa3; mesh_direct_results.txt 3b72b9da4f85e289274bfd0ac511388739fedae538cc0c60b6c1b3c06d9c21e7. No native receipt.
