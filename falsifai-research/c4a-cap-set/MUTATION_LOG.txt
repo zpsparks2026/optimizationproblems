@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/mnt/data/c4a-short-replay/ordinary-short-replay.py", line 162, in <module>
+    if __name__=='__main__':print(json.dumps(run(sys.argv[1]),indent=2))
+                                             ~~~^^^^^^^^^^^^^
+  File "/mnt/data/c4a-short-replay/ordinary-short-replay.py", line 153, in run
+    data=Path(path).read_bytes();assert blob(data)==SOURCE,'source blob mismatch'
+                                        ^^^^^^^^^^^^^^^^^^
+AssertionError: source blob mismatch
+
+exit=1
