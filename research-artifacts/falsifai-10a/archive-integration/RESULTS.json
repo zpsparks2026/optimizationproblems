@@ -1,0 +1,96 @@
+{
+  "source_blob_matches": 8,
+  "producer_bridge_links": 2,
+  "panel_pass": 768,
+  "tail_matches": 11,
+  "near": "1707258229/100000000000000",
+  "far": "28505329/50000000000000",
+  "published_head": "88263349/100000000",
+  "gamma": "88261584731113/100000000000000",
+  "strict_margin": "20628673653144974963/25000000000000000000000000",
+  "adverse_controls": [
+    {
+      "label": "byte mutation conventional/energy.tsv",
+      "error": "Error: source identity: conventional/energy.tsv"
+    },
+    {
+      "label": "missing conventional/energy.tsv",
+      "error": "Error: source identity: conventional/energy.tsv"
+    },
+    {
+      "label": "byte mutation conventional/analytic-results.json",
+      "error": "Error: source identity: conventional/analytic-results.json"
+    },
+    {
+      "label": "missing conventional/analytic-results.json",
+      "error": "Error: source identity: conventional/analytic-results.json"
+    },
+    {
+      "label": "byte mutation panel-bridge/fresh_all70.tsv",
+      "error": "Error: source identity: panel-bridge/fresh_all70.tsv"
+    },
+    {
+      "label": "missing panel-bridge/fresh_all70.tsv",
+      "error": "Error: source identity: panel-bridge/fresh_all70.tsv"
+    },
+    {
+      "label": "byte mutation panel-bridge/FRESH_ANALYTIC_ALLOWANCE.json",
+      "error": "Error: source identity: panel-bridge/FRESH_ANALYTIC_ALLOWANCE.json"
+    },
+    {
+      "label": "missing panel-bridge/FRESH_ANALYTIC_ALLOWANCE.json",
+      "error": "Error: source identity: panel-bridge/FRESH_ANALYTIC_ALLOWANCE.json"
+    },
+    {
+      "label": "byte mutation panel-bridge/panel_bridge.mjs",
+      "error": "Error: source identity: panel-bridge/panel_bridge.mjs"
+    },
+    {
+      "label": "missing panel-bridge/panel_bridge.mjs",
+      "error": "Error: source identity: panel-bridge/panel_bridge.mjs"
+    },
+    {
+      "label": "byte mutation fresh-panel/gate_input.json",
+      "error": "Error: source identity: fresh-panel/gate_input.json"
+    },
+    {
+      "label": "missing fresh-panel/gate_input.json",
+      "error": "Error: source identity: fresh-panel/gate_input.json"
+    },
+    {
+      "label": "byte mutation direct-panel/direct_replay.mjs",
+      "error": "Error: source identity: direct-panel/direct_replay.mjs"
+    },
+    {
+      "label": "missing direct-panel/direct_replay.mjs",
+      "error": "Error: source identity: direct-panel/direct_replay.mjs"
+    },
+    {
+      "label": "byte mutation fresh-panel/results.json",
+      "error": "Error: source identity: fresh-panel/results.json"
+    },
+    {
+      "label": "missing fresh-panel/results.json",
+      "error": "Error: source identity: fresh-panel/results.json"
+    },
+    {
+      "label": "actual panel CLI pinned gate mutation",
+      "error": "Error: wrong pinned blob fresh-panel/gate_input.json"
+    },
+    {
+      "label": "negative tail",
+      "error": "Error: negative tail"
+    },
+    {
+      "label": "inflated near",
+      "error": "Error: strict endpoint fails"
+    }
+  ],
+  "sha1_vectors": 2,
+  "panel_summary": {
+    "worstPanel": 426,
+    "worstRatioUpper": "9999999998064266604139277260",
+    "maxRadiusUpper": "8738646898314958120572574856"
+  },
+  "scope": "Actual pinned JS CLI bodies executed with in-memory filesystem and SHA-1 adapter; Python wrapper semantics independently reproduced, not OS Python/Node subprocess execution. Archived outputs only, no primitive or full energy production, independent human review or native receipt."
+}
