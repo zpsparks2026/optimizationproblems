@@ -1,0 +1,49 @@
+{
+  "source_blob": "6a6d7b7193a7d785686f0f36d2a7d7d2e9e7c72a",
+  "source_commit": "aed5011f71082ab1373bdd8692801dd6cb0ec608",
+  "competitor_PR": "https://github.com/teorth/optimizationproblems/pull/717",
+  "competitor_proof_commit": "87af9f6cb9a400ddaacdbcd82c22441b4f626331",
+  "result": {
+    "degree": 403,
+    "ordered_intervals": 404,
+    "even_zeros": 202,
+    "pinho_head_lower_matches": true,
+    "machin_decimal_bracket": true,
+    "head_lower_floor18": "0.882633491100013648",
+    "head_upper_floor18": "0.882633491419574107",
+    "head_upper_exact": "34591347844340578029104930873436342850092626096184308450337580668257687027362408510087826985213448996382302560912295139241036018641445631210380503445615749907381055553651474893693130202212714046939122841/39191066485258739495582803211213116836177854260974927689867324404930562930532401964915294470471057677470020717800991369135822596029816596680341771026342219486499009066287015365002034290763159969980219392",
+    "zero_tail_method_floor18": "1.779669978609720777",
+    "competitor_required_head_floor18": "0.882634021400585471",
+    "head_deficit_floor18": "0.000000529981011363",
+    "comparison_deficit_floor18": "0.000001886381457628",
+    "comparison_deficit_exact": "180491457818560547063340298072759367627811725365314465204098827330719305902278097896378648694264265689238602590935931798964841315802704752706042260735160921632637648387225787220485817275780212241107788234216675193/95681314661276219471637703152375773525824839504333319555340147472975007154620121984656480640798480657885792768068826584804254384838419425489115651919780809293210471353239783605961997780183496020459520000000000000000000",
+    "old_candidate_minus_competitor": "18556451/500000000000",
+    "competitor_reported_gamma": "882634023498591/1000000000000000",
+    "competitor_reported_margin_exact": "373375521225581/50000000000000000000000",
+    "competitor_reported_tail_cutoff_margin_exact": "2147918641994713513667727807/4000000000000000000",
+    "scope": "conditional fixed Peng witness and absolute-coefficient transfer obstruction; competitor reported scalar constants only; not validation of competitor witness or a lower bound on KG"
+  },
+  "rejected": [
+    {
+      "name": "wrong degree",
+      "error": "Error: degree"
+    },
+    {
+      "name": "nonzero even",
+      "error": "Error: even"
+    },
+    {
+      "name": "inverted interval",
+      "error": "Error: interval"
+    },
+    {
+      "name": "negative allowance",
+      "error": "Error: error"
+    },
+    {
+      "name": "altered reported head",
+      "error": "Error: head lower"
+    }
+  ],
+  "execution": "Actual BigInt function executed against connector-fetched pinned Pinho JSON; CLI wrapper not executed."
+}
