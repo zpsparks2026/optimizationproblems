@@ -1,0 +1,16 @@
+{
+  "exact_weight_checks": 391425,
+  "exact_row_checks": 131325,
+  "exact_transfer_checks": 1526,
+  "exact_dyadic_checks": 1012,
+  "noncommutative_lift_identities": 65,
+  "noncommutative_cancellation_identities": 160,
+  "noncommutative_matrix_entries": 645,
+  "negative_controls": 7,
+  "log2_lower": "842/1215",
+  "beta_lower_bound": "136/125",
+  "beta_upper_bound": "108831/100000",
+  "asymptotic_upper_rational": "935625/2312",
+  "asymptotic_lower_for_this_majorant": "11176960000000/27636435309",
+  "scope": "Exact rational arithmetic and free-word identities; no finite-dimensional Cuntz witness, external independent review, native execution, or kernel certification."
+}
