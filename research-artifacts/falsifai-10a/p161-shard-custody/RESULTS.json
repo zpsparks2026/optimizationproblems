@@ -1,0 +1,104 @@
+{
+  "status": "PASS_SCOPED_SYNTHETIC",
+  "sha256_vectors": 3,
+  "cases": 61,
+  "entries": 3960,
+  "shardInvariance": 61,
+  "rejected": [
+    [
+      "untrusted plan",
+      "Error: untrusted plan"
+    ],
+    [
+      "profile corruption",
+      "Error: profile identity"
+    ],
+    [
+      "shard corruption",
+      "Error: shard identity"
+    ],
+    [
+      "reversed",
+      "Error: shard identity"
+    ],
+    [
+      "missing",
+      "Error: shard count"
+    ],
+    [
+      "gap",
+      "Error: range/manifest"
+    ],
+    [
+      "overlap",
+      "Error: range/manifest"
+    ],
+    [
+      "truncated manifest",
+      "Error: incomplete coverage"
+    ],
+    [
+      "wrong producer",
+      "Error: shard binding"
+    ],
+    [
+      "wrong pair input",
+      "Error: shard binding"
+    ],
+    [
+      "wrong profile",
+      "Error: shard binding"
+    ],
+    [
+      "wrong ordinal",
+      "Error: shard binding"
+    ],
+    [
+      "short cells",
+      "Error: acc shape"
+    ],
+    [
+      "width",
+      "Error: integer width"
+    ],
+    [
+      "negative zero",
+      "Error: integer encoding"
+    ],
+    [
+      "number not string",
+      "Error: integer encoding"
+    ],
+    [
+      "extra schema key",
+      "Error: schema"
+    ],
+    [
+      "duplicate plan key",
+      "Error: noncanonical/duplicate keys"
+    ],
+    [
+      "bad zero mode under rehashed profile",
+      "Error: C zero mode"
+    ],
+    [
+      "bad parity under rehashed profile",
+      "Error: parity"
+    ]
+  ],
+  "production_shape": {
+    "N": 1401,
+    "M": 2100,
+    "pairs": 2208151,
+    "slots": 492102,
+    "cell_bound_bits": 106
+  },
+  "limitations": [
+    "No production pair arrays or producer execution",
+    "A pin authenticates bytes relative to an external admitted expected digest; not independently authenticated signature or proof of producer arithmetic",
+    "Isolate execution; Node filesystem adapter not yet run"
+  ],
+  "source_sha256": "4434ea4ad9d8d2193d6deed51f1c6daef009b2da9dea248b185ad4df9a8c3b1b",
+  "test_sha256": "8e5281d279d586afda914bb87153013741374055d67f66d6531a64147749a61e",
+  "cli_sha256": "72daeb45a91fbabfac44a63d63abae11b923a11d3a7d147ccd0a6afcf6753322"
+}
