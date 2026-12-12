@@ -1,0 +1,73 @@
+{
+  "scope": "new positive-bin interval energy bounds; inherited far proof and error allowances still subject to review; actual head absent",
+  "panels": 768,
+  "exact_average_brackets": 320,
+  "old_sum_sq": "60240039066254",
+  "weighted_sum_numerator": "244468235413506666097422272184289783081186240586059071823987694423232952406458367199123104988599577297533370061876593225729309531630854280105510758400",
+  "weighted_sum_denominator": "7638863959186136290796362612814091536033915305214881435540470669541748979869295468085248000000000000000000000000000000000000000000000000",
+  "weighted_sum_approx": 32003218897427.902,
+  "left_weighted_sum_approx": 32055883441715.27,
+  "far_support": "25/32",
+  "positive_frequency_energy": "at most full energy; NO factor 1/2",
+  "scale": "1000000000000000000",
+  "rows": [
+    {
+      "N": 1001,
+      "old_near_units": "1444422873725",
+      "old_far_units": "335748181279",
+      "old_total_units": "1780171055004",
+      "new_near_units": "1052806520002",
+      "new_far_units": "296762269692",
+      "new_total_units": "1349568789694",
+      "new_approx": 0.000001349568789694
+    },
+    {
+      "N": 1101,
+      "old_near_units": "1035042093060",
+      "old_far_units": "76742938728",
+      "old_total_units": "1111785031788",
+      "new_near_units": "754418310505",
+      "new_far_units": "67831815478",
+      "new_total_units": "822250125983",
+      "new_approx": 8.22250125983e-7
+    },
+    {
+      "N": 1201,
+      "old_near_units": "763507139588",
+      "old_far_units": "19944596523",
+      "old_total_units": "783451736111",
+      "new_near_units": "556502745317",
+      "new_far_units": "17628699312",
+      "new_total_units": "574131444629",
+      "new_approx": 5.74131444629e-7
+    },
+    {
+      "N": 1401,
+      "old_near_units": "445328156549",
+      "old_far_units": "1832106742",
+      "old_total_units": "447160263291",
+      "new_near_units": "324589422727",
+      "new_far_units": "1619368877",
+      "new_total_units": "326208791604",
+      "new_approx": 3.26208791604e-7
+    },
+    {
+      "N": 1603,
+      "old_near_units": "277936958195",
+      "old_far_units": "227128835",
+      "old_total_units": "278164087030",
+      "new_near_units": "202581838782",
+      "new_far_units": "200755425",
+      "new_total_units": "202782594207",
+      "new_approx": 2.02782594207e-7
+    }
+  ],
+  "scalar": {
+    "target": "1.77966890",
+    "threshold_scaled_1e18": "882634026360126314",
+    "conditional_total_error_scaled_1e18": "51143112900",
+    "required_head_scaled_1e18": "882634403712030818",
+    "diagnostic_head_scaled_1e18": "882634631864505000",
+    "diagnostic_headroom_scaled_1e18": "228152474182"
+  }
+}

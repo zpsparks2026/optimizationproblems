@@ -1,0 +1,1 @@
+PASS 2000 rational interval trials; 300 sin/cos/exp trials; 50 grouped Bell comparisons; 100 exact packed convolution comparisons
