@@ -1,0 +1,17 @@
+{
+  "small_fraction_cases": 56,
+  "dense_production_entries": 492102,
+  "dense_seconds": 0.7986351930001092,
+  "production_prefix_controls": 4,
+  "production_sparse_exact_cases": 2,
+  "invalid_controls": 11,
+  "max_small_l1_error_Q": 14.72448390462437,
+  "production_rounds": 492102,
+  "production_error_Q": 331162,
+  "production_error_normalized": 7.180931196892892e-14,
+  "production_error_gamma": 1.1281242910318733e-13,
+  "production_peak": 4698538668551520,
+  "production_matrix_mass": 541888375662926499,
+  "candidate_mass": 999998991214846427,
+  "source_sha256": "4a5a3688d6c45ef7f2df608ceba471fd9596e0f8f3ba0ce6b34bf88253a6f410"
+}

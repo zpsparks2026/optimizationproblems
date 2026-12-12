@@ -1,0 +1,14 @@
+{
+  "small_exact_cases": 60,
+  "small_exact_entries": 4800,
+  "shard_invariance_cases": 61,
+  "full_shape_entries": 492102,
+  "full_shape_pairs": 6,
+  "full_shape_seconds": 0.9827556650000133,
+  "full_shape_prefix_controls": 4,
+  "full_shape_fraction_controls": 957,
+  "invalid_cli_controls": 10,
+  "composition_pipeline": "synthetic PASS",
+  "max_small_error_Q": 73.64448824374999,
+  "aggregate_sha256": "0906a7b9d540e395d26abdd9fc9ab5592887873e3b98cede2559ab449832b014"
+}

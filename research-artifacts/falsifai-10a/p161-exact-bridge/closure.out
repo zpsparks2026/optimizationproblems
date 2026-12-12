@@ -1,0 +1,5 @@
+{"target": "17796689/10000000", "minimum_head_lower_Q": 2591317922656436750, "minimum_normalized_head": 0.5619025042689466, "minimum_scaled_head": 0.8826343897225151, "primitive_allowance": "1/100000000"}
+{"target": "1112293/625000", "minimum_head_lower_Q": 2591318068263128055, "minimum_normalized_head": 0.5619025358423648, "minimum_scaled_head": 0.8826344393179244, "primitive_allowance": "1/100000000"}
+{"target": "8898343/5000000", "minimum_head_lower_Q": 2591318359476559755, "minimum_normalized_head": 0.5619025989892119, "minimum_scaled_head": 0.8826345385087598, "primitive_allowance": "1/100000000"}
+{"target": "3559337/2000000", "minimum_head_lower_Q": 2591318505083300150, "minimum_normalized_head": 0.5619026305626408, "minimum_scaled_head": 0.8826345881041859, "primitive_allowance": "1/100000000"}
+{"pair_fft_normalized": "3675512625/144115188075855872", "aggregation_normalized": "20510723703112211/30223145490365729367654400", "total_normalized": 2.6182635067212405e-08, "total_scaled": 4.11275869893885e-08, "diagnostic_head_Q": 2591318633558805461, "diagnostic_only_max_primitive_normalized": 1.6415237851637844e-07}

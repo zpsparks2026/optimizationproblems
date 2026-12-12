@@ -1,0 +1,12 @@
+{
+  "q_node_l2": 4.5232914636095245e-16,
+  "q_fft_scalar_error_Q": 45.0,
+  "q_retained_fourier_l21": 2.244823684577346e-12,
+  "p_vector_l2": 1.7521357628669243e-14,
+  "linear_vector_l2": 1.1653655471177693e-14,
+  "finite_vector_l2": 1.6308524409398346e-11,
+  "total_vector_l2": 1.9308524409398346e-11,
+  "normalized_matrix_l1": 3.861704881916951e-11,
+  "planning_upper": "1/10000000000",
+  "status": "CONDITIONAL: actual grid/assembly guards not supplied"
+}
