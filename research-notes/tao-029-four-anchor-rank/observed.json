@@ -1,0 +1,31 @@
+{
+  "boundary": {
+    "rank": 5,
+    "principal_minors": 255,
+    "common_neighbors": 4
+  },
+  "strict": {
+    "rank": 5,
+    "principal_minors": 63,
+    "common_neighbors": 2
+  },
+  "integer_strict_tests": 117648,
+  "identity_checks": 352944,
+  "boundary_nonzero_equalities": 60,
+  "below_threshold_negative_controls": 60,
+  "D5": {
+    "pairs": 780,
+    "cliques": [
+      1,
+      40,
+      240,
+      400,
+      160,
+      0,
+      0
+    ],
+    "links": {
+      "0": 160
+    }
+  }
+}
