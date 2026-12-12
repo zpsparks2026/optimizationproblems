@@ -1,0 +1,457 @@
+[
+  {
+    "terms": 12,
+    "passed": 6,
+    "overshoot_rejected": 4,
+    "rows": [
+      {
+        "kind": "u",
+        "degree": 1,
+        "lower": 84377,
+        "slack_floor_1e12": 1346836,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "u",
+        "degree": 3,
+        "lower": 8664,
+        "slack_floor_1e12": -1325524527,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "u",
+        "degree": 5,
+        "lower": 2827,
+        "slack_floor_1e12": -1958827305,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "u",
+        "degree": 7,
+        "lower": 1321,
+        "slack_floor_1e12": -4044512012,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "t",
+        "degree": 0,
+        "lower": 72049,
+        "slack_floor_1e12": 4089543,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "t",
+        "degree": 2,
+        "lower": 13559,
+        "slack_floor_1e12": -1236183520,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "t",
+        "degree": 4,
+        "lower": 4694,
+        "slack_floor_1e12": -4204404266,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "t",
+        "degree": 6,
+        "lower": 2395,
+        "slack_floor_1e12": -7047881830,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "p",
+        "degree": 1,
+        "lower": 78539,
+        "slack_floor_1e12": 8163397,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "p",
+        "degree": 3,
+        "lower": 9817,
+        "slack_floor_1e12": 4770424,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "p",
+        "degree": 5,
+        "lower": 3681,
+        "slack_floor_1e12": 5538909,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "p",
+        "degree": 7,
+        "lower": 1917,
+        "slack_floor_1e12": 4759848,
+        "upper_rejects_plus_one_unit": true
+      }
+    ]
+  },
+  {
+    "terms": 16,
+    "passed": 6,
+    "overshoot_rejected": 4,
+    "rows": [
+      {
+        "kind": "u",
+        "degree": 1,
+        "lower": 84377,
+        "slack_floor_1e12": 5096018,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "u",
+        "degree": 3,
+        "lower": 8664,
+        "slack_floor_1e12": -82129533,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "u",
+        "degree": 5,
+        "lower": 2827,
+        "slack_floor_1e12": -135525554,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "u",
+        "degree": 7,
+        "lower": 1321,
+        "slack_floor_1e12": -323200927,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "t",
+        "degree": 0,
+        "lower": 72049,
+        "slack_floor_1e12": 5507086,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "t",
+        "degree": 2,
+        "lower": 13559,
+        "slack_floor_1e12": -83654869,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "t",
+        "degree": 4,
+        "lower": 4694,
+        "slack_floor_1e12": -288749400,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "t",
+        "degree": 6,
+        "lower": 2395,
+        "slack_floor_1e12": -630433493,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "p",
+        "degree": 1,
+        "lower": 78539,
+        "slack_floor_1e12": 8163397,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "p",
+        "degree": 3,
+        "lower": 9817,
+        "slack_floor_1e12": 4770424,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "p",
+        "degree": 5,
+        "lower": 3681,
+        "slack_floor_1e12": 5538909,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "p",
+        "degree": 7,
+        "lower": 1917,
+        "slack_floor_1e12": 4759848,
+        "upper_rejects_plus_one_unit": true
+      }
+    ]
+  },
+  {
+    "terms": 20,
+    "passed": 7,
+    "overshoot_rejected": 4,
+    "rows": [
+      {
+        "kind": "u",
+        "degree": 1,
+        "lower": 84377,
+        "slack_floor_1e12": 5263813,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "u",
+        "degree": 3,
+        "lower": 8664,
+        "slack_floor_1e12": 2503187,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "u",
+        "degree": 5,
+        "lower": 2827,
+        "slack_floor_1e12": -8794339,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "u",
+        "degree": 7,
+        "lower": 1321,
+        "slack_floor_1e12": -17945755,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "t",
+        "degree": 0,
+        "lower": 72049,
+        "slack_floor_1e12": 5563595,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "t",
+        "degree": 2,
+        "lower": 13559,
+        "slack_floor_1e12": -4335429,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "t",
+        "degree": 4,
+        "lower": 4694,
+        "slack_floor_1e12": -11987876,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "t",
+        "degree": 6,
+        "lower": 2395,
+        "slack_floor_1e12": -34448328,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "p",
+        "degree": 1,
+        "lower": 78539,
+        "slack_floor_1e12": 8163397,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "p",
+        "degree": 3,
+        "lower": 9817,
+        "slack_floor_1e12": 4770424,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "p",
+        "degree": 5,
+        "lower": 3681,
+        "slack_floor_1e12": 5538909,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "p",
+        "degree": 7,
+        "lower": 1917,
+        "slack_floor_1e12": 4759848,
+        "upper_rejects_plus_one_unit": true
+      }
+    ]
+  },
+  {
+    "terms": 24,
+    "passed": 11,
+    "overshoot_rejected": 11,
+    "rows": [
+      {
+        "kind": "u",
+        "degree": 1,
+        "lower": 84377,
+        "slack_floor_1e12": 5272028,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "u",
+        "degree": 3,
+        "lower": 8664,
+        "slack_floor_1e12": 8230676,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "u",
+        "degree": 5,
+        "lower": 2827,
+        "slack_floor_1e12": -205422,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "u",
+        "degree": 7,
+        "lower": 1321,
+        "slack_floor_1e12": 2950139,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "t",
+        "degree": 0,
+        "lower": 72049,
+        "slack_floor_1e12": 5566114,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "t",
+        "degree": 2,
+        "lower": 13559,
+        "slack_floor_1e12": 1036528,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "t",
+        "degree": 4,
+        "lower": 4694,
+        "slack_floor_1e12": 6789618,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "t",
+        "degree": 6,
+        "lower": 2395,
+        "slack_floor_1e12": 6646415,
+        "upper_rejects_plus_one_unit": false
+      },
+      {
+        "kind": "p",
+        "degree": 1,
+        "lower": 78539,
+        "slack_floor_1e12": 8163397,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "p",
+        "degree": 3,
+        "lower": 9817,
+        "slack_floor_1e12": 4770424,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "p",
+        "degree": 5,
+        "lower": 3681,
+        "slack_floor_1e12": 5538909,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "p",
+        "degree": 7,
+        "lower": 1917,
+        "slack_floor_1e12": 4759848,
+        "upper_rejects_plus_one_unit": true
+      }
+    ]
+  },
+  {
+    "terms": 28,
+    "passed": 12,
+    "overshoot_rejected": 12,
+    "rows": [
+      {
+        "kind": "u",
+        "degree": 1,
+        "lower": 84377,
+        "slack_floor_1e12": 5272454,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "u",
+        "degree": 3,
+        "lower": 8664,
+        "slack_floor_1e12": 8618143,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "u",
+        "degree": 5,
+        "lower": 2827,
+        "slack_floor_1e12": 375698,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "u",
+        "degree": 7,
+        "lower": 1321,
+        "slack_floor_1e12": 4364904,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "t",
+        "degree": 0,
+        "lower": 72049,
+        "slack_floor_1e12": 5566235,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "t",
+        "degree": 2,
+        "lower": 13559,
+        "slack_floor_1e12": 1399965,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "t",
+        "degree": 4,
+        "lower": 4694,
+        "slack_floor_1e12": 8060190,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "t",
+        "degree": 6,
+        "lower": 2395,
+        "slack_floor_1e12": 9430096,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "p",
+        "degree": 1,
+        "lower": 78539,
+        "slack_floor_1e12": 8163397,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "p",
+        "degree": 3,
+        "lower": 9817,
+        "slack_floor_1e12": 4770424,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "p",
+        "degree": 5,
+        "lower": 3681,
+        "slack_floor_1e12": 5538909,
+        "upper_rejects_plus_one_unit": true
+      },
+      {
+        "kind": "p",
+        "degree": 7,
+        "lower": 1917,
+        "slack_floor_1e12": 4759848,
+        "upper_rejects_plus_one_unit": true
+      }
+    ]
+  }
+]
