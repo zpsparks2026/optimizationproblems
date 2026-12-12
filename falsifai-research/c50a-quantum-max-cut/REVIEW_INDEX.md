@@ -25,3 +25,8 @@ As of December 11 the manuscript is publicly posted, author-side reproducible ev
 ## Shorter, weaker competitive fallback — December 11, 2026
 
 [Seven-coefficient proof](short-fallback/PROOF.md) and standalone `python3 short-fallback/verify.py` give a proposed 0.62319 general-graph bound via the same operator and finite algorithm theorem, using seven coarsely enclosed Hermite coefficients, 32 binomial terms and 76 positive exact Bernstein coefficients. It is not a separate record or a replacement for the stronger 0.62569 candidate. Human-contributor verification, candidate-specific native admission/execution, full kernel certification and external review remain pending. This supplement is a review aid, not an upstream submission.
+
+
+## Alternative shifted-Gaussian Laplace coefficient certificate — December 11, 2026
+
+[Derivation](laplace-coefficients/PROOF.md), [exact verifier](laplace-coefficients/verify.py), [result](laplace-coefficients/RESULT.json). Gaussian shifts and single/double Laplace transforms reduce the twelve coefficients of the stronger three-cell polynomial to 120 component-moment terms, using rational beta integrals and positive series tails. All twelve target lower integers are re-enclosed within their respective 10^-15-wide floor bins; three analytic normalization controls and twelve two-unit overshoot controls pass. Run `python3 laplace-coefficients/verify.py`. This is another mathematically distinct author-side coefficient calculation, not independent human verification, full native/kernel certification, a new endpoint, or upstream submission. The original physical operator, Gaussian transfer and finite polynomial-time proof remain dependencies.

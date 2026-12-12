@@ -1,0 +1,122 @@
+{
+  "verified": 12,
+  "moment_terms": 120,
+  "binomial_terms": 128,
+  "rows": [
+    {
+      "kind": "u",
+      "degree": 1,
+      "prior_lower": 843775272478878,
+      "lower_floor_1e15": 843775272478878,
+      "upper_ceil_1e15": 843775272478879,
+      "moment_terms": 3,
+      "slack_floor_1e20": 44164
+    },
+    {
+      "kind": "u",
+      "degree": 3,
+      "prior_lower": 86648646257136,
+      "lower_floor_1e15": 86648646257136,
+      "upper_ceil_1e15": 86648646257137,
+      "moment_terms": 9,
+      "slack_floor_1e20": 16290
+    },
+    {
+      "kind": "u",
+      "degree": 5,
+      "prior_lower": 28270417865409,
+      "lower_floor_1e15": 28270417865409,
+      "upper_ceil_1e15": 28270417865410,
+      "moment_terms": 18,
+      "slack_floor_1e20": 69267
+    },
+    {
+      "kind": "u",
+      "degree": 7,
+      "prior_lower": 13214467566529,
+      "lower_floor_1e15": 13214467566529,
+      "upper_ceil_1e15": 13214467566530,
+      "moment_terms": 30,
+      "slack_floor_1e20": 26739
+    },
+    {
+      "kind": "phi",
+      "degree": 1,
+      "prior_lower": 785398163397448,
+      "lower_floor_1e15": 785398163397448,
+      "upper_ceil_1e15": 785398163397449,
+      "moment_terms": 2,
+      "slack_floor_1e20": 30961
+    },
+    {
+      "kind": "phi",
+      "degree": 3,
+      "prior_lower": 98174770424681,
+      "lower_floor_1e15": 98174770424681,
+      "upper_ceil_1e15": 98174770424682,
+      "moment_terms": 4,
+      "slack_floor_1e20": 3870
+    },
+    {
+      "kind": "phi",
+      "degree": 5,
+      "prior_lower": 36815538909255,
+      "lower_floor_1e15": 36815538909255,
+      "upper_ceil_1e15": 36815538909256,
+      "moment_terms": 6,
+      "slack_floor_1e20": 38951
+    },
+    {
+      "kind": "phi",
+      "degree": 7,
+      "prior_lower": 19174759848570,
+      "lower_floor_1e15": 19174759848570,
+      "upper_ceil_1e15": 19174759848571,
+      "moment_terms": 8,
+      "slack_floor_1e20": 51537
+    },
+    {
+      "kind": "theta",
+      "degree": 0,
+      "prior_lower": 720495566241476,
+      "lower_floor_1e15": 720495566241476,
+      "upper_ceil_1e15": 720495566241477,
+      "moment_terms": 1,
+      "slack_floor_1e20": 84561
+    },
+    {
+      "kind": "theta",
+      "degree": 2,
+      "prior_lower": 135591426336315,
+      "lower_floor_1e15": 135591426336315,
+      "upper_ceil_1e15": 135591426336316,
+      "moment_terms": 5,
+      "slack_floor_1e20": 18084
+    },
+    {
+      "kind": "theta",
+      "degree": 4,
+      "prior_lower": 46948152385052,
+      "lower_floor_1e15": 46948152385052,
+      "upper_ceil_1e15": 46948152385053,
+      "moment_terms": 12,
+      "slack_floor_1e20": 21610
+    },
+    {
+      "kind": "theta",
+      "degree": 6,
+      "prior_lower": 23959632099996,
+      "lower_floor_1e15": 23959632099996,
+      "upper_ceil_1e15": 23959632099997,
+      "moment_terms": 22,
+      "slack_floor_1e20": 24214
+    }
+  ],
+  "controls": {
+    "isotropic_3D_first": true,
+    "planar_first": true,
+    "isotropic_theta_zero": true,
+    "overshoot_two_units_rejected": 12
+  },
+  "scope": "exact coefficient bounds by shifted Gaussian Laplace transform; full operator/algorithm proof remains a dependency"
+}
