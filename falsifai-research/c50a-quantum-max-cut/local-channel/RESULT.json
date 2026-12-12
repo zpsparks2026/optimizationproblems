@@ -1,0 +1,23 @@
+{
+  "graphCases": 194,
+  "pairCases": 1730,
+  "densityComponents": 55360,
+  "pauliChecks": 15570,
+  "traceChecks": 1730,
+  "outsideGateCancellationComponents": 32,
+  "negativeControls": 3,
+  "sharedSignYY": {
+    "numerator": "1152",
+    "denominator": "1250"
+  },
+  "independentSignYY": {
+    "numerator": "0",
+    "denominator": "2500"
+  },
+  "crossedSignYX": {
+    "numerator": "24",
+    "denominator": "25"
+  },
+  "seed": 123456789,
+  "execution": "exact BigInt V8; finite diagnostics only"
+}
