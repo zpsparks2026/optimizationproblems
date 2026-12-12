@@ -1,0 +1,57 @@
+{
+  "scope": "conditional on valid supplied energy caps",
+  "near": {
+    "sumSq": "28200371270042",
+    "count": 768,
+    "maxRadius": "8738624956298774517364663929/10000000000000000000000000000"
+  },
+  "far": {
+    "G": "84905869626413546734234950286325953286296",
+    "r": "6/125",
+    "admissibleRadii": 37
+  },
+  "thresholds": [
+    {
+      "N": 161,
+      "total": "671337.321714929113635958"
+    },
+    {
+      "N": 403,
+      "total": "0.447236081071326365"
+    },
+    {
+      "N": 601,
+      "total": "0.000918297801895894"
+    },
+    {
+      "N": 801,
+      "total": "0.000012783843355893"
+    },
+    {
+      "N": 1001,
+      "total": "0.000001324026227199"
+    },
+    {
+      "N": 1201,
+      "total": "0.000000542338251237"
+    },
+    {
+      "N": 1401,
+      "total": "0.000000306526838703"
+    },
+    {
+      "N": 1603,
+      "total": "0.000000190392349097"
+    },
+    {
+      "N": 2001,
+      "total": "0.000000087512450531"
+    }
+  ],
+  "firstOddUnderDiagnosticBudget": 985,
+  "execution": {
+    "near": "actual JS core, exact BigInt; standalone adapter unexecuted",
+    "far": "local Python fractions with exact p and verified cap sum; archive wrapper unexecuted",
+    "failed": "generalized exact detailed far panel script exceeded Code Mode time limit; replaced with global Cauchy + Bernstein bound"
+  }
+}
