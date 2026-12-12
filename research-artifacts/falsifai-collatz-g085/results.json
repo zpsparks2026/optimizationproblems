@@ -1,0 +1,212 @@
+{
+  "smallMasks": 1024,
+  "physicalTransitions": 56151,
+  "gapTransitions": 56151,
+  "denominatorChecks": 17178,
+  "modularRootChecks": 1042,
+  "smallDenominatorCountChecks": 288,
+  "denseWordChecks": 131070,
+  "modularTargets": 294,
+  "largeCases": [
+    {
+      "m": 865,
+      "k": 1371,
+      "q": 5,
+      "target": 0,
+      "r": 431,
+      "denominatorBits": 1362,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": true,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 865,
+      "k": 1371,
+      "q": 5,
+      "target": 1,
+      "r": 217,
+      "denominatorBits": 1364,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": false,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 865,
+      "k": 1371,
+      "q": 5,
+      "target": 4,
+      "r": 431,
+      "denominatorBits": 1364,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": true,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 1277,
+      "k": 2024,
+      "q": 13,
+      "target": 0,
+      "r": 629,
+      "denominatorBits": 2012,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": true,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 1277,
+      "k": 2024,
+      "q": 13,
+      "target": 1,
+      "r": 317,
+      "denominatorBits": 2016,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": false,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 1277,
+      "k": 2024,
+      "q": 13,
+      "target": 12,
+      "r": 629,
+      "denominatorBits": 2016,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": true,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 1424,
+      "k": 2257,
+      "q": 7,
+      "target": 0,
+      "r": 709,
+      "denominatorBits": 2248,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": false,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 1424,
+      "k": 2257,
+      "q": 7,
+      "target": 1,
+      "r": 357,
+      "denominatorBits": 2251,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": false,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 1424,
+      "k": 2257,
+      "q": 7,
+      "target": 6,
+      "r": 707,
+      "denominatorBits": 2251,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": false,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 2301,
+      "k": 3647,
+      "q": 25,
+      "target": 0,
+      "r": 1129,
+      "denominatorBits": 3633,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": true,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 2301,
+      "k": 3647,
+      "q": 25,
+      "target": 1,
+      "r": 567,
+      "denominatorBits": 3637,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": true,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 2301,
+      "k": 3647,
+      "q": 25,
+      "target": 24,
+      "r": 1129,
+      "denominatorBits": 3637,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": true,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 2966,
+      "k": 4701,
+      "q": 17,
+      "target": 0,
+      "r": 1469,
+      "denominatorBits": 4687,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": true,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 2966,
+      "k": 4701,
+      "q": 17,
+      "target": 1,
+      "r": 739,
+      "denominatorBits": 4691,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": true,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 2966,
+      "k": 4701,
+      "q": 17,
+      "target": 16,
+      "r": 1469,
+      "denominatorBits": 4691,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": true,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 4296,
+      "k": 6809,
+      "q": 31,
+      "target": 0,
+      "r": 2121,
+      "denominatorBits": 6794,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": true,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 4296,
+      "k": 6809,
+      "q": 31,
+      "target": 1,
+      "r": 1065,
+      "denominatorBits": 6799,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": false,
+      "exceptionalRateSufficientGuard": false
+    },
+    {
+      "m": 4296,
+      "k": 6809,
+      "q": 31,
+      "target": 30,
+      "r": 2123,
+      "denominatorBits": 6799,
+      "positiveGaps": true,
+      "gapRatioBelow201over100": true,
+      "exceptionalRateSufficientGuard": false
+    }
+  ],
+  "scalarControls": 5,
+  "negativeControls": 2
+}
