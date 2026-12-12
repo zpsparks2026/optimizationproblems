@@ -1,0 +1,20 @@
+# Source-custody and reproducibility qualification
+
+December 11, 2026 (US; December 12 UTC). Zach Sparks — falsIF.ai; author-side research documentation prepared with GPT-6.2. This is a correction to the source-access/provenance description, not a new mathematical claim, record, submission, or certification.
+
+The previously posted author-side endpoints are unchanged:
+
+| Construction | Upper endpoint | Historical package |
+| --- | --- | --- |
+| Original 1,920 sign modes | 0.03013883499930435 | [Dec 10 proof](https://github.com/zpsparks2026/optimizationproblems/tree/8a761cd600d8e2c35b58de63694c29a09558df1c/falsifai-research/c89a-ramsey-k4) |
+| 216 gauge-merged modes | 0.03013883485786785 | [Dec 11 proof](https://github.com/zpsparks2026/optimizationproblems/tree/34c50cd77dd2192f6763b5e58beaa0f00398926c/falsifai-research/c89a-ramsey-k4/merge-20261211) |
+
+The exact source of the base graphon is Rahim Iqbal's [PR #558](https://github.com/teorth/optimizationproblems/pull/558), [pinned original certificate](https://github.com/abdulrahimiqbal/rsi-library/tree/7bcba0f1b9a4c98c0a6dc98ffeec8c28388d8d98/examples/erdos_c89a). The original compressed witness has SHA-256 `c343f8e85b8d6619e93d3a7320f89339619c7d56b2226ee35b69f17aacf8ff4e`; automorphisms SHA-256 `37826c5a19b345c332c3c7c570da2d58328b0b78f8bd0b426af63463ad1d4fa7`.
+
+The previously published READMEs identified a [subdirectory LICENSE](https://github.com/abdulrahimiqbal/rsi-library/blob/7bcba0f1b9a4c98c0a6dc98ffeec8c28388d8d98/examples/erdos_c89a/LICENSE) as MIT. At present neither that page nor the original input repository can be retrieved through our available routes (HTTP 404 on repository/file requests). The historical license reference is preserved, but its text, scope and applicability to the certificate data cannot currently be independently revalidated. The access error does not establish deletion, license revocation, or absence of a valid historical license. Until actual rights evidence is recovered, do not rely on this package as a grant of permission to redistribute upstream data. No upstream matrix or automorphism bytes are redistributed in this correction.
+
+The earlier original base count and full 1,920-mode refinement calculations were executed on the pinned source by separate author-side evaluators. The merged refinement was also separately evaluated against the actual base, inheriting the earlier base sum. These are historical computational results, not a new source replay as of this notice. Current public reproducibility is unconfirmed pending restored lawful input access; the full fresh base recount, external independent review of our refinements, catalogue acceptance, and full native Lean/Governor release are outstanding. Previously reported native observations covered scoped arithmetic and mathematical identities only. The shorter supporting constructions are not additional records.
+
+**Source recovery requested:** If the original author can restore the pinned files, provide an authorized stable link, or supply a verifiable license/permission that expressly covers the graphon certificate and associated automorphism input, the existing replay commands can be used on SHA-256-matched data. A source holder may independently run the existing verifier without publishing any upstream bytes. Please preserve the original attribution and distinguish an independent finite density replay from the mathematical realization step and catalogue acceptance.
+
+The [catalogue](https://teorth.github.io/optimizationproblems/constants/89a.html) currently lists Iqbal's 0.0301388356* bound. [G. Du's open PR #697](https://github.com/teorth/optimizationproblems/pull/697) reports the stronger 0.0301388301229196* result; an [external exact finite-density replay](https://github.com/teorth/optimizationproblems/pull/697#issuecomment-7640995477) has been reported. Our historical improvements are not current best proposed bounds. No catalogue submission is made by this notice. Human contributor verification is still required.

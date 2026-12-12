@@ -1,5 +1,7 @@
 # Three-edge direct reviewer certificate (not a new record)
 
+**Source-custody update (December 11, 2026, US / December 12 UTC):** The pinned upstream graphon and its cited license page cannot currently be retrieved through our available access routes. See [source access, license qualification and replay status](../../../SOURCE_CUSTODY.md). These are historical author-side computational results, not newly independently verified or catalogue-accepted bounds. No upstream data is redistributed.
+
 Zach Sparks — falsIF.ai; December 11, 2026 (December 12 UTC). Author-side research and exact evaluation assisted by GPT-6.2. This is a much smaller supporting construction for the previously published sign-refinement improvement. It is **not** the strongest Sparks construction, a new world record, catalogue submission, independent external review, Lean certificate, or Governor release.
 
 The fixed zero-based base labels are 1503, 3167, 3461. Retain just one balanced sign coordinate at these three classes, with integer amplitudes A(1503,3167)=328893, A(1503,3461)=483172, A(3167,3461)=-355314, symmetrically and zero elsewhere. All three capacities were verified on the reconstructed pinned Iqbal matrix. Each of those classes splits into two equal halves; the other 3837 classes remain intact. Thus there are exactly 3843 weighted classes (not a minimal graphon claim).

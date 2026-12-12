@@ -1,5 +1,7 @@
 # A sign-mode refinement for the Ramsey multiplicity of K4
 
+**Source-custody update (December 11, 2026, US / December 12 UTC):** The pinned upstream graphon and its cited license page cannot currently be retrieved through our available access routes. See [source access, license qualification and replay status](SOURCE_CUSTODY.md). These are historical author-side computational results, not newly independently verified or catalogue-accepted bounds. No upstream data is redistributed.
+
 Zach Sparks — falsIF.ai — December 10, 2026. Author-side exact computational proof, awaiting external human review and full formal certification. Mathematical discovery and original exact book evaluator: GPT-6.2; separately implemented exact vertex-orbit recount and generic walk evaluator, and scoped formal identities: Claude. Research directed by Zach Sparks. No claim of novelty for sign refinement or of a catalogue-accepted record. Full native falsIF.ai witness certification and Governor release have not been obtained.
 
 ## Claim
@@ -47,7 +49,7 @@ The two base colours were recounted by the separate vertex-orbit method (all 128
 
 ## Reproduction
 
-Obtain the upstream matrix and automorphisms directly from Rahim Iqbal's pinned MIT-licensed certificate, not from this repository. No upstream raw data is republished here.
+Obtain the upstream matrix and automorphisms directly from Rahim Iqbal's pinned certificate, when lawful access is restored, not from this repository. No upstream raw data is republished here.
 
     pin=7bcba0f1b9a4c98c0a6dc98ffeec8c28388d8d98
     root=https://raw.githubusercontent.com/abdulrahimiqbal/rsi-library/$pin/examples/erdos_c89a
@@ -71,6 +73,6 @@ All eight book witness files, original per-mode totals and both independent eval
 
 ## Provenance and limits
 
-Base: [Rahim Iqbal, RSI Library, 5 Dec 2026](https://github.com/abdulrahimiqbal/rsi-library/tree/7bcba0f1b9a4c98c0a6dc98ffeec8c28388d8d98/examples/erdos_c89a), [MIT license and provenance](https://github.com/abdulrahimiqbal/rsi-library/blob/7bcba0f1b9a4c98c0a6dc98ffeec8c28388d8d98/examples/erdos_c89a/LICENSE). Credit O. Aslam, J. SK, L. Van Seters and M. Jothimani, O. Parczyk, S. Pokutta, C. Spiegel and T. Szabo; prior balanced sign-refinement work includes Van Seters–Jothimani, D. Koshta and I. Staroselets. See [catalogue history](https://teorth.github.io/optimizationproblems/constants/89a.html).
+Base: [Rahim Iqbal, RSI Library, 5 Dec 2026](https://github.com/abdulrahimiqbal/rsi-library/tree/7bcba0f1b9a4c98c0a6dc98ffeec8c28388d8d98/examples/erdos_c89a), [historically cited subdirectory license (presently inaccessible; applicability not revalidated)](https://github.com/abdulrahimiqbal/rsi-library/blob/7bcba0f1b9a4c98c0a6dc98ffeec8c28388d8d98/examples/erdos_c89a/LICENSE). Credit O. Aslam, J. SK, L. Van Seters and M. Jothimani, O. Parczyk, S. Pokutta, C. Spiegel and T. Szabo; prior balanced sign-refinement work includes Van Seters–Jothimani, D. Koshta and I. Staroselets. See [catalogue history](https://teorth.github.io/optimizationproblems/constants/89a.html).
 
 Prior native falsIF.ai observation runs 48191921858 (finite endpoint arithmetic), 48231016506 (universal per-K4 sign identity) and 48232214068 (universal refinement density identity) reported supported scoped cases; not full actual-witness certification, independent external review, or Governor release. The full dense/mixed kernel evaluations remain ongoing. These private run IDs are provenance, not publicly replayable native receipts. This package is a conventional computational proof offered for review, not an externally independently verified result. Human contributor review of references and submission is still pending. No automated acceptance is asserted.
