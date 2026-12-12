@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact BigInt sparse computational basis",
+  "counts": {
+    "localColumns": 8,
+    "starColumns": 2032,
+    "pairColumns": 1016,
+    "tripletSandwichColumns": 1016,
+    "starSharpness": 7,
+    "negativeControls": 21
+  },
+  "rows": [
+    {
+      "m": 1,
+      "dimension": 8,
+      "starColumns": 16,
+      "pairColumns": 8,
+      "scale": 4
+    },
+    {
+      "m": 2,
+      "dimension": 16,
+      "starColumns": 32,
+      "pairColumns": 16,
+      "scale": 6
+    },
+    {
+      "m": 3,
+      "dimension": 32,
+      "starColumns": 64,
+      "pairColumns": 32,
+      "scale": 8
+    },
+    {
+      "m": 4,
+      "dimension": 64,
+      "starColumns": 128,
+      "pairColumns": 64,
+      "scale": 10
+    },
+    {
+      "m": 5,
+      "dimension": 128,
+      "starColumns": 256,
+      "pairColumns": 128,
+      "scale": 12
+    },
+    {
+      "m": 6,
+      "dimension": 256,
+      "starColumns": 512,
+      "pairColumns": 256,
+      "scale": 14
+    },
+    {
+      "m": 7,
+      "dimension": 512,
+      "starColumns": 1024,
+      "pairColumns": 512,
+      "scale": 16
+    }
+  ],
+  "scope": "finite diagnostics only; arbitrary m follows from symbolic operator identities"
+}
