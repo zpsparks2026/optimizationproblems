@@ -1,0 +1,13 @@
+{
+  "scope": "exact local controls on small clocks; not native, not exceptional-rate clocks",
+  "counts": {
+    "clocks": 58,
+    "admissible_second_companions": 0,
+    "masks": 0,
+    "second_recurrences": 0,
+    "forcing_sum_checks": 0,
+    "power_denominator_checks": 0,
+    "joint_denominator_checks": 0,
+    "negative_controls": 1
+  }
+}

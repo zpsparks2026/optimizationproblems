@@ -1,0 +1,14 @@
+{
+  "scope": "local exact BigInt, not native; huge lattice controls not exceptional clocks",
+  "counts": {
+    "clocks": 146,
+    "pairs": 125,
+    "physical_masks": 500,
+    "rank_checks": 135360,
+    "denominator_checks": 135360,
+    "pointwise_bezout_checks": 67680,
+    "companion_outside_small_box": 112,
+    "huge_lattice_controls": 12,
+    "negative_controls": 1
+  }
+}

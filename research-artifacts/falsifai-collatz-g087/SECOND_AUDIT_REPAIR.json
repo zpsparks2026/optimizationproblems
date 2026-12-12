@@ -1,0 +1,14 @@
+{
+  "scope": "local exact controls; original 58-clock selection had zero admissible companions and is preserved; not native or exceptional clocks",
+  "counts": {
+    "clocks": 25,
+    "admissible_second_companions": 25,
+    "masks": 75,
+    "second_recurrences": 69177,
+    "forcing_sum_checks": 75,
+    "power_denominator_checks": 553416,
+    "joint_denominator_checks": 1106832,
+    "direct_anchor_checks": 225,
+    "negative_controls": 1
+  }
+}
