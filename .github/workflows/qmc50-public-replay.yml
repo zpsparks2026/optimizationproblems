@@ -1,0 +1,44 @@
+name: QMC 50 author-side immutable public replay
+# One isolated public free standard-runner diagnostic; not native falsIF.ai admission or verification.
+on:
+  push:
+    branches:
+      - 'evidence/qmc50-public-replay-20261212-0800'
+    paths:
+      - '.github/workflows/qmc50-public-replay.yml'
+permissions: {}
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Pinned public catalogue draft checker
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init draft
+          git -C draft remote add origin https://github.com/zpsparks2026/optimizationproblems.git
+          git -C draft fetch --depth=1 origin 3c65b516f950807a52e501fcf3ecc8ad834f81bd
+          git -C draft checkout --detach FETCH_HEAD
+          test "$(git -C draft rev-parse HEAD)" = 3c65b516f950807a52e501fcf3ecc8ad834f81bd
+          test "$(git -C draft hash-object scripts/check_pages.py)" = ef12de7341cd0e01cd2d0c4465b15ecdcae69176
+          python3 -V
+          cd draft
+          python3 scripts/check_pages.py
+      - name: Full pinned author-side exact archive replay
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init archive
+          git -C archive remote add origin https://github.com/zpsparks2026/optimizationproblems.git
+          git -C archive fetch --depth=1 origin aa55de27443cece02055c1c319b74a828cb6213d
+          git -C archive checkout --detach FETCH_HEAD
+          test "$(git -C archive rev-parse HEAD)" = aa55de27443cece02055c1c319b74a828cb6213d
+          cd archive/falsifai-research/c50a-quantum-max-cut
+          test "$(git hash-object MANIFEST.json)" = 4adc746c12470327c3ef5e54468d4df99504e60e
+          test "$(git hash-object replay_all.py)" = 4c59dea87a38c0241327fbff3a6efd3ea496dd66
+          python3 -V
+          node -v
+          python3 replay_all.py --hash-only
+          python3 replay_all.py
