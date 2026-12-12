@@ -1,0 +1,10 @@
+const fs=require('fs'),crypto=require('crypto'),zlib=require('zlib'),path=require('path');
+const {literalTriangle}=require('./literal_triangle.cjs');
+const w=JSON.parse(fs.readFileSync(path.join(__dirname,'WITNESS.json'),'utf8'));
+const need=(x,m)=>{if(!x)throw Error(m)};
+need(process.argv.length===3,'usage: node replay.cjs base.json.gz');
+const raw=fs.readFileSync(process.argv[2]);need(crypto.createHash('sha256').update(raw).digest('hex')===w.baseSHA256,'upstream SHA256');
+const B=JSON.parse(zlib.gunzipSync(raw)),R=B.red_probability_numerators;need(B.edge_probability_denominator===Number(w.D)&&B.block_weights.length===w.n&&B.block_weights.every(x=>x===1)&&R.length===w.n&&R.every(x=>x.length===w.n),'base geometry');
+const result=literalTriangle(R,w.vertices,w.amplitudes,BigInt(w.D));need(result.total===w.delta&&JSON.stringify(result)===JSON.stringify(w.observed),'literal replay');
+const p=BigInt(w.exactEndpoint[0]),q=BigInt(w.exactEndpoint[1]),num=BigInt(w.baseNumerator)+BigInt(result.total),den=BigInt(w.baseDenominator);need(num*q===p*den&&BigInt(result.total)<0n,'endpoint');
+console.log(JSON.stringify({result,exactEndpoint:w.exactEndpoint,outward22:w.outward22,baseEvaluation:'inherited separately replayed exact Iqbal count'},null,2));
