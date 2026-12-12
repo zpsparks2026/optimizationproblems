@@ -1,0 +1,30 @@
+{
+  "execution": "local JavaScript; no native receipt",
+  "output": [
+    {
+      "clocks": 18,
+      "physicalMasks": 1074,
+      "rankStates": 11218,
+      "stridePairs": 20288,
+      "gapStates": 217240,
+      "smallReturnWitnesses": 1922,
+      "independentStridePairs": 160,
+      "denominatorLosses": 688,
+      "integralGapNonintegralLift": 0,
+      "firstLoss": {
+        "m": 7,
+        "k": 13,
+        "mask": 0,
+        "t": -3,
+        "ell": 4,
+        "delta": "6005",
+        "gapDen": "1201"
+      },
+      "firstIntegralGapLoss": null,
+      "geometrySignals": 12,
+      "geometryGaps": 570,
+      "scalarChecks": 10
+    }
+  ],
+  "error": null
+}
