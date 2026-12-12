@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-12 UTC (11 December local)",
+  "class": "C",
+  "candidate": "1.779706022902",
+  "source_commit": "e6899677c7873604a19d02739eaa3164f0e6ab73",
+  "actual_execution": "Exact BigInt JavaScript core, directly from GitHub connector-fetched original producer and profile sources; no operating-system wrapper execution, no full producer replay.",
+  "local": {
+    "source_blobs": [
+      "3915ddcb8e9b116e43f86b2458b52ff791e0620a",
+      "07c2e2f9e516786f821223895fb7db1c1e0f2e86"
+    ],
+    "mode": "local",
+    "counts": {
+      "trig": 25095,
+      "exp": 3585
+    },
+    "maxima": {
+      "reduced_trig": "3797920163001617833809504",
+      "reduced_exp": "57848989415153153867776",
+      "seed_error": "16780000"
+    },
+    "local_nodes": 3585,
+    "weight_quant_checks": 89625,
+    "seed_quant_checks": 7170,
+    "maximum_partial_dot_absolute_bound": "28896139309341411530457337905020928",
+    "maximum_partial_dot_bits": 115,
+    "max_abs_weight_quant": "1234963931669781",
+    "mass": [
+      "72057594037926882",
+      "29910675942576484",
+      "7263828172055649",
+      "4777201329433547",
+      "9737726509475465",
+      "5664662336031226",
+      "9066380907290304",
+      "3052307204271732",
+      "4589418924574351",
+      "2238485466114092",
+      "7664897499249105",
+      "2232094716401517",
+      "13607884838585821",
+      "3756398268554442",
+      "7833693135586710",
+      "4676942317730202",
+      "7518533637771515",
+      "3643508767489491",
+      "32172199784498281",
+      "6858067418680051",
+      "15043784255578044",
+      "30271694889897825",
+      "23197691421186737",
+      "41583179733423166",
+      "200507244900043149"
+    ],
+    "error": [
+      "17683216350",
+      "16962380169",
+      "17300439246",
+      "16826352263",
+      "29163090631",
+      "16240363620",
+      "28300240540",
+      "26130106202",
+      "29579161893",
+      "15603525728",
+      "15544756630",
+      "26636341392",
+      "30913670242",
+      "15448802028",
+      "26812466256",
+      "29137349624",
+      "27014216322",
+      "15356958250",
+      "28606969251",
+      "27251998281",
+      "14520330901",
+      "28845485785",
+      "14608929158",
+      "27278994332",
+      "13862929239"
+    ],
+    "profile_keys": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        1,
+        0
+      ],
+      [
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        1
+      ],
+      [
+        4,
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        2,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        1,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        1,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "scalar": {
+    "source_blobs": [
+      "3915ddcb8e9b116e43f86b2458b52ff791e0620a",
+      "07c2e2f9e516786f821223895fb7db1c1e0f2e86"
+    ],
+    "mode": "scalar",
+    "counts": {
+      "trig": 65536,
+      "exp": 81920
+    },
+    "maxima": {
+      "reduced_trig": "3797644269153081338025664",
+      "reduced_exp": "332597093405086103724868",
+      "seed_error": "0"
+    },
+    "scalar_nodes": 16384,
+    "scalar_exp_range_checks": 81920,
+    "controls": [
+      {
+        "name": "missing coefficient",
+        "rejected": true,
+        "reason": "TypeError: Cannot read properties of null (reading '1')"
+      },
+      {
+        "name": "missing profile",
+        "rejected": true,
+        "reason": "Error: dimensions"
+      },
+      {
+        "name": "overflow weight",
+        "rejected": true,
+        "reason": "Error: weight long"
+      },
+      {
+        "name": "invalid mode",
+        "rejected": true,
+        "reason": "Error: mode"
+      },
+      {
+        "name": "excess scalar range",
+        "rejected": true,
+        "reason": "Error: exp reduction"
+      }
+    ]
+  },
+  "twiddle": {
+    "source_blobs": [
+      "3915ddcb8e9b116e43f86b2458b52ff791e0620a",
+      "07c2e2f9e516786f821223895fb7db1c1e0f2e86"
+    ],
+    "mode": "twiddle",
+    "twiddle_count": 16383,
+    "max_reduced_trig": "3797488856391021644926720",
+    "radius_divisor_checks": 15,
+    "phase_steps": 2038,
+    "last_phase_margin": "58612765853474856",
+    "phase_intermediate_bits": 115
+  },
+  "partial_accumulator_headroom_floor": 5888,
+  "local_max_reduced_trig": 3.141565926859173,
+  "scalar_max_reduced_exp": 0.27511786745617567,
+  "seed_max_width_in_quant_units": 1.0001659393310547,
+  "native_receipt": false,
+  "governor_release": false,
+  "catalogue_PR": null
+}
