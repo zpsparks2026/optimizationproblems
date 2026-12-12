@@ -1,0 +1,15 @@
+{
+  "id": 141,
+  "edges": 384,
+  "baseNumerator": "8710655654591085075505175021339344468559841763840",
+  "denominator": "289017657772956875914302908813522765117506191360000",
+  "exactNumerator": "8710655652759961193289465735126045238352649623248",
+  "majorantNumerator": "8710655653252925265981686196183999809893481042320",
+  "outwardExact": "0.03013883552956746",
+  "outwardMajorant": "0.03013883553127312",
+  "differenceFromIqbalNumerator": "1831123882215709286213299230207192140592",
+  "triangles": 235,
+  "innerTerms": 902400,
+  "orderedWalks": 42028,
+  "scope": "Exact arithmetic reduction of actual freshly replayed mode 141; no new raw computation; one mode suffices for strict improvement over exact Iqbal, 6 for 0.0301388355 among fixed 216."
+}
