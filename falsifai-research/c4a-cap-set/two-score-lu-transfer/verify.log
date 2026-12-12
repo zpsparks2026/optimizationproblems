@@ -1,0 +1,5 @@
+PASS 2.229206468135 -> 2.22965622618 4 price tests, 3 spectral tests, 5 negative controls
+PASS 2.22965622618 -> 2.22965686325 4 price tests, 3 spectral tests, 5 negative controls
+PASS 2.22965686325 -> 2.22965686415 4 price tests, 3 spectral tests, 5 negative controls
+PASS 2.22965686415 -> 2.22965686416 4 price tests, 3 spectral tests, 5 negative controls
+PASS Lambda > 2.22965686416 ; total negative controls 56
