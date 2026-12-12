@@ -1,0 +1,108 @@
+{
+  "scope": "conditional on pinned cap validity and far derivative G; no head/record claim",
+  "panels": 768,
+  "exact_average_brackets": 320,
+  "old_sum_sq": "28200371270042",
+  "weighted_sum_numerator": "112444121514127219502402873115526427899017987289003326178417331652441541444560886248898820741804090337432538509222300687211226011476977212688586393600",
+  "weighted_sum_denominator": "7638863959186136290796362612814091536033915305214881435540470669541748979869295468085248000000000000000000000000000000000000000000000000",
+  "weighted_sum_approx": 14720005764588.494,
+  "left_weighted_sum_approx": 14744787320309.117,
+  "far_support": "25/32",
+  "positive_frequency_energy": "at most full energy; NO factor 1/2",
+  "scale": "1000000000000000000",
+  "rows": [
+    {
+      "N": 1001,
+      "old_near_units": "988278045920",
+      "old_far_units": "335748181279",
+      "old_total_units": "1324026227199",
+      "new_near_units": "714012351978",
+      "new_far_units": "296762269692",
+      "new_total_units": "1010774621670",
+      "new_approx": 0.00000101077462167
+    },
+    {
+      "N": 1101,
+      "old_near_units": "708178605989",
+      "old_far_units": "76742938728",
+      "old_total_units": "784921544717",
+      "new_near_units": "511645760189",
+      "new_far_units": "67831815478",
+      "new_total_units": "579477575667",
+      "new_approx": 5.79477575667e-7
+    },
+    {
+      "N": 1201,
+      "old_near_units": "522393654714",
+      "old_far_units": "19944596523",
+      "old_total_units": "542338251237",
+      "new_near_units": "377419617486",
+      "new_far_units": "17628699312",
+      "new_total_units": "395048316798",
+      "new_approx": 3.95048316798e-7
+    },
+    {
+      "N": 1401,
+      "old_near_units": "304694731961",
+      "old_far_units": "1832106742",
+      "old_total_units": "306526838703",
+      "new_near_units": "220136228970",
+      "new_far_units": "1619368877",
+      "new_total_units": "221755597847",
+      "new_approx": 2.21755597847e-7
+    },
+    {
+      "N": 1603,
+      "old_near_units": "190165220262",
+      "old_far_units": "227128835",
+      "old_total_units": "190392349097",
+      "new_near_units": "137390804890",
+      "new_far_units": "200755425",
+      "new_total_units": "137591560315",
+      "new_approx": 1.37591560315e-7
+    }
+  ],
+  "controls": [
+    {
+      "name": "missing panel",
+      "rejected": true,
+      "reason": "Error: input dimensions"
+    },
+    {
+      "name": "wrong panel index",
+      "rejected": true,
+      "reason": "Error: row binding"
+    },
+    {
+      "name": "cap lowered",
+      "rejected": true,
+      "reason": "Error: row binding"
+    },
+    {
+      "name": "cap raised",
+      "rejected": true,
+      "reason": "Error: row binding"
+    },
+    {
+      "name": "scale mismatch",
+      "rejected": true,
+      "reason": "Error: scale"
+    },
+    {
+      "name": "invalid half-energy shortcut",
+      "rejected": true,
+      "reason": "h(theta)=exp(i theta) has conjugate reflection and all Fourier energy at positive frequency; cannot halve total"
+    }
+  ],
+  "rejected_attempt": "Invalid half-energy assumption for complex functions; exp(i theta) is a counterexample even with conjugate reflection. Corrected before public posting.",
+  "scalar": {
+    "pi_upper": "3141592653589794/10^15 (Peng Eq 6.2)",
+    "target": "1.77966890",
+    "threshold_scaled_1e18": "882634026360126314",
+    "conditional_total_error_scaled_1e18": "51143112900",
+    "required_head_scaled_1e18": "882634299258837061",
+    "diagnostic_head_scaled_1e18": "882634631864505000",
+    "diagnostic_headroom_scaled_1e18": "332605667939",
+    "note": "conditional planning head gate; diagnostic head is not a certified lower bound; no record"
+  }
+}

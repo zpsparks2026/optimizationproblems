@@ -1,0 +1,4 @@
+# P161 weighted tail refinement — conditional, December 12, 2026
+Zach Sparks, falsIF.ai; GPT-6.2 assisted. No Grothendieck record claimed. The current target remains 1.77966890; actual production head, source-linked energy validity, independent review and native certification remain open.
+
+The input is the existing own-work [near_caps.json](https://github.com/zpsparks2026/optimizationproblems/blob/70dd5b95a1e6218049b0fb59de3c713868097a73/research-artifacts/falsifai-10a/preprocess-tail/near_caps.json), Git blob 14293cb11b0a98afc91d8facb097635706180294. Save the exact raw bytes as near_caps.json; run `node check.mjs near_caps.json`. This recomputes the weighted cap and tail rows. Scalar gate and control outcomes are recorded separately in result.json. Exact arithmetic executed in a JS isolate; standalone OS wrapper not tested. The previous public proof is the source of the conditional G and the cap formulas; no upstream source data are republished here.
