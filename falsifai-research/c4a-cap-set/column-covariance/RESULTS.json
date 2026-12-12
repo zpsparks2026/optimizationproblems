@@ -1,0 +1,306 @@
+{
+  "scope": "Deterministic real source-map covariance regression; no probability estimate; no native execution",
+  "arities": [
+    {
+      "arity": 144,
+      "centralModes": [
+        "11",
+        "10",
+        "01",
+        "00"
+      ],
+      "cases": [
+        {
+          "k": 9,
+          "mode": "00",
+          "color": 0,
+          "pairs": 9081,
+          "selected": 13,
+          "failed": 0
+        },
+        {
+          "k": 13,
+          "mode": "01",
+          "color": 0,
+          "pairs": 8593,
+          "selected": 59,
+          "failed": 0
+        },
+        {
+          "k": 67,
+          "mode": "11",
+          "color": null,
+          "pairs": 5137,
+          "selected": 66,
+          "failed": 66
+        },
+        {
+          "k": 70,
+          "mode": "10",
+          "color": null,
+          "pairs": 5116,
+          "selected": 22,
+          "failed": 8
+        },
+        {
+          "k": 72,
+          "mode": "01",
+          "color": null,
+          "pairs": 5112,
+          "selected": 108,
+          "failed": 108
+        },
+        {
+          "k": 77,
+          "mode": "00",
+          "color": null,
+          "pairs": 5137,
+          "selected": 20,
+          "failed": 20
+        }
+      ]
+    },
+    {
+      "arity": 182,
+      "centralModes": [
+        "11",
+        "10",
+        "01",
+        "00"
+      ],
+      "cases": [
+        {
+          "k": 9,
+          "mode": "00",
+          "color": 0,
+          "pairs": 14914,
+          "selected": 9,
+          "failed": 0
+        },
+        {
+          "k": 13,
+          "mode": "01",
+          "color": 0,
+          "pairs": 14274,
+          "selected": 42,
+          "failed": 0
+        },
+        {
+          "k": 86,
+          "mode": "11",
+          "color": null,
+          "pairs": 8215,
+          "selected": 12,
+          "failed": 12
+        },
+        {
+          "k": 89,
+          "mode": "10",
+          "color": null,
+          "pairs": 8194,
+          "selected": 104,
+          "failed": 74
+        },
+        {
+          "k": 91,
+          "mode": "01",
+          "color": null,
+          "pairs": 8190,
+          "selected": 113,
+          "failed": 8
+        },
+        {
+          "k": 96,
+          "mode": "00",
+          "color": null,
+          "pairs": 8215,
+          "selected": 64,
+          "failed": 64
+        }
+      ]
+    },
+    {
+      "arity": 183,
+      "centralModes": [
+        "11",
+        "10",
+        "01",
+        "00"
+      ],
+      "cases": [
+        {
+          "k": 9,
+          "mode": "00",
+          "color": 0,
+          "pairs": 15087,
+          "selected": 333,
+          "failed": 0
+        },
+        {
+          "k": 13,
+          "mode": "01",
+          "color": 0,
+          "pairs": 14443,
+          "selected": 3,
+          "failed": 0
+        },
+        {
+          "k": 86,
+          "mode": "11",
+          "color": 0,
+          "pairs": 8311,
+          "selected": 0,
+          "failed": 0
+        },
+        {
+          "k": 93,
+          "mode": "10",
+          "color": null,
+          "pairs": 8283,
+          "selected": 57,
+          "failed": 57
+        },
+        {
+          "k": 91,
+          "mode": "01",
+          "color": 0,
+          "pairs": 8281,
+          "selected": 26,
+          "failed": 0
+        },
+        {
+          "k": 96,
+          "mode": "00",
+          "color": 0,
+          "pairs": 8301,
+          "selected": 0,
+          "failed": 0
+        }
+      ]
+    },
+    {
+      "arity": 252,
+      "centralModes": [
+        "11",
+        "10",
+        "01",
+        "00"
+      ],
+      "cases": [
+        {
+          "k": 9,
+          "mode": "00",
+          "color": 0,
+          "pairs": 29439,
+          "selected": 220,
+          "failed": 0
+        },
+        {
+          "k": 13,
+          "mode": "01",
+          "color": 0,
+          "pairs": 28519,
+          "selected": 22,
+          "failed": 0
+        },
+        {
+          "k": 118,
+          "mode": "11",
+          "color": null,
+          "pairs": 15814,
+          "selected": 357,
+          "failed": 357
+        },
+        {
+          "k": 126,
+          "mode": "10",
+          "color": null,
+          "pairs": 15750,
+          "selected": 474,
+          "failed": 474
+        },
+        {
+          "k": 124,
+          "mode": "01",
+          "color": null,
+          "pairs": 15754,
+          "selected": 197,
+          "failed": 56
+        },
+        {
+          "k": 134,
+          "mode": "00",
+          "color": 0,
+          "pairs": 15814,
+          "selected": 0,
+          "failed": 0
+        }
+      ]
+    },
+    {
+      "arity": 641,
+      "centralModes": [
+        "11",
+        "10",
+        "01",
+        "00"
+      ],
+      "cases": [
+        {
+          "k": 9,
+          "mode": "00",
+          "color": 0,
+          "pairs": 199432,
+          "selected": 14,
+          "failed": 0
+        },
+        {
+          "k": 13,
+          "mode": "01",
+          "color": 0,
+          "pairs": 196956,
+          "selected": 34,
+          "failed": 0
+        },
+        {
+          "k": 300,
+          "mode": "11",
+          "color": 0,
+          "pairs": 102820,
+          "selected": 82,
+          "failed": 0
+        },
+        {
+          "k": 320,
+          "mode": "10",
+          "color": null,
+          "pairs": 102400,
+          "selected": 89,
+          "failed": 89
+        },
+        {
+          "k": 322,
+          "mode": "01",
+          "color": 0,
+          "pairs": 102402,
+          "selected": 0,
+          "failed": 0
+        },
+        {
+          "k": 340,
+          "mode": "00",
+          "color": null,
+          "pairs": 102780,
+          "selected": 24,
+          "failed": 24
+        }
+      ]
+    }
+  ],
+  "wordChecks": 210,
+  "edgeChecks": 180,
+  "pairComparisons": 1090764,
+  "rank0Checks": 0,
+  "mutationRejected": 30,
+  "seed": 1280907809
+}
