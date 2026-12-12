@@ -1,0 +1,39 @@
+{
+  "scope": "Actual OS Node subprocess; cited head only, archived caps. Conditional on underlying analytical/source validity; no native/independent review.",
+  "source_blobs": {
+    "direct_replay.mjs": "4addd5bd7333a52bf0cf8a7bcd03b20dfa70018e",
+    "gate_input.json": "9420e0247d760b1b8afef48d1e40f041417590c6",
+    "results.json": "c551ecc298954b331a662ed82a7ce06c9b974936"
+  },
+  "patched_blob": "1941fed93131624a93860d141bc83b88b0bac261",
+  "one_guard_change": true,
+  "process_exit": 0,
+  "unchanged_tail_fields": [
+    "admissible_disk_panel_pairs",
+    "disks",
+    "energy",
+    "far_out",
+    "far_panels",
+    "far_sq",
+    "near_out",
+    "original_panel_weights",
+    "telescope_groups"
+  ],
+  "near": "1707258229/100000000000000",
+  "far": "28505329/50000000000000",
+  "head": "88263349/100000000",
+  "gamma": "88261584731113/100000000000000",
+  "strict_margin": "20628673653144974963/25000000000000000000000000",
+  "loss_budget_exclusive": "20628673653144974963/88985301145100000000000000",
+  "controls_rejected": [
+    "byte mutation direct_replay.mjs",
+    "byte mutation gate_input.json",
+    "byte mutation results.json",
+    "unmodified guard at cited floor",
+    "below cited floor",
+    "strict equality rejected",
+    "loss beyond boundary rejected"
+  ],
+  "node": "v22.16.0",
+  "python": "3.13.5"
+}
