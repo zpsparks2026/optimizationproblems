@@ -143,13 +143,14 @@
   "D5": {
     "pairs": 240,
     "quartets": 168720,
-    "cutEqualities": 674880,
     "min": [
       7,
       30,
       15,
       22
-    ]
+    ],
+    "kernelEvaluations": 674880,
+    "pairEqualities": 960
   },
   "boundary": [
     {

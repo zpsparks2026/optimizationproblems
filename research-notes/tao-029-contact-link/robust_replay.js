@@ -9,6 +9,6 @@ function robustReplay(inputs){
  for(let u=0;u<N;u++)for(let v=u+1;v<N;v++)if(G[u][v]===1){pairs++;const rest=Array.from({length:N},(_,i)=>i).filter(i=>i!==u&&i!==v),H=z=>Number(G[u][z]===1&&G[v][z]===1),k=rest.reduce((s,z)=>s+H(z),0);let e=0;const sums=rows.map(()=>0);for(let i=0;i<rest.length;i++)for(let j=i+1;j<rest.length;j++){const z=rest[i],w=rest[j],A=H(z),B=H(w),I=Number(G[z][w]===1);e+=A*B*I;rows.forEach(([c,a,b],idx)=>sums[idx]+=a*(A+B)+(N-3)*(b-c*I)*A*B);quartets++}rows.forEach(([c,a,b],idx)=>{const gap=a*k+b*k*(k-1)/2-c*e;if(gap<0||sums[idx]!==gap*(N-3))throw Error("lift");min[idx]=Math.min(min[idx],gap)})}
  // Boundary sign controls for the exact h and t thresholds, not physical Gram assertions.
  const den=10000;const boundary=[3999,4000,5000].map(t=>[4998,4999,5000].map(h=>{const G=matrix([t,h,h,h,h,h],den);return {t,h,rows:rows.map(([c,a,b])=>row(G,den,43,0,1,c,a,b))}})).flat();if(boundary[0].rows.some(x=>x!==0)||boundary.find(x=>x.t===4000&&x.h===4998).rows.some(x=>x!==0))throw Error("boundary");
- return {results,D5:{pairs,quartets,cutEqualities:quartets*rows.length,min},boundary};
+ return {results,D5:{pairs,quartets,kernelEvaluations:quartets*rows.length,pairEqualities:pairs*rows.length,min},boundary};
 }
 const fs=require('fs');console.log(JSON.stringify(robustReplay(process.argv.slice(2).map((p,i)=>[['L48','L49'][i],JSON.parse(fs.readFileSync(p,'utf8'))])),null,2));
