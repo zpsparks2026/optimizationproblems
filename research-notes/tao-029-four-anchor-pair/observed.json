@@ -1,0 +1,8 @@
+{
+  "endpoint_pair": "-1/5",
+  "grid_points": 31,
+  "h_04_pair": "-1/11",
+  "negative_controls_against_U_only": 5,
+  "sharp_maxima": 31,
+  "vertex_checks": 31744
+}
