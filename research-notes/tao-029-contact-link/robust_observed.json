@@ -1,0 +1,57 @@
+{
+  "checks": {
+    "height_lower": "91/4500",
+    "eight_code_square": "22519/62500",
+    "outer_proj_norm": "1/350",
+    "outer_resid_floor": "19/5000",
+    "outer_height_margin": "49/5000",
+    "outer_radius_ratio": "19/50",
+    "outer_dot_margin": "3/5000",
+    "circle_gap": "131/10000",
+    "acute": "331/2500",
+    "generic_same_side": "39/50",
+    "generic_sqrt": "0/1",
+    "diamond_center": "12821/39000000",
+    "diamond_proj_sq": "959/1000000",
+    "diamond_collision": "79/31250",
+    "pair_min_eig": "6/25",
+    "pair_diff": "96/25",
+    "ideal_diff": "2/25",
+    "pair_residual_floor": "43/500",
+    "S_length": "249/10000",
+    "final_gap": "32/4125"
+  },
+  "cutChecks": 32,
+  "rows": [
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      10,
+      8,
+      3
+    ],
+    [
+      5,
+      5,
+      1
+    ],
+    [
+      7,
+      8,
+      1
+    ]
+  ],
+  "max": [
+    0,
+    0,
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+  ]
+}
