@@ -1,0 +1,79 @@
+{
+  "scope": "conditional restricted-frequency proof; no actual head",
+  "N": 1401,
+  "T": 64,
+  "original_pairs": 2208151,
+  "rows": [
+    {
+      "M": 1500,
+      "y": "333/1000",
+      "t": "391/400",
+      "tail_upper_decimal": "61632548393660/10^22",
+      "tail_claim": "617/100000000000",
+      "primitive_mass_upper_decimal": "123786200383076/10^22",
+      "primitive_allowance": "1/80000000",
+      "pairs": 1127251,
+      "avoided_pairs": 1080900,
+      "raw_Q62_sufficient_gate": 2591317987612489174,
+      "physical_I_upper": "842852559644/10^12",
+      "C_upper": "1914103102603398"
+    },
+    {
+      "M": 1600,
+      "y": "349/1000",
+      "t": "122/125",
+      "tail_upper_decimal": "2030662993342/10^22",
+      "tail_claim": "51/250000000000",
+      "primitive_mass_upper_decimal": "4466200000499/10^22",
+      "primitive_allowance": "1/2000000000",
+      "pairs": 1282401,
+      "avoided_pairs": 925750,
+      "raw_Q62_sufficient_gate": 2591317932272256953,
+      "physical_I_upper": "906668206511/10^12",
+      "C_upper": "22899875056696015"
+    },
+    {
+      "M": 1655,
+      "y": "3563/10000",
+      "t": "9751/10000",
+      "tail_upper_decimal": "292577608212/10^22",
+      "tail_claim": "147/5000000000000",
+      "primitive_mass_upper_decimal": "974200000024/10^22",
+      "primitive_allowance": "1/10000000000",
+      "pairs": 1371996,
+      "avoided_pairs": 836155,
+      "raw_Q62_sufficient_gate": 2591317930427582545,
+      "physical_I_upper": "937206978250/10^12",
+      "C_upper": "75124383153647112"
+    },
+    {
+      "M": 1700,
+      "y": "29/80",
+      "t": "609/625",
+      "tail_upper_decimal": "58220825991/10^22",
+      "tail_claim": "583/100000000000000",
+      "primitive_mass_upper_decimal": "502800000007/10^22",
+      "primitive_allowance": "1/10000000000",
+      "pairs": 1447551,
+      "avoided_pairs": 760600,
+      "raw_Q62_sufficient_gate": 2591317930427582545,
+      "physical_I_upper": "963891913119/10^12",
+      "C_upper": "212273258804934502"
+    },
+    {
+      "M": 1800,
+      "y": "3/8",
+      "t": "973/1000",
+      "tail_upper_decimal": "1471454515/10^22",
+      "tail_claim": "37/250000000000000",
+      "primitive_mass_upper_decimal": "389160000004/10^22",
+      "primitive_allowance": "1/10000000000",
+      "pairs": 1622701,
+      "avoided_pairs": 585450,
+      "raw_Q62_sufficient_gate": 2591317930427582545,
+      "physical_I_upper": "1019906860879/10^12",
+      "C_upper": "1880503829715662999"
+    }
+  ],
+  "negative_controls": 4
+}
