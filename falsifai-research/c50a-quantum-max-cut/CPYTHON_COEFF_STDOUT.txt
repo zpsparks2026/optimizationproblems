@@ -1,0 +1,13 @@
+u 1 843775272478878 enclosed
+u 3 86648646257136 enclosed
+u 5 28270417865409 enclosed
+u 7 13214467566529 enclosed
+t 0 720495566241476 enclosed
+t 2 135591426336315 enclosed
+t 4 46948152385052 enclosed
+t 6 23959632099996 enclosed
+p 1 785398163397448 enclosed
+p 3 98174770424681 enclosed
+p 5 36815538909255 enclosed
+p 7 19174759848570 enclosed
+CacheInfo(hits=1404, misses=500, maxsize=None, currsize=500) CacheInfo(hits=106, misses=34, maxsize=None, currsize=34)
