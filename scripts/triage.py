@@ -74,7 +74,11 @@ REPLAY_ASK = re.compile(
 # twenty contributor-facing comments a pass, indefinitely. So the fact is
 # computed here rather than judged from prose: the pass asks only where no
 # request is recorded, or where the cluster has grown since one was.
-ASKED = re.compile(r"issue #453|one consolidated branch|#453", re.I)
+# The word boundary has to be a real one. This line held a literal 0x08 byte
+# in its place for days, so "#453" matched only "#453 followed by a backspace"
+# -- and a request that cited the issue number read back as never asked, and
+# was re-posted every 48 hours. test_asked_pattern pins it.
+ASKED = re.compile(r"one consolidated branch|#453\b", re.I)
 
 OBJECT = re.compile(
     r"\b(does not hold|is false|not an upper bound|not a lower bound|below its exact|"
