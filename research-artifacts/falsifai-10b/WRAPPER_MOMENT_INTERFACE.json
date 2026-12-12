@@ -1,0 +1,38 @@
+{
+  "sixth": {
+    "pass": true,
+    "leaves": 15,
+    "depth": 14,
+    "min_bernstein": "18608443878123554929303890578283261/48357032784585166988247040000000000000000",
+    "sturm_roots": 0
+  },
+  "V": {
+    "pass": true,
+    "leaves": 1,
+    "depth": 0,
+    "min_bernstein": "2",
+    "sturm_roots": 0
+  },
+  "L": {
+    "pass": true,
+    "leaves": 4,
+    "depth": 3,
+    "min_bernstein": "2054245913947329/2500000000000000",
+    "sturm_roots": 0
+  },
+  "gap": {
+    "pass": true,
+    "leaves": 12,
+    "depth": 11,
+    "min_bernstein": "291562791693501061386320012926822861397218671495904934792567669/66113130760175032991744000000000000000000000000000000000000000000000",
+    "sturm_roots": 0
+  },
+  "controls": {
+    "sixth_counterexample_y": "5042613/10000000",
+    "sixth_gap": "-25083711731911043846713334420121654651091460067254197/20000000000000000000000000000000000000000000000000000000000",
+    "rho_counterexample_x": "8883/6250",
+    "rho_gap": "-20466404667825367731674663910732920482204085956272121357496517359/3725290298461914062500000000000000000000000000000000000000000000000000",
+    "two_point_roots_positive_and_bracket_1": true
+  },
+  "identities": "sextic expansion, sharp moment expression, old/new transfer differences, weighted square completion"
+}

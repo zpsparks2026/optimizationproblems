@@ -1,0 +1,169 @@
+{
+  "scope": "synthetic subprocess, pin, output and sequencing controls; no upstream physical data executed",
+  "positive": 3,
+  "rejected": 30,
+  "cases": [
+    {
+      "name": "valid preflight, upstream functions deliberately fail if called",
+      "outcome": "passed (synthetic)"
+    },
+    {
+      "name": "synthetic full dispatch and ordered cubic/price calls",
+      "outcome": "passed (synthetic)"
+    },
+    {
+      "name": "upstream digest changed",
+      "outcome": "rejected",
+      "expected": "upstream identity mismatch"
+    },
+    {
+      "name": "packet digest changed",
+      "outcome": "rejected",
+      "expected": "packet blob mismatch"
+    },
+    {
+      "name": "packet file missing",
+      "outcome": "rejected",
+      "expected": "No such file"
+    },
+    {
+      "name": "original source/packet mutated after snapshot",
+      "outcome": "passed (synthetic)"
+    },
+    {
+      "name": "snapshot mutation",
+      "outcome": "rejected",
+      "expected": "snapshot changed"
+    },
+    {
+      "name": "assertion in child with inherited optimize env",
+      "outcome": "rejected",
+      "expected": "synthetic child assertion"
+    },
+    {
+      "name": "Node exit failure",
+      "outcome": "rejected",
+      "expected": "component failed"
+    },
+    {
+      "name": "malformed JSON",
+      "outcome": "rejected",
+      "expected": "Expecting value"
+    },
+    {
+      "name": "wrong status",
+      "outcome": "rejected",
+      "expected": "wrong exact component status"
+    },
+    {
+      "name": "wrong target",
+      "outcome": "rejected",
+      "expected": "wrong target/source"
+    },
+    {
+      "name": "wrong source",
+      "outcome": "rejected",
+      "expected": "wrong target/source"
+    },
+    {
+      "name": "false physical replay claim",
+      "outcome": "rejected",
+      "expected": "wrong scope"
+    },
+    {
+      "name": "false analytic claim",
+      "outcome": "rejected",
+      "expected": "wrong scope"
+    },
+    {
+      "name": "cover failure",
+      "outcome": "rejected",
+      "expected": "component failure"
+    },
+    {
+      "name": "wrong coverage",
+      "outcome": "rejected",
+      "expected": "cover scope"
+    },
+    {
+      "name": "missing strict slack",
+      "outcome": "rejected",
+      "expected": "minStrictSlack"
+    },
+    {
+      "name": "nonpositive strict slack",
+      "outcome": "rejected",
+      "expected": "strict slack mismatch"
+    },
+    {
+      "name": "wrong original price count",
+      "outcome": "rejected",
+      "expected": "price scope"
+    },
+    {
+      "name": "wrong majorant count",
+      "outcome": "rejected",
+      "expected": "majorant scope"
+    },
+    {
+      "name": "moment gate false",
+      "outcome": "rejected",
+      "expected": "moment gate"
+    },
+    {
+      "name": "moment wrong Sturm count",
+      "outcome": "rejected",
+      "expected": "moment gate"
+    },
+    {
+      "name": "moment nonpositive Bernstein",
+      "outcome": "rejected",
+      "expected": "moment positivity"
+    },
+    {
+      "name": "moment red control false",
+      "outcome": "rejected",
+      "expected": "moment red controls"
+    },
+    {
+      "name": "moment identity scope mismatch",
+      "outcome": "rejected",
+      "expected": "moment identities scope"
+    },
+    {
+      "name": "upstream wrong integration count",
+      "outcome": "rejected",
+      "expected": "original integration scope"
+    },
+    {
+      "name": "upstream cubic asserts fail",
+      "outcome": "rejected",
+      "expected": "synthetic cubic failure"
+    },
+    {
+      "name": "upstream price asserts fail",
+      "outcome": "rejected",
+      "expected": "synthetic price failure"
+    },
+    {
+      "name": "optimized parent",
+      "outcome": "rejected",
+      "expected": "no optimization"
+    },
+    {
+      "name": "nonisolated parent",
+      "outcome": "rejected",
+      "expected": "no optimization"
+    },
+    {
+      "name": "mandatory explicit execution mode",
+      "outcome": "rejected",
+      "expected": "one of the arguments"
+    },
+    {
+      "name": "production CLI refuses synthetic source pin",
+      "outcome": "rejected",
+      "expected": "upstream identity mismatch"
+    }
+  ]
+}
