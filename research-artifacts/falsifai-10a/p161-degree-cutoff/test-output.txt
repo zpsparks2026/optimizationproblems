@@ -1,0 +1,1 @@
+583 exact synthetic degree-tail inequalities passed; no production bound asserted
