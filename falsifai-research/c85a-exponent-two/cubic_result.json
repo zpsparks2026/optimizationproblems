@@ -1,0 +1,14 @@
+{
+  "degree": 10,
+  "subintervals": 16,
+  "bernstein_coefficients": 176,
+  "min_bernstein_floor_1e6": 2331,
+  "terminal_psd_det": "146285793/1000000000000",
+  "terminal_margin": "19/25000",
+  "G_lower_gt": "24/10000",
+  "G_upper_lt": "25/10000",
+  "beta_lower": "2117/2000",
+  "coefficient_upper": "492884480/4481689",
+  "row_checks": 32,
+  "negative_controls": 1
+}
