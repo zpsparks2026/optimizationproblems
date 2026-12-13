@@ -1,0 +1,20 @@
+# Close the omitted elementary cap replay dependency (conditional)
+
+December 13, 2026. Zach Sparks, falsIF.ai; GPT-6.2 assisted mathematical review and exact computational testing. Kevin Li retains attribution for the original scalar/typed certificates and Alexey Kravatskiy for ridge geometry. Not a density record or catalogue submission.
+
+The original package hashes cap_audit.cjs but neither replay_all.cjs nor the reduced wrapper executes it. This is a reproducibility omission, not a newly disproved mathematical inequality. It matters because the universal count branches use all four cap constants, including the very tight S(2.30) upper bound. The independently authored supplement leaves all old collectors and manifest unchanged. It runs the actual cap function in a subprocess and demands byte-identical exact output, then delegates to the existing 40-retained-shard + three-replacement verifier. The separate Python Fraction implementation checks the cap constants and four deliberately over-tight alternatives without using the Node code.
+
+Let z=1-d^2/6, for 2<=d<sqrt(6). Integrating the four-dimensional cap gives S(d)=3*pi*z^(5/2) sum_{k>=0} [binom(2k,k)/4^k] z^k/(2k+5). For a truncation with N terms, the first omitted term divided by (1-z) bounds the nonnegative tail because successive ratios are at most z. The Python calculation uses 4, 3, and 14 terms respectively to establish the three strict upper bounds, with outward integer square roots and Machin alternating series for pi. For the loss, -S'(d)=(2*pi/3)(3/2-d^2/4)^(3/2). On [2.30,2.3004], the radicand exceeds (21/50)^2; pi>157/50. Integration gives the strict lower loss 484659/7812500000. Direct 12-term subtraction also proves it. Four false cap targets are contradicted by opposite directed enclosures. These are elementary subproofs, not verification of scalar or typed signs.
+
+Additional universal check: for any center, all M neighbors within sqrt(6), plus the central unit ball, are disjoint in interiors and contained in the ball of radius 1+sqrt(6). Hence M+1 <= (1+sqrt(6))^4 = 73+28sqrt(6) < 142, so M<=140. This is valid for arbitrary packings, but the existing large-family cut does not require this auxiliary upper count. The final density transfer remains valid only with the complete local inequalities: the cropped-cell lower volume 9*pi^2/8-L, exterior share q and disjoint saturated Voronoi cells imply the uniform limsup ratio (pi^2/2)(1-q)/(9*pi^2/8-L). Its derivative in pi^2 is -L(1-q)/(2 denominator^2); L>0 and the rational pi lower bound makes the denominator positive. This is an analytic implication, not proof of all retained local certificates.
+
+From the public package root, run:
+
+```sh
+node supplements/complete-route/replay_complete.cjs cap-only
+python supplements/complete-route/independent.py
+# First create the actual 40 retained receipts as instructed in supplements/reduced-integration/README.md.
+node supplements/complete-route/replay_complete.cjs verify /path/to/pinned-upstream /path/to/actual-reports
+```
+
+Actual local Node 22.16.0 subprocess: source cap blob 7d1f368d2e3ef125cdad706db3905791f4fcf533, stdout SHA256 7ae6b02fe22b69d5c0ee0becdaef4bbfac76906ff72e80bdf29908e48dde9343, five checks and four internal controls. Wrapper cap-only stdout SHA256 6b1e2fe90fef68e705fea07e108ccc52497ad2f003482a70741a4ae086329914. Actual independent Python stdout SHA256 7ae660a83804d765ca629f9165bc0d06f1d98cc7f414749083e4c75b742f6a69. Local isolated directory used the exact cap file bytes; the complete upstream checkout is not accessible here (Git DNS fails), so verify mode has not succeeded end to end. A missing-child negative test failed closed, not a mathematical replay. The candidate remains conditional: shortest upper 0.627824604292, preferred 0.627824214429, strongest frozen 0.627818833980, external provisional 0.62782469960820576. Actual integrated standalone replay, human contributor review required by catalogue AI policy, independent/native admission and receipts remain outstanding. No native execution or Governor release claimed, no third-party matrices redistributed.

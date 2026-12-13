@@ -1,0 +1,52 @@
+{
+  "rows": [
+    {
+      "name": "23*S(2)",
+      "terms": 4,
+      "lo24": "3191259584875510674612160",
+      "hi24": "3196676060452020295077974",
+      "target": "3197/1000",
+      "strict": true
+    },
+    {
+      "name": "S(2.2403)",
+      "terms": 3,
+      "lo24": "21681292012063798074382",
+      "hi24": "21696418954367409774295",
+      "target": "217/10000",
+      "strict": true
+    },
+    {
+      "name": "S(2.30)",
+      "terms": 14,
+      "lo24": "9492199064334351290062",
+      "hi24": "9492199064334375905306",
+      "target": "5471880213640047/576460752303423488",
+      "strict": true
+    }
+  ],
+  "controls": [
+    {
+      "name": "23*S(2)",
+      "false_upper": "799/250"
+    },
+    {
+      "name": "S(2.2403)",
+      "false_upper": "2169/100000"
+    },
+    {
+      "name": "S(2.30)",
+      "false_upper": "1335908255142477111254047/140737488355328000000000000"
+    },
+    {
+      "name": "cap loss",
+      "false_lower": "984943/15625000000"
+    }
+  ],
+  "pi_floor": "157079632679489661923/50000000000000000000",
+  "cap_loss": "484659/7812500000",
+  "cap_loss_direct_lower24": "62527564718975872794",
+  "cap_loss_terms": 12,
+  "finite_neighbor_cap": 140,
+  "scope": "Exact cap and elementary universal transfer guards only; no full continuous proof, native or clean-checkout replay."
+}

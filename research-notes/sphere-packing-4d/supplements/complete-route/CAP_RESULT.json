@@ -1,0 +1,35 @@
+{
+  "checks": 5,
+  "controls": 4,
+  "rows": [
+    {
+      "name": "23*S(2)",
+      "lower_floor18": "3196160521519180804",
+      "upper_ceil18": "3196160521519180805",
+      "target": "3197/1000",
+      "direction": "<"
+    },
+    {
+      "name": "S(2.2403)",
+      "lower_floor18": "21695702674083359",
+      "upper_ceil18": "21695702674083360",
+      "target": "217/10000",
+      "direction": "<"
+    },
+    {
+      "name": "S(2.30)",
+      "lower_floor18": "9492199064334375",
+      "upper_ceil18": "9492199064334376",
+      "target": "5471880213640047/576460752303423488",
+      "direction": "<"
+    },
+    {
+      "name": "S(2.30)-S(2.3004)",
+      "lower_floor18": "62527564721132",
+      "upper_ceil18": "62527564721133",
+      "target": "484659/7812500000",
+      "direction": ">"
+    }
+  ],
+  "scope": "exact independently reconstructed elementary cap and pi constants"
+}
