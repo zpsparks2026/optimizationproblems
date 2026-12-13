@@ -1,0 +1,44 @@
+{
+  "extract-r3-nodes.mjs": [
+    "zpsparks2026/optimizationproblems",
+    "research-artifacts/falsifai-10b/extract-r3-nodes.mjs",
+    "72fc71e28c23937c9d644155265facd958ede99a",
+    "65c665f8b5097d13a329823794f79b380814d88c"
+  ],
+  "replay-frozen-cover.mjs": [
+    "zpsparks2026/optimizationproblems",
+    "research-artifacts/falsifai-10b/replay-frozen-cover.mjs",
+    "72fc71e28c23937c9d644155265facd958ede99a",
+    "9527a2f231ac0841f7169876f6a6d957ecf860e8"
+  ],
+  "audit-r3-majorants.mjs": [
+    "zpsparks2026/optimizationproblems",
+    "research-artifacts/falsifai-10b/audit-r3-majorants.mjs",
+    "72fc71e28c23937c9d644155265facd958ede99a",
+    "2aef72e7fb1ac30e90a11d5ff73729a9a15f3a6b"
+  ],
+  "packet.json": [
+    "zpsparks2026/optimizationproblems",
+    "research-artifacts/falsifai-10b/packet.json",
+    "72fc71e28c23937c9d644155265facd958ede99a",
+    "f0dfc58b5015f5fff902fcdd9435f7f0387908f5"
+  ],
+  "leaves-a.json": [
+    "zpsparks2026/optimizationproblems",
+    "research-artifacts/falsifai-10b/leaves-a.json",
+    "72fc71e28c23937c9d644155265facd958ede99a",
+    "b40712b6945f8536d8fa4d37fb096227b24b8ca3"
+  ],
+  "leaves-b.json": [
+    "zpsparks2026/optimizationproblems",
+    "research-artifacts/falsifai-10b/leaves-b.json",
+    "72fc71e28c23937c9d644155265facd958ede99a",
+    "03a68eb3d3c39e9ce34ad14de7c20219b66dde5d"
+  ],
+  "moment_transfer.py": [
+    "zpsparks2026/optimizationproblems",
+    "research-artifacts/falsifai-10b/moment_transfer.py",
+    "72fc71e28c23937c9d644155265facd958ede99a",
+    "76638d9d761ecfa3efa9327721281aeb5c216cd2"
+  ]
+}
