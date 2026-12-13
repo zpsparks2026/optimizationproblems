@@ -1,0 +1,21 @@
+{
+  "resultant_parseval_controls": 286,
+  "alias_same_controls": 12,
+  "alias_opposite_controls": 12,
+  "physical_cycle_controls": 120,
+  "physical_transitions": 1776,
+  "composite_gcd_controls": 120,
+  "shared_root_negative_controls": 3,
+  "scalar_guards": "PASS",
+  "weights": [
+    "4225/2304",
+    "207025/36864",
+    "4225/36864"
+  ],
+  "scope": "local exact controls; not native or large-clock proof"
+}
+{
+  "B2_resultant_controls": 168,
+  "two_window_fold_controls": 240,
+  "extra_scalar_guards": "PASS"
+}
