@@ -1,0 +1,50 @@
+{
+  "moment_formula_controls": 737,
+  "searches": [
+    {
+      "eta": "729/512",
+      "max_denominator": 1000,
+      "v_range": [
+        -4,
+        3
+      ],
+      "reduced_v": 2129345,
+      "degenerate_v_excluded": 1,
+      "elliptic_hits": 0,
+      "full_rational_hits": [],
+      "elliptic_examples": []
+    },
+    {
+      "eta": "1024/729",
+      "max_denominator": 1000,
+      "v_range": [
+        -4,
+        3
+      ],
+      "reduced_v": 2129345,
+      "degenerate_v_excluded": 1,
+      "elliptic_hits": 0,
+      "full_rational_hits": [],
+      "elliptic_examples": []
+    },
+    {
+      "eta": "4/3",
+      "max_denominator": 1000,
+      "v_range": [
+        -4,
+        3
+      ],
+      "reduced_v": 2129345,
+      "degenerate_v_excluded": 2,
+      "elliptic_hits": 1,
+      "full_rational_hits": [],
+      "elliptic_examples": [
+        [
+          "5/9",
+          "0",
+          0
+        ]
+      ]
+    }
+  ]
+}
