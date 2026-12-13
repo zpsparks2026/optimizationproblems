@@ -1,0 +1,1 @@
+console.log(JSON.stringify((function guards(){let c=0;for(let v of [17*32768>90*47,61*32768>90*29,5*32768>36*24,4*32768>9*29,28*9<8*32768,100*2**22<2**29,2**17+2<2**18,3n*270383n*10000n*1000000000n<8114940414n*100000n*9998n]){if(!v)throw Error("scalar");c++}return {exactIntegerScalarGuards:c}})(),null,2));
