@@ -18,7 +18,7 @@ For $r\ge r_0$, write $t=r/r_0$. The exact identity
 $$
 \sum_{n=1}^{12}A_n r^n=t\sum_{n=1}^{12} A_n r_0^n+\sum_{n=2}^{12}(t^n-t) A_n r_0^n
 $$
-has nonnegative correction weights. Bound the first term by $tB$ and the correction terms by $2\sqrt n$. For degrees 13 through 80 use upward rational square-root enclosures; for degree 81 onward use $\sqrt n\le n$ and sum the differentiated geometric series. If the resulting upper bound $U$r$<1$, then the coefficient majorant of $f$ at $r$ is at most $a+(1-a)U$r$\le1$. The constant case follows from maximum modulus.
+has nonnegative correction weights. Bound the first term by $tB$ and the correction terms by $2\sqrt n$. For degrees 13 through 80 use upward rational square-root enclosures; for degree 81 onward use $\sqrt n\le n$ and sum the differentiated geometric series. If the resulting upper bound $U(r)<1$, then the coefficient majorant of $f$ at $r$ is at most $a+(1-a)U(r)\le1$. The constant case follows from maximum modulus.
 
 ## Exact scalar reproduction (Python standard library)
 
@@ -29,17 +29,17 @@ from fractions import Fraction as F
 from math import isqrt
 r0=F(2101,6938)
 B=F(4294959058,2**32)
-def U$r$:
+def U(r):
     t=r/r0
     S=10**24
-    def a$n$:
+    def a(n):
         return F(2*(isqrt(n*S*S)+1),S)
     return (t*B
-            +sum((t**n-t)*a$n$*r0**n for n in range(2,13))
-            +sum(a$n$*r**n for n in range(13,81))
+            +sum((t**n-t)*a(n)*r0**n for n in range(2,13))
+            +sum(a(n)*r**n for n in range(13,81))
             +2*r**81*(81-80*r)/(1-r)**2)
 r=F('0.3028250263087687')
-assert 1-U$r$>0
+assert 1-U(r)>0
 assert 1-U(r+F(1,10**16))<0
 print(r-r0)
 ```
