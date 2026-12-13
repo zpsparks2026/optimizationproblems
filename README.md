@@ -24,7 +24,7 @@ Bounds for which the level of available verification is currently at minimal lev
 | [3c](https://teorth.github.io/optimizationproblems/constants/3c.html) | 4-slope Kakeya-type sum-difference constant | 1.674894211307116 (1.67489421130711623021689080542677732350600341673185*) | 1.75 |
 | [3d](https://teorth.github.io/optimizationproblems/constants/3d.html) | Single-set sum-difference exponent | 2 | 2 |
 | [3e](https://teorth.github.io/optimizationproblems/constants/3e.html) | Unnormalized single-set sum-difference exponent | 1.2725583638973 | 1.33334 |
-| [4a](https://teorth.github.io/optimizationproblems/constants/4a.html) | Cap set constant | 2.229671139787 (2.22967738323*) | 2.756 |
+| [4a](https://teorth.github.io/optimizationproblems/constants/4a.html) | Cap set constant | 2.229671139787 (2.2296884*) | 2.756 |
 | [4b](https://teorth.github.io/optimizationproblems/constants/4b.html) | Furstenberg–Sárközy square-difference constant | 0.7580758 (0.75807646554*) | $<1$ |
 | [4c](https://teorth.github.io/optimizationproblems/constants/4c.html) | Behrend constant for three-term progression-free sets | 0 | 2.60685 (2.5856858564*) |
 | [5a](https://teorth.github.io/optimizationproblems/constants/5a.html) | Sidon set size constant | 0 | $\frac{2\sqrt{2}}{3} \approx 0.9428090416$ |
@@ -157,6 +157,8 @@ Bounds for which the level of available verification is currently at minimal lev
 
 
 ## Recent progress
+
+- [4a](https://teorth.github.io/optimizationproblems/constants/4a.html) **improved lower bound (unverified):** $C\_{4} > 2.2296884$\* [SparksAB2026] by Zach Sparks / falsIF.ai, 13 Dec 2026. Complementary path gluing of 28-row alternating macros with two erased seven-dimensional ports, $994$ retained dimensions per macro; exact two-round computational proof using Lu's filling theorem. [Proof and checker](https://github.com/zpsparks2026/optimizationproblems/blob/c601dfc31a944375f4623cf3133ea9b925740e67/falsifai-research/c4a-cap-set/ab-two-hole/PROOF.md). Generated and locally checked using GPT-6.2; independent verification pending.
 
 - [4a](https://teorth.github.io/optimizationproblems/constants/4a.html) **asterisk removed**, 13 Dec 2026: the lower bound $C\_{4} \ge 2.229671139787$ [Qian2026] by Jing Qian (`@Civitasmass`, originally recorded 12 Dec 2026) has been independently replayed by A. Canli (`@arhancanli`) in [#733](https://github.com/teorth/optimizationproblems/pull/733#issuecomment-7656254732), two separately written programs reproducing the entire bootstrap from $z = 2$ under two different normalizations, with Lemma 2.1, Corollaries 2.3 and 2.6, Theorem 2.7 and Lemma 4.1's monotonicity re-derived by hand and six negative controls refused. This raises the certified lower bound from $2.2292$ [L2026]; the asterisked half stays at $2.22967738323$\* [WU2026-v2], which has no replay. Both the submission and the replay were prepared with AI assistance, disclosed on both sides.
 - [101](https://teorth.github.io/optimizationproblems/constants/101a.html) **upper bound** $C\_{101} \le 25{,}000{,}000$\* by Robert Sneiderman, 13 Dec 2026. [Proof and Lean source](https://github.com/Robby955/erdos-617-fixed-cases/releases/tag/cutoff-2026-12-13).
