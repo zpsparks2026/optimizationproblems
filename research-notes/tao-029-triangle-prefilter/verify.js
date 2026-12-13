@@ -1,0 +1,24 @@
+'use strict';
+function verify(j){
+ const ck=(b,m)=>{if(!b)throw Error(m)},D=j.denominator,C=j.thresholds,B=BigInt(D),B2=B*B;
+ ck(D===10000&&C.join(",")==="-10000,-9950,-9900,-9700,-9500,-9000,-8700,-8624,-5000,-4900,0,4000,5000"&&j.budget===4096,"input scope");
+ const E=[[0,1],[0,2],[0,3],[1,2],[1,3],[2,3]],idx=(i,k)=>E.findIndex(([a,b])=>a===Math.min(i,k)&&b===Math.max(i,k)),patterns=[];
+ for(let n=0;n<729;n++){let v=E.map((_,k)=>Math.floor(n/3**k)%3),deg=[0,0,0,0],st=[0,0,0,0];for(let k=0;k<6;k++)if(v[k])for(let i of E[k]){deg[i]++;st[i]+=+(v[k]===2)}if(deg.some((x,i)=>x>2||st[i]&&x>1)||v.filter(Boolean).length>=4)continue;let fail=false;for(let i=0;i<4;i++)for(let k=0;k<4;k++)for(let l=k+1;l<4;l++)if(i!==k&&i!==l&&v[idx(i,k)]&&v[idx(i,l)]&&v[idx(k,l)])fail=true;if(!fail)patterns.push(v)}
+ ck(patterns.length===49,"graph count");
+ let cache=new Map();function slots(l,h){let key=l+","+h;if(cache.has(key))return cache.get(key);let b=[...new Set([l,h,...C.filter(t=>l<=t&&t<=h)])].sort((a,b)=>a-b),s=[];function add(l,h,x){let k=C.map(t=>+(x<=2*t)).join(""),prev=s.at(-1);if(prev&&prev.k===k&&prev.h>=l)prev.h=h;else s.push({l,h,k,x,c:x<=-17400?2:x<=-17248?1:0})}b.forEach((x,i)=>{add(x,x,2*x);if(i+1<b.length)add(x,b[i+1],x+b[i+1])});let z=Array.from({length:3},(_,c)=>s.filter(t=>t.c===c));cache.set(key,z);return z;}
+ function rawTriple(x,y,z){function outside(a,b,c,sgn){a=BigInt(a);b=BigInt(b);c=BigInt(c);let s=c*B-a*b;return (sgn>0?s>0n:s<0n)&&s*s>(B2-a*a)*(B2-b*b)}let bad=false;if(x.l>y.h)bad=outside(x.l,y.h,z.l,1);else if(y.l>x.h)bad=outside(x.h,y.l,z.l,1);if(!bad){if(x.l+y.l>0)bad=outside(x.l,y.l,z.h,-1);else if(x.h+y.h<0)bad=outside(x.h,y.h,z.h,-1);}return !bad;}
+ let memo=new Map();function triple(x,y,z){let key=[x,y,z].map(t=>t.l+","+t.h).sort().join(";");if(!memo.has(key))memo.set(key,rawTriple(x,y,z));return memo.get(key);}
+ function counts(b){let s=b.map(([l,h])=>slots(l,h)),old=0,tri=0;for(let v of patterns){let arr=v.map((c,i)=>s[i][c]);old+=arr.reduce((p,a)=>p*a.length,1);let w=[];function rec(i){if(i===6){tri++;return}for(let a of arr[i]){w[i]=a;if(i===3&&!triple(w[0],w[1],w[3]))continue;if(i===4&&!triple(w[0],w[2],w[4]))continue;if(i===5&&(!triple(w[1],w[2],w[5])||!triple(w[3],w[4],w[5])))continue;rec(i+1)}}rec(0)}return [old,tri]}
+ const root=Array.from({length:6},()=>[-D,D/2]);let sums=[0,0],max=[0,0],leaves=0,empty=0,changed=0;
+ function split(b,t,side){ck(Number.isInteger(t.axis)&&t.axis>=0&&t.axis<6&&Number.isInteger(t.at)&&b[t.axis][0]<t.at&&t.at<b[t.axis][1],"invalid split");let a=b.map(x=>x.slice());a[t.axis][side==="left"?1:0]=t.at;return a}
+ function replay(b,t){if(t.leaf){let n=counts(b);ck(String(n[0])===t.states,"leaf mismatch");n.forEach((x,i)=>{sums[i]+=x;max[i]=Math.max(max[i],x)});leaves++;empty+=+(n[1]===0);changed+=+(n[1]<n[0]);return}for(let side of ["left","right"])replay(split(b,t,side),t[side]);}
+ let rootcounts=counts(root);replay(root,j.tree);ck(leaves===257&&rootcounts[0]===294625&&sums[0]===823088,"baseline mismatch");
+ let reduced={leaves:0,empty:0,sum:0,max:0,depth:0};function collapse(b,t,d){let n=counts(b)[1];if(n<=j.budget){reduced.leaves++;reduced.empty+=+(n===0);reduced.sum+=n;reduced.max=Math.max(reduced.max,n);reduced.depth=Math.max(reduced.depth,d);return {leaf:true,states:String(n)}}ck(!t.leaf,"cannot collapse");return {axis:t.axis,at:t.at,left:collapse(split(b,t,"left"),t.left,d+1),right:collapse(split(b,t,"right"),t.right,d+1)}}
+ let newtree=collapse(root,j.tree,0),verified=0;function checkTree(b,t){if(t.leaf){let n=counts(b)[1];ck(n<=j.budget&&String(n)===t.states,"reduced leaf");verified++;return}for(let side of ["left","right"])checkTree(split(b,t,side),t[side]);}checkTree(root,newtree);ck(verified===reduced.leaves,"reduced count");
+ let singletons=0,permChecks=0,positive=0,negative=0;const vals=Array.from({length:21},(_,i)=>-D+i*1000),box=x=>({l:x,h:x});for(let x of vals)for(let y of vals)for(let z of vals){let a=BigInt(x),b=BigInt(y),c=BigInt(z),det=B**3n+2n*a*b*c-B*(a*a+b*b+c*c);let yes=rawTriple(box(x),box(y),box(z));ck(yes===(det>=0n),"singleton determinant");singletons++;positive+=+yes;negative+=+!yes}
+ let intervals=[];for(let i=0;i<vals.length;i+=4)for(let k=i;k<vals.length;k+=4)intervals.push({l:vals[i],h:vals[k]});for(let x of intervals)for(let y of intervals)for(let z of intervals){let yes=rawTriple(x,y,z);for(let [a,b,c] of [[x,z,y],[y,x,z],[y,z,x],[z,x,y],[z,y,x]]){ck(rawTriple(a,b,c)===yes,"permutation invariance");permChecks++}}
+ ck(rawTriple(box(-D),box(5000),box(-5000))&&!rawTriple(box(-D),box(5000),box(5000)),"endpoint controls");
+ return {root:rootcounts,sums,max,leaves,empty,changed,reduced,verified,singletons,positive,negative,permChecks,tree:newtree};
+}
+if(require.main===module)console.log(JSON.stringify(verify(JSON.parse(require('fs').readFileSync(process.argv[2],'utf8'))),null,2));
+module.exports={verify};

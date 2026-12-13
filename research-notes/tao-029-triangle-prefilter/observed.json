@@ -1,0 +1,553 @@
+{
+  "root": [
+    294625,
+    90409
+  ],
+  "sums": [
+    823088,
+    247530
+  ],
+  "max": [
+    4032,
+    3840
+  ],
+  "leaves": 257,
+  "empty": 9,
+  "changed": 255,
+  "reduced": {
+    "leaves": 66,
+    "empty": 0,
+    "sum": 190619,
+    "max": 4047,
+    "depth": 8
+  },
+  "verified": 66,
+  "singletons": 9261,
+  "positive": 4897,
+  "negative": 4364,
+  "permChecks": 46305,
+  "tree": {
+    "axis": 0,
+    "at": -4900,
+    "left": {
+      "axis": 5,
+      "at": -4900,
+      "left": {
+        "axis": 0,
+        "at": -8624,
+        "left": {
+          "axis": 5,
+          "at": -9000,
+          "left": {
+            "axis": 1,
+            "at": 0,
+            "left": {
+              "leaf": true,
+              "states": "2082"
+            },
+            "right": {
+              "leaf": true,
+              "states": "2962"
+            }
+          },
+          "right": {
+            "axis": 0,
+            "at": -9500,
+            "left": {
+              "leaf": true,
+              "states": "3226"
+            },
+            "right": {
+              "axis": 1,
+              "at": 0,
+              "left": {
+                "leaf": true,
+                "states": "2354"
+              },
+              "right": {
+                "leaf": true,
+                "states": "3513"
+              }
+            }
+          }
+        },
+        "right": {
+          "axis": 1,
+          "at": -4900,
+          "left": {
+            "axis": 4,
+            "at": -4900,
+            "left": {
+              "leaf": true,
+              "states": "2190"
+            },
+            "right": {
+              "leaf": true,
+              "states": "2682"
+            }
+          },
+          "right": {
+            "axis": 2,
+            "at": -4900,
+            "left": {
+              "leaf": true,
+              "states": "4047"
+            },
+            "right": {
+              "axis": 5,
+              "at": -8624,
+              "left": {
+                "leaf": true,
+                "states": "3724"
+              },
+              "right": {
+                "axis": 3,
+                "at": -4900,
+                "left": {
+                  "leaf": true,
+                  "states": "1653"
+                },
+                "right": {
+                  "leaf": true,
+                  "states": "3004"
+                }
+              }
+            }
+          }
+        }
+      },
+      "right": {
+        "axis": 1,
+        "at": -4900,
+        "left": {
+          "axis": 4,
+          "at": -4900,
+          "left": {
+            "axis": 1,
+            "at": -8624,
+            "left": {
+              "leaf": true,
+              "states": "2049"
+            },
+            "right": {
+              "leaf": true,
+              "states": "2682"
+            }
+          },
+          "right": {
+            "axis": 2,
+            "at": -4900,
+            "left": {
+              "leaf": true,
+              "states": "2423"
+            },
+            "right": {
+              "axis": 3,
+              "at": 0,
+              "left": {
+                "leaf": true,
+                "states": "1104"
+              },
+              "right": {
+                "leaf": true,
+                "states": "3650"
+              }
+            }
+          }
+        },
+        "right": {
+          "axis": 2,
+          "at": -4900,
+          "left": {
+            "axis": 2,
+            "at": -8624,
+            "left": {
+              "leaf": true,
+              "states": "3022"
+            },
+            "right": {
+              "axis": 3,
+              "at": -4900,
+              "left": {
+                "leaf": true,
+                "states": "2486"
+              },
+              "right": {
+                "leaf": true,
+                "states": "3082"
+              }
+            }
+          },
+          "right": {
+            "axis": 0,
+            "at": -8624,
+            "left": {
+              "axis": 0,
+              "at": -9500,
+              "left": {
+                "leaf": true,
+                "states": "2376"
+              },
+              "right": {
+                "leaf": true,
+                "states": "3658"
+              }
+            },
+            "right": {
+              "axis": 3,
+              "at": -4900,
+              "left": {
+                "leaf": true,
+                "states": "3987"
+              },
+              "right": {
+                "axis": 4,
+                "at": -8624,
+                "left": {
+                  "leaf": true,
+                  "states": "1466"
+                },
+                "right": {
+                  "leaf": true,
+                  "states": "3898"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "right": {
+      "axis": 1,
+      "at": -4900,
+      "left": {
+        "axis": 1,
+        "at": -8624,
+        "left": {
+          "axis": 4,
+          "at": -8700,
+          "left": {
+            "axis": 4,
+            "at": -9700,
+            "left": {
+              "leaf": true,
+              "states": "2246"
+            },
+            "right": {
+              "leaf": true,
+              "states": "3402"
+            }
+          },
+          "right": {
+            "axis": 4,
+            "at": -4900,
+            "left": {
+              "axis": 1,
+              "at": -9500,
+              "left": {
+                "leaf": true,
+                "states": "2421"
+              },
+              "right": {
+                "leaf": true,
+                "states": "3648"
+              }
+            },
+            "right": {
+              "axis": 1,
+              "at": -9500,
+              "left": {
+                "leaf": true,
+                "states": "2736"
+              },
+              "right": {
+                "axis": 5,
+                "at": 0,
+                "left": {
+                  "leaf": true,
+                  "states": "2149"
+                },
+                "right": {
+                  "leaf": true,
+                  "states": "3004"
+                }
+              }
+            }
+          }
+        },
+        "right": {
+          "axis": 2,
+          "at": -4900,
+          "left": {
+            "axis": 3,
+            "at": -5000,
+            "left": {
+              "leaf": true,
+              "states": "3679"
+            },
+            "right": {
+              "axis": 4,
+              "at": -4900,
+              "left": {
+                "leaf": true,
+                "states": "3020"
+              },
+              "right": {
+                "leaf": true,
+                "states": "3839"
+              }
+            }
+          },
+          "right": {
+            "axis": 4,
+            "at": -4900,
+            "left": {
+              "axis": 4,
+              "at": -8624,
+              "left": {
+                "leaf": true,
+                "states": "3724"
+              },
+              "right": {
+                "axis": 3,
+                "at": -4900,
+                "left": {
+                  "leaf": true,
+                  "states": "1653"
+                },
+                "right": {
+                  "leaf": true,
+                  "states": "3004"
+                }
+              }
+            },
+            "right": {
+              "axis": 3,
+              "at": -4900,
+              "left": {
+                "leaf": true,
+                "states": "3987"
+              },
+              "right": {
+                "axis": 5,
+                "at": -8624,
+                "left": {
+                  "leaf": true,
+                  "states": "1466"
+                },
+                "right": {
+                  "leaf": true,
+                  "states": "3898"
+                }
+              }
+            }
+          }
+        }
+      },
+      "right": {
+        "axis": 2,
+        "at": -5000,
+        "left": {
+          "axis": 3,
+          "at": -8624,
+          "left": {
+            "axis": 2,
+            "at": -9500,
+            "left": {
+              "leaf": true,
+              "states": "2596"
+            },
+            "right": {
+              "axis": 4,
+              "at": 0,
+              "left": {
+                "leaf": true,
+                "states": "2368"
+              },
+              "right": {
+                "leaf": true,
+                "states": "3411"
+              }
+            }
+          },
+          "right": {
+            "axis": 2,
+            "at": -8700,
+            "left": {
+              "axis": 2,
+              "at": -9700,
+              "left": {
+                "leaf": true,
+                "states": "2618"
+              },
+              "right": {
+                "axis": 4,
+                "at": 0,
+                "left": {
+                  "leaf": true,
+                  "states": "2358"
+                },
+                "right": {
+                  "leaf": true,
+                  "states": "2845"
+                }
+              }
+            },
+            "right": {
+              "axis": 4,
+              "at": -4900,
+              "left": {
+                "leaf": true,
+                "states": "3202"
+              },
+              "right": {
+                "axis": 5,
+                "at": -4900,
+                "left": {
+                  "leaf": true,
+                  "states": "2486"
+                },
+                "right": {
+                  "leaf": true,
+                  "states": "3760"
+                }
+              }
+            }
+          }
+        },
+        "right": {
+          "axis": 3,
+          "at": -4900,
+          "left": {
+            "axis": 3,
+            "at": -8624,
+            "left": {
+              "axis": 3,
+              "at": -9500,
+              "left": {
+                "leaf": true,
+                "states": "2900"
+              },
+              "right": {
+                "axis": 2,
+                "at": 0,
+                "left": {
+                  "leaf": true,
+                  "states": "2664"
+                },
+                "right": {
+                  "leaf": true,
+                  "states": "2670"
+                }
+              }
+            },
+            "right": {
+              "axis": 2,
+              "at": 0,
+              "left": {
+                "axis": 4,
+                "at": -4900,
+                "left": {
+                  "leaf": true,
+                  "states": "2196"
+                },
+                "right": {
+                  "leaf": true,
+                  "states": "3618"
+                }
+              },
+              "right": {
+                "axis": 4,
+                "at": -4900,
+                "left": {
+                  "leaf": true,
+                  "states": "2327"
+                },
+                "right": {
+                  "leaf": true,
+                  "states": "3749"
+                }
+              }
+            }
+          },
+          "right": {
+            "axis": 2,
+            "at": 0,
+            "left": {
+              "axis": 4,
+              "at": -5000,
+              "left": {
+                "axis": 4,
+                "at": -9000,
+                "left": {
+                  "leaf": true,
+                  "states": "1760"
+                },
+                "right": {
+                  "leaf": true,
+                  "states": "3098"
+                }
+              },
+              "right": {
+                "axis": 5,
+                "at": -8700,
+                "left": {
+                  "leaf": true,
+                  "states": "2336"
+                },
+                "right": {
+                  "axis": 5,
+                  "at": -4900,
+                  "left": {
+                    "leaf": true,
+                    "states": "3176"
+                  },
+                  "right": {
+                    "leaf": true,
+                    "states": "3840"
+                  }
+                }
+              }
+            },
+            "right": {
+              "axis": 4,
+              "at": -5000,
+              "left": {
+                "axis": 4,
+                "at": -9000,
+                "left": {
+                  "leaf": true,
+                  "states": "2000"
+                },
+                "right": {
+                  "leaf": true,
+                  "states": "3529"
+                }
+              },
+              "right": {
+                "axis": 5,
+                "at": -8700,
+                "left": {
+                  "leaf": true,
+                  "states": "2704"
+                },
+                "right": {
+                  "axis": 5,
+                  "at": -4900,
+                  "left": {
+                    "leaf": true,
+                    "states": "3372"
+                  },
+                  "right": {
+                    "leaf": true,
+                    "states": "3840"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
