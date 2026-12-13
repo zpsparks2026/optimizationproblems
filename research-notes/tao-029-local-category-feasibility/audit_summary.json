@@ -1,0 +1,19 @@
+{
+  "result": {
+    "inputOrbits": 17694,
+    "closedEmpty": 13,
+    "totalLabels": 379899,
+    "witnesses": 15209,
+    "labels": 325703,
+    "principalMinors": 228135,
+    "exclusions": 103,
+    "excludedLabels": 1903,
+    "counts": {
+      "singular_triple": 2,
+      "strict_lower": 101
+    },
+    "unknown": 2369,
+    "unknownLabels": 52293
+  },
+  "controls": 2
+}

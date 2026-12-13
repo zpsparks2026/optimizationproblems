@@ -1,0 +1,10 @@
+'use strict';
+const E=[[0,1],[0,2],[0,3],[1,2],[1,3],[2,3]];
+function det(A){if(!A.length)return 1n;return A[0].reduce((s,x,i)=>s+(i%2?-1n:1n)*x*det(A.slice(1).map(r=>r.filter((_,j)=>i!==j))),0n)}
+function checkWitness(w,slots){if(!Number.isSafeInteger(w.D)||w.D<=0||w.x.length!==6||w.x.some(x=>!Number.isSafeInteger(x)))throw Error("bad witness");let d=BigInt(w.D),x=w.x.map(BigInt),A=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>i===j?d:0n));for(let k=0;k<6;k++){let [i,j]=E[k],s=slots[k],z=x[k]*10000n,l=BigInt(s.l)*d,h=BigInt(s.h)*d;if(!(z<=h&&(s.l===s.h?z===l:z>l)))throw Error("flag mismatch");A[i][j]=A[j][i]=x[k]}
+let checked=0;for(let mask=1;mask<16;mask++){let ids=[0,1,2,3].filter(i=>mask>>i&1);if(det(ids.map(i=>ids.map(j=>A[i][j])))<0n)throw Error("negative principal minor");checked++}return checked}
+function audit(input,witnesses,exclusions,C,S){let map=new Map(input.remaining.map(r=>[r.v.join(','),r])),seen=new Set(),m=0,labels=0,excludedLabels=0,counts={},closedEmpty=0,totalLabels=0;for(let r of input.remaining){let a=C(10000,r.v.map(i=>[input.slots[i].l,input.slots[i].h]));if(a.empty)closedEmpty++;else totalLabels+=r.size}
+for(let w of witnesses){let k=w.v.join(','),r=map.get(k);if(!r||seen.has(k)||r.size!==w.size)throw Error("witness index");seen.add(k);let slots=w.v.map(i=>input.slots[i]);m+=checkWitness(w,slots);labels+=w.size}
+for(let w of exclusions){let k=w.v.join(','),r=map.get(k);if(!r||seen.has(k)||r.size!==w.size)throw Error("exclusion index");seen.add(k);let slots=w.v.map(i=>input.slots[i]),a=C(10000,slots.map(s=>[s.l,s.h]));if(a.empty||JSON.stringify(a.box)!==JSON.stringify(w.box))throw Error("contraction mismatch");let q=S.exclude(a.box,slots);if(JSON.stringify(q)!==JSON.stringify(w.witness))throw Error("exclusion mismatch");counts[q.kind]=(counts[q.kind]||0)+1;excludedLabels+=w.size}
+return {inputOrbits:input.remaining.length,closedEmpty,totalLabels,witnesses:witnesses.length,labels,principalMinors:m,exclusions:exclusions.length,excludedLabels,counts,unknown:input.remaining.length-closedEmpty-seen.size,unknownLabels:totalLabels-labels-excludedLabels}}
+module.exports={audit,checkWitness};
