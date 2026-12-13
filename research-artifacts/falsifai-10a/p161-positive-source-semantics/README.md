@@ -1,0 +1,2 @@
+# Conditional source-semantics audit (not a record)
+Zach Sparks / falsIF.ai, GPT-6.2 assisted, 2026-12-13 UTC. See PROOF.md and audit-run.tar.gz (SHA256 eed24718fe1c34dd950c7a3660eff776f824464c4a7a224833549bcb5b700796). Extract and run `python audit.py /path/to/pinned/positive_bound.py` using the pinned public source linked in PROOF.md. No integrations/pair computations are replayed; original energy caps unchanged. No actual production head, independent native review, Governor release, or catalogue record claim.
