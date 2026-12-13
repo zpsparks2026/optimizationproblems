@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "signed_floor_ceiling": 651,
+    "rational_to_fixed": 651,
+    "addition_corners": 1200,
+    "subtraction_corners": 1200,
+    "multiplication_corners": 1200,
+    "division_corners": 548,
+    "square_endpoints": 600,
+    "cube_endpoints": 600,
+    "square_zero": 154,
+    "sqrt_integer_bracket": 300,
+    "atan_monotone_lower": 45,
+    "atan_monotone_upper": 45,
+    "cap_independent_lower": 11,
+    "cap_independent_upper": 11,
+    "invalid_domain": 4
+  },
+  "total": 7220,
+  "controls": 6,
+  "scope": "actual pinned typed pair fixed-point functions; exact finite endpoint/oracle controls, independent algebraic proof needed for general rounding; not a continuous sign or standalone replay",
+  "sourceAnchors": [
+    "const assert= ... const lo=cert.lo",
+    "const P=1n<<96n ... const highCaps=",
+    "const geometry= ... const n=17"
+  ]
+}
