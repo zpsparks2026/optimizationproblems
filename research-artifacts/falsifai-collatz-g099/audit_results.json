@@ -1,0 +1,150 @@
+{
+  "A": {
+    "clockControls": 29,
+    "physicalMasks": 25314,
+    "nonphysicalIntegralMasks": 1,
+    "recurrenceEdges": 355684,
+    "filterEdges": 2894187,
+    "integerThresholdChecks": 4886,
+    "twoSidedChecks": 4427,
+    "oneSidedChecks": 4677,
+    "thueMorseChecks": 44455,
+    "scalarGuards": 6,
+    "rationalNegativeControls": 3
+  },
+  "B": {
+    "integerRecurrenceControls": 648,
+    "congruenceDirectControls": 44064,
+    "actualCrossingEdges": 1252,
+    "rationalMasks": 120,
+    "tinyTraceMasks": 120,
+    "rawBothSignsMasks": 120,
+    "windowSurvivors": {
+      "1": 77,
+      "2": 6,
+      "4": 0,
+      "8": 0,
+      "12": 0
+    },
+    "windowRejectsDespiteRawBoth": 120,
+    "guardChecks": 5,
+    "thueMorseTVControls": 127764
+  },
+  "C": {
+    "clockControls": 2,
+    "stencilControls": 16,
+    "patchWindows": 16,
+    "constrainedSites": 14576,
+    "freeFillReplays": 10,
+    "localForcingChecks": 1040,
+    "integralTransitionChecks": 1040,
+    "exactScalarGuards": 7,
+    "examples": [
+      {
+        "m": 15601,
+        "k": 24727,
+        "H": 3,
+        "L": 4,
+        "D": 46,
+        "cap": 6786,
+        "free": 5657,
+        "windows": [
+          {
+            "h": 1,
+            "sign": 1,
+            "center": 6522
+          },
+          {
+            "h": 1,
+            "sign": -1,
+            "center": 6569
+          },
+          {
+            "h": 2,
+            "sign": 1,
+            "center": 6616
+          },
+          {
+            "h": 2,
+            "sign": -1,
+            "center": 6663
+          },
+          {
+            "h": 3,
+            "sign": 1,
+            "center": 6710
+          },
+          {
+            "h": 3,
+            "sign": -1,
+            "center": 6757
+          }
+        ]
+      },
+      {
+        "m": 190537,
+        "k": 301994,
+        "H": 5,
+        "L": 8,
+        "D": 76,
+        "cap": 82883,
+        "free": 76722,
+        "windows": [
+          {
+            "h": 1,
+            "sign": 1,
+            "center": 79157
+          },
+          {
+            "h": 1,
+            "sign": -1,
+            "center": 79234
+          },
+          {
+            "h": 2,
+            "sign": 1,
+            "center": 79311
+          },
+          {
+            "h": 2,
+            "sign": -1,
+            "center": 79388
+          },
+          {
+            "h": 3,
+            "sign": 1,
+            "center": 79465
+          },
+          {
+            "h": 3,
+            "sign": -1,
+            "center": 79542
+          },
+          {
+            "h": 4,
+            "sign": 1,
+            "center": 79619
+          },
+          {
+            "h": 4,
+            "sign": -1,
+            "center": 79696
+          },
+          {
+            "h": 5,
+            "sign": 1,
+            "center": 79773
+          },
+          {
+            "h": 5,
+            "sign": -1,
+            "center": 79850
+          }
+        ]
+      }
+    ]
+  },
+  "scalarRepair": {
+    "exactScalarChecks": 9
+  }
+}
