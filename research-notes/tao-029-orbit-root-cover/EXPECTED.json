@@ -1,0 +1,28 @@
+{
+  "rawLabelled": 294625,
+  "triangleAdmissible": 90409,
+  "triangleOrbits": 4624,
+  "burnside": 4624,
+  "orbitSizeHistogram": {
+    "1": 5,
+    "3": 36,
+    "4": 20,
+    "6": 246,
+    "12": 1239,
+    "24": 3078
+  },
+  "exactActionComparisons": 2169816,
+  "integerRankOne": 462,
+  "completeRankOneAdditional": 33,
+  "orthants": 33125,
+  "singularOrthants": 243,
+  "rankTwo": 29,
+  "scaledRankTwo": 3,
+  "antipodal": 1,
+  "independentTraceChecks": 527,
+  "independentAntipodalMinorChecks": 1,
+  "excludedLabelled": 9468,
+  "remainingLabelled": 80941,
+  "remainingOrbits": 4096,
+  "within4096": true
+}
