@@ -1,0 +1,25 @@
+# G102 — a sign-definite disjoint-cluster fourth-order rank filter
+
+Zach Sparks · falsIF.ai · GPT-6.2-assisted source-level mathematics and local exact arithmetic · 2026-12-13.
+
+**Scoped conditional research note under owner publication policy v1.3 C. No numerical cycle-amplitude record, catalogue entry, native admission, kernel certificate, independent verification, or Governor release.**
+
+In the primitive integral binary rank model with the stated arc support and clock band, we prove the universal necessary inequality
+`k ln 2 - m ln 3 < 590/m^3` for `m >= 2^20`.
+Unlike G101's sixth-order filter, the two clusters of the new fourth-order filter have completely disjoint forcing supports for *every* mask. Its integral output must have one strict sign. This yields a rate bound without an imported logarithm theorem, assuming the rank model itself. The bound is weaker than the conditional exceptional-clock regime used in G093; no actual residual period is excluded.
+
+[Derivation](DERIVATION.md). Reproduction: `node audit.cjs`; `g++ -O3 -std=c++17 quartic.cpp -o quartic && ./quartic` (Boost.Multiprecision header); `g++ -O3 -std=c++17 four_pairs.cpp -o four_pairs && ./four_pairs`. [Actual outputs](audit_results.json) and [bounded searches](search_results.txt). All are local same-actor controls, not native or external independent replays. The proof does not rely on extrapolation from those controls.
+
+## Further exact negative search
+
+For the centered two-product order-six filter, the rational-square criterion in the derivation was tested for eight return ratios with ideal shift in the disjoint-support band, and for outside-band ratio 3/2; each of the nine ratios has zero hits over all 43,772,257 coprime fractions 0<u<v<=12000. The outside-band ratio 4/3 gives four hits as a positive control. Modular filtering is rigorous: a square must be a square modulo every listed modulus, and remaining candidates are tested by exact uint256 integer square root. The products fit 256 bits by the explicit bounds on A,B,u,v. This is not an all-rational impossibility or elliptic-curve rank determination.
+
+A separate approach with four signed symmetric pairs at four short-return centers would cancel the first, third and fifth moments when their signed weights are proportional to the Vandermonde null vector 1/[a_j prod_(l!=j)(a_j^2-a_l^2)]. All positive magnitudes must be smooth rational weight ratios for short returns. The finite scan covers primitive strictly increasing integer half-widths through 220, hence rational tuples with that bounded common integer scale. It tests the explicit narrower ratio window max/min <1.478 and middle split >1.353, sufficient for separated two-cluster geometry at the stated arc width with appropriate margin. 87,999,355 tuples, 532,335 spread tests survived, 6,779 split tests survived, zero smooth ratios. The window does not cover all possible centers or all width tuples. No order-seven filter is claimed.
+
+## Prior art and status
+
+[Internal G098 sign rigidity](https://github.com/zpsparks2026/optimizationproblems/tree/6642a3bd5985c1c8f4b7eeba85f2971799307196/research-artifacts/falsifai-collatz-g098), [G100 all-state compatibility](https://github.com/zpsparks2026/optimizationproblems/tree/79c8e8b0657f207796ddaa8686475705d0d8cdca/research-artifacts/falsifai-collatz-g100), [G101 balanced sixth-order stencil](https://github.com/zpsparks2026/optimizationproblems/tree/4127b9fd09bb12933463a83c4ae147cfd0439a52/research-artifacts/falsifai-collatz-g101). External antecedents: Cassian Mahler, [rStation paper 309 v1](https://rstation.ai/problems/collatz/papers/309), 7 Dec 2026 (twisted shift, eigenfunctional, sign-crossing techniques), and Woods-directed [aiXiv:2612.00005v1](https://aixiv.online/abs/2612.00005), 30 Nov 2026 (signed rank stencils and reported stronger conditional discrepancy-span theorem). No first-discovery or exhaustive literature claim. All code and data in this package are newly authored or generated locally; no redistribution of third-party data.
+
+Upstream optimizationproblems README a3acff3cdb00bb5266fb40797a13668defd4b840 and CONTRIBUTING 56a206ce9e9dfc9cccf4267d16914a6056bf8a1a were reviewed; no current matching Collatz-amplitude slot was identified. G060's independent candidate 167/50 shortcut, 167/25 ordinary remains separate from external-dependent G064/065 and G091 conditional ordinary >8.114940414. A targeted current Feng search found no same-scope contribution; not exhaustive. No A-eligible competitive new bound, no submission or NSF record increment. Neither residual period nor divergence excluded.
+
+Next native obligation: independent admission and substantive evaluation of the complete rank theorem, not just its scalar identity. Existing measured S192 profile/full-project route remains available to an authorized operator. No new native run is asserted. The specific mathematical next step is an exact higher-order sign-definite construction (or distinct physical constraint) with true coverage at the residual rate; the tested symmetric rational-match families do not supply it.

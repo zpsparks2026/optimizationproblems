@@ -1,0 +1,29 @@
+{
+  "polynomialCoefficients": 51,
+  "polynomialReconstruction": 55,
+  "scalarGuards": 10,
+  "exactMaskExtrema": 2117632,
+  "overlapViolations": 105,
+  "clocks": [
+    [
+      1053,
+      1669
+    ],
+    [
+      1065,
+      1688
+    ],
+    [
+      1106,
+      1753
+    ],
+    [
+      1159,
+      1837
+    ]
+  ],
+  "filteredRationalTransitions": 17532,
+  "physicalRationalTransitions": 17532,
+  "mode": "same-actor exact local audit; not native"
+}
+

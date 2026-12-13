@@ -1,0 +1,21 @@
+Optimized exact uint256 and modular-rejection replay (actual local run):
+1024/729 count=43772257 full=10870 hits=0
+729/512 count=43772257 full=22913 hits=0
+3/2 count=43772257 full=5346 hits=0
+205891132094649/140737488355328 count=43772257 full=4026 hits=0
+94143178827/68719476736 count=43772257 full=2251 hits=0
+387420489/268435456 count=43772257 full=6010 hits=0
+536870912/387420489 count=43772257 full=9317 hits=0
+137438953472/94143178827 count=43772257 full=3890 hits=0
+281474976710656/205891132094649 count=43772257 full=13781 hits=0
+4/3 hit 3/4 sqrt=35
+4/3 hit 4/5 sqrt=48
+4/3 hit 31/319 sqrt=404040
+4/3 hit 480/481 sqrt=39556
+4/3 count=43772257 full=15320 hits=4
+
+Four-pair search:
+N=220 tested=87999355 spread=532335 split=6779 hits=0
+
+Preserved earlier failure: first slower uint256 scan with 8 modular filters reached 120 s tool limit after completing three ratios 205891132094649/140737488355328, 94143178827/68719476736, 387420489/268435456; 421209, 590221, 703070 full tests respectively, zero hits. The completed optimized replay used 16 modular filters, gcd only after filters, and exact totient count. No untested ratios credited from the failed run.
+Earlier int128 square-root-adjusted direct scan: 1024/729,729/512,3/2 zero hits; 4/3 same four hits. All four counts 43772257 each.
