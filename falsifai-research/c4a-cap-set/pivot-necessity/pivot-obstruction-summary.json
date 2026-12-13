@@ -1,0 +1,10 @@
+{
+  "counts": {
+    "lower_collision": 1524,
+    "upper_collision": 1023,
+    "directed_triangle": 5122
+  },
+  "negative_controls": 7,
+  "total": 7669,
+  "execution": "Local original full diagnostic script; archived compact replay retains same loops and assertions."
+}
