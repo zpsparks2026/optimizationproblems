@@ -1,0 +1,173 @@
+{
+  "script": "0f5ee92a0c720c97f3850acfec7506f1563f3560",
+  "bundle": "c022c6829a35a586792737948198ed59fa2ff5f3",
+  "results": [
+    {
+      "family": "F27b_a25_0.cert.json",
+      "sha": "acf221bd6c2421f8dcaa0b51beb92bd48bddb805",
+      "scope": [
+        26,
+        25,
+        1,
+        "2.3"
+      ],
+      "extended": false,
+      "pairs": 2,
+      "triples": 2,
+      "pairCoefficients": 136,
+      "tripleCoefficients": 1458,
+      "negativeControls": [
+        "unnormalized",
+        "drop-repeat",
+        "half"
+      ]
+    },
+    {
+      "family": "F27b_a26_0.cert.json",
+      "sha": "5e79e275e06dd0147a30bf4405fab79127296d1a",
+      "scope": [
+        26,
+        26,
+        0,
+        "2.3"
+      ],
+      "extended": false,
+      "pairs": 1,
+      "triples": 1,
+      "pairCoefficients": 68,
+      "tripleCoefficients": 729,
+      "negativeControls": [
+        "unnormalized",
+        "drop-repeat",
+        "half"
+      ]
+    },
+    {
+      "family": "G25w_a15_0.cert.json",
+      "sha": "677dd81179a995d39c7db57dccf379084b24c770",
+      "scope": [
+        25,
+        15,
+        10,
+        "2.2403"
+      ],
+      "extended": false,
+      "pairs": 3,
+      "triples": 4,
+      "pairCoefficients": 204,
+      "tripleCoefficients": 2916,
+      "negativeControls": [
+        "unnormalized",
+        "drop-repeat",
+        "half",
+        "swap-edge-0,1,1"
+      ]
+    },
+    {
+      "family": "G25w_a16_0.cert.json",
+      "sha": "bd1bc87f0168c39cccf829c4c6b698199f462533",
+      "scope": [
+        25,
+        16,
+        9,
+        "2.2403"
+      ],
+      "extended": false,
+      "pairs": 3,
+      "triples": 4,
+      "pairCoefficients": 204,
+      "tripleCoefficients": 2916,
+      "negativeControls": [
+        "unnormalized",
+        "drop-repeat",
+        "half",
+        "swap-edge-0,1,1"
+      ]
+    },
+    {
+      "family": "G25w_a17_0.cert.json",
+      "sha": "605d058ba4ac3234caa8c3046ff316fc9e23987f",
+      "scope": [
+        25,
+        17,
+        8,
+        "2.2403"
+      ],
+      "extended": false,
+      "pairs": 3,
+      "triples": 4,
+      "pairCoefficients": 204,
+      "tripleCoefficients": 2916,
+      "negativeControls": [
+        "unnormalized",
+        "drop-repeat",
+        "half",
+        "swap-edge-0,1,1"
+      ]
+    },
+    {
+      "family": "G25w_a18_0.cert.json",
+      "sha": "b9ef4583bad97bc1c9f5eb402e595d0914a505cf",
+      "scope": [
+        25,
+        18,
+        7,
+        "2.2403"
+      ],
+      "extended": false,
+      "pairs": 3,
+      "triples": 4,
+      "pairCoefficients": 204,
+      "tripleCoefficients": 2916,
+      "negativeControls": [
+        "unnormalized",
+        "drop-repeat",
+        "half",
+        "swap-edge-0,1,1"
+      ]
+    },
+    {
+      "family": "G25w_a19_0.cert.json",
+      "sha": "ec6d489aea70eef54f044e2147c8002aa745b277",
+      "scope": [
+        25,
+        19,
+        6,
+        "2.2403"
+      ],
+      "extended": false,
+      "pairs": 3,
+      "triples": 4,
+      "pairCoefficients": 204,
+      "tripleCoefficients": 2916,
+      "negativeControls": [
+        "unnormalized",
+        "drop-repeat",
+        "half",
+        "swap-edge-0,1,1"
+      ]
+    },
+    {
+      "family": "G25w_a20_0.cert.json",
+      "sha": "e6c07f24604cd18400173d2e0bc7405a04b1e73c",
+      "scope": [
+        25,
+        20,
+        5,
+        "2.2403"
+      ],
+      "extended": false,
+      "pairs": 3,
+      "triples": 4,
+      "pairCoefficients": 204,
+      "tripleCoefficients": 2916,
+      "negativeControls": [
+        "unnormalized",
+        "drop-repeat",
+        "half",
+        "swap-edge-0,1,1"
+      ]
+    }
+  ],
+  "scope": "actual independent exact coefficient audits, no sign traversal"
+}
