@@ -1,0 +1,215 @@
+{
+  "matches": 783,
+  "bernsteinLeaves": 2031,
+  "bernsteinCoefficients": 26403,
+  "rejected": true,
+  "graph": {
+    "leadingMinors": [
+      "46893",
+      "2731126529",
+      "98968939898701",
+      "4845855016280165",
+      "26922701624927676",
+      "35865560480481144"
+    ],
+    "cycleMinors": [
+      "5",
+      "16",
+      "35",
+      "31",
+      "11"
+    ],
+    "pathTraceNumerator": "-81376",
+    "pathTraceDenominator": 5000,
+    "diag": 1405872,
+    "edge": 999999,
+    "non": 318910
+  },
+  "cap": {
+    "denominator": 500000000,
+    "rows": 87,
+    "graphProfiles": 12336,
+    "distinctKB": 400,
+    "typedProfiles": 1184040,
+    "excludedCAbove19": 1408,
+    "jointProfiles": 6554900,
+    "strictCaps": 5865380,
+    "negativeFullCaps": 5077,
+    "negativeCoarseCaps": 0,
+    "maximumCapReduction": 4316639023,
+    "maximumExample": {
+      "K": 21,
+      "B": 21,
+      "C": 0,
+      "m": [
+        0,
+        0,
+        0,
+        21,
+        0,
+        0,
+        0
+      ],
+      "old": 5576224944,
+      "new": 1259585921
+    },
+    "bigIntCrossChecks": 7565,
+    "capCProof": {
+      "U": 7114195200,
+      "w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        356014120,
+        0,
+        0
+      ],
+      "terms": [
+        [
+          5,
+          356014120
+        ]
+      ]
+    },
+    "branches": [
+      {
+        "branch": 0,
+        "oldRetained": 2534406,
+        "newRetained": 2534406,
+        "removed": 0,
+        "strictlyLowerUpper": 6296,
+        "maxReduction": 1193539895,
+        "example": null
+      },
+      {
+        "branch": 1,
+        "oldRetained": 4020494,
+        "newRetained": 4015417,
+        "removed": 5077,
+        "strictlyLowerUpper": 733167,
+        "maxReduction": 1935499085,
+        "example": {
+          "K": 23,
+          "B": 18,
+          "C": 18,
+          "m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            18
+          ],
+          "oldUpper": 459812747,
+          "newUpper": -347905072,
+          "lower": 0
+        }
+      },
+      {
+        "branch": 2,
+        "oldRetained": 2534406,
+        "newRetained": 2528110,
+        "removed": 6296,
+        "strictlyLowerUpper": 1885132,
+        "maxReduction": 2496950895,
+        "example": {
+          "K": 24,
+          "B": 17,
+          "C": 5,
+          "m": [
+            0,
+            0,
+            0,
+            12,
+            0,
+            0,
+            5
+          ],
+          "oldUpper": 4202732598,
+          "newUpper": 1943767517,
+          "lower": 2000000000
+        }
+      },
+      {
+        "branch": 3,
+        "oldRetained": 3659477,
+        "newRetained": 3221147,
+        "removed": 438330,
+        "strictlyLowerUpper": 2746615,
+        "maxReduction": 2088453366,
+        "example": {
+          "K": 23,
+          "B": 13,
+          "C": 13,
+          "m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            13
+          ],
+          "oldUpper": 2030752566,
+          "newUpper": 1713258978,
+          "lower": 2000000000
+        }
+      },
+      {
+        "branch": 4,
+        "oldRetained": 1821565,
+        "newRetained": 579173,
+        "removed": 1242392,
+        "strictlyLowerUpper": 489093,
+        "maxReduction": 1364581650,
+        "example": {
+          "K": 15,
+          "B": 5,
+          "C": 5,
+          "m": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          "oldUpper": 4516565842,
+          "newUpper": 4492359920,
+          "lower": 4500000000
+        }
+      },
+      {
+        "branch": 5,
+        "oldRetained": 0,
+        "newRetained": 0,
+        "removed": 0,
+        "strictlyLowerUpper": 0,
+        "maxReduction": 0,
+        "example": null
+      }
+    ]
+  },
+  "cross": {
+    "quartets": 91495,
+    "identities": 128,
+    "overlap": [
+      14144,
+      56576,
+      14144
+    ]
+  },
+  "quad": 36414,
+  "tests": 24,
+  "bruteProfiles": 18189,
+  "b4": {
+    "full": 579173,
+    "coarse": 1821565,
+    "fullScore": 6449291160,
+    "coarseScore": 6753654683
+  }
+}
