@@ -1,0 +1,60 @@
+{
+  "all14_closed_form": true,
+  "spot_panel_readback": [
+    [
+      0,
+      "189254",
+      "189257"
+    ],
+    [
+      1,
+      "189255",
+      "189258"
+    ],
+    [
+      447,
+      "257639",
+      "257674"
+    ],
+    [
+      448,
+      "258028",
+      "258063"
+    ],
+    [
+      767,
+      "491155",
+      "491168"
+    ]
+  ],
+  "negative_controls": [
+    [
+      "missing energy",
+      "Error: shape"
+    ],
+    [
+      "P mutation",
+      "Error: P norm"
+    ],
+    [
+      "nonmonotone energy",
+      "Error: monotone energy"
+    ],
+    [
+      "invalid split",
+      "Error: split"
+    ],
+    [
+      "half-angle mutation",
+      "Error: quarter closure"
+    ],
+    [
+      "reduced cap",
+      "comparison rejected"
+    ]
+  ],
+  "min_slack": "1",
+  "max_slack": "38",
+  "old_sum_sq": "60240039066254",
+  "new_sum_sq": "60234975471530"
+}
