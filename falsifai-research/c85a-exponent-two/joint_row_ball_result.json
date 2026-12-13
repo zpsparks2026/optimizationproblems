@@ -1,0 +1,9 @@
+{
+  "rows": 124749,
+  "radius_grid": 498,
+  "terminal_psd_determinant": "204126561/1000000000000",
+  "nonterminal_margin": "4603/2187500",
+  "rational_asymptotic_upper": "178493000/1234321",
+  "negative_controls": 4,
+  "scope": "exact scalar checks; not native or kernel"
+}
