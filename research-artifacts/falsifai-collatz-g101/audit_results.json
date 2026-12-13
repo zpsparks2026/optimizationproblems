@@ -1,0 +1,25 @@
+{
+  "A": {
+    "coefficientChecks": 69,
+    "scalarChecks": 15,
+    "maskControls": 24,
+    "shiftSupportChecks": 516168,
+    "globalSupportTransfer": 24,
+    "operatorIdentityRows": 516168,
+    "reconstructedPrefixSuffixRows": 516168,
+    "overlapChecks": 153,
+    "rationalRecurrenceRows": 80056,
+    "crossingControls": 278,
+    "nonzeroCrossings": 4
+  },
+  "B": {
+    "binaryWindows": 174760,
+    "zeroDifferenceWindows": 16,
+    "twistedMasks": 432,
+    "forcingRows": 154392,
+    "supportComparisons": 5556,
+    "clockWords": 10647,
+    "integerSignaturePairs": 1280,
+    "scalarChecks": 8
+  }
+}
