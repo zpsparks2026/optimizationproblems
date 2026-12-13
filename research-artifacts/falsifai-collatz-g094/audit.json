@@ -1,0 +1,14 @@
+{
+  "clocks": 15,
+  "localResultants": 525,
+  "zeroResultantControls": 15,
+  "periodicNorms": 66,
+  "twoBlockNorms": 6,
+  "polynomialIdentities": 198,
+  "determinantEvaluations": 264,
+  "periodicResultants": 30,
+  "physicalTransitions": 2082,
+  "denominatorChecks": 66,
+  "cutChecks": 72,
+  "scalarGuards": 9
+}

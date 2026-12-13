@@ -1,0 +1,61 @@
+# G094 — deterministic denominator rigidity from short-return resultants
+Zach Sparks · falsIF.ai · GPT-6.2 assisted · December 13, 2026
+
+**Scoped conditional research note, not an all-period amplitude improvement, Collatz proof, catalogue record, independent referee result, or native falsIF.ai receipt.** The exact arithmetic below is a conventional source-level argument and local GPT-assisted replay, pending independent admission and native validation. It establishes a deterministic obstruction for structured rank masks at stipulated clocks, rather than counting almost all masks as in G093B.
+
+## 1. Statements
+
+Take positive coprime integers m,k with 3m/2<k<2m, j=floor(log2 m)>=32768, J=j+1, Lambda=k ln2-m ln3>(2m)^(-14). Put R=2^k-3^m>0. Neither the existence of a clock in the G093B exceptional upper window nor any integer cycle is asserted.
+
+(A) Let w be the distinguished unit modulo R with w^m=2 and w^k=3. For every nonzero integer polynomial F of degree at most floor(m/(2J)), coefficients in {-1,0,1}, the reduced denominator R/gcd(R,F(w)) is strictly greater than 2^(m/8). Consequently two distinct G085 physical binary rank masks at the same clock that differ only within a contiguous (nonwrapping) interval of at most floor(m/(2J))+1 ranks cannot both have common reduced denominators <=2^(m/16). In particular two integer lifts cannot differ only within such an interval. This is a local erasure/rigidity condition, not uniqueness among arbitrary masks.
+
+(B) A stronger all-mask result for a different, structured class. Let 2<=q<=64, 1<=s<=q-1, 0=p0<p1<...<ps<q with ps/q<k/m-1. Put b_i=floor(p_i m/q), n=q^s. On each block of ranks b_(i-1)+1..b_i let the binary mask be exactly periodic with any integer period t_i between 1 and the block length (a last incomplete copy is allowed, arbitrary phase and binary contents); zero elsewhere, including rank 0. If the sum L of the t_i satisfies L<=floor(m/(8 n^2 J)), every resulting actual positive rational odd Collatz cycle has common reduced denominator strictly greater than 2^(31m/64). In particular **none is an integer cycle**, irrespective of mark density. Example: a rank-periodic mask on ranks 1..floor(3m/7), with any period <=floor(m/(392J)), is excluded. The cut 3/7 also lies inside the G093B eligibility interval. This proves no universal restriction requiring an arbitrary physical mask to have that structure. It is rank periodicity, not temporal valuation-word periodicity.
+
+## 2. Rank numerator and physical binding
+
+Set rho(i)=(i+2m-k) mod m and d_i=(k+rho(i)-i)/m in {1,2}. Let e_i be a binary mask with e_0=0 and e_i=0 for i>=k-m, and solve
+2^d_i y_rho(i)=3y_i+1+e_i.
+The unique periodic solution is positive: at rank zero its numerator over R is U=sum_{a=0}^{m-1}3^(m-1-a) 2^S_a (1+e_(rho^a(0))), where S_a is the cumulative base clock before step a. The same formula cyclically gives every state with denominator dividing R. Since R is odd and prime to 3, reduction mod 2 gives y_i=1+e_i mod 2; if e_i=1 then d_i=2 and 3y_i+2=0 mod4, hence y_i=2 mod4. Thus x_i=y_i/2^e_i is odd in the odd-denominator rational ring and satisfies 2^v_i x_rho(i)=3x_i+1 with actual valuation v_i=d_i+e_rho(i)-e_i>=1. All x_i have a common reduced denominator delta dividing R: multiplication by 2 or 3 is a unit at every prime factor of R, and adding 1 preserves the numerator's gcd with the denominator. The total valuation is k, and a smaller period dividing m would have repeated valuation word, contradicting coprimality. This is an actual rational Collatz cycle.
+
+Choose integers u,v with um+vk=1; w=2^u3^v modulo R (negative powers use units). Then w^m=2,w^k=3 by 2^k=3^m mod R. Rank rho^a(0)=mS_a-ak, so U is congruent modulo R to 3^(m-1) sum_i (1+e_i)w^i. Also (w-1) sum_(i=0)^(m-1) w^i=w^m-1=1, so w-1 is a unit. Write E(X)=sum_i e_i X^i and P(X)=1+(X-1)E(X). The denominator is exactly delta=R/gcd(R,P(w)). At rank zero x_0=y_0, and a difference of two such numerators is congruent to 3^(m-1)(E1-E2)(w). These are the G082/G085 distinguished-root identities, independently rederived, not arbitrary-root assumptions.
+
+## 3. Short-return resultant lemma
+
+For any integer 1<=T<m with T+1>=3, the T+1 distinct residues kt mod m (0<=t<=T) have some positive circular adjacent gap a<=m/(T+1). The difference of the corresponding temporal indices has absolute value 1<=t<=T, and an integer S with a=|mS-kt|. As a<m/2 and 3/2<k/m<2, the nearest integer S satisfies 1<=S<=2t. According to the sign, the integer binomial B(X)=3^t X^a-2^S or 2^S X^a-3^t vanishes at w modulo R.
+
+If F is any nonzero integral polynomial with either leading coefficient or constant coefficient equal to +1 or -1, F and B have no common complex root. Indeed a root alpha of B is nonzero and alpha^a is a ratio of positive powers of 2 and 3; neither it nor its reciprocal is a rational integer. A unit leading coefficient would make alpha an algebraic integer; a unit constant coefficient would make alpha^(-1) an algebraic integer (reverse the polynomial). Powers of algebraic integers are algebraic integers and rational algebraic integers are integers, a contradiction in either case. A constant unit polynomial is immediate.
+
+For d=deg F>0 the Sylvester matrix has a shifted rows of F and d shifted rows of B, with lengths d+a. If g=gcd(R,F(w)), evaluation against (1,w,...,w^(d+a-1)) makes each row zero modulo g. Multiplying by the adjugate and using the first coordinate 1 proves g divides the determinant, even for composite g; no field assumption. Its absolute value is the nonzero resultant. Hadamard gives
+log2 |Res(F,B)| <= a log2 ||F||_2 + d log2 ||B||_2,
+where || ||_2 is the Euclidean norm of the coefficient vector, and ||B||_2<=2^(2t+1). Finally R=3^m(exp(Lambda)-1)>3^m/(2m)^14>2^(25m/16-14(j+2))>2^(99m/64). Here 3^16>2^25, and 14(j+2)<2^j/64 at j=32768 and thereafter since 2^j/(j+2) increases.
+
+For (A), take T=floor(3J/4), d<=m/(2J), ||F||_2<=sqrt(d+1), log2(d+1)<=J. Then log2|Res| <= (2/3)m+(3/4)m+m/(2J)<(91/64)m, since 91/64-17/12=1/192. Hence R/g>2^(m/8). If the difference of two masks is supported on one interval of length d+1, E1-E2 is X^r times a nonzero such F. The unit factor w^r does not change its gcd with R. Thus the reduced denominator of x0^(1)-x0^(2) exceeds 2^(m/8). It divides the least common multiple of the two denominators, which is <=their product. This proves (A).
+
+## 4. Norm compression of a piecewise-periodic mask
+
+Use the hypotheses of (B). For block i, let A_i and C_i be the first and last t_i bits represented by polynomials of degree <=t_i-1, in ascending order. Let E_i be the restriction of E to the block, keeping absolute ranks as exponents. Exact telescoping gives
+(1-X^t_i)E_i = X^(b_(i-1)+1) A_i - X^(b_i+1) C_i.
+Set Q=product_i(1-X^t_i), H_i=Q/(1-X^t_i). Then
+Q P = L_0(X)+sum_(i=1)^s X^(b_i+1) L_i(X),
+where L_0=Q+(X-1)H_1 X A_1, L_i=(X-1)(H_(i+1) A_(i+1)-H_i C_i) for i<s, and L_s=-(X-1)H_s C_s.
+In particular L_0(0)=1, deg L_0<=L+1, deg L_i<=L. For coefficient l1 norm, ||Q||_1<=2^s, ||H_i||_1<=2^(s-1), ||A_i||_1,||C_i||_1<=t_i. Consequently
+||L_0||_1+sum_i 2^p_i ||L_i||_1 <= 2^s[1+t_1+2^q(2L-t_1)] <= C=2^(s+q+2)(L+1).
+
+Set r_i=q(b_i+1)-p_i m, so 1<=r_i<=q. In the free rank-n algebra over Z[X] defined by Y_i^q=2^p_i X^r_i for i=1..s, take the multiplication matrix M(X) of H=L_0+sum L_i Y_i on monomials product Y_i^a_i, 0<=a_i<q. Freeness follows by successive monic polynomial division in each independent variable. A column is L_0 times its basis element plus each L_i times a shifted basis element; a wrap introduces the factor 2^p_i X^r_i. Each column's sum of coefficient l1 norms is <=C, each entry degree <=L+q+1. Define F=det M. Expansion over permutations gives ||F||_1<=C^n (sum of the selected products is bounded by the product of column sums); deg F<=n(L+q+1). At X=0 all Y_i^q=0, multiplication by each Y_i strictly increases total degree or vanishes, so ordering by total degree makes M(0) triangular with diagonal L_0(0)=1. Thus F(0)=1 and F is nonzero.
+
+Take g=gcd(R,P(w)), and substitute X=w, Y_i=w^(b_i+1) in Z/gZ. The defining relations hold because w^m=2. The evaluation row on the monomial basis has a 1 in the constant coordinate. Since H evaluates to Q(w)P(w)=0, this row times M(w) vanishes. The adjugate implies g divides F(w). No assumption that Q(w), its factors, or g are prime or invertible is needed. Apply the short-return resultant lemma to this F, using its unit constant coefficient. The constant F=1 case is immediate.
+
+Choose T=2nJ<m. Since n=q^s<=2^384 and q,s<=64, log2 C<=J+s+q+2<=J+130 (use L+1<=2^J). For d<=n(L+q+1),
+log2|Res(F,B)| <= a n(J+130) + n(L+q+1)(2T+1)
+< m/2+65m/J + m/2 + m/(8nJ) + n(q+1)(4nJ+1).
+The last term is <=325*2^768*J < m/256, by checking the base j=32768 and monotonicity of 2^j/J. Also 65/J+1/(8nJ)<1/256, since (65+1/8)*256<J at the base. Therefore log2|Res| <(1+1/128)m <(17/16)m. Both g|F(w) and F,B vanish modulo g, so g divides this nonzero resultant. With R>2^(99m/64) the desired denominator is >2^((99/64-17/16)m)=2^(31m/64).
+
+This compression argument is deterministic for all masks in the stated class, including dense ones. It needs no logarithmic *upper* bound, independent bit model, global entropy assumption, prime factorization of R, or imported stronger Diophantine separation theorem. It does need the explicit lower bound on Lambda, the primitive clock, binary lift and rational-cut periodicity. For any actual narrow-amplitude cycle whose mask is not rank-periodic in this sense it proves no new amplitude bound.
+
+## 5. Exact controls and provenance
+
+Run `node audit.cjs` and compare `audit.json`. All arithmetic is exact BigInt apart from bounded toy integer index arithmetic. The script checks 15 primitive toy clocks, 525 local resultants (nonzero, gcd divisibility, squared Hadamard), 15 shared-factor negative controls, 66 polynomial norm determinants (six two-block cases), 198 polynomial identities, 264 separate numeric determinant evaluations, 30 additional resultant checks, 2,082 physical affine transitions using direct temporal numerators, 66 denominator identities, 72 cut relations and nine scalar guards. All toy periods are below the theorem's threshold and none is claimed to be an exceptional clock. The source-level proof supplies the universal result, not extrapolation. The initial supplementary source had a redundant incorrectly targeted scalar guard; it was replaced by the exact cross-product identity 91*12-17*64=4 and the entire same audit rerun, with unchanged counts. No error in a proof inequality was inferred from the redundant guard.
+
+Classical rational-cycle parametrization: J. C. Lagarias, *The set of rational cycles for the 3x+1 problem*, Acta Arithmetica 56 (1990), following Böhm–Sontacchi; Woods-directed aiXiv:2612.00005v1, https://aixiv.online/abs/2612.00005, for the rank lift and periodic temporal pieces; rStation paper 15 v2, https://rstation.ai/problems/collatz/papers/15, October 27, 2026, for related temporal dictionary complexity/denominator restrictions. These latter are reported preprints, not independently qualified here. G085 and G093B are this campaign's earlier rational-lift and counting results; see https://github.com/zpsparks2026/optimizationproblems/blob/2f3196958e0333b91071678dbc281a59050d1606/research-artifacts/falsifai-collatz-g093/RATIONAL_ADDENDUM.md. Here periodicity is in rank order and the obstruction is via a polynomial norm and a short-return resultant. Targeted literature and Feng search did not establish a directly matching claim; no exhaustive priority or novelty assertion. Original code/derivation only; no third-party data redistribution.
+
+No G060 independent or G064/65 externally dependent amplitude claim promoted; G091 conditional two-residual cap unchanged. No catalogue submission, record count, native receipt, Governor release, external referee acceptance, or proof of nonexistence of arbitrary cycles or divergent trajectories. Need authorized independent admission of the substantive norm/resultant theorem (including exact physical denominator transfer), and an integer-specific bridge forcing arbitrary surviving masks into a suitable compression class, or a different full-denominator exclusion. No transfer to 3x-1 or 5x+1 without separately proving their changed clock/lift hypotheses.
