@@ -1,0 +1,14 @@
+{
+  "first_coefficient_floor": "84377/100000",
+  "c2_lower": "219/250",
+  "ideal_endpoint": "6257/10000",
+  "s0_margin": "9407/100000",
+  "s_one_third_margin": "65777/150000",
+  "margin_slope": "103333/100000",
+  "strict_floor_threshold": "7497/10000",
+  "odd_polynomial_cases": 1240,
+  "orthogonality_checks": 2480,
+  "constant_residual_tight_cases": 10,
+  "negative_controls_rejected": 2,
+  "scope": "exact rational diagnostics; arbitrary L2 projection inequality proved analytically"
+}
