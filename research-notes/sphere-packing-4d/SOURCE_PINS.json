@@ -1,0 +1,337 @@
+{
+  "repository": "https://github.com/Felpix-Studios/sphere-packing",
+  "revision": "c575eb63575aa1634cbf98afc3a47627136a9fce",
+  "root": "preprints/D4/data/",
+  "families": [
+    {
+      "family": "F27b_a7_0.cert.json",
+      "sha": "645a1c6eda3016c99114348b05b8d8429bf58b9d",
+      "scope": [
+        26,
+        7,
+        19,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a8_0.cert.json",
+      "sha": "592da08648c4be20897764b08d6038b6ca9b6bd6",
+      "scope": [
+        26,
+        8,
+        18,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a9_0.cert.json",
+      "sha": "76a7f9b081f97936876cf4a269fea1da9163ba75",
+      "scope": [
+        26,
+        9,
+        17,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a10_0.cert.json",
+      "sha": "adca5e85a090cfc7140509641a81172ce7399931",
+      "scope": [
+        26,
+        10,
+        16,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a11_0.cert.json",
+      "sha": "5339e1df87b1ba6613fe25367a6a77c0333488b3",
+      "scope": [
+        26,
+        11,
+        15,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a12_0.cert.json",
+      "sha": "ecdb21235853456ba6875e4a684ab2740e74f6fa",
+      "scope": [
+        26,
+        12,
+        14,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a13_0.cert.json",
+      "sha": "03f0411dbe9e2c4ca8be0aba399338ebf9e1c0d2",
+      "scope": [
+        26,
+        13,
+        13,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a14_0.cert.json",
+      "sha": "b635288accdeaa4c1d19acd786e1ba1e54cb2f40",
+      "scope": [
+        26,
+        14,
+        12,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a15_0.cert.json",
+      "sha": "6afac97a07239e040078c4856848cfc51e8fcd92",
+      "scope": [
+        26,
+        15,
+        11,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a16_0.cert.json",
+      "sha": "a893d1d642e80229fd8304ce1d0d5dae2ba04700",
+      "scope": [
+        26,
+        16,
+        10,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a17_0.cert.json",
+      "sha": "9a8d8301f6455b1b3af9299bdfdda110271ee0fb",
+      "scope": [
+        26,
+        17,
+        9,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a18_0.cert.json",
+      "sha": "cdf3ce18909aa29e0b350918eaeae86bef702b83",
+      "scope": [
+        26,
+        18,
+        8,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a19_0.cert.json",
+      "sha": "6d88d3adf3d26d2b56a48f193a80c30e6888373c",
+      "scope": [
+        26,
+        19,
+        7,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a20_0.cert.json",
+      "sha": "2653191eb19a75611ccf1f7d51d4c3061fa7f702",
+      "scope": [
+        26,
+        20,
+        6,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a21_0.cert.json",
+      "sha": "eed146c7a700358bc0f7040521c728a51f010a5e",
+      "scope": [
+        26,
+        21,
+        5,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a22_0.cert.json",
+      "sha": "354bd789dd0b9cbfa4027cc954e83487c17a35c1",
+      "scope": [
+        26,
+        22,
+        4,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a23_0.cert.json",
+      "sha": "653d3fc2194e877168d30057e524376f93d30639",
+      "scope": [
+        26,
+        23,
+        3,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a24_0.cert.json",
+      "sha": "5c93514ea2042ee37eea4c06e736fe924897498f",
+      "scope": [
+        26,
+        24,
+        2,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a25_0.cert.json",
+      "sha": "acf221bd6c2421f8dcaa0b51beb92bd48bddb805",
+      "scope": [
+        26,
+        25,
+        1,
+        "2.3"
+      ]
+    },
+    {
+      "family": "F27b_a26_0.cert.json",
+      "sha": "5e79e275e06dd0147a30bf4405fab79127296d1a",
+      "scope": [
+        26,
+        26,
+        0,
+        "2.3"
+      ]
+    },
+    {
+      "family": "G25w_a15_0.cert.json",
+      "sha": "677dd81179a995d39c7db57dccf379084b24c770",
+      "scope": [
+        25,
+        15,
+        10,
+        "2.2403"
+      ]
+    },
+    {
+      "family": "G25w_a16_0.cert.json",
+      "sha": "bd1bc87f0168c39cccf829c4c6b698199f462533",
+      "scope": [
+        25,
+        16,
+        9,
+        "2.2403"
+      ]
+    },
+    {
+      "family": "G25w_a17_0.cert.json",
+      "sha": "605d058ba4ac3234caa8c3046ff316fc9e23987f",
+      "scope": [
+        25,
+        17,
+        8,
+        "2.2403"
+      ]
+    },
+    {
+      "family": "G25w_a18_0.cert.json",
+      "sha": "b9ef4583bad97bc1c9f5eb402e595d0914a505cf",
+      "scope": [
+        25,
+        18,
+        7,
+        "2.2403"
+      ]
+    },
+    {
+      "family": "G25w_a19_0.cert.json",
+      "sha": "ec6d489aea70eef54f044e2147c8002aa745b277",
+      "scope": [
+        25,
+        19,
+        6,
+        "2.2403"
+      ]
+    },
+    {
+      "family": "G25w_a20_0.cert.json",
+      "sha": "e6c07f24604cd18400173d2e0bc7405a04b1e73c",
+      "scope": [
+        25,
+        20,
+        5,
+        "2.2403"
+      ]
+    },
+    {
+      "family": "G25w_a21_0.cert.json",
+      "sha": "aad2d5a95093f37aedde32b78632f5233d5857cf",
+      "scope": [
+        25,
+        21,
+        4,
+        "2.2403"
+      ]
+    },
+    {
+      "family": "G25w_a23_0.cert.json",
+      "sha": "5894eb553376c5f4e280e7eb6e33fa9eb121ce4b",
+      "scope": [
+        25,
+        23,
+        2,
+        "2.2403"
+      ]
+    },
+    {
+      "family": "G25w_a24_0.cert.json",
+      "sha": "dc046dd2f6cce8bea663407ff1697bb8d95401b5",
+      "scope": [
+        25,
+        24,
+        1,
+        "2.2403"
+      ]
+    },
+    {
+      "family": "G25w_a25_0.cert.json",
+      "sha": "b5f13ac8bcad6d2ee69fa07897186dba1c5cce81",
+      "scope": [
+        25,
+        25,
+        0,
+        "2.2403"
+      ]
+    }
+  ],
+  "sources": {
+    "far": [
+      "order_stat/OS24_far.json",
+      "9f6efd825395aaf5e75ad3e7c704a0053c7abe39"
+    ],
+    "low": [
+      "order_stat/OS25_a14.json",
+      "65dd91a8707359a2850c72ed31ee2a7512323902"
+    ],
+    "inner": [
+      "order_stat/OS27_in.json",
+      "5386041fae1a99007c14973a494fdd3c1b5b9b7b"
+    ],
+    "large": [
+      "order_stat/OS29.json",
+      "d15d7eaaf2e46b888fae0c80657cb0aae0d700ca"
+    ],
+    "blend": [
+      "radial_blend/CC27_D16_r5_blend30.json",
+      "b642a6bc661f119ddc4309dc0afac14fcedc5b15"
+    ],
+    "binding": [
+      "families/G25w_a22_0.cert.json",
+      "56de3e1130f04313d3659f66a8e4ccbdaa4a33c9"
+    ],
+    "extension": [
+      "families/F27b_a22_0.cert.json",
+      "354bd789dd0b9cbfa4027cc954e83487c17a35c1"
+    ]
+  }
+}

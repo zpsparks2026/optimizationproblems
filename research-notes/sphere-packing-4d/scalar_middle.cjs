@@ -1,0 +1,20 @@
+function audit(x){
+ const gcd=(a,b)=>{a=a<0n?-a:a;b=b<0n?-b:b;while(b){[a,b]=[b,a%b]}return a||1n};
+ class Q{constructor(a,b=1n){if(a instanceof Q){this.a=a.a;this.b=a.b;return}if(typeof a==="string"&&a.includes("/"))[a,b]=a.split("/");a=BigInt(a);b=BigInt(b);if(b<0n){a=-a;b=-b}let g=gcd(a,b);this.a=a/g;this.b=b/g}add(y){y=new Q(y);return new Q(this.a*y.b+y.a*this.b,this.b*y.b)}sub(y){y=new Q(y);return new Q(this.a*y.b-y.a*this.b,this.b*y.b)}mul(y){y=new Q(y);return new Q(this.a*y.a,this.b*y.b)}div(y){y=new Q(y);return new Q(this.a*y.b,this.b*y.a)}pow(n){return new Q(this.a**BigInt(n),this.b**BigInt(n))}cmp(y){y=new Q(y);let v=this.a*y.b-y.a*this.b;return v<0n?-1:v>0n?1:0}str(){return this.a+"/"+this.b}}
+ const q=x=>new Q(x),zero=q(0),one=q(1),choose=(n,k)=>{let v=1n;for(let i=1;i<=k;i++)v=v*BigInt(n-i+1)/BigInt(i);return v};
+ const atan=(x,N)=>{let s=zero,p=q(x);for(let i=0;i<N;i++){s=s.add(p.div(2*i+1).mul(i%2?-1:1));p=p.mul(x).mul(x)}return s};
+ const plo=atan("1/5",20).mul(16).sub(atan("1/239",21).mul(4)),phi=atan("1/5",21).mul(16).sub(atan("1/239",20).mul(4));
+ const sq=n=>{if(n<2n)return n;let a=1n<<BigInt(Math.ceil(n.toString(2).length/2));for(;;){let b=(a+n/a)/2n;if(b>=a)return a;a=b}};
+ const cap=d=>{let y=q(6).sub(d.mul(d)),z=y.div(6),S=10n**30n,k=sq(z.a*S*S/z.b),rootLo=new Q(k,S),rootHi=new Q(k+1n,S);let c=one,p=one,sum=zero,N=28;for(let j=0;j<N;j++){sum=sum.add(c.mul(p).div(2*j+5));c=c.mul(2*j+1).div(2*j+2);p=p.mul(z)}let tail=c.mul(p).div(2*N+5).div(one.sub(z));return [plo.div(12).mul(y.pow(2)).mul(rootLo).mul(sum),phi.div(12).mul(y.pow(2)).mul(rootHi).mul(sum.add(tail))]};
+ const add=(a,b)=>Array.from({length:Math.max(a.length,b.length)},(_,i)=>(a[i]??zero).add(b[i]??zero)),scale=(a,c)=>a.map(v=>v.mul(c)),mul=(a,b)=>{let p=Array.from({length:a.length+b.length-1},()=>zero);for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++)p[i+j]=p[i+j].add(a[i].mul(b[j]));return p};
+ let T=[[one],[q(-1),q(2)]];while(T.length<=x.r)T.push(add(scale(mul(T[1],T.at(-1)),2),scale(T.at(-2),-1)));
+ let g=[zero];for(let i=0;i<=x.r;i++){g=add(g,scale(T[i],q(x.z[i]).mul(-1)));for(let j=0;j<=x.r;j++){let s=x.A.reduce((v,a)=>v.add(a[i][j]),zero);g=add(g,scale(mul(T[i],T[j]),s.div(2)))}}
+ const n=2*x.r,dm=q(x.dmax).sub(2),lo=q("22403/10000"),hi=q("23/10"),target=q("-43/10000"),wrong=q("-44/10000");
+ let scaleInt=10n**30n,ceil=(a,b)=>a>=0n?(a+b-1n)/b:a/b,up=v=>ceil(v.a*scaleInt,v.b);
+ const root=(a,b)=>{let l=a.sub(2).div(dm),w=b.sub(a).div(dm),p=Array.from({length:n+1},()=>zero);for(let i=0;i<=n;i++)for(let j=0;j<=i;j++)p[j]=p[j].add(g[i].mul(choose(i,j)).mul(l.pow(i-j)).mul(w.pow(j)));return Array.from({length:n+1},(_,i)=>{let s=zero;for(let j=0;j<=i;j++)s=s.add(p[j].mul(new Q(choose(i,j),choose(n,j))));return up(s)})};
+ const split=v=>{let L=[v[0]],R=[v.at(-1)];while(v.length>1){v=v.slice(1).map((a,i)=>ceil(a+v[i],2n));L.push(v[0]);R.push(v.at(-1))}return[L,R.reverse()]};
+ let visits=0,leaves=0,maxDepth=0,minMargin=null,stack=[[lo,hi,root(lo,hi),0]],failed=null;while(stack.length){let [a,b,v,d]=stack.pop();visits++;maxDepth=Math.max(maxDepth,d);let A=up(cap(a)[1]),B=up(cap(b)[1]),u=v.map((x,i)=>x+ceil(BigInt(n-i)*A+BigInt(i)*B,BigInt(n))).reduce((a,b)=>a>b?a:b);let m=target.mul(scaleInt).sub(u);if(m.cmp(0)>=0){leaves++;if(minMargin===null||m.cmp(minMargin)<0)minMargin=m;continue}if(d>=25||visits>=20000){failed={a:a.str(),b:b.str(),u:String(u)};break}let mid=a.add(b).div(2),[l,r]=split(v);stack.push([mid,b,r,d+1],[a,mid,l,d+1])}
+ let t=lo.sub(2).div(dm),v=zero;for(let i=g.length-1;i>=0;i--)v=v.mul(t).add(g[i]);let neg=v.add(cap(lo)[0]).cmp(wrong)>0;
+ return {name:x.name,interval:[lo.str(),hi.str()],target:target.str(),visits,leaves,maxDepth,minMargin_scaled:minMargin?.str(),scale:String(scaleInt),pass:!failed&&visits===2*leaves-1&&neg,negative_control:{target:wrong.str(),rejected:neg},failed,capUpperAtLo:cap(lo)[1].mul(10n**12n).a/cap(lo)[1].mul(10n**12n).b+""}
+}
+if(require.main===module)console.log(JSON.stringify(audit(JSON.parse(require('fs').readFileSync(process.argv[2],'utf8'))),null,2));
