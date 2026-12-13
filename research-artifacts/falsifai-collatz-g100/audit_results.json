@@ -1,0 +1,118 @@
+{
+  "A": {
+    "clockControls": 21,
+    "maskControls": 1051,
+    "filterRecurrences": 22937,
+    "forcingBounds": 1051,
+    "heightBounds": 22937,
+    "linearCapChecks": 52,
+    "unimodularChecks": 1051,
+    "residueComparisons": 74847,
+    "rollingComparisons": 74847,
+    "completeTests": 3468,
+    "integralPasses": 315,
+    "nonintegralRejects": 3153,
+    "syntheticSigned": 105,
+    "insufficientModulus": {
+      "m": 3,
+      "k": 5,
+      "L": 3,
+      "H": "12",
+      "F": "2",
+      "M": "27",
+      "R": "5",
+      "q": [
+        "0",
+        "-2",
+        "-2"
+      ],
+      "u": [
+        "-56",
+        "-42",
+        "-34"
+      ],
+      "representatives": [
+        "5",
+        "-3",
+        "4"
+      ]
+    }
+  },
+  "B": {
+    "clockControls": 35,
+    "primitiveBases": 132,
+    "skippedUnitTime": 2,
+    "maskControls": 396,
+    "filterIdentities": 41532,
+    "returnErrorBounds": 41532,
+    "filteredHeightBounds": 792,
+    "forcingBounds": 792,
+    "filteredRecurrences": 41532,
+    "jointIntegrality": 396,
+    "multipleWrapFilters": 295,
+    "syntheticRationalControls": 792,
+    "scalarGuards": 13,
+    "singleFilterNegative": {
+      "m": 5,
+      "den": "7",
+      "numerators": [
+        "1",
+        "2",
+        "4",
+        "1",
+        "2"
+      ],
+      "h1": 3,
+      "h2": 2
+    }
+  },
+  "C": {
+    "clocks": 47,
+    "partitions": 3057,
+    "anchors": 15745,
+    "blockComposition": 15745,
+    "dyadicComparisons": 15745,
+    "mixedComparisons": 15745,
+    "integralPasses": 536,
+    "nonintegralRejects": 2521,
+    "integerPrefixEdges": 25432,
+    "singleBlockPartitions": 409,
+    "skippedSmall": 8,
+    "oneBlockNegative": {
+      "m": 13,
+      "k": 21,
+      "b": 6,
+      "lens": [
+        6,
+        7
+      ],
+      "H": "9",
+      "F": "2",
+      "R": "502829",
+      "q": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "2",
+        "0",
+        "0",
+        "0",
+        "2"
+      ],
+      "anchors": [
+        0,
+        4
+      ],
+      "trueNumerators": [
+        "4336640",
+        "3590144"
+      ]
+    },
+    "scalarGuards": 98
+  }
+}
