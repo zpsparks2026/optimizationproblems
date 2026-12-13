@@ -1,0 +1,12 @@
+{
+  "baseMasks": 5,
+  "blockMasks": 160,
+  "monicResultants": 38,
+  "lowerBounds": 16,
+  "localizedIdeal": 300,
+  "zeroNormControls": 30,
+  "physicalCycles": 27,
+  "physicalEdges": 3961,
+  "denominatorBindings": 27,
+  "scalarGuards": 10
+}

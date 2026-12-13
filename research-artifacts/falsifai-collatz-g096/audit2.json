@@ -1,0 +1,8 @@
+{
+  "clockBands": 342,
+  "minGapThousandths": 8,
+  "largeReturnNorm": 36,
+  "localizationControls": 84,
+  "jointIdealControls": 127,
+  "scalarGuards": 7
+}

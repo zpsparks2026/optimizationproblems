@@ -1,0 +1,26 @@
+"use strict";
+function audit(){
+const A=x=>x<0n?-x:x;const ok=(x,msg)=>{if(!x)throw Error(msg)};
+const trim=f=>{while(f.length>1&&f.at(-1)===0n)f.pop();return f};
+function mul(f,g){let h=Array(f.length+g.length-1).fill(0n);f.forEach((v,i)=>g.forEach((w,j)=>h[i+j]+=v*w));return trim(h)}
+function add(f,g){return trim(Array.from({length:Math.max(f.length,g.length)},(_,i)=>(f[i]??0n)+(g[i]??0n)))}
+const shift=(f,L)=>{let h=Array((f.length-1)*L+1).fill(0n);f.forEach((v,i)=>h[i*L]=v);return h};
+function det(M){let a=M.map(r=>r.slice()),n=a.length,sign=1n,last=1n;for(let i=0;i<n-1;i++){let p=i;while(p<n&&a[p][i]===0n)p++;if(p===n)return 0n;if(p!==i){[a[p],a[i]]=[a[i],a[p]];sign=-sign}let z=a[i][i];for(let j=i+1;j<n;j++)for(let k=i+1;k<n;k++){let t=a[j][k]*z-a[j][i]*a[i][k];ok(t%last===0n,"Bareiss");a[j][k]=t/last}for(let j=i+1;j<n;j++)a[j][i]=0n;last=z}return n?sign*a[n-1][n-1]:1n}
+const bin=a=>{let b=Array(a+1).fill(0n);b[0]=-4n;b[a]=3n;return b};
+function syl(f,g){let d=f.length-1,e=g.length-1,n=d+e;let M=Array.from({length:n},()=>Array(n).fill(0n));for(let i=0;i<e;i++)for(let j=0;j<=d;j++)M[i][i+j]=f[d-j];for(let i=0;i<d;i++)for(let j=0;j<=e;j++)M[e+i][i+j]=g[e-j];return A(det(M))}
+function monicNorm(f,g){let d=f.length-1;ok(f[d]===1n,"monic");let M=Array.from({length:d},()=>Array(d).fill(0n));for(let c=0;c<d;c++){let h=Array(c).fill(0n).concat(g);while(h.length>d){let j=h.length-1,v=h.pop();for(let i=0;i<d;i++)h[j-d+i]-=v*f[i]}for(let i=0;i<d;i++)M[i][c]=h[i]??0n}return A(det(M))}
+function folded(f,a){let h=Math.floor((f.length-1)/a),G=Array(a).fill(0n);for(let i=0;i<f.length;i++){let q=Math.floor(i/a);G[i%a]+=f[i]*4n**BigInt(q)*3n**BigInt(h-q)}return trim(G)}
+function mask(P){let e=[],s=0n;ok(P[0]===1n&&P.at(-1)===1n,"edges");for(let i=0;i<P.length;i++){s+=(i===0?1n:0n)-P[i];ok(s===0n||s===1n,"binary");e.push(s)}ok(s===0n&&e[0]===0n,"mask edges");return e}
+function base(r){let P=[1n];for(let i=0;i<r;i++)P=mul(P,shift([1n,-1n,0n,1n],4**i));return P}
+function gcd(a,b){a=A(a);b=A(b);while(b){[a,b]=[b,a%b]}return a}
+function eg(a,b){if(!b)return [a,1n,0n];let [g,u,v]=eg(b,a%b);return [g,v,u-(a/b)*v]}
+function powmod(b,n,M){b=(b%M+M)%M;if(n<0n){let [g,u]=eg(b,M);ok(g===1n,"inverse");b=(u%M+M)%M;n=-n}let x=1n;while(n){if(n&1n)x=x*b%M;b=b*b%M;n>>=1n}return x}
+let c={baseMasks:0,blockMasks:0,monicResultants:0,lowerBounds:0,localizedIdeal:0,zeroNormControls:0,physicalCycles:0,physicalEdges:0,denominatorBindings:0,scalarGuards:0};
+for(let r=1;r<=5;r++){let P=base(r);ok(P.length===4**r,"degree");ok(P.filter(x=>x!==0n).length===3**r,"terms");mask(P);c.baseMasks++;let M=4**r;for(let bits=0;bits<32;bits++){let e=[0n,...Array.from({length:5},(_,i)=>BigInt((bits>>i)&1)),0n],H=e.map((v,i)=>(i===0?1n:0n)+(e[i-1]??0n)-v);H=trim(H);let F=mul(P,shift(H,M));mask(F);ok(F.length<=M*(H.length),"degree blocks");c.blockMasks++}}
+for(let L of [1,2,4,8])for(let a of [32*L,33*L,40*L,64*L]){let P=shift([1n,-1n,0n,1n],L),B=bin(a),r=monicNorm(P,B);ok(r%3n!==0n,"prime to 3");ok(r*4n**BigInt(a)>5n**BigInt(a),"outer root lower");ok(r**10n>2n**BigInt(3*a),"dyadic lower");c.lowerBounds++;if(L<=2){ok(r===syl(P,B),"det replay");c.monicResultants++}}
+for(let a=2;a<=11;a++)for(let P of [[1n,-1n,0n,1n],base(2),[1n,0n,-1n,0n,1n]]){let B=bin(a),rp=monicNorm(P,B);ok(rp===syl(P,B)&&rp>0n&&rp%3n!==0n,"monic exact");c.monicResultants++;for(let Q of [[1n],[1n,1n],[-2n,3n,4n],[1n,0n,1n,0n,3n],[1n,-2n,3n,-4n],bin(a)]){let F=mul(P,Q),G=folded(F,a),rf=syl(G,B);ok(rf%rp===0n,"localized ideal");let RQ=syl(Q,B);ok((rf===0n)===(RQ===0n),"zero norm");if(RQ===0n)c.zeroNormControls++;else c.localizedIdeal++;let H=[-3n,1n,2n],W=add(F,mul(B,H));let rw=syl(W,B);ok(rw%rp===0n,"ordinary ideal");if(rw!==0n)c.localizedIdeal++}}
+for(let m of [11,17,29,43,71,113,151,211,307]){let M=BigInt(m),k=0;while(2n**BigInt(k)<=3n**M)k++;let K=BigInt(k);if(gcd(M,K)!==1n||2*k<=3*m||k>=2*m)continue;let a=2*m-k,b=k-m,R=2n**K-3n**M;let [g,u,v]=eg(M,K);ok(g===1n,"primitive");let w=powmod(2n,u,R)*powmod(3n,v,R)%R;for(let P of [base(1),base(2),base(3),mul(base(1),shift([1n,-1n,1n],4)),mul(base(2),shift([1n,-1n,1n],16))]){if((P.length-1)*10>4*m||P.length-1>=b)continue;let e=mask(P);while(e.length<m)e.push(0n);let i=0,S=0,U=0n;for(let t=0;t<m;t++){U+=3n**BigInt(m-1-t)*2n**BigInt(S)*(1n+e[i]);let next=(i+a)%m;S+=(k+next-i)/m;i=next}ok(S===k&&i===0,"clock");let U0=U,delta=R/gcd(R,U),value=0n;for(let z=P.length-1;z>=0;z--)value=(value*w+P[z])%R;ok(delta===R/gcd(R,value),"rank denominator");c.denominatorBindings++;for(let t=0;t<m;t++){let next=(i+a)%m,d=(k+next-i)/m,ev=e[i],en=e[next],num=3n*U+R*(1n+ev),den=2n**BigInt(d);ok(num%den===0n,"integer lift");let V=num/den,x=U/2n**ev,y=V/2n**en,clock=BigInt(d)+en-ev;ok(U%2n**ev===0n&&V%2n**en===0n&&x%2n===1n&&y%2n===1n&&clock>=1n&&2n**clock*y===3n*x+R,"physical");ok(R/gcd(R,x)===delta,"common denom");U=V;i=next;c.physicalEdges++}ok(U===U0&&i===0,"return");c.physicalCycles++}}
+const checks=[5n**10n>8n*4n**10n,5n**32n>2n*4n**32n,4n**16n*4n<5n**16n,39n*83n*100000n>157724n*10n*200n,4n**13n===2n**26n,435618000n*8n>3n*10n**9n,435618000n*32n>13n*10n**9n,2n**32768n>32n*2n**26n*(17n+15n*32769n),19n**4n<2n**17n,3n**100n<2n**159n];for(let x of checks){ok(x,"scalar");c.scalarGuards++}
+return c;
+}
+console.log(JSON.stringify(audit(),null,2));
