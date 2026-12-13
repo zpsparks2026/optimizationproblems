@@ -1,0 +1,21 @@
+{
+  "scope": "Conditional RMS analytical refinement only, no actual production or native evidence",
+  "checks": 21,
+  "red_controls": 4,
+  "forward_RMS_Q_upper": 270,
+  "forward_RMS_Q_outward_upper_1e12": "267121454429506",
+  "spectral_RMS_Q_upper": 1140,
+  "retained_l1_Q_upper": "113420",
+  "old_retained_l1_Q_upper": "6918612",
+  "improvement_factor": 60.9999294657027,
+  "normalized_allowance_reduction": 2.5085893431975315e-8,
+  "scaled_allowance_reduction_lower": 3.940482925731504e-8,
+  "old_raw_head_gate": "2591317930427582545",
+  "new_raw_head_gate": "2591317814739318545",
+  "old_high_abs_max": "3250657183448",
+  "new_high_abs_max": "3366345447448",
+  "shift_Q_units": "115688264000",
+  "normalized_total_error_upper": 1.1968134445490595e-9,
+  "prior_tail": "324724556280/1000000000000000000",
+  "actual_head": null
+}

@@ -1,0 +1,5 @@
+# Conditional P161 FFT arithmetic refinement
+
+Zach Sparks, falsIF.ai; GPT-6.2 assisted. 2026-12-13 UTC (December 12, US Central).
+
+**Research note only — not a proof of a new Grothendieck bound, catalogue entry, or native certification.** The actual production primitive arrays, certified coefficient head, independent analytical review and applicable native evidence remain outstanding. The current catalogue comparator is Du's 1.77966891*, and the candidate target is K_G^R < 1.77966890. No new digits are claimed. The independent conventional stage-wise RMS derivation reduces the previous conditional retained coefficient error allowance from 6918612/Q to 113420/Q, Q=2^62. It preserves the prior production arithmetic algorithm and all other conditional error budgets. Ren/Peng construction: https://arxiv.org/abs/2610.24417v1. See the proof for hypotheses, the exact rational checker and actual local execution log. Run `node check.mjs` and compare its JSON output to RESULTS.json. No third-party production arrays or source code are included.
