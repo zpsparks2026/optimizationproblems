@@ -24,3 +24,21 @@ Individual stages: psd, diagonal, onebody, pair, typed, assembly, exterior. Pair
 Earlier actual-input component replays covered 30 typed families (192 signs, 481,886 subdivision nodes), 14 binding/extension signs (67,926 nodes), five scalar pair families (247,237 nodes), 14 scalar diagonal signs, 152 one-body endpoint checks, 69 scalar PSD blocks and 367 leading minors, and 32,316 exact finite assembly checks. This is not independent external full-theorem verification. The component functions were reexecuted, but the public standalone seven-stage dispatcher has not been executed in a clean checkout. Some companion proofs are edited extracts of earlier mathematical work; private operational records and obsolete alternative routes are omitted. Their linkage and the public reproducer require further review. Full substantive native falsIF.ai admission/execution, full Lean/kernel certification and Governor release have not been obtained for this theorem. No catalogue PR has been submitted for this conditional number; no established-record count is claimed.
 
 This separate research-note branch is a temporary public review venue; it does not alter the catalogue's main branch or its bounds table.
+
+## Bounded standalone replay and evidence capture
+
+If the full command exceeds the available host window, use the new collector without altering any mathematical verifier. It derives **42 disjoint shards** from the pinned scope: five singleton stages, five scalar pair families, and 32 typed shards (30 families and two binding/extension adapters), totaling 206 required typed signs. Run on an authorized host with the original source checkout at the pinned commit and this clean package checkout. The collector runs the original `replay_all.cjs` in a real Node subprocess for each shard and retains stdout, stderr, exit code, timestamps, Git identities and SHA-256 hashes. It will not overwrite existing shard outputs. It checks exact expected endpoint and coverage fields; these integrity records are not authenticated native receipts or substitutes for inspecting the mathematical proof.
+
+```sh
+node replay_shards.cjs plan
+node replay_shards.cjs selftest    # synthetic tests only
+node replay_shards.cjs run /path/to/upstream /path/to/reports psd
+# Repeat run with each key from plan; preserve completed outputs.
+node replay_shards.cjs verify /path/to/upstream /path/to/reports
+```
+
+The 42-shard collector is independently authored replay infrastructure, not an additional certificate or an assertion that the actual upstream replay has succeeded. Its standalone CLI was tested with synthetic local Git repositories and synthetic stage outputs: 42 fixtures, 213 rejected internal mutations, plus rejection of tampered stdout, duplicate overwrite and missing shard in the CLI. No mathematical or native execution was inferred from those tests. No source coefficient data are included. Existing math source and script identities are unchanged.
+
+## Public proof navigation
+
+The universal assembly is in [proof-universal.md](proof-universal.md). Read [proof-typed-psd.md](proof-typed-psd.md), [proof-typed-soundness.md](proof-typed-soundness.md), [proof-onebody.md](proof-onebody.md) and [proof-extension.md](proof-extension.md) for the typed scope; [proof-scalar-psd.md](proof-scalar-psd.md), [proof-scalar-diagonal.md](proof-scalar-diagonal.md), [proof-scalar-tight.md](proof-scalar-tight.md), [proof-scalar-pair.md](proof-scalar-pair.md) and [proof-lens-derivatives.md](proof-lens-derivatives.md) for the scalar scope. The exterior chain is [proof-transition.md](proof-transition.md), [proof-extended-share.md](proof-extended-share.md), [proof-layer.md](proof-layer.md), [proof-moment.md](proof-moment.md) and [exterior-layer-reference.json](exterior-layer-reference.json). Historical names such as RESULT.json and verify.cjs in the proof excerpts refer to earlier internal audit artifacts; the public executable entry points and data are the files in PACKAGE_FILES.json. Historical six-family scalar PSD counts include an obsolete intermediate family; the live five-family dispatcher expects 69 blocks and 2,875 positive principal minors. This is a navigation and scope clarification, not new proof evidence.
