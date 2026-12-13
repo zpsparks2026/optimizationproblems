@@ -1,0 +1,215 @@
+{
+  "rows": [
+    {
+      "negativeInnerProductThreshold": "870/1000",
+      "midpointNormSquaredMax": "13/200",
+      "mixedUpper": "44017/62500",
+      "mixedLowerGrid": "704271/1000000",
+      "pairedUpper": "113/187",
+      "averages": [
+        {
+          "m": 3,
+          "cap": "213/374"
+        },
+        {
+          "m": 6,
+          "cap": "513/935"
+        },
+        {
+          "m": 10,
+          "cap": "83/153"
+        },
+        {
+          "m": 18,
+          "cap": "1713/3179"
+        },
+        {
+          "m": 21,
+          "cap": "183/340"
+        }
+      ]
+    },
+    {
+      "negativeInnerProductThreshold": "900/1000",
+      "midpointNormSquaredMax": "1/20",
+      "mixedUpper": "680989/1000000",
+      "mixedLowerGrid": "170247/250000",
+      "pairedUpper": "11/19",
+      "averages": [
+        {
+          "m": 3,
+          "cap": "21/38"
+        },
+        {
+          "m": 6,
+          "cap": "51/95"
+        },
+        {
+          "m": 10,
+          "cap": "91/171"
+        },
+        {
+          "m": 18,
+          "cap": "9/17"
+        },
+        {
+          "m": 21,
+          "cap": "201/380"
+        }
+      ]
+    },
+    {
+      "negativeInnerProductThreshold": "950/1000",
+      "midpointNormSquaredMax": "1/40",
+      "mixedUpper": "315321/500000",
+      "mixedLowerGrid": "630641/1000000",
+      "pairedUpper": "7/13",
+      "averages": [
+        {
+          "m": 3,
+          "cap": "41/78"
+        },
+        {
+          "m": 6,
+          "cap": "101/195"
+        },
+        {
+          "m": 10,
+          "cap": "181/351"
+        },
+        {
+          "m": 18,
+          "cap": "341/663"
+        },
+        {
+          "m": 21,
+          "cap": "401/780"
+        }
+      ]
+    },
+    {
+      "negativeInnerProductThreshold": "970/1000",
+      "midpointNormSquaredMax": "3/200",
+      "mixedUpper": "301151/500000",
+      "mixedLowerGrid": "602301/1000000",
+      "pairedUpper": "103/197",
+      "averages": [
+        {
+          "m": 3,
+          "cap": "203/394"
+        },
+        {
+          "m": 6,
+          "cap": "503/985"
+        },
+        {
+          "m": 10,
+          "cap": "301/591"
+        },
+        {
+          "m": 18,
+          "cap": "1703/3349"
+        },
+        {
+          "m": 21,
+          "cap": "2003/3940"
+        }
+      ]
+    },
+    {
+      "negativeInnerProductThreshold": "990/1000",
+      "midpointNormSquaredMax": "1/200",
+      "mixedUpper": "279993/500000",
+      "mixedLowerGrid": "111997/200000",
+      "pairedUpper": "101/199",
+      "averages": [
+        {
+          "m": 3,
+          "cap": "201/398"
+        },
+        {
+          "m": 6,
+          "cap": "501/995"
+        },
+        {
+          "m": 10,
+          "cap": "901/1791"
+        },
+        {
+          "m": 18,
+          "cap": "1701/3383"
+        },
+        {
+          "m": 21,
+          "cap": "2001/3980"
+        }
+      ]
+    },
+    {
+      "negativeInnerProductThreshold": "995/1000",
+      "midpointNormSquaredMax": "1/400",
+      "mixedUpper": "135669/250000",
+      "mixedLowerGrid": "21707/40000",
+      "pairedUpper": "67/133",
+      "averages": [
+        {
+          "m": 3,
+          "cap": "401/798"
+        },
+        {
+          "m": 6,
+          "cap": "143/285"
+        },
+        {
+          "m": 10,
+          "cap": "1801/3591"
+        },
+        {
+          "m": 18,
+          "cap": "179/357"
+        },
+        {
+          "m": 21,
+          "cap": "4001/7980"
+        }
+      ]
+    },
+    {
+      "negativeInnerProductThreshold": "1000/1000",
+      "midpointNormSquaredMax": "0/1",
+      "mixedUpper": "1/2",
+      "mixedLowerGrid": "499999/1000000",
+      "pairedUpper": "1/2",
+      "averages": [
+        {
+          "m": 3,
+          "cap": "1/2"
+        },
+        {
+          "m": 6,
+          "cap": "1/2"
+        },
+        {
+          "m": 10,
+          "cap": "1/2"
+        },
+        {
+          "m": 18,
+          "cap": "1/2"
+        },
+        {
+          "m": 21,
+          "cap": "1/2"
+        }
+      ]
+    }
+  ],
+  "validConfigs": 168,
+  "invalidConfigs": 0,
+  "pairChecks": 744,
+  "mixedChecks": 576,
+  "aggregateChecks": 336,
+  "sharpPair": 7,
+  "sharpMixed": 7,
+  "negative": 15
+}
