@@ -1,0 +1,76 @@
+{
+  "classification": "CONDITIONAL_REPLAY_INPUTS",
+  "files": [
+    {
+      "name": "verify-reduced.py",
+      "gitBlob": "1b6c6f07ce8627c182d4437676ea4f1f7a246885"
+    },
+    {
+      "name": "prepare-reduced.mjs",
+      "gitBlob": "7556c0a98030c8a340350b2c9ee3abb1aed18988"
+    },
+    {
+      "name": "verify_reduced_hardened.py",
+      "gitBlob": "7fd52b239ee7c09769f6bbdb6502a10c272d1870"
+    },
+    {
+      "name": "cover.mjs",
+      "gitBlob": "840de7774ffd6b68418ffdf2fe76d8f99ab34598"
+    },
+    {
+      "name": "majorants.mjs",
+      "gitBlob": "e0e9242050fb9d11bcf389a9d2941523c339813e"
+    },
+    {
+      "name": "leaves-1.json",
+      "gitBlob": "3ec5a2c2cb677ce99b0b51922a21e09efb701ec3"
+    },
+    {
+      "name": "leaves-2.json",
+      "gitBlob": "ad1a72d82047f531bcf6bb66e82667dc2fb1ba60"
+    },
+    {
+      "name": "leaves-3.json",
+      "gitBlob": "436d296515e47ec69efa0f48012f4a0e0a720c51"
+    },
+    {
+      "name": "leaves-4.json",
+      "gitBlob": "00f95d4e21091b036b518900cd4856b134615946"
+    },
+    {
+      "name": "selected-roots.json",
+      "gitBlob": "5ac6324bedd8d363db836c84ff88ed49a77c7d47"
+    },
+    {
+      "name": "extract.mjs",
+      "gitBlob": "65c665f8b5097d13a329823794f79b380814d88c"
+    },
+    {
+      "name": "packet.json",
+      "gitBlob": "f0dfc58b5015f5fff902fcdd9435f7f0387908f5"
+    },
+    {
+      "name": "moment_transfer.py",
+      "gitBlob": "76638d9d761ecfa3efa9327721281aeb5c216cd2"
+    },
+    {
+      "name": "test_hardened.py",
+      "gitBlob": "911fbdac3bb319695a79c1db0507f81bf0755645"
+    },
+    {
+      "name": "synthetic-test-results.json",
+      "gitBlob": "a15e8c80bd138c75ca53580f703a6fc7b6737128"
+    },
+    {
+      "name": "PROOF.md",
+      "gitBlob": "183c3f9079f24e97bfa3a71bc658e551b9818815"
+    }
+  ],
+  "externalSource": {
+    "gitBlob": "7100a8b771d7cbd45559d8cb4a3bb4b2cbd697cc",
+    "sha256": "c29fd09f37f4d67869b88e786329f7fca20f3f195edca4d09dd16cdb6df92cf2",
+    "bundled": false
+  },
+  "fullReplay": false,
+  "nativeReceipt": null
+}
