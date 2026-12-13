@@ -1,0 +1,17 @@
+{
+  "integer_profiles_covered": 132565,
+  "breakpoint_evaluations": 8879,
+  "maximum": "2788504476178914377/858993459200000000",
+  "argmax": [
+    24,
+    2,
+    3
+  ],
+  "L": "3655185507559476189842074227/1125899906842624000000000000",
+  "slack": "236920542249537620634227/1125899906842624000000000000",
+  "omits": [
+    "OS29",
+    "standalone deletion inequality"
+  ],
+  "scope": "exact scalar-family dependency cut, conditional on retained continuous scalar/PSD and cap signs; not native or whole theorem replay"
+}
