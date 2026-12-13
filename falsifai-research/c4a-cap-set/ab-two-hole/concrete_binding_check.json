@@ -1,0 +1,210 @@
+{
+  "source_commit": "432c24a47faeb14cffd47c0b44196b894072befd",
+  "source_blob": "9d4455bae7dc09a29de4be3f5d2d4b9a8abf81b4",
+  "scope": "JS literal and finite predicate replay of concrete Lean draft; not kernel execution",
+  "row_count": 27,
+  "unique_rows": 27,
+  "base": {
+    "total": 39366,
+    "compat": 1614,
+    "locked": 684,
+    "max_selected_score": {
+      "0:2": 0,
+      "0:1": 0,
+      "1:1": 0,
+      "1:2": 0
+    },
+    "violations": []
+  },
+  "controls": {
+    "blocker": {
+      "total": 39366,
+      "compat": 1614,
+      "locked": 684,
+      "max_selected_score": {
+        "0:2": 0,
+        "0:1": 0,
+        "1:1": 0,
+        "1:2": 0
+      },
+      "violations": [
+        {
+          "l": false,
+          "i": 0,
+          "j": 1,
+          "k": 21,
+          "s": 2,
+          "t": 2,
+          "lo": 24,
+          "hi": 0
+        },
+        {
+          "l": false,
+          "i": 0,
+          "j": 4,
+          "k": 21,
+          "s": 2,
+          "t": 2,
+          "lo": 24,
+          "hi": 0
+        },
+        {
+          "l": false,
+          "i": 0,
+          "j": 6,
+          "k": 20,
+          "s": 2,
+          "t": 2,
+          "lo": 24,
+          "hi": 0
+        },
+        {
+          "l": false,
+          "i": 0,
+          "j": 8,
+          "k": 23,
+          "s": 2,
+          "t": 2,
+          "lo": 24,
+          "hi": 0
+        },
+        {
+          "l": false,
+          "i": 0,
+          "j": 20,
+          "k": 6,
+          "s": 2,
+          "t": 2,
+          "lo": 24,
+          "hi": 0
+        }
+      ]
+    },
+    "score": {
+      "total": 39366,
+      "compat": 1614,
+      "locked": 684,
+      "max_selected_score": {
+        "0:2": 3,
+        "0:1": 3,
+        "1:1": 3,
+        "1:2": 3
+      },
+      "violations": [
+        {
+          "l": false,
+          "i": 0,
+          "j": 1,
+          "k": 21,
+          "s": 2,
+          "t": 2,
+          "lo": 27,
+          "hi": 3
+        },
+        {
+          "l": false,
+          "i": 0,
+          "j": 4,
+          "k": 21,
+          "s": 2,
+          "t": 2,
+          "lo": 27,
+          "hi": 3
+        },
+        {
+          "l": false,
+          "i": 0,
+          "j": 6,
+          "k": 20,
+          "s": 2,
+          "t": 2,
+          "lo": 27,
+          "hi": 3
+        },
+        {
+          "l": false,
+          "i": 0,
+          "j": 8,
+          "k": 23,
+          "s": 2,
+          "t": 2,
+          "lo": 27,
+          "hi": 3
+        },
+        {
+          "l": false,
+          "i": 0,
+          "j": 20,
+          "k": 6,
+          "s": 2,
+          "t": 2,
+          "lo": 27,
+          "hi": 3
+        }
+      ]
+    },
+    "row": {
+      "total": 39366,
+      "compat": 2034,
+      "locked": 762,
+      "max_selected_score": {
+        "0:2": 6,
+        "0:1": 0,
+        "1:1": 6,
+        "1:2": 0
+      },
+      "violations": [
+        {
+          "l": false,
+          "i": 0,
+          "j": 0,
+          "k": 1,
+          "s": 1,
+          "t": 3,
+          "lo": 28,
+          "hi": 14
+        },
+        {
+          "l": false,
+          "i": 0,
+          "j": 0,
+          "k": 2,
+          "s": 1,
+          "t": 3,
+          "lo": 28,
+          "hi": 14
+        },
+        {
+          "l": false,
+          "i": 0,
+          "j": 0,
+          "k": 3,
+          "s": 1,
+          "t": 3,
+          "lo": 28,
+          "hi": 14
+        },
+        {
+          "l": false,
+          "i": 0,
+          "j": 0,
+          "k": 4,
+          "s": 1,
+          "t": 3,
+          "lo": 28,
+          "hi": 14
+        },
+        {
+          "l": false,
+          "i": 0,
+          "j": 0,
+          "k": 5,
+          "s": 1,
+          "t": 3,
+          "lo": 28,
+          "hi": 8
+        }
+      ]
+    }
+  }
+}
