@@ -4,7 +4,7 @@
 
 ## Proposition
 
-Let a finite step graphon have positive integer weights w_i, sum W, and symmetric red probability numerators R_ij in [0,D] with D>0; the blue numerators are D-R_ij. Indices may repeat in the ordered K4 density sum. Select a root class r and real amplitudes a_j for j != r with |a_j| <= min(R_rj,D-R_rj). Split r into two equal-weight classes, leaving all root-root and nonroot probabilities unchanged. Replace root-to-j numerators by R_rj +/- t a_j. Here |t|<=1, so all entries remain valid; for rational t the refined graphon is rational.
+Let a finite step graphon have positive integer weights w_i, sum W, and symmetric red probability numerators R_ij in [0,D] with D>0; the blue numerators are D-R_ij. Indices may repeat in the ordered K4 density sum. Select a root class r and real amplitudes a_j for j != r with |a_j| <= min(R_rj,D-R_rj). Split r into two equal-weight classes, leaving all root-root and nonroot probabilities unchanged. Replace root-to-j numerators by R_rj +/- t a_j. Here |t|<=1, so all entries remain valid; if D, all R_ij, all a_j, and t are rational, the refined graphon is rational.
 
 Write R^c for the numerator of either color c, and set s_j^c = R^c_rj. Define
 
@@ -34,7 +34,7 @@ To transfer to the Ramsey multiplicity constant, sample N>=4 independent class l
 
 ## Conditional exact comparison
 
-For a base density B/H and an independently reviewable exact correction d<0, a target outward rational L/S is guaranteed by the above inequality whenever B S - L H <= (-d) S t^2. For t=p/q with q>0 this is an integer comparison:
+For a base density B/H and an independently reviewable exact correction d<0, a target outward rational L/S is guaranteed by the above inequality whenever B S - L H <= (-d) S t^2. If B,H,d,L,S are integers and t=p/q with integer p,q and q>0, this is an integer comparison:
 
     q^2 (B S - L H) <= p^2 (-d) S.
 
