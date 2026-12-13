@@ -1,0 +1,1 @@
+{"oracle_cases":360,"oracle_cells":9900,"matched_dense_sparse_inputs":100,"full_comparison_cells":280400,"microseconds_124":360960,"microseconds_40":117974,"microseconds_44":131988,"max_observed_l1_Q62_40":1842,"max_observed_l1_Q62_44":125,"negative_controls":5}
