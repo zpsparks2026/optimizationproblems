@@ -1,0 +1,100 @@
+{
+  "rows": {
+    "turn": {
+      "degree": 4,
+      "coefficients": 35,
+      "min": "1795666628921/6250000000000",
+      "at": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "nonpositive": 0
+    },
+    "Da": {
+      "degree": 2,
+      "coefficients": 10,
+      "min": "13862/625",
+      "at": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "nonpositive": 0
+    },
+    "Db": {
+      "degree": 2,
+      "coefficients": 10,
+      "min": "13862/625",
+      "at": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "nonpositive": 0
+    },
+    "N": {
+      "degree": 2,
+      "coefficients": 10,
+      "min": "3074/625",
+      "at": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "nonpositive": 0
+    },
+    "dot_lower": {
+      "degree": 2,
+      "coefficients": 10,
+      "min": "38/25",
+      "at": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "nonpositive": 0
+    }
+  },
+  "unsplitControl": {
+    "degree": 4,
+    "coefficients": 35,
+    "min": "-870012655493/781250000000",
+    "at": [
+      0,
+      2,
+      2,
+      0
+    ],
+    "nonpositive": 1
+  },
+  "lowerThresholdControl": {
+    "degree": 4,
+    "coefficients": 35,
+    "min": "-164232271611/390625000000",
+    "at": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "nonpositive": 2
+  },
+  "expandedDomainControl": {
+    "degree": 4,
+    "coefficients": 35,
+    "min": "-36127515919/24414062500",
+    "at": [
+      0,
+      0,
+      4,
+      0
+    ],
+    "nonpositive": 3
+  }
+}
