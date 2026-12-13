@@ -1,0 +1,14 @@
+const fs=require('node:fs'),crypto=require('node:crypto'),path=require('node:path'),assert=require('node:assert/strict');
+const read=(p,h)=>{const b=fs.readFileSync(p);assert.equal(crypto.createHash('sha256').update(b).digest('hex'),h,'input SHA256');return b.toString('utf8')};
+const m=read(process.argv[2],'992d2411f04680aa866428c5f8817b3d23f82b048e1414ce0676acc713ba27f2');
+const r=read(process.argv[3],'72e2339aad7f04ec715a93d5dabff904c2438091a51cf76869370045af66addd');
+const json=p=>JSON.parse(fs.readFileSync(path.join(__dirname,p),'utf8'));
+const t=require('./reconstruct.cjs')(m,json('patch.json'));
+const base=Object.fromEntries(['same','upper','lower'].map(k=>[k,require('./baseline.cjs')(r,m,k).modes[k].bins]));
+const o=require('./optimize.cjs')(r,m,t);
+const u=require('./residual_opt.cjs')(r,m,t,o,3);
+const l=require('./residual_lower.cjs')(r,m,t,u,5);
+const out=require('./full_price.cjs')(base,l,t,m,[144,182,183,252,641]);
+const results=out.outputs.map(x=>({b:x.b,old:x.old,new:x.new,denE:x.denE,denB:x.denB,changedOrientations:x.changedOrientations}));
+const actual={profiles:t.centralProfiles,affected:t.changed,newGraph:t.newGraph,upperResidualBins:l.modes.upper.bins.length,controls:t.controls,results};
+assert.deepEqual(actual,json('expected.json'));console.log(JSON.stringify(actual,null,2));console.log('PASS: source-bound scoped price certificate');
