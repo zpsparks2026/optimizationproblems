@@ -1,0 +1,9 @@
+{
+  "clockPairs": 26,
+  "returnControls": 150,
+  "resultantControls": 8550,
+  "gcdControls": 8550,
+  "peelingControls": 8550,
+  "negativeControls": 150,
+  "scalarGuards": 24
+}
