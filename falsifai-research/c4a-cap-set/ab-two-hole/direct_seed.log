@@ -1,0 +1,5 @@
+PASS forward 3 exact matrix witnesses
+PASS reverse 3 exact matrix witnesses
+PASS packed 3 exact matrix witnesses
+PASS four inner finite-chain witnesses, nine matrix witnesses, 9 matrix mutation controls
+Direct strict seed width: 221465459362 first frozen width: 21042130432700076560994 final frozen width: 16660691862827603886832005238548310
