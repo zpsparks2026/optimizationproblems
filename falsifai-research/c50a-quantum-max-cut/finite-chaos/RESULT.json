@@ -1,0 +1,11 @@
+{
+  "conditionalChecks": 728,
+  "covarianceChecks": 1352,
+  "residualChecks": 864,
+  "negativeControls": 3,
+  "positiveMargin": {
+    "intercept": "9407/100000",
+    "slope": "103333/100000"
+  },
+  "scope": "Exact integer polynomial identities in one dimension; multidimensional tensorization and universal L2 latent factorization proved analytically, not inferred from tests."
+}
