@@ -1,0 +1,16 @@
+{
+  "scope": "conditional, private profile screen; no public full replay or record",
+  "date_utc": "2026-12-13",
+  "profile_sha256": "007cc27e8dfbd0a281a7fcf5335fb1b57445ef17f0168f01623ff91fb0a4ad3e",
+  "mask_sha256": "a2f7df6b41c3b59c4966f23383e88b868002693618f8b4a4d2d613df6b158846",
+  "pairs": 2208151,
+  "retained": 851110,
+  "omitted": 1357041,
+  "omitted_upper_Q62": "283063826",
+  "budget_Q62": "283065287",
+  "reference_tests": 1920,
+  "scalar_checks": 2,
+  "reference_sha256": "cbd591c5607584c9a58d2718c60071a018a8a02edb1819b67cf189e257ea282b",
+  "native_receipt": false,
+  "record": false
+}
