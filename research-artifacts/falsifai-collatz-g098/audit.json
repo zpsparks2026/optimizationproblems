@@ -1,0 +1,93 @@
+{
+  "gap": {
+    "clocks": 21,
+    "signedMasks": 8556,
+    "physicalMasks": 15318,
+    "congruences": 23874,
+    "nonzeroNumerators": 23874,
+    "denominatorBounds": 23874,
+    "exactPowerBounds": 23874,
+    "gapCountBounds": 23874,
+    "negativeControls": 21
+  },
+  "sign": {
+    "c": {
+      "clocks": 3,
+      "allForcings": 393872,
+      "integralNonzero": 540,
+      "integralEdges": 3480,
+      "mixedSignNonintegral": 30038,
+      "zeroNumeratorNonintegral": 0
+    },
+    "example": {
+      "m": 3,
+      "k": 5,
+      "R": "5",
+      "f": [
+        "2",
+        "1",
+        "-2"
+      ],
+      "numerators": [
+        "-2",
+        "1",
+        "2"
+      ]
+    }
+  },
+  "convex": {
+    "c": {
+      "clocks": 12,
+      "rankMasks": 4682,
+      "twistedOperatorIdentities": 154716,
+      "firstForcing": 4682,
+      "secondForcing": 4682,
+      "integralMasks": 1,
+      "convexControls": 1,
+      "scalarGuards": 93
+    },
+    "integralExample": {
+      "m": 5,
+      "k": 8,
+      "e": [
+        "0",
+        "0",
+        "1",
+        "1",
+        "0"
+      ],
+      "y": [
+        "61",
+        "53",
+        "46",
+        "40",
+        "35"
+      ],
+      "vals": [
+        3,
+        1,
+        1,
+        3,
+        0
+      ]
+    },
+    "neg": {
+      "m": 5,
+      "k": 8,
+      "f": [
+        "1",
+        "3",
+        "-3",
+        "2",
+        "-2"
+      ],
+      "states": [
+        "1",
+        "-1",
+        "1",
+        "0",
+        "0"
+      ]
+    }
+  }
+}
