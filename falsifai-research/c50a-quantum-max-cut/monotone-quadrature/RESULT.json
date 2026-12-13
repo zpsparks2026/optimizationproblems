@@ -1,0 +1,15 @@
+{
+  "execution": "V8 author-side exact BigInt diagnostics",
+  "midpointCases": 720,
+  "binChecks": 9000,
+  "normalizationCases": 699,
+  "dyadicCases": 699,
+  "budgetCases": 55,
+  "negativeControls": 2,
+  "endpoint": "62569/100000",
+  "epsilon": "1/10000000",
+  "loss": "<2 epsilon",
+  "remainingNormalizedMargin": ">48/10000000",
+  "tableSize": "3600 n^2 q^2, q=1/epsilon",
+  "scope": "Finite tests support algebra; not native, independent, or universal proof."
+}
