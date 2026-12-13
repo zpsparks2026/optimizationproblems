@@ -1,0 +1,25 @@
+{
+  "scope": "conditional on physical forest law and exact mass certificate",
+  "d": 2048,
+  "P": 6459392,
+  "G": 14338,
+  "E_constant": 6553007,
+  "rounds": [
+    {
+      "seed": "2.229206468135",
+      "target": "2.2296877",
+      "ppm": 25,
+      "block": 40000,
+      "example_seed_width_1000": 355750810800994
+    },
+    {
+      "seed": "2.229673076",
+      "target": "2.2296884",
+      "ppm": 3,
+      "block": 333334,
+      "example_seed_width_1000": 2964596019181174
+    }
+  ],
+  "ceiling_controls": 10000,
+  "cutoff_controls": 20000
+}

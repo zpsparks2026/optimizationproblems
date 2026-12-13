@@ -1,0 +1,6 @@
+PASS exact dyadic constants, 2 strict round margins, 4 bound/round-margin controls
+PASS 10000 seed-width ceiling controls, 20000 cutoff controls
+P= 6459392 G= 14338 P+ceil(P/69)= 6553007
+{'seed': '2.229206468135', 'target': '2.2296877', 'ppm': 25, 'block': 40000, 'example_seed_width_1000': 355750810800994}
+{'seed': '2.229673076', 'target': '2.2296884', 'ppm': 3, 'block': 333334, 'example_seed_width_1000': 2964596019181174}
+Example only: two-round composite width at m=1000: 281675596380742434118746526
