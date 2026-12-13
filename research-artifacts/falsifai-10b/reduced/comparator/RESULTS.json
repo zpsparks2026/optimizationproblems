@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-13",
+  "target": "350239/250000",
+  "classification": "source-attributed conditional cover only",
+  "count": 527,
+  "leaves": 264,
+  "cuts": 4495,
+  "endpointChecks": 58554,
+  "minStrictSlack": "271512702737487044614303/13536369708499687500000000000000000",
+  "finiteTransferSlack": "117046712532579643695036323/4947065640000000000000000000000000000",
+  "sourceGitBlob": "7100a8b771d7cbd45559d8cb4a3bb4b2cbd697cc",
+  "extractorGitBlob": "65c665f8b5097d13a329823794f79b380814d88c",
+  "checkerGitBlob": "a8d51f894ef568f7f07a5f9c66e1efd69db19315",
+  "fullSourceCoverReplayed": true,
+  "newPhysicalIntegrations": 0,
+  "newPriceChecks": 0,
+  "nativeReceipt": null,
+  "governor": null,
+  "cataloguePR": null
+}

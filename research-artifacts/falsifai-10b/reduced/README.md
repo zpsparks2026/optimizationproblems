@@ -21,3 +21,7 @@ python3 -I -B verify_reduced_hardened.py --source /lawful/verify_r3.py --s101 "$
 If preflight passes, repeat the second command with a distinct new output directory and `--execute`. Require actual `HARDENED_NUMERICAL_REPLAY_PASS`, inspect exact physical artifacts and all analytic dependencies, and document human review before any catalogue submission. Outputs contain original-source-derived data; keep private unless separately rights-cleared. Do not infer authorization for compute or Governor release from this note. The launcher trusts the host/toolchain, is not a sandbox, and its checks are not a complete proof by themselves.
 
 The pinned files are preserved byte-for-byte; see [BLOBS.json](BLOBS.json). The public packaging step does not constitute an actual host preflight or physical replay. Do not count this conditional supplement as a record in grant reporting.
+
+## Comparator correction (13 December 2026)
+
+See [the source-derived comparator supplement](comparator/README.md): the original unchanged source conditionally covers 1.400956, which exceeds this shorter 1.400951 candidate. The shorter candidate is not a numerical-novelty claim; the separate 1.400960 candidate remains conditional. Historical author attribution and the published Uyar 1.400950 are preserved.
