@@ -1,0 +1,13 @@
+{
+  "controls": [
+    {
+      "type": "coefficient shift +1/1000",
+      "diagnostic": "Error: residual bound"
+    },
+    {
+      "type": "corrupt checkpoint add 1 to every grid node",
+      "diagnostic": "Error: residual bound"
+    }
+  ],
+  "scope": "Exact author-side negative controls, intentionally bypass raw hash only to exercise numerical check. Original pinned input unchanged."
+}
