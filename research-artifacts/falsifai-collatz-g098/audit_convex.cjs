@@ -7,7 +7,7 @@ for(let m=3;m<=21;m++)for(let k=Math.ceil(1.5*m);k<=Math.floor(5*m/3);k++){if(gc
 if(a.y[0]%a.R===0n){c.integralMasks++;ok(z.every(x=>x>0n)&&v.every(x=>x>0n),"convexity");ok(z.at(-1)>=BigInt(m)*a.R,"gap floor");ok(2n*a.y.at(-1)>=BigInt(m*(3*m-1))*a.R,"height floor");c.convexControls++;let rho=i=>(i+2*m-k)%m,i=0,vals=[];for(let t=0;t<m;t++){let next=rho(i);vals.push((k+next-i)/m+Number(e[next]-e[i]));i=next}integralExample={m,k,e:e.map(String),y:a.y.map(x=>String(x/a.R)),vals};ok(vals.some(v=>v===0),"nonphysical control")}}}
 for(let m=3;m<=5&&!neg;m++)for(let k=Math.ceil(1.5*m);k<=Math.floor(5*m/3)&&!neg;k++){if(gcd(m,k)!==1||2n**BigInt(k)-3n**BigInt(m)<=1n)continue;for(let n=0;n<7**m&&!neg;n++){let q=n,f=[];for(let i=0;i<m;i++){f.push(BigInt(q%7-3));q=Math.floor(q/7)}let {R,y}=cycle(m,k,f);if(y.every(x=>x%R===0n)&&y.some(x=>x>0n)&&y.some(x=>x<0n))neg={m,k,f:f.map(String),states:y.map(x=>String(x/R))}}}
 ok(neg!==null,"sharp sign counterexample");
-for(const v of [3n**12n>2n**19n,78n**3n<2n**19n,73n**5n<2n**31n,7n<8n,56n*100n>69n*81n,2n*2n<3n*3n,168n*606n===101808n,19n*69n*78n===102258n,42n*2984n===125328n,5n*345n*73n===125925n,24n*376n===9024n,19n*483n===9177n]){ok(v,"scalar");c.scalarGuards++}
+for(const v of [3n**12n>2n**19n,78n**3n<2n**19n,73n**5n<2n**31n,7n<8n,56n*100n>69n*81n,8n<9n,168n*606n===101808n,19n*69n*78n===102258n,42n*2984n===125328n,5n*345n*73n===125925n,24n*376n===9024n,19n*483n===9177n]){ok(v,"scalar");c.scalarGuards++}
 for(const [a,b] of [[101808n,102258n],[125328n,125925n],[9024n,9177n]]){ok((b-a)*2n**15n>b*23n,"dyadic tail base");c.scalarGuards++;for(let t=15n;t<=40n;t++){ok((b-a)*2n**t>b*(t+8n),"dyadic tail");c.scalarGuards++}}
 return {c,integralExample,neg}}
 console.log(JSON.stringify(convexAudit(),null,2));
