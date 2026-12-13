@@ -12,3 +12,4 @@ const out=require('./full_price.cjs')(base,l,t,m,[144,182,183,252,641]);
 const results=out.outputs.map(x=>({b:x.b,old:x.old,new:x.new,denE:x.denE,denB:x.denB,changedOrientations:x.changedOrientations}));
 const actual={profiles:t.centralProfiles,affected:t.changed,newGraph:t.newGraph,upperResidualBins:l.modes.upper.bins.length,controls:t.controls,results};
 assert.deepEqual(actual,json('expected.json'));console.log(JSON.stringify(actual,null,2));console.log('PASS: source-bound scoped price certificate');
+const combined=require('./combined_credit.cjs')(m,r,json('patch.json'),l,out,base);assert.deepEqual(combined,json('combined_expected.json'));console.log(JSON.stringify(combined,null,2));console.log('PASS: combined support 3/4 credit with bin-by-bin low-order reconciliation');

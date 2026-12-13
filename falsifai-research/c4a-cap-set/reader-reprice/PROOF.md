@@ -2,7 +2,7 @@
 
 Zach Sparks — falsIF.ai; GPT-6.2 assisted derivation and exact computation. 2026-12-13 UTC.
 
-**Scope:** a reproducible improvement to Lu's Appendix C local acceptance-price certificates, relying on Lu's published mathematical transfer lemmas. This is not a new cap-set capacity bound, independent verification, Lean certification, or a native falsIF.ai/Governor release. The separate higher-syndrome-credit supplement has not been combined with this changed matching.
+**Scope:** a reproducible improvement to Lu's Appendix C local acceptance-price certificates, relying on Lu's published mathematical transfer lemmas. This is not a new cap-set capacity bound, independent verification, Lean certification, or a native falsIF.ai/Governor release. The appended combined replay below recomputes the separate higher-syndrome-credit supplement for this changed matching.
 
 ## Source and reproduction
 
@@ -38,6 +38,20 @@ All listed decimals are rounded down to 18 decimal places. The one-zero price et
 | 252 | 0.327984670844334477 | 0.327984670844812763 |
 | 641 | 0.327904358794513793 | 0.327904358794498851 |
 
-The modified B at arity 641 is slightly smaller (about 1.49422e-14), but its original printed 12-decimal floor is preserved. Four other exact B certificates improve. All five printed B floors are preserved, and the printed eta floor improves to 0.313436531455. This is not a claim that the separately published higher-syndrome credits are preserved under the new matching.
+The modified B at arity 641 is slightly smaller (about 1.49422e-14), but its original printed 12-decimal floor is preserved. Four other exact B certificates improve. All five printed B floors are preserved, and the printed eta floor improves to 0.313436531455. The following combined replay establishes separately the higher-syndrome contributions for the changed matching.
 
 Current cap-set capacity comparator: https://teorth.github.io/optimizationproblems/constants/4a.html ; competing starred submission https://github.com/teorth/optimizationproblems/pull/733 reports 2.22967576593. No new capacity number or catalogue submission is claimed here. Native and independent verification remain pending.
+
+## Combined higher-order credit (same invocation)
+
+Using the original support-3/4 method from [the higher-syndrome supplement](https://github.com/zpsparks2026/optimizationproblems/blob/349b4421b8e08bbb2ea08f1b92e25532ee0ea587/falsifai-research/c4a-cap-set/higher-syndrome-credit/PROOF.md), reconstruct the changed matching and all new readers in memory; enumerate the affine image of each of 78,309 profile/mode cases anew, check its cardinality and closure, and conserve total mass 4186067935826785962295296 in each mode. All 207,681 requested reader keys are present; 73,668 inconsistent-syndrome negative checks pass. The modified low-order histograms independently agree bin by bin with the baseline plus affected-profile differences, including zeros. The changed support-3/4 bin counts are 17033 / 16491 / 16865. Compute occupancy lower bounds on symmetric bands, add only the disjoint higher-support events to the exact lower-order B numerator, and round down. The orientation paths used for the low-order certificate remain the same. All five previously published 12-decimal B floors are preserved, with four strictly improved, and the new eta floor improves at all five arities.
+
+| Arity | Combined B (18 decimals, floor) | Combined B (12 decimals, floor) |
+|---:|---:|---:|
+| 144 | 0.328092517621363226 | 0.328092517621 |
+| 182 | 0.328035264786711723 | 0.328035264786 |
+| 183 | 0.328032524576567374 | 0.328032524576 |
+| 252 | 0.327984670858452712 | 0.327984670858 |
+| 641 | 0.327904358794498851 | 0.327904358794 |
+
+The public verifier now also runs combined_credit.cjs and checks combined_expected.json. All computation cores, including the new bin-by-bin reconciliation, were replayed. The Node filesystem wrapper has not itself been run. This is a stronger joint local-rate certificate, not a new global capacity bound. Cited source construction, independent review and native admission remain outstanding. No original input tables are redistributed.
