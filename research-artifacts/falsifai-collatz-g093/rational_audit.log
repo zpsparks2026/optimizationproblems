@@ -1,0 +1,14 @@
+collision formulas verified for D=3..9
+21 1 mod 1584962 1584963 pair 5564826 5564827
+21 2 mod 3060218 3060219 pair 6453770 6453771
+21 3 mod 3242950 3242951 pair 6485901 6485902
+minimal eight-term stencil: modular lower 1330005044 good-shift lower 999913531 with bounded grouping lower 1331251229 group cap 24
+25 1 mod 1584962 1584963 pair 5690840 5690841
+25 2 mod 3104147 3104148 pair 6676548 6676549
+25 3 mod 3368813 3368814 pair 6737627 6737628
+12-term stencil: good-shift lower 998952198 modular net lower 1359048392
+phase returns 177194 gap3->gap2 checks 60353
+amplitude, denominator exponent, peeling budget and 69 shift separations passed
+N 21 lower times 1e9 before finite loss 1331251227 after loss 1331241227
+N 25 lower times 1e9 before finite loss 1359048390 after loss 1359038390
+rational controls 1156 cycles 57748 exact transitions; nonexceptional test clocks only
