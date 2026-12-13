@@ -1,0 +1,38 @@
+{
+  "narrowRankOne": {
+    "best": [
+      "11",
+      "335"
+    ],
+    "positive": 19,
+    "singular": 2,
+    "nonpositive": 19
+  },
+  "wideRankTwo": {
+    "gap": "-2241",
+    "a": "160",
+    "b": "129",
+    "p": 0,
+    "q": 2,
+    "u": 1,
+    "v": 3,
+    "s": 1,
+    "t": -1,
+    "w": 1,
+    "z": 1
+  },
+  "wideUpper": [
+    "-2241",
+    "20000"
+  ],
+  "counts": {
+    "rankOne": 80,
+    "rankTwo": 0,
+    "both": 0,
+    "rankTwoOnly": 0
+  },
+  "vertexChecks": 64,
+  "d5Pairs": 780,
+  "physicalBoxes": 500,
+  "fullBoxControl": true
+}
