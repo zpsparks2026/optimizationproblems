@@ -1,0 +1,5 @@
+PASS 2 -> 2.2293447 4 inner comparisons, 9 exact matrix witnesses
+PASS 2.2293447 -> 2.2296859 4 inner comparisons, 9 exact matrix witnesses
+PASS 2.2296859 -> 2.2296864 4 inner comparisons, 9 exact matrix witnesses
+PASS 2.22967738322 -> 2.2296864 4 inner comparisons, 9 exact matrix witnesses
+PASS 16 inner, 36 outer witnesses, 52 negative controls; direct binary seed widths [83375211505600994, 2534609108893816761056908000994, 77052198355811395324108591942358176908000994]
