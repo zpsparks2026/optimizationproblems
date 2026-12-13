@@ -1,0 +1,9 @@
+{
+  "smallGrid": 774,
+  "exactPowerEnclosures": 774,
+  "roundedPowerErrors": 774,
+  "largeK": 40,
+  "tailCases": 20,
+  "zeroCases": 5,
+  "negativeControls": 3
+}
