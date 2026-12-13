@@ -16,10 +16,12 @@ def mul(a,b):
     for i,x in enumerate(a):
         for j,y in enumerate(b): out[i+j]+=x*y
     return out
+
 def power(a,n):
     p=[F(1)]
     for _ in range(n): p=mul(p,a)
     return p
+
 def check_poly(p):
     # 1-(1+s)^4 P(1-s^2) = (5s-4)^6 Q(s)/DEN.
     z=[F(0)]*11
