@@ -1,0 +1,60 @@
+{
+  "result": [
+    {
+      "label": ".995",
+      "M": "135669/250000",
+      "P": "67/133",
+      "q": "125000/135669",
+      "b": "133/134",
+      "b_minus_q_squared": "354258315613/2466414393174",
+      "gridTriples": 107848,
+      "admissible": 95360,
+      "capChecks": 286080,
+      "detCrosschecks": 1966,
+      "signControls": 2250,
+      "monomialChecks": 455,
+      "uniformStrict": 442,
+      "maxError": "2781077561/62500000000",
+      "maxArg": [
+        2,
+        0,
+        0
+      ],
+      "maxPairError": "267/70756",
+      "maxErrorDecimal": 0.044497240976
+    },
+    {
+      "label": ".99",
+      "M": "279993/500000",
+      "P": "101/199",
+      "q": "250000/279993",
+      "b": "199/202",
+      "b_minus_q_squared": "2975819929751/15836008169898",
+      "gridTriples": 107848,
+      "admissible": 94976,
+      "capChecks": 284928,
+      "detCrosschecks": 1958,
+      "signControls": 2241,
+      "monomialChecks": 455,
+      "uniformStrict": 442,
+      "maxError": "15896080049/250000000000",
+      "maxArg": [
+        2,
+        0,
+        0
+      ],
+      "maxPairError": "1203/158404",
+      "maxErrorDecimal": 0.063584320196
+    }
+  ],
+  "counts": {
+    "complete+P": 60,
+    "complete+U": 186,
+    "PPP": 160,
+    "PPU": 1860,
+    "PUU": 5580,
+    "UUU": 4495
+  },
+  "negativeControls": 2,
+  "rankWarningRootChecks": 36
+}
