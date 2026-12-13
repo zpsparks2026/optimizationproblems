@@ -1,0 +1,14 @@
+{
+  "scope": "local source geometry only; no energy integration or convolutions",
+  "source_sha256": "71f754f885638ac27161d0aa3ed574208aa70fb5b811333ff7052d9888162dfb",
+  "rows": 40960,
+  "K": 1983,
+  "dev": 0.005599901312709044,
+  "dev_exact": "6456246647098369/1152921504606846976",
+  "radius": 24,
+  "max_B_width": 0.003387653360983123,
+  "original_PROFILE_match": true,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+}
