@@ -1,0 +1,27 @@
+{
+  "scope": "homogeneous short-height citation-dependent transfer; not an explicit cap witness",
+  "height": 2048,
+  "ray_determinant": 98312,
+  "universal_repeat_multiple": 201342976,
+  "rounds": [
+    {
+      "target": "2.2296877",
+      "outer_margin_ppm_floor": 25,
+      "macros": 2097153,
+      "ambient_dimension": 2084570082,
+      "binomial_index": 52,
+      "class_count_upper": 41878239251015170,
+      "mass_over_target_floor": 19349
+    },
+    {
+      "target": "2.2296884",
+      "outer_margin_ppm_floor": 3,
+      "macros": 16777217,
+      "ambient_dimension": 16676553698,
+      "binomial_index": 50,
+      "class_count_upper": 2680205051217061378,
+      "mass_over_target_floor": 37
+    }
+  ],
+  "negative_controls": 6
+}
