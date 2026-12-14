@@ -1,0 +1,9 @@
+{
+  "fixtures": 120,
+  "recovered": 360,
+  "commChecks": 360,
+  "fluxReject": 360,
+  "nonzeroFluxAtLast": 120,
+  "lastStepChecks": 190200,
+  "zeroTControl": 995
+}
