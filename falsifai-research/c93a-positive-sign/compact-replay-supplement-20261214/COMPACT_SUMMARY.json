@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-14",
+  "domain": "[1,2]",
+  "passed": true,
+  "macroCells": 64,
+  "bernsteinLeaves": 71,
+  "maxDepth": 5,
+  "scale": "100000000000000000000000000000000000000000000000000",
+  "minimumCertifiedLower": "7219372051471574381848681519238142983955954266",
+  "minimumCell": 3,
+  "minimumLowerApprox": 0.00007219372051471574,
+  "negativeControl": true,
+  "sourceBatches": [
+    {
+      "name": "cells-00-03.json",
+      "blob": "580843a4ff2ce1b5484dec869ccbf804e8d5e52a"
+    },
+    {
+      "name": "cells-04-11.json",
+      "blob": "1dfe6ccb81ed6d0a19caa908dac5c80b7ec93c96"
+    },
+    {
+      "name": "cells-12-19.json",
+      "blob": "f5527798d66ba560f5b35fea561ecfc740007be4"
+    },
+    {
+      "name": "cells-20-35.json",
+      "blob": "d54183f69d9e188a080724fc9f122ae63f9f7e63"
+    },
+    {
+      "name": "cells-36-51.json",
+      "blob": "6fe4f9c345e8cbe5105b25b2449205f9dccc9fb3"
+    },
+    {
+      "name": "cells-52-63.json",
+      "blob": "da086dc9071004ebe6532787e53dd5ced4dae068"
+    }
+  ],
+  "claim": "W_r >= 1/100000 on [1,2], author-side exact computation conditional on prior pinned moment proof",
+  "notNative": true,
+  "notThirdParty": true,
+  "remaining": "[r,1] and [2,106]; independent replay of moment proof and native validation",
+  "toolLimit": "First multi-batch script exceeded maximum tool calls after 20 cells; recovered at verified checkpoint 22ab9df and ran remaining 44 with source function identity check."
+}
