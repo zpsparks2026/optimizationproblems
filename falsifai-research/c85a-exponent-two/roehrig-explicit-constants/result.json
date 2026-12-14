@@ -1,0 +1,16 @@
+{
+  "ref": "ebea777ed1aff946e2c7b3fcf922447d9355e315",
+  "proof_blob": "1b862a9114a18c672f626b02067d07b03bc0d61b",
+  "expanded_blob": "1184f0879d7a9bc69a463cc30aacb7c7ab2a9b1b",
+  "reported_replay_blob": "84790b088a42c690e9fd9efdca522b542c28852d",
+  "module_count": 19,
+  "static_marker_hits": 0,
+  "independent_kernel_replay": false,
+  "exact_local_counts": {
+    "constant": 140,
+    "catalan": 368,
+    "weighted": 576,
+    "radius": 1152,
+    "negative": 528
+  }
+}
