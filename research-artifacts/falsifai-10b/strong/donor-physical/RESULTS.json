@@ -1,0 +1,51 @@
+{
+  "stage": "C",
+  "scope": "Fresh 70-digit exact donor integrations and strict cap gates; public standalone source-linked replay, no independent acceptance or complete strong-bound proof",
+  "productSignTests": 2025,
+  "results": [
+    {
+      "key": "7/87/13",
+      "donor": "8/88",
+      "cells": 204800,
+      "grid": [
+        ".01",
+        256
+      ],
+      "strictMargin70": [
+        "431136634936766581783413103383997300116729361883497975931225318246",
+        "431136634936766581783413103383997300253830273839523643061452019481"
+      ],
+      "positiveDirectPivots": 12,
+      "dominancePivots": 10,
+      "positiveBorderedMinors": 13,
+      "loweredCapRejected": true,
+      "gate": {
+        "noAllowance": true,
+        "positiveLeadingMinors": 13,
+        "negativeControlLastMinor": -1
+      }
+    },
+    {
+      "key": "7/91/26",
+      "donor": "9/91",
+      "cells": 204800,
+      "grid": [
+        ".01",
+        256
+      ],
+      "strictMargin70": [
+        "431468261170817333409120341318980620124064627661988776028008568282",
+        "431468261170817333409120341318980620360804153738497750598617533510"
+      ],
+      "positiveDirectPivots": 12,
+      "dominancePivots": 10,
+      "positiveBorderedMinors": 13,
+      "loweredCapRejected": true,
+      "gate": {
+        "noAllowance": true,
+        "positiveLeadingMinors": 13,
+        "negativeControlLastMinor": -1
+      }
+    }
+  ]
+}
