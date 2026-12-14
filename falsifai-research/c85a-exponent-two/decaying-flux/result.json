@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "inverse": 600,
+    "inverse_norm": 600,
+    "product_norm": 600,
+    "negative_flux": 600,
+    "recurrence": 420,
+    "weighted_radius": 300
+  },
+  "scope": "local exact BigInt finite supplementary checks, not native or kernel",
+  "all_passed": true
+}
