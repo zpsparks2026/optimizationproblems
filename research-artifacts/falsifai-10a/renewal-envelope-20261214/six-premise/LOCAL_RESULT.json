@@ -1,0 +1,45 @@
+{
+  "scope": "actual local OS Python Fraction arithmetic; not physical or native execution",
+  "verify_six": {
+    "W_lower": "0.8826341962729447679955932023",
+    "K_upper": "1.779668557402171394821115652",
+    "target_margin_lower": "5.978286051788843486579131212E-10",
+    "W_gain_over_Gu_published_denominator_lower": "3.729447679955932023810536671E-10",
+    "controls": {
+      "zero_probability": true,
+      "no_cancellation": true,
+      "over_tight_target": true,
+      "weakened_g": true
+    }
+  },
+  "receipt_bridge": {
+    "fresh_head_lower": "0.882635364626319",
+    "g_fresh": "0.882634027026319",
+    "width": "1.30e-11",
+    "W_lower": "0.8826341963734736952568372338",
+    "K_upper": "1.779668557199473412246572821",
+    "target_margin": "8.005265877534271797892209381E-10",
+    "width_budget": "2.115124279262011750886064068E-10",
+    "width_budget_factor": "16.27018676355393654527741591"
+  },
+  "fresh_gate": {
+    "scope": "synthetic fixture software diagnostic only",
+    "K_upper": "1.779668556876420418677610845",
+    "controls": {
+      "even_nonzero": true,
+      "missing_degree": true,
+      "reversed": true,
+      "weaken_head": true
+    }
+  },
+  "local_git_blob_hashes": {
+    "verify_six": "6bb7fc27e17e44c4c110bed4ce1e6bac08f3583a",
+    "receipt_bridge": "5320047e49f61dad17cd8bc9e0682e1bf7a4a2af",
+    "fresh_gate": "53436dd1c212170cd8660aa38b8875044e5a7319"
+  },
+  "commands": [
+    "python -I -B verify_six.py",
+    "python -I -B -c 'import sys;sys.path.insert(0,WORKDIR);import receipt_bridge;receipt_bridge.main()'",
+    "fresh_gate.evaluate on explicitly synthetic data"
+  ]
+}

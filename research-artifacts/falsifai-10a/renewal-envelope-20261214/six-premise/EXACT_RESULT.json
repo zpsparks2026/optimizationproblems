@@ -1,0 +1,22 @@
+{
+  "scale": "1000000000000000000000000000000000000000000000",
+  "actual_source_degrees_checked": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13
+  ],
+  "ordinary_six_premise": {
+    "W_lower": "0.882634196272944767995593202381053667107151296",
+    "K_upper": "1.779668557402171394821115651342086878771705708"
+  },
+  "reported_receipt_bridge": {
+    "W_lower": "0.882634196373473695256837233844739952134839758",
+    "K_upper": "1.779668557199473412246572820210779061821953368"
+  },
+  "negative_controls": 3,
+  "warning": "Exact downstream arithmetic only. Fresh CPU and repaired FLINT reports are externally reported, not locally or natively executed."
+}
