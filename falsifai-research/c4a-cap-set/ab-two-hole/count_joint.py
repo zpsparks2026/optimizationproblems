@@ -64,6 +64,7 @@ def exact_joint(layout,s,t,holes,mode='count',reverse=False,mutant=None):
         if not x and not y: out[4]+=z
     assert out[4]==out[0]-out[1]-out[2]+out[3]
     return out,max_states
+
 def brute(layout,s,t,holes,mode):
     out=[0]*5; n=len(layout)
     for rs in product(ROWS,repeat=n):
@@ -82,6 +83,7 @@ def brute(layout,s,t,holes,mode):
         h=T.index(at[0][4]);x=sum(a[2] for a in at)<H1[h];y=sum(a[3] for a in at)<H2[h]
         out[1]+=w*x;out[2]+=w*y;out[3]+=w*(x and y);out[4]+=w*(not x and not y)
     return out
+
 def main():
     small=[]; controls=set()
     for layout in [(0,1),(0,0,1),(1,0,1)]:
