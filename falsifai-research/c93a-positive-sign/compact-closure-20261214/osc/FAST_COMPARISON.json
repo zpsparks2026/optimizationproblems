@@ -1,0 +1,60 @@
+{
+  "fastSource": "cbdc1e0cd908d047578d55a6105b45859c5dea90",
+  "oldSource": "2c9f2b3b2995ef54cc44feebe9e370abeba26d5a",
+  "panels": "e5fd817ed06c0e169a2d1efba2b22d0a05c3b4ca",
+  "witness": "20619f5bca2f11c91b847f197a8cb15171502e87",
+  "cases": [
+    {
+      "i": 0,
+      "fast": true,
+      "original": true,
+      "centerEnclosuresOverlap": true,
+      "fourierSkipped": 0,
+      "fastLower": "24635218774657814940380534116923680567620571689",
+      "oldLower": "24635218774657848895536313429176975856390285721",
+      "fastError": "5222837548882976164394119317833967304798"
+    },
+    {
+      "i": 447,
+      "fast": true,
+      "original": true,
+      "centerEnclosuresOverlap": true,
+      "fourierSkipped": 375,
+      "fastLower": "21954655158414121158188073128716205754915501997",
+      "oldLower": "21954655171491270475803504512081656205598110740",
+      "fastError": "5235914664245443454036649762506347718759"
+    },
+    {
+      "i": 1536,
+      "fast": true,
+      "original": true,
+      "centerEnclosuresOverlap": true,
+      "fourierSkipped": 1124,
+      "fastLower": "154486363335653762444933897741813819837580197778172",
+      "oldLower": "154486363335668111383210104941665248611983732319982",
+      "fastError": "5237186453204037390184085863341307171156"
+    },
+    {
+      "i": 4096,
+      "fast": true,
+      "original": true,
+      "centerEnclosuresOverlap": true,
+      "fourierSkipped": 1126,
+      "fastLower": "157047823149647715792039454279626777351760762248487",
+      "oldLower": "157047823149662071347102779160206410566678710984122",
+      "fastError": "5237193069991145379638907536842614012454"
+    },
+    {
+      "i": 6655,
+      "fast": true,
+      "original": true,
+      "centerEnclosuresOverlap": true,
+      "fourierSkipped": 1128,
+      "fastLower": "154265054080298649660958870982944226747997151061541",
+      "oldLower": "154265054080313008188602570071678657277049508323877",
+      "fastError": "5237196042571518172891955688081366463805"
+    }
+  ],
+  "negativeControl": true,
+  "scope": "Five sampled overlapping enclosure checks validate optimization behavior, not whole-domain positivity. Old and new both author-side, shared panel inputs."
+}
