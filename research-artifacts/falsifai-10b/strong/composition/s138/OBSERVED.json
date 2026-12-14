@@ -1,0 +1,149 @@
+{
+  "classification": "C_CONDITIONAL_NOT_RECORD",
+  "date": "2026-12-14",
+  "wick": {
+    "scope": "symbolic connected Wick multigraph coefficient identity for arbitrary dimension symmetric cubic tensor",
+    "scale": "54",
+    "fourth": {
+      "labelledGraphs": 7,
+      "totalPairings": "3240",
+      "classes": {
+        "111111": "1296",
+        "012210": "1944"
+      }
+    },
+    "sixth": {
+      "labelledGraphs": 640,
+      "totalPairings": "11314080",
+      "classes": {
+        "000120111210000": "2099520",
+        "000120120201000": "699840",
+        "000121101110100": "4199040",
+        "000121110200001": "1049760",
+        "001110111111000": "466560",
+        "001111011101100": "2799360"
+      }
+    },
+    "rhs4": {
+      "111111": "69984",
+      "012210": "104976"
+    },
+    "rhs6": {
+      "000120120201000": "37791360",
+      "000121101110100": "226748160",
+      "001111011101100": "151165440",
+      "001110111111000": "25194240",
+      "000121110200001": "56687040",
+      "000120111210000": "113374080"
+    },
+    "mutationRejected": true,
+    "pass": true
+  },
+  "sourceError": {
+    "pass": true,
+    "profileCount": 28,
+    "nodeCount": 3173,
+    "derivedScales": 2176,
+    "maxNode": "141531993431/10000000000",
+    "maxCap": "72261313379/2500000000",
+    "maxEll": "231/250",
+    "maxBeta": "85473221/500000000",
+    "bounds": {
+      "pi": "1e-54",
+      "radialDifference": "1e-53",
+      "angular": "1e-53",
+      "massTail": "1e-53",
+      "inverseTail": "1e-59",
+      "basis": "1e-87"
+    },
+    "redRejected": 3,
+    "source": "7100a8b771d7cbd45559d8cb4a3bb4b2cbd697cc",
+    "extractor": "65c665f8b5097d13a329823794f79b380814d88c"
+  },
+  "donors": {
+    "scope": "Independent two altered target gates, 70-digit interval physical replay; not original reserved production work",
+    "productSignTests": 2025,
+    "pins": {
+      "source": "7100a8b771d7cbd45559d8cb4a3bb4b2cbd697cc",
+      "extractor": "65c665f8b5097d13a329823794f79b380814d88c",
+      "checker": "df806c5353ced8cb0163250c1c078dabef033ebd",
+      "gate": "ee22ed324ab50635cbe228db79e115bde32bf5ac",
+      "wrapper": "920cddd00d6c78ee8bde1aa2d33311edb06ae85f",
+      "route": "58e7a3ff40e8da2eca9fe0aecb9295e8c3682486"
+    },
+    "routeBound": true,
+    "results": [
+      {
+        "key": "7/87/13",
+        "donor": "8/88",
+        "cells": 204800,
+        "grid": [
+          ".01",
+          256
+        ],
+        "strictMargin70": [
+          "431136634936766581783413103383997300116729361883497975931225318246",
+          "431136634936766581783413103383997300253830273839523643061452019481"
+        ],
+        "positiveDirectPivots": 12,
+        "dominancePivots": 10,
+        "positiveBorderedMinors": 13,
+        "loweredCapRejected": true,
+        "noAllowance": true,
+        "negativeControlLastMinor": -1
+      },
+      {
+        "key": "7/91/26",
+        "donor": "9/91",
+        "cells": 204800,
+        "grid": [
+          ".01",
+          256
+        ],
+        "strictMargin70": [
+          "431468261170817333409120341318980620124064627661988776028008568282",
+          "431468261170817333409120341318980620360804153738497750598617533510"
+        ],
+        "positiveDirectPivots": 12,
+        "dominancePivots": 10,
+        "positiveBorderedMinors": 13,
+        "loweredCapRejected": true,
+        "noAllowance": true,
+        "negativeControlLastMinor": -1
+      }
+    ]
+  },
+  "binding": {
+    "donorBinding": [
+      {
+        "key": "7/87/13",
+        "cap": "1.639378091937",
+        "lambda": "0.948549041086",
+        "donor": "8/88",
+        "strict": true
+      },
+      {
+        "key": "7/91/26",
+        "cap": "1.730163606661",
+        "lambda": "0.913245417659",
+        "donor": "9/91",
+        "strict": true
+      }
+    ],
+    "compactBlob": "60829bb476cef371465a735f5a78036b9256300b",
+    "wrapperBlob": "920cddd00d6c78ee8bde1aa2d33311edb06ae85f",
+    "finiteTransfer": {
+      "dimension": "1000000000000",
+      "netRadius": "1/1000000000000",
+      "lossUpper": "18707/5000000000000000",
+      "strictComparisonCrossProduct": "8477379178860762390000000000000000",
+      "scope": "Conditional on certified uniform scalar estimate; finite matrix existence, not materialized explicit matrix"
+    }
+  },
+  "limits": [
+    "connector function execution, not standalone CLI",
+    "no full original O positive execution",
+    "no native receipt or Governor release",
+    "no catalogue submission or human contributor review"
+  ]
+}
