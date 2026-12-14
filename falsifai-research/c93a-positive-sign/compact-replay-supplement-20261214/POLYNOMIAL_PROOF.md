@@ -1,0 +1,9 @@
+# Uniform degree-44 Fourier approximation
+
+Let r=2752003/5000000, R0=550400601/10^9 and the original h_r and phi_r be as in the cited certificate. The earlier 961-node composite Newton-Cotes proof provides directed integer intervals for the quadrature residual coefficients at R0, not directly for the exact Fourier moments. Let b_k be the midpoint of the interval for (-1)^k Q_N[h_r(x)(2*pi*R0*x)^(2k)/(2k)!] - q_k R0^(2k), e_k its radius, and q_k=0 past degree 40. Put P_K(y)=psi(y)+sum_{k=0}^K b_k(y/R0)^(2k), K>=20. For j=0,1,2 and 0<=y<=2, coefficient uncertainty is bounded by sum_{2k>=j} e_k(2/R0)^(2k)(2k)!/((2k-j)!2^j). The code computes each term by exact upward rounding.
+
+The prior Cauchy/interpolation estimate for the degree-48 Newton-Cotes rule uses the complex strip radius 1/21, |z|<3/5, |h_r(z)|<=H and a factor 27 for weighted moment integrands. For the j-th y derivative of the truncated cosine polynomial the sum of absolute factors is at most (2*pi*|z|)^j exp(2*pi*|z|*2) <4^j 3^8. Hence the earlier outward qErr times 243*4^j bounds the new quadrature remainder directly for the whole polynomial, without multiplying qErr by powers of y/R0.
+
+On the real integration interval ||phi_r||_1<12,000,000, 2*pi*r<4, 4*pi*r<7. Taylor's theorem with the next absent-parity coefficient zero gives the differentiated omitted cosine-series bound 12,000,000*4^j*7^(2K+2-j)/(2K+2-j)!. At K=22 the sum of these three errors is <8e-11, <1.5e-9 and <3.1e-8 for j=0,1,2 respectively. Exact integer arithmetic checks these inequalities and rejects two other truncation degrees at these tolerances and one reversed interval. See RESULT.json. The subsequent positivity proof uses only the j=0 tolerance.
+
+Source: moments-result.json from the pinned public supplement described in README.md. The earlier moment calculation remains an author-side exact-computation dependency, not a newly independent replay here.
