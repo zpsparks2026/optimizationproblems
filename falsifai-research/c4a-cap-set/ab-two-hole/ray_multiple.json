@@ -1,0 +1,13 @@
+{
+  "scope": "exact integer tiling and minimal repeat multiplier only",
+  "delta": 98312,
+  "small_cases": 12728,
+  "bounded_divisibility_checks": 127280,
+  "giant_cases": 27,
+  "negative_controls": 5,
+  "example_a1_b1_d7": {
+    "multiplier": 688184,
+    "first_ray_chains": 709,
+    "second_ray_chains": 131
+  }
+}
