@@ -1,0 +1,78 @@
+{
+  "source_sha256": "999f03e6523e99d35ca40830e2a2653599897467a90f60a919773ae943048089",
+  "dimension": 994,
+  "main_slack": "1/100000",
+  "main_subvector": [
+    "1",
+    "7477/5000"
+  ],
+  "tail_supervectors": [
+    [
+      "1",
+      "1"
+    ],
+    [
+      "1",
+      "3/2"
+    ]
+  ],
+  "initial_factor": "1/2",
+  "rounds": [
+    {
+      "target": "2.2296877",
+      "positive_coordinate_margins_floor_1e9": {
+        "main_subvector": [
+          34886,
+          73587
+        ],
+        "main_initial": [
+          23215563,
+          34549048
+        ],
+        "tail1_supervector": [
+          626796715,
+          318427011
+        ],
+        "tail2_supervector": [
+          16405563,
+          30923366
+        ]
+      },
+      "controls": {
+        "inflate_main_slack": true,
+        "inflate_initial_coefficient": true,
+        "wrong_main_vector": true,
+        "wrong_tail1_vector": true,
+        "wrong_tail2_vector": true
+      }
+    },
+    {
+      "target": "2.2296884",
+      "positive_coordinate_margins_floor_1e9": {
+        "main_subvector": [
+          13992,
+          40282
+        ],
+        "main_initial": [
+          23211804,
+          34542305
+        ],
+        "tail1_supervector": [
+          627003138,
+          318543608
+        ],
+        "tail2_supervector": [
+          16431531,
+          30966219
+        ]
+      },
+      "controls": {
+        "inflate_main_slack": true,
+        "inflate_initial_coefficient": true,
+        "wrong_main_vector": true,
+        "wrong_tail1_vector": true,
+        "wrong_tail2_vector": true
+      }
+    }
+  ]
+}
