@@ -1,0 +1,479 @@
+{
+  "sourceBlob": "52d0b9b3399b6233ea815dc6f5838473f2ce62cf",
+  "baseColumns": [
+    94,
+    37,
+    64,
+    31,
+    114,
+    41,
+    116
+  ],
+  "baseUnsignedWords": [
+    [
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2,
+      1,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      1,
+      2,
+      1,
+      2,
+      0,
+      2
+    ]
+  ],
+  "flipIndex": 5,
+  "cases": [
+    {
+      "arity": 7,
+      "unsignedSums": [
+        1,
+        1,
+        1
+      ],
+      "signedSums": [
+        2,
+        0,
+        1
+      ],
+      "colors": [
+        0,
+        2,
+        2
+      ],
+      "readerWitness": [
+        {
+          "color": 0,
+          "pivots": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "color": 2,
+          "lower": [
+            0,
+            1,
+            2
+          ],
+          "upper": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "insert": 3,
+          "upperBit": 0,
+          "lowerBit": 1
+        },
+        {
+          "color": 2,
+          "lower": [
+            0,
+            1
+          ],
+          "upper": [
+            0,
+            1,
+            2
+          ],
+          "insert": 2,
+          "upperBit": 1,
+          "lowerBit": 0
+        }
+      ]
+    },
+    {
+      "arity": 144,
+      "unsignedSums": [
+        2,
+        2,
+        2
+      ],
+      "signedSums": [
+        0,
+        1,
+        2
+      ],
+      "colors": [
+        0,
+        2,
+        2
+      ],
+      "readerWitness": [
+        {
+          "color": 0,
+          "pivots": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "color": 2,
+          "lower": [
+            0,
+            1,
+            2
+          ],
+          "upper": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "insert": 3,
+          "upperBit": 0,
+          "lowerBit": 1
+        },
+        {
+          "color": 2,
+          "lower": [
+            0,
+            1
+          ],
+          "upper": [
+            0,
+            1,
+            2
+          ],
+          "insert": 2,
+          "upperBit": 1,
+          "lowerBit": 0
+        }
+      ]
+    },
+    {
+      "arity": 182,
+      "unsignedSums": [
+        0,
+        0,
+        0
+      ],
+      "signedSums": [
+        1,
+        2,
+        0
+      ],
+      "colors": [
+        0,
+        2,
+        2
+      ],
+      "readerWitness": [
+        {
+          "color": 0,
+          "pivots": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "color": 2,
+          "lower": [
+            0,
+            1,
+            2
+          ],
+          "upper": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "insert": 3,
+          "upperBit": 0,
+          "lowerBit": 1
+        },
+        {
+          "color": 2,
+          "lower": [
+            0,
+            1
+          ],
+          "upper": [
+            0,
+            1,
+            2
+          ],
+          "insert": 2,
+          "upperBit": 1,
+          "lowerBit": 0
+        }
+      ]
+    },
+    {
+      "arity": 183,
+      "unsignedSums": [
+        2,
+        2,
+        2
+      ],
+      "signedSums": [
+        0,
+        1,
+        2
+      ],
+      "colors": [
+        0,
+        2,
+        2
+      ],
+      "readerWitness": [
+        {
+          "color": 0,
+          "pivots": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "color": 2,
+          "lower": [
+            0,
+            1,
+            2
+          ],
+          "upper": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "insert": 3,
+          "upperBit": 0,
+          "lowerBit": 1
+        },
+        {
+          "color": 2,
+          "lower": [
+            0,
+            1
+          ],
+          "upper": [
+            0,
+            1,
+            2
+          ],
+          "insert": 2,
+          "upperBit": 1,
+          "lowerBit": 0
+        }
+      ]
+    },
+    {
+      "arity": 252,
+      "unsignedSums": [
+        2,
+        2,
+        2
+      ],
+      "signedSums": [
+        0,
+        1,
+        2
+      ],
+      "colors": [
+        0,
+        2,
+        2
+      ],
+      "readerWitness": [
+        {
+          "color": 0,
+          "pivots": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "color": 2,
+          "lower": [
+            0,
+            1,
+            2
+          ],
+          "upper": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "insert": 3,
+          "upperBit": 0,
+          "lowerBit": 1
+        },
+        {
+          "color": 2,
+          "lower": [
+            0,
+            1
+          ],
+          "upper": [
+            0,
+            1,
+            2
+          ],
+          "insert": 2,
+          "upperBit": 1,
+          "lowerBit": 0
+        }
+      ]
+    },
+    {
+      "arity": 641,
+      "unsignedSums": [
+        0,
+        0,
+        0
+      ],
+      "signedSums": [
+        1,
+        2,
+        0
+      ],
+      "colors": [
+        0,
+        2,
+        2
+      ],
+      "readerWitness": [
+        {
+          "color": 0,
+          "pivots": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "color": 2,
+          "lower": [
+            0,
+            1,
+            2
+          ],
+          "upper": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "insert": 3,
+          "upperBit": 0,
+          "lowerBit": 1
+        },
+        {
+          "color": 2,
+          "lower": [
+            0,
+            1
+          ],
+          "upper": [
+            0,
+            1,
+            2
+          ],
+          "insert": 2,
+          "upperBit": 1,
+          "lowerBit": 0
+        }
+      ]
+    }
+  ],
+  "actualMixedRay": {
+    "childArity": 183,
+    "rootArity": 182,
+    "nonfixedLeafSlots": 727,
+    "childOrder": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    "bottomUnsigned": [
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ]
+    ],
+    "bottomSigned": [
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "rootUnsignedSums": [
+      0,
+      0,
+      0
+    ],
+    "rootSignedSums": [
+      2,
+      2,
+      2
+    ],
+    "rootColors": [
+      1,
+      1,
+      1
+    ],
+    "distinctZeroSumLeafTriple": true,
+    "unsignedTranslateAccepts": true,
+    "signedTranslateRejects": true
+  },
+  "scope": "Exact counterexample to unsigned-translate mutant; no assertion that published implementation uses mutant."
+}
