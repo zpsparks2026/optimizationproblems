@@ -1,0 +1,9 @@
+{
+  "positive": 20751,
+  "negative": 305,
+  "differential_columns": 4636,
+  "ordinary_columns": 5593,
+  "sharp_residual": 8418,
+  "weighted_bounds": 2104,
+  "scope": "exact BigInt finite column polynomial tests and scalar residual identities; universal argument in NOTE.md, not native or Lean"
+}
