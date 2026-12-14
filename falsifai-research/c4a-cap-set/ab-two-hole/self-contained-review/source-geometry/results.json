@@ -1,0 +1,120 @@
+{
+  "M": {
+    "degree_histogram": {
+      "2": 64,
+      "3": 16,
+      "4": 32,
+      "5": 16,
+      "6": 8,
+      "7": 24,
+      "15": 4,
+      "18": 14,
+      "24": 4
+    },
+    "lines": 336,
+    "size": 182
+  },
+  "T0": {
+    "degree_histogram": {
+      "0": 160
+    },
+    "lines": 0,
+    "size": 160
+  },
+  "U": {
+    "degree_histogram": {
+      "0": 64,
+      "1": 96,
+      "2": 32,
+      "10": 8
+    },
+    "lines": 80,
+    "size": 200
+  },
+  "canonical_table_sha256": "01e78f0c9b4f24a941c41bc731f46293926611f8ecca2dbc423c0291bac93d44",
+  "marked_fibers": [
+    83,
+    16,
+    83
+  ],
+  "negative_controls_rejected": 3,
+  "ordinary_active_fibers": [
+    64,
+    8,
+    64
+  ],
+  "scope": "geometry only; no source node law, native receipt or human attestation",
+  "second_level": {
+    "-1": {
+      "fibers": [
+        29,
+        1,
+        29
+      ],
+      "isolated": 24,
+      "stars": {
+        "-1": {
+          "degree_histogram": {
+            "0": 6,
+            "1": 22,
+            "11": 1
+          },
+          "lines": 11,
+          "size": 29
+        },
+        "1": {
+          "degree_histogram": {
+            "0": 6,
+            "1": 22,
+            "11": 1
+          },
+          "lines": 11,
+          "size": 29
+        }
+      }
+    },
+    "1": {
+      "fibers": [
+        29,
+        1,
+        29
+      ],
+      "isolated": 24,
+      "stars": {
+        "-1": {
+          "degree_histogram": {
+            "0": 6,
+            "1": 22,
+            "11": 1
+          },
+          "lines": 11,
+          "size": 29
+        },
+        "1": {
+          "degree_histogram": {
+            "0": 6,
+            "1": 22,
+            "11": 1
+          },
+          "lines": 11,
+          "size": 29
+        }
+      }
+    }
+  },
+  "source": "Lu arXiv:2611.30110v1 Appendix B Table 4 (manually transcribed)",
+  "two_marked_one_ordinary_ordered_pairs_excluded": 33124,
+  "zero_fiber": {
+    "degree_histogram": {
+      "0": 4,
+      "2": 12
+    },
+    "lines": 8,
+    "size": 16
+  },
+  "zero_projection_fibers": [
+    4,
+    4,
+    4
+  ]
+}
