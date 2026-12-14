@@ -1,0 +1,10 @@
+{
+  "checked": 40940,
+  "admissible": 27,
+  "latticeChecks": 65,
+  "negativeMissingSecondReflection": 1804,
+  "fixedExamples": 17,
+  "poly": 19250,
+  "accepted": 70,
+  "nonzeroRejected": 18480
+}
