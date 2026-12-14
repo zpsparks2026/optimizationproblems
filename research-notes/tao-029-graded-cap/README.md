@@ -1,0 +1,33 @@
+# Graded continuous occupancy inequalities for the case-I three-anchor box
+Zach Sparks — falsIF.ai, 2026-12-14. GPT-assisted conventional proof and exact rational arithmetic. This extends the [case-I cap3 note](https://github.com/zpsparks2026/optimizationproblems/blob/becaf8a68e3e7a429f08b2f9329a4983a1f3d73c/research-notes/tao-029-continuous-cap3/README.md), not the unrestricted kissing number. No novelty, native admission, kernel certification, external review or Governor release is claimed.
+
+## Statement
+Let X be a finite code of distinct unit vectors in R^5 with distinct pairwise inner products <=1/2. Let ordered anchors a,b,c have correlations within e=1/11000 entrywise of (-7/8,-1/4,1/8). For points outside these anchors let B_h mean ay<=-h, by>=h, cy<=-h; let A mean correlations within e of (-3/8,1/2,-3/4). Write n_h=|B_h| and n_A=|A|. Then
+* n_(5/12) <= 4;
+* n_(217/500) <= 3;
+* 3 n_A + n_(43/100) <= 4.
+All three bounds are sharp for finite codes under the stated local hypotheses. The last inequality permits at most one B_(43/100) point when A is occupied. It complements rather than replaces the earlier 3 n_A + n_(9/20) <=3.
+
+## Proof
+Use the center Gram G and inverse J from the earlier proof: J has rows (14/3,4,2/3), (4,40/9,4/9), (2/3,4/9,10/9). Its norm is at most L=28/3; G is positive definite. If H is the actual anchor Gram then (1-delta)G <= H <= (1+delta)G in quadratic form order, where delta=2eL=7/4125. As in the prior proof, H is positive definite and for any physical correlation triples t,u, |t^T(H^-1-J)u|<=delta: in the H-normalized coordinates the operator H^(1/2) J H^(1/2)-I has norm <=delta and projected unit-vector lengths are <=1.
+
+For B_h write t=(-h-p,h+w,-h-r), p,r>=0, 0<=w<=1/2-h; similarly u with primed variables. The Schur-complement expression from the cap3 note gives
+t^T J u >= q + alpha(p+p') + beta(r+r'),
+where q=8h^2/3, alpha=16h/3-2, beta=4h/3-(4/9)(1/2-h). Indeed G_ac inverse has nonnegative entries with row sums 4/3; the regression residual product is (w-(9p+r)/10)(w'-(9p'+r')/10)/(9/40). Bound its two negative terms using w,w'<=1/2-h; discard its nonnegative terms and the positive quadratic from G_ac inverse. For all our thresholds beta>=alpha>0. Orthogonal residuals in span(a,b,c)^perp lie in R^2.
+
+### Four-point cap at h=5/12
+Suppose distinct B residuals v,v' have nonnegative dot. The code dot <=1/2 implies p+r+p'+r' <= s=(1/2+delta-q)/alpha =719/4125. Thus each correlation triple lies in the compact prism p,r>=0, p+r<=s, 0<=w<=1/2-h. The convex quadratic t^TJt takes its maximum on the six vertices (p,r)=(0,0),(s,0),(0,s), w=0 or 1/2-h. Their exact evaluations plus delta give maximum U=27228761/34031250<1. Hence both residual squared lengths >=1-U. Their dot <= T=1/2+delta-q=1438/37125. The exact strict inequality (1-U)/4-T=4589467/408375000>0 follows.
+If five residuals exist and any is zero, pairing it with another gives nonnegative dot, contradicting its positive squared length from the preceding paragraph. Otherwise order their directions on the circle; two have circular angle <=2pi/5. Their dot is >=(1-U)cos(2pi/5)>(1-U)/4 (since cos(2pi/5)=(sqrt(5)-1)/4>1/4), a contradiction. This proves cap four without assuming equal residual lengths.
+
+### Three-point cap at h=217/500
+Here q-delta-1/2=302/515625>0. Thus all distinct residuals have strictly negative mutual dots. Four vectors in R^2 are affinely dependent; splitting the positive and negative coefficients of an affine dependence yields equal positive weighted sums of two disjoint groups, whose common squared norm would be strictly negative. Therefore at most three exist.
+
+### Mixed cap at h=43/100
+The earlier A cap n_A<=1 applies verbatim. A and B_h are disjoint for these h. For an A point let t_A=a0+eta, a0=(-3/8,1/2,-3/4), |eta_i|<=e. We have Ja0=(-1/4,7/18,-31/36), a0^TJa0=269/288. Hence for any B_h triple u, a0^TJu>=3h/2 by signs. Since ||eta||<=sqrt(3)e and ||u||,||a0||<=sqrt(3), the operator bound on J gives |eta^TJu|<=28e and |eta^TJa0|<=28e. Positivity of J and perturbation transfer show the A squared projection >= Q_A=269/288-56e-delta=367187/396000. Each B squared projection >= Q_B=q-delta=20269/41250 and each A-B projected cross >=1/2+C with C=3h/2-28e-delta-1/2=929/6600>0.
+If two B points coexist with A, let v_A,v_1,v_2 be their residuals. Then v_A dot (v_1+v_2)<=-2C, ||v_A||^2<=1-Q_A and ||v_1+v_2||^2<=3-4Q_B by their pairwise code dot <=1/2 and the projected cross bound. Cauchy-Schwarz would imply 4C^2 <=(1-Q_A)(3-4Q_B). But the left minus right is exactly 32497769/8167500000>0. Therefore A permits at most one B. Without A, the first result and nesting B_(43/100) subset B_(5/12) give cap four. This proves the mixed inequality.
+
+## Sharpness witnesses
+At exact G choose four B points with identical anchor correlations t=(-h,h,-h) and square residuals of length sqrt(1-q) in R^2 for h=5/12 or 43/100. Their maximum mutual code dot is q<=1/2; their anchor dots are admissible. This realizes 4 B, rank five. At h=217/500 use a regular residual triangle with squared length 1-q and pair dot -(1-q)/2; code pair dot q-(1-q)/2<=1/2, realizing 3 B. For mixed sharpness with A present take t_A=a0 and t_B=(-43/100,43/100,-43/100), residual Gram with diagonal (1-269/288,1-8h^2/3), off-diagonal -3/20. Its determinant is 11819/1080000>0, so both residuals exist in R^2, the mutual code dot is 99/200<=1/2, and all anchor correlations are admissible. Thus 3n_A+n_h=4 with A occupied. These witnesses are local, not claimed extendible to 43 points.
+
+## Aggregate transfer, checks and limits
+For each inequality of the form k_A n_A+n_h<=K, the ordered four-point row T(a,b,c)[K-(N-3)(k_A I_A(y)+I_Bh(y))] sums nonnegatively over all ordered distinct quadruples of an N-point code. This follows by summing y first, and works on the continuum. Here (k_A,K)=(0,4),(0,3),(3,4) respectively. The new rows supplement existing rows: they have wider thresholds or different weights; no blanket normalized dominance over the older mixed cap is asserted. Their effect on the original optimizer has not been measured. The code check.js reproduces exact inverse, vertex maximum, inequalities and local witness checks; finite arithmetic is not a substitute for the universal argument above. It also tests loss of the mixed scalar proof at h=17/40 and a square counterexample to extending cap three to 43/100. No inherited optimizer data redistributed. Standard context: Bachoc–Vallentin DOI 10.1090/S0894-0347-07-00589-9. Public catalogue https://teorth.github.io/optimizationproblems/constants/29a.html lists 40–44; Tomar reports upper 43 (https://www.mefyi.com/papers/kissing-numbers-five-seven/). No unrestricted record or catalogue submission.
