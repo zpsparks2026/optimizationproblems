@@ -1,0 +1,61 @@
+{
+  "scope": "exact finite-height source-floor binding; cited common node law required",
+  "height": 2048,
+  "rounds": [
+    {
+      "target": "2.2296877",
+      "arity": 252,
+      "positive_gap_ppb_floor": 3557,
+      "initial_gap_ppb_floor": 91215
+    },
+    {
+      "target": "2.2296877",
+      "arity": 641,
+      "positive_gap_ppb_floor": 15344,
+      "initial_gap_ppb_floor": 83214
+    },
+    {
+      "target": "2.2296877",
+      "arity": 144,
+      "positive_gap_ppb_floor": 328,
+      "initial_gap_ppb_floor": 72056
+    },
+    {
+      "target": "2.2296877",
+      "arity": 182,
+      "positive_gap_ppb_floor": 17953,
+      "initial_gap_ppb_floor": 89321
+    },
+    {
+      "target": "2.2296884",
+      "arity": 252,
+      "positive_gap_ppb_floor": 3557,
+      "initial_gap_ppb_floor": 91215
+    },
+    {
+      "target": "2.2296884",
+      "arity": 641,
+      "positive_gap_ppb_floor": 15344,
+      "initial_gap_ppb_floor": 83204
+    },
+    {
+      "target": "2.2296884",
+      "arity": 144,
+      "positive_gap_ppb_floor": 328,
+      "initial_gap_ppb_floor": 74226
+    },
+    {
+      "target": "2.2296884",
+      "arity": 182,
+      "positive_gap_ppb_floor": 17953,
+      "initial_gap_ppb_floor": 89320
+    }
+  ],
+  "rate_corners": 162,
+  "entry_order_checks": 486,
+  "small_power_checks": 648,
+  "heterogeneous_checks": 512,
+  "varying_stage_checks": 250,
+  "negative_controls": 10,
+  "uniform_height_bernoulli_factor": "1953372/1953125"
+}
