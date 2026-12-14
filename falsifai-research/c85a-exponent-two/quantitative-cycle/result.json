@@ -1,0 +1,10 @@
+{
+  "ratio": 83160,
+  "envelopes": 1560,
+  "stages": 1540,
+  "catalan": 160,
+  "consts": 141,
+  "tail": 994,
+  "undiluted_negative_controls": 41580,
+  "scope": "Exact integer controls only; no finite sample is used to infer infinite-dimensional norm or contraction."
+}
