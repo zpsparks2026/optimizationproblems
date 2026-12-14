@@ -1,0 +1,51 @@
+{
+  "seed": 123456789,
+  "scope": "finite deterministic stress tests, not the universal proof",
+  "counts": [
+    {
+      "b": 7,
+      "matrices": 8,
+      "mixed_candidates": 2340,
+      "mixed_accepted": 435,
+      "cyclic_candidates": 8960,
+      "cyclic_accepted": 0,
+      "duality_checks": 1024
+    },
+    {
+      "b": 8,
+      "matrices": 8,
+      "mixed_candidates": 8160,
+      "mixed_accepted": 1720,
+      "cyclic_candidates": 28672,
+      "cyclic_accepted": 0,
+      "duality_checks": 2048
+    },
+    {
+      "b": 9,
+      "matrices": 8,
+      "mixed_candidates": 22434,
+      "mixed_accepted": 3932,
+      "cyclic_candidates": 86016,
+      "cyclic_accepted": 0,
+      "duality_checks": 4096
+    },
+    {
+      "b": 10,
+      "matrices": 8,
+      "mixed_candidates": 66331,
+      "mixed_accepted": 11845,
+      "cyclic_candidates": 245760,
+      "cyclic_accepted": 0,
+      "duality_checks": 8192
+    },
+    {
+      "b": 12,
+      "matrices": 8,
+      "mixed_candidates": 375331,
+      "mixed_accepted": 61240,
+      "cyclic_candidates": 1802240,
+      "cyclic_accepted": 0,
+      "duality_checks": 32768
+    }
+  ]
+}
