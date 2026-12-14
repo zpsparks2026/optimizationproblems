@@ -1,0 +1,9 @@
+{
+  "recurrence": 5250,
+  "moments": 1050,
+  "badDerivative": 2800,
+  "potential": 6885,
+  "anti": 1640,
+  "telescope": 100,
+  "scope": "exact rational supplemental checks; continuum envelope by analytical proof, not sampled enumeration"
+}
