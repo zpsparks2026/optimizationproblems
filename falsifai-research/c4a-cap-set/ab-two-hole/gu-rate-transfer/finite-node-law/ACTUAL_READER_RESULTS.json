@@ -1,0 +1,18 @@
+{
+  "trials": 64,
+  "acceptedMatrices": 64,
+  "rejectedRank": 0,
+  "oneZeroEdges": 100035,
+  "nonzeroWords": 5646,
+  "commonLowerPairs": 9914,
+  "commonUpperPairs": 8409,
+  "upperInside": 7844,
+  "upperOutside": 2070,
+  "lowerInside": 729,
+  "lowerOutside": 7680,
+  "cycleCandidates": 1843200,
+  "cycleTwoEdges": 599147,
+  "cycleViolations": 0,
+  "constantReaderCounterexamples": 18323,
+  "allEdgesCycleControl": true
+}
