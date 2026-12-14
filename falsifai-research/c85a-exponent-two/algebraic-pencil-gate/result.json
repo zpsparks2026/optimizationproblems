@@ -1,0 +1,7 @@
+{
+  "matrix_cases": 240,
+  "positive_checks": 6276,
+  "negative_controls_rejected": 1481,
+  "seed": "20261214",
+  "scope": "exact BigInt polynomial matrices, coefficient leading degree, telescoping identities and scalar estimates; no universal operator certification"
+}
