@@ -1,0 +1,9 @@
+{
+  "cut_flow_equivalence": 39360,
+  "infeasible_cut_controls": 25185,
+  "feasible_flow_controls": 14175,
+  "star_diagonal_checks": 10841,
+  "star_bad_sum_controls": 1200,
+  "regular_capacity_checks": 19456,
+  "regular_lower_capacity_controls": 18633
+}
