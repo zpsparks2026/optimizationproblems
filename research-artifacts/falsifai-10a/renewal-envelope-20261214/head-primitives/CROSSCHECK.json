@@ -1,0 +1,10 @@
+{
+  "count": 802,
+  "nonzero": 198,
+  "quantization": "nearest integer of 2^180 T_k; each interval falls strictly within a single bin (ties rounded upward)",
+  "sha256": "8940e2cf30a98ed5adc3687edcf45298af2a6b154c379de2b63685833cb52a01",
+  "independentOSDecimalHash": "8940e2cf30a98ed5adc3687edcf45298af2a6b154c379de2b63685833cb52a01",
+  "osMaxWidth": "2.134E-120",
+  "shaControl": "PASS abc",
+  "scope": "cross-method exact quantization agreement, not full head or pair replay"
+}
