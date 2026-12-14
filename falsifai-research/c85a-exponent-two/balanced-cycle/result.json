@@ -1,0 +1,10 @@
+{
+  "gauge": 579120,
+  "diagonal": 72720,
+  "discrepancy": 36360,
+  "balancedEdges": 17640,
+  "negativeControls": 1440,
+  "integerConstants": 640,
+  "radius": 80,
+  "rounding": 8177
+}
