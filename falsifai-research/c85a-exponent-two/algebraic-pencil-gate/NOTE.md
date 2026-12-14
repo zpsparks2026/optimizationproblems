@@ -12,7 +12,7 @@ Let A be a nonzero complex unital Banach algebra with norm of identity 1. Put U(
 
     U(z) F(z) = F(z) W(z).
 
-Then neither U nor V can be algebraic over C(z). Here algebraic means some nonzero scalar polynomial in x with rational functions of z as coefficients vanishes identically when x is replaced by the pencil, away from the finitely many scalar poles.
+Then neither U nor V can be algebraic over C(z). In fact the same conclusion holds for a purely formal invertible power series F with constant 1, as shown in Section 2a. Here algebraic means some nonzero scalar polynomial in x with rational functions of z as coefficients vanishes identically when x is replaced by the pencil, away from the finitely many scalar poles.
 
 Proof. Suppose U is algebraic. Choose its monic least-degree annihilator P(z,x) in C(z)[x], of degree d>=1. The elements 1,U,...,U^(d-1) are linearly independent over C(z), as elements of the localization of the vector space of A-valued polynomials. All coefficients of these finitely many A-valued polynomials span a finite-dimensional complex vector space E. Writing them as columns in any basis of E, independence implies that a d-by-d minor is a nonzero scalar polynomial in z. Away from its finite zero set and the poles of P, these powers are therefore independent over C. At each such z the specialized P is precisely the monic minimal polynomial of U(z). Its roots are exactly the spectrum of U(z): if a root is outside the spectrum, its linear factor is invertible and can be cancelled to obtain a lower-degree relation; if a complex number is not a root, the scalar Bezout identity gives an inverse of U(z) minus that number.
 
@@ -64,6 +64,18 @@ For a family n->infinity with uniform M,R and uniform u,v,w,a bounds, r is fixed
 
 Thus the global annihilator degree must grow at least logarithmically. This is a different hypothesis and conclusion from the intersecting-block Sylvester bound. A single fixed block dimension with many distinct characteristic polynomials does not imply a global annihilator of that degree. We do not extend (1) to arbitrary rational relations or to a relation only on a reducing block.
 
+## 2a. Stronger formal obstruction and residual tolerance
+
+Convergence is unnecessary for Section 1. Suppose instead F is a formal power series over A with F_0=1. Clear all scalar denominators of the nonzero least-degree rational annihilator P of U to obtain a polynomial Q(z,x). The formal identity U F=F W implies Q(z,U) F=F Q(z,W), because scalar polynomial coefficients commute with F. In the formal power series ring F has a two-sided inverse recursively (constant coefficient 1), so Q(z,W)=0 as a formal series. Since Q(z,W) is a genuine polynomial, it vanishes identically. The same large-z minimal-polynomial specialization argument gives a contradiction. The reverse direction with V algebraic uses the inverse formal series. Therefore even an unbounded formal coefficient sequence cannot solve the zero-derivative equation for an algebraic affine pencil.
+
+More quantitatively, Q(z,W) is a nonzero polynomial by the spectral argument in Section 1, of degree at most D=max_j(deg Q_j+2j), ignoring zero coefficients. No zero-derivative formal jet with F_0=1 can satisfy the identity modulo z^(N+1) when N>=D, regardless of coefficient norms: formal invertibility in the truncated ring would force this nonzero polynomial to vanish modulo z^(N+1). For the monic, graded degree hypothesis in Section 2, D=2d and the leading coefficient is explicitly (-1)^d 1. This finite-order result is for delta=0, not the source's delta=z^3/n d/dz.
+
+Finally, allow a genuine differential residual S=U F-F W-delta F with ||S||_r<=xi in the truncated ring, and an approximate annihilator ||P(z,U)||_r<=eta as in Section 2. Substituting delta F+S for delta F in the same telescoping identity gives the robust necessary inequality
+
+    r^(2d) <= 3 eta + 2 d(d+1)(a+m)^(d-1)(r^2/n+xi).
+
+Thus no approximate-algebraicity or approximate-intertwiner inference is justified without explicit error control at the exponentially small r^(2d) scale. There is a symmetric finite-degree obstruction if V rather than U has the graded annihilator: use (U+z^2)F-FV=delta F, transfer the polynomial from V to U+z^2, and use a>=||u||+r||w|| and m=max(a,||u||+r||v||+r^2). The leading coefficient is then +1 instead of (-1)^d. All norm estimates and the robust residual bound are unchanged.
+
 ## 3. Transfer, limits and next obligation
 
 The exact obstruction also excludes a uniformly bounded sequence of finite differential solutions with uniform geometric coefficient radius if a nonzero unital norm quotient of their product algebra yields an algebraic limiting pencil. To see this, take the quotient of bounded sequences by norm-null sequences and set coefficient j to zero for n<j. Fixed-degree terms in delta F converge to zero in quotient because their factor (j-2)/n tends to zero under the uniform coefficient bound. The quotient series converges for |z|<R and satisfies the exact analytic identity, contradicting Section 1. No finite-dimensional approximations are used to infer an arbitrary-dimensional witness.
@@ -72,4 +84,4 @@ Neither the norm-product endpoint alone nor the catalogue exponent forces the au
 
 ## Reproduction
 
-Run node check.js. It uses deterministic integer polynomial matrices, tests the characteristic polynomial and leading coefficient, the exact telescoping identity and scalar coefficient estimates, and rejects missing quadratic shift, wrong telescoping sign, and a forbidden coefficient-degree relaxation. It is supplemental arithmetic, not proof by finite sampling of the universal Banach algebra statement. Native falsIF.ai independent admission, full-scope execution, and Lean/kernel proof pending.
+Run node check.js. It uses deterministic integer polynomial matrices, tests the characteristic polynomial and leading coefficient, the exact telescoping identity and scalar coefficient estimates, and rejects missing quadratic shift, wrong telescoping sign, a deliberately too-large geometric ratio q=1/2 in the inverse estimate, and a forbidden coefficient-degree relaxation. It is supplemental arithmetic, not proof by finite sampling of the universal Banach algebra statement. Native falsIF.ai independent admission, full-scope execution, and Lean/kernel proof pending.

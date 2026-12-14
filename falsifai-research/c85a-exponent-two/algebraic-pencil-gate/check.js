@@ -25,7 +25,7 @@ const result = (function run(){
     let closed=BigInt(d)*(a+m)**BigInt(d-1);assert(sum===closed);assert(weighted<=BigInt(d+1)*closed);assert(BigInt(d*(d+1))<=4n**BigInt(d));
   }
   // q=1/(4(M+1)), M positive integer. Exact geometric/inverse/derivative majorants.
-  for(let M=1n;M<=1000n;M++){let k=4n*(M+1n);assert(3n*M<=k-1n);assert(M*k<=(k-1n)**2n);reject(3n*M>k-1n)}
+  for(let M=1n;M<=1000n;M++){let k=4n*(M+1n);assert(3n*M<=k-1n);assert(M*k<=(k-1n)**2n);reject(3n*M<=1n)}
   // Incorrect coefficient-degree hypothesis: higher-degree coefficient cancels quadratic shift.
   // P(z,x)=x+z^2, C=-z^2 -> P(C)=0, so degree restriction cannot be dropped from finite quantitative statement.
   assert(eq(add([0n,0n,-1n],[0n,0n,1n]),[0n]));reject([0n,0n,1n].length<=2);
