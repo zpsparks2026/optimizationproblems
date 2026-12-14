@@ -47,3 +47,32 @@ Put s=M_0/D and c=m e/(M_0-|t|). All S_v>=s. The displayed inequality implies S_
 In particular with D<=1 and |t|<=1/4, e>=3/4 for every m>=2. This rules out fourth-order matching in the full equal-flow positive-product scalar-star class with bounded real labels, even if one allows unbounded inverse gaps and large higher coefficients. It is stronger in scope than section 3, which establishes uniform first three norms and a per-edge residual for a particular equispaced realization. The global bound here is on the supremum, not every individual edge. No assertion that the lower bound is attained by a genuine labeling; the scalar comparison threshold is exact for the abstract constant-S inequalities at t=0. Arbitrary signed/noncommuting products, different flow targets and multiarm transport forests remain outside this obstruction.
 
 Run node balance_check.js for nonuniform exact rational reciprocal-pair cancellation, derivative trace, sign controls and the scalar lower-bound growth recurrence. These are supplementary to the simultaneous all-vertex induction above.
+
+## 5. Variable positive flows: same barrier without equal-flow assumption
+
+Keep m>=2 outgoing leaves and one incoming center, but replace the equal leaf magnitudes by arbitrary positive l_e in each block, with L_v=sum_(outgoing e) l_e, leaf alpha_e=sigma_v l_e and center alpha_0=-sigma_v L_v. The quadratic matching equation across an edge v->w now implies L_w=1+l_e, so every L_v>=1 and sum_children L_w=L_v+m. Assume the same positive star-product and distinct bounded real-label hypotheses, total diameter D>0. Let tau=|t|<1, S_v=sum_e alpha_e/(a_e-a_v)>0 and F_v=L_v S_v>=L_v^2/D. The formulas of section 3 are valid for the variable alpha as well; the reciprocal-pair sum cancels without equal-flow. Thus if every fourth-order mismatch is bounded by e,
+    |(L_v+sigma_v t) S_v - sum_children (L_w+sigma_v t) S_w| <= m e.
+After interchanging the partition names if t<0, take a root with sigma_v t>=0. At depth k let F_k,S_k,L_k be the sums of F,S,L over the m^k descendant positions, counting multiplicity even in the presence of parent cycles. The local quadratic equality gives
+    L_(k+1)=L_k+m^(k+1),    L_k/m^k=M_0+(L_root-M_0)/m^k, M_0=m/(m-1).
+By Cauchy-Schwarz, F_k/m^k >= (L_k/m^k)^2/D, whose lower limit is M_0^2/D. Since S_v<=F_v, the fourth-order inequality on even levels implies F_(k+1)<=(1+tau)F_k+m^(k+1)e; on odd levels it implies (1-tau)F_(k+1)<=F_k+m^(k+1)e. Consequently for even k, f_k=F_k/m^k satisfies
+    f_(k+2) <= R f_k + e(1+1/m)/(1-tau),
+    R=(1+tau)/(m^2(1-tau)).
+When tau<(m^2-1)/(m^2+1), R<1. Iterating and comparing the limiting upper and lower bounds proves
+    e >= (M_0/D) [1-tau (m^2+1)/(m^2-1)].
+In particular at t=0 the same M_0/D lower bound holds even with arbitrary positive leaf flows, and for |t|<=1/4 this bound is at least (1-|t|)/D for every m>=2 (expand the difference, or use 2 tau m/(m^2-1)<=1-tau). No boundedness of individual G coefficients, lower bound on spectral gaps, or upper bound on the L_v is needed. The hypothesis of nonnegative outward leaf magnitudes is essential here; arbitrary mixed-sign leaf targets are not excluded. This closes the potential escape of replacing the regular equal-flow solution by a nonuniform positive flow.
+
+## 6. Signed products: necessary irreversibility and finite-alphabet controls
+
+For t=0 and equal-flow stars allow signed products by permitting the center label to lie between the leaf labels. Put W_v=sum_j 1/(a_j-a_v) and c_m=m/(m-1)^2. The center coefficient is c_m W_v independently of the partition sign. Fourth matching at a leaf with label b=a_j and child block w would require
+    W_w = (1/m) sum_(i!=j) 1/(b-a_i) - 1/(b-a_v).
+Summing these requirements gives sum_children W_w=-W_v. Multiplying by child labels and summing gives
+    sum_children a_w W_w = -a_v W_v - (m+1)/2,
+because the pairwise divided difference of the identity is one. If the true fourth mismatch is delta_j=Lambda4_leaf-Lambda4_child, the weighted identity has an additional term -sum_j a_j delta_j/c_m.
+
+Suppose there is a stationary distribution on the block states under the transition to a uniformly selected child, with integrable W and reciprocal gaps, and the joint distribution of the center label A and selected child label B is exchangeable. Then E[A W]=m E[A/(B-A)]=-m/2 by swapping A,B. Stationarity and the weighted identity would instead give E[A W]=-1/2 under exact matching, impossible for m>=2. Quantitatively shift labels so |a_v|<=D/2 (reversibility gives E W=0), and let |delta_j|<=e. The discrepancy in the weighted identity yields c_m(m^2-1)/2 <= m D e/2, hence
+    e >= (m+1)/((m-1)D).
+This is a t=0 stationary-reversible obstruction for signed stars, not a theorem about nonreversible state laws, nonzero t without a limiting argument, or arbitrary stars. A uniformly separated finite-alphabet stationary model would satisfy the integrability conditions.
+
+For m=2, t=0, the exact child-key requirements become (b,1/(2(b-c))-1/(b-a)) and (c,1/(2(c-b))-1/(c-a)) for a state (a,{b,c}). On a fixed finite label alphabet, iteratively remove states for which either child key has no remaining state with that center label and W. This computes the greatest viable state set: any actual infinite realization survives every deletion, and a nonempty terminal set can be unfolded by selecting witnesses for both children. The exact Fraction checker tested uniform grids of 3,4,5,6,7,8,10,12,16,20,24,32,40,50 labels; all 115890 states across those overlapping tests were removed. The 50-label grid contains 58800 states. This is not a universal rational or real-label impossibility proof. Affine rescalings of these particular grids give identical viability results. The next constructive target is a genuinely nonreversible signed geometry or nonstar cycle returns, not more uniform-grid scans.
+
+Run python3 variable_signed.py for the independent rational differential recurrence on variable-flow stars, depth-average bounds, signed weighted moments and exact finite-alphabet viability. Output in variable_signed_result.json. No numerical approximations or external source redistribution.

@@ -1,0 +1,99 @@
+{
+  "counts": {
+    "variable_stars": 66,
+    "variable_diagonal_checks": 462,
+    "reciprocal_cancellations": 66,
+    "depth_formula_checks": 10692,
+    "threshold_negative_controls": 297,
+    "signed_moment_checks": 52338,
+    "reversible_pair_checks": 9880,
+    "small_pruning_replays": 8
+  },
+  "grid": [
+    {
+      "labels": 3,
+      "states": 3,
+      "initial_rejected": 3,
+      "survivors": 0
+    },
+    {
+      "labels": 4,
+      "states": 12,
+      "initial_rejected": 12,
+      "survivors": 0
+    },
+    {
+      "labels": 5,
+      "states": 30,
+      "initial_rejected": 28,
+      "survivors": 0
+    },
+    {
+      "labels": 6,
+      "states": 60,
+      "initial_rejected": 56,
+      "survivors": 0
+    },
+    {
+      "labels": 7,
+      "states": 105,
+      "initial_rejected": 92,
+      "survivors": 0
+    },
+    {
+      "labels": 8,
+      "states": 168,
+      "initial_rejected": 140,
+      "survivors": 0
+    },
+    {
+      "labels": 10,
+      "states": 360,
+      "initial_rejected": 298,
+      "survivors": 0
+    },
+    {
+      "labels": 12,
+      "states": 660,
+      "initial_rejected": 536,
+      "survivors": 0
+    },
+    {
+      "labels": 16,
+      "states": 1680,
+      "initial_rejected": 1292,
+      "survivors": 0
+    },
+    {
+      "labels": 20,
+      "states": 3420,
+      "initial_rejected": 2638,
+      "survivors": 0
+    },
+    {
+      "labels": 24,
+      "states": 6072,
+      "initial_rejected": 4678,
+      "survivors": 0
+    },
+    {
+      "labels": 32,
+      "states": 14880,
+      "initial_rejected": 11258,
+      "survivors": 0
+    },
+    {
+      "labels": 40,
+      "states": 29640,
+      "initial_rejected": 22440,
+      "survivors": 0
+    },
+    {
+      "labels": 50,
+      "states": 58800,
+      "initial_rejected": 44418,
+      "survivors": 0
+    }
+  ],
+  "total_grid_states": 115890
+}
