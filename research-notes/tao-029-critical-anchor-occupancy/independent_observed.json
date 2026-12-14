@@ -1,0 +1,55 @@
+{
+  "counts": {
+    "certificate_rows": 2592,
+    "excluded": 1099,
+    "feasible": 1493,
+    "independent_drop_tests": 64,
+    "irreducible_four_anchor_cases": 2,
+    "negative_controls": 6,
+    "zero_feasible_control": 1
+  },
+  "critical": {
+    "id": "1291",
+    "h": "9/20",
+    "pattern": "-+*-",
+    "q": "477/475",
+    "drop_anchor_q": [
+      "18/25",
+      "677/800",
+      "27/50",
+      "27/125"
+    ],
+    "irreducible": true,
+    "radius": "477/4886900"
+  },
+  "irreducible": [
+    {
+      "id": "1291",
+      "h": "9/20",
+      "pattern": "-+*-",
+      "q": "477/475",
+      "drop_anchor_q": [
+        "18/25",
+        "677/800",
+        "27/50",
+        "27/125"
+      ],
+      "irreducible": true,
+      "radius": "477/4886900"
+    },
+    {
+      "id": "1994",
+      "h": "2/5",
+      "pattern": "-*++",
+      "q": "32/25",
+      "drop_anchor_q": [
+        "16/25",
+        "22/25",
+        "17/25",
+        "16/75"
+      ],
+      "irreducible": true,
+      "radius": "28/2675"
+    }
+  ]
+}
