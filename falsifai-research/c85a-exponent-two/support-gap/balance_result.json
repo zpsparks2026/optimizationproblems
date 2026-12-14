@@ -1,0 +1,9 @@
+{
+  "nonuniform_stars": 290,
+  "nonuniform_leaf_formula_terms": 89900,
+  "leaf_sum_cancellations": 580,
+  "sign_controls": 580,
+  "threshold_exact": 290,
+  "growth_inductions": 3480,
+  "negative_exact_matching": 290
+}

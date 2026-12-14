@@ -1,0 +1,12 @@
+{
+  "forest_cases": 1008,
+  "edge_gap_checks": 51646,
+  "distinct_labels": 33264,
+  "negative_coloring": 51647,
+  "star_cases": 270,
+  "coefficient_entries": 88020,
+  "diagonal_formula_checks": 10800,
+  "support_checks": 53820,
+  "negative_derivative": 1620,
+  "dyadic_checks": 1008
+}
