@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-14",
+  "sylvester_exact_truncations": 4808,
+  "cross_product_checks": 4808,
+  "flux_sum_checks": 1016,
+  "tail_jump_checks": 19225,
+  "negative_zero_residual_controls": 20763,
+  "scope": "exact local supplementary checks, not native/Lean or universal endpoint"
+}
