@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "factorial_ratio": 13244,
+    "constants": 462,
+    "contraction": 168,
+    "eigenbasis": 90,
+    "linear_response": 3460,
+    "grading": 5320,
+    "reversal": 270,
+    "negative": 61
+  },
+  "total_positive": 23014,
+  "negative": 61,
+  "scope": "Exact BigInt inequalities and finite-field coefficient identities. Finite blocks are controls only; not native/kernel proof of the infinite construction."
+}
