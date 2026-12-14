@@ -1,0 +1,10 @@
+{
+  "geometry": 32940,
+  "centerMinimal": 506325,
+  "bijection": 781920,
+  "cycleCoefficients": 1776,
+  "earlierCoefficients": 8256,
+  "negativeControls": 16254,
+  "constantBounds": 1260,
+  "rounding": 197
+}
