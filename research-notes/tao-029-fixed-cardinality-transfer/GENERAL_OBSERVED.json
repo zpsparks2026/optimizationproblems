@@ -1,0 +1,18 @@
+{
+  "count": {
+    "cases": 53,
+    "topIdentities": 7717,
+    "recoveries": 20375,
+    "globalSums": 53,
+    "mutationsRejected": 53,
+    "globalZeroNotLocal": 48,
+    "coefficientChecks": 246
+  },
+  "N43Weights": [
+    "1",
+    "14",
+    "287",
+    "11480"
+  ],
+  "scope": "exact subset-order identity only; no PSD/SOS certificate or unrestricted bound"
+}

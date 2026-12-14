@@ -1,0 +1,111 @@
+{
+  "fixed": {
+    "count": {
+      "g1": 1,
+      "g2": 21,
+      "g3": 358,
+      "eliminated": 380,
+      "recovered": 380,
+      "basisEval": 1579,
+      "mutations": 17,
+      "abstractSubsets": 136697,
+      "physicalSubsets": 102090
+    },
+    "byDegree": [
+      1,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      14,
+      16,
+      19,
+      21,
+      24,
+      27,
+      30,
+      33,
+      37,
+      40,
+      44
+    ],
+    "abstract": [
+      43,
+      903,
+      12341,
+      123410
+    ],
+    "physical": [
+      40,
+      780,
+      9880,
+      91390
+    ],
+    "rootPairs": 780,
+    "scope": "exact correction membership only; no actual Tomar certificate or solver replay"
+  },
+  "binding": {
+    "checks": 30,
+    "examples": [
+      {
+        "N": 4,
+        "ordinaryPairViolation": "2/4",
+        "correctBound": 4,
+        "falseTarget": "399/100",
+        "negativeMinor": "-1/400"
+      },
+      {
+        "N": 5,
+        "ordinaryPairViolation": "2/5",
+        "correctBound": 5,
+        "falseTarget": "499/100",
+        "negativeMinor": "-1/500"
+      },
+      {
+        "N": 40,
+        "ordinaryPairViolation": "2/40",
+        "correctBound": 40,
+        "falseTarget": "3999/100",
+        "negativeMinor": "-1/4000"
+      },
+      {
+        "N": 43,
+        "ordinaryPairViolation": "2/43",
+        "correctBound": 43,
+        "falseTarget": "4299/100",
+        "negativeMinor": "-1/4300"
+      },
+      {
+        "N": 44,
+        "ordinaryPairViolation": "2/44",
+        "correctBound": 44,
+        "falseTarget": "4399/100",
+        "negativeMinor": "-1/4400"
+      }
+    ],
+    "scope": "residual membership alone cannot certify PSD or strict target"
+  },
+  "general": {
+    "count": {
+      "cases": 53,
+      "topIdentities": 7717,
+      "recoveries": 20375,
+      "globalSums": 53,
+      "mutationsRejected": 53,
+      "globalZeroNotLocal": 48,
+      "coefficientChecks": 246
+    },
+    "N43Weights": [
+      "1",
+      "14",
+      "287",
+      "11480"
+    ],
+    "scope": "exact subset-order identity only; no PSD/SOS certificate or unrestricted bound"
+  }
+}
