@@ -1,0 +1,11 @@
+{
+  "cases": 10376,
+  "edges": 34108,
+  "diagonal_checks": 69763,
+  "squared_row_column_checks": 139526,
+  "caterpillar_cases": 10376,
+  "spine_scalar_checks": 13514,
+  "path_sharpness_checks": 1000,
+  "negative_controls": 10372,
+  "scope": "integer finite checks only; not native or kernel validation"
+}
