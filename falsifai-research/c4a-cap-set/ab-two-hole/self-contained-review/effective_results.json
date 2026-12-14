@@ -1,0 +1,63 @@
+{
+  "scope": "original-price finite-height and explicit loss coefficient; cited source law and seed cap",
+  "height": 20000000000000000,
+  "relative_slack": "1/2000000000000000000",
+  "alpha": "124/125",
+  "bernoulli_multiplier": "3131/3125",
+  "round_cases": [
+    {
+      "target": "2.2296877",
+      "arity": 252,
+      "price_margin_floor_1e21": 596,
+      "initial_margin_floor_1e12": 87713671
+    },
+    {
+      "target": "2.2296877",
+      "arity": 641,
+      "price_margin_floor_1e21": 3166,
+      "initial_margin_floor_1e12": 68111455
+    },
+    {
+      "target": "2.2296877",
+      "arity": 144,
+      "price_margin_floor_1e21": 605,
+      "initial_margin_floor_1e12": 71732428
+    },
+    {
+      "target": "2.2296877",
+      "arity": 182,
+      "price_margin_floor_1e21": 6113,
+      "initial_margin_floor_1e12": 71650372
+    },
+    {
+      "target": "2.2296884",
+      "arity": 252,
+      "price_margin_floor_1e21": 1615,
+      "initial_margin_floor_1e12": 87713671
+    },
+    {
+      "target": "2.2296884",
+      "arity": 641,
+      "price_margin_floor_1e21": 3029,
+      "initial_margin_floor_1e12": 68101217
+    },
+    {
+      "target": "2.2296884",
+      "arity": 144,
+      "price_margin_floor_1e21": 372,
+      "initial_margin_floor_1e12": 73902571
+    },
+    {
+      "target": "2.2296884",
+      "arity": 182,
+      "price_margin_floor_1e21": 1143,
+      "initial_margin_floor_1e12": 71649242
+    }
+  ],
+  "negative_controls_rejected": 16,
+  "cone_cases": 98700,
+  "noncone_rejected": 3787,
+  "seed_dimension_loss_coefficient": 160000000000000001,
+  "constant_loss_exponent": 63080000000000000000,
+  "dimension_expression": "994*100000*(4+2^(E+1)), E=(8*d+1)*m+3154*d"
+}
