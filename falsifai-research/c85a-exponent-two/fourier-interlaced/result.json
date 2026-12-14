@@ -1,0 +1,11 @@
+{
+  "offsets": 25920,
+  "positions": 695520,
+  "fourier": 103520,
+  "mutations": 160,
+  "ratio": 1033640,
+  "constant": 8817,
+  "numeric": 41552,
+  "transfer": 125247,
+  "scope": "Exact integer identities and finite index controls; numeric sine/product and optimization checks supplemental only. Universal analytic proof in NOTE.md."
+}
