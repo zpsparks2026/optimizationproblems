@@ -1,0 +1,2 @@
+# Extension to [r,1]
+Same degree-44 Fourier polynomial, degree-40 Cauchy Taylor and Bernstein argument in COMPACT_PROOF.md, except split [2752003/5000000,1] into 29 equal rational cells. Half width 2247997/(5000000*58) < 1/128, so the same Cauchy tail bound holds. The exact phase center, endpoints and interval scaling are adjusted. No native or third-party certification, no new bound; still conditional on pinned author moment proof. Run node compact-replay-low.cjs continued.json moments-result.json 0 29.
