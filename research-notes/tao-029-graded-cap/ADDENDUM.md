@@ -1,0 +1,15 @@
+# Addendum: stronger mixed occupancy at both wider thresholds
+Zach Sparks — falsIF.ai, 2026-12-14. GPT-assisted conventional derivation. Same hypotheses and notation as README.md. Two sharper valid aggregate constraints are
+    2 n_A + n_(5/12) <= 4,
+    3 n_A + n_(427/1000) <= 4.
+These dominate respectively the weak cap alone and the previous mixed cap at 43/100 (pointwise in the local four-point rows, with the same K). Both are sharp locally and neither is an unrestricted kissing-number bound.
+
+Proof. Retain the projection argument, but use |eta^T J a0| <= e ||Ja0||_1 = (3/2)e rather than the coarse 28e estimate for that factor. Thus Q_A=269/288-3e-delta=73819/79200 is a valid stronger lower bound on the squared A projection. Retain Q_B=8h^2/3-delta and C=3h/2-28e-delta-1/2. For either threshold below alpha,beta are positive, so the lower bound on every pair of B projections is Q_B.
+
+If k distinct B_h points coexist with A, let S be the sum of their residuals in the orthogonal complement. The squared norm of their full-vector sum is at most k(k+1)/2 because distinct pairwise dots are <=1/2; its squared projection is at least k^2 Q_B. Hence ||S||^2 <= k(k+1)/2-k^2 Q_B. Meanwhile v_A dot S<=-k C and ||v_A||^2<=1-Q_A. Cauchy-Schwarz forces k^2 C^2 <= (1-Q_A)(k(k+1)/2-k^2 Q_B).
+
+At h=5/12, k=3, Q_B=34249/74250 and C=797/6600, the left minus right is 115237/20418750>0. At h=427/1000, k=2, Q_B=1998619/4125000 and C=8993/66000, the gap is 43163441/20418750000>0. Thus an A point permits at most two and one B points respectively. Without A, the four-point cap at 5/12 bounds both nested B sets by four. The stated inequalities follow.
+
+Sharpness: the square residual construction of README.md has four B points at each threshold (q<=1/2). With A occupied and h=5/12, choose A residual v_A with squared length 19/288, two B residuals with squared lengths 29/54 and respective dots -1/8 with v_A; choose opposite transverse components, possible because 29/54-9/38=154/513>0. Their residual pair dot is -65/1026, full code dot 205/513, and their full dots with A are exactly 1/2. Hence A and two B are simultaneously realizable and 2 n_A+n_(5/12)=4. For h=427/1000, choose the A/B residual pair with dot -3/20, squared lengths 19/288 and 1-8h^2/3; determinant 1230749/108000000>0 and code dot 981/2000<=1/2. All witnesses use the same exact anchor Gram and feasible anchor correlations. No claim of extension to 43 points.
+
+For a fixed N, the ordered rows with K=4 and coefficients 2 or 3 on A respectively are nonnegative in aggregate by the same counting argument. The first subtracts 2(N-3)T I_A pointwise from the earlier weak row, and the second subtracts (N-3)T times the indicator of the additional B shell from the earlier mixed row. These are genuine pointwise strengthenings, not evidence of a global separator. Exact checker mixed-check.js reproduces the constants, sharpness arithmetic and a negative control at h=213/500 where this particular two-B proof fails. No optimizer repricing, native/kernel certification or external review is claimed.
