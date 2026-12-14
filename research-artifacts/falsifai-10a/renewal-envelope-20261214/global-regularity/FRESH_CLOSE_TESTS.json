@@ -1,0 +1,54 @@
+{
+  "scope": "Stored arrays used separately as surrogates; not fresh-head replay or source-validity claim",
+  "runs": [
+    {
+      "name": "stored-1",
+      "cap": 827197,
+      "pass": true,
+      "Kupper": "1779668554847294826610078593820",
+      "negativeDegrees": 427,
+      "cancellations": 279
+    },
+    {
+      "name": "stored-1",
+      "cap": 824529,
+      "pass": true,
+      "Kupper": "1779668546148389705510716611108",
+      "negativeDegrees": 427,
+      "cancellations": 279
+    },
+    {
+      "name": "stored-1",
+      "cap": 828056,
+      "pass": true,
+      "Kupper": "1779668557648029289619190213070",
+      "negativeDegrees": 427,
+      "cancellations": 279
+    },
+    {
+      "name": "stored-2",
+      "cap": 827197,
+      "pass": true,
+      "Kupper": "1779668555185752177457264837728",
+      "negativeDegrees": 423,
+      "cancellations": 275
+    },
+    {
+      "name": "stored-2",
+      "cap": 824529,
+      "pass": true,
+      "Kupper": "1779668546486847053049187456720",
+      "negativeDegrees": 423,
+      "cancellations": 275
+    },
+    {
+      "name": "stored-2",
+      "cap": 828056,
+      "pass": true,
+      "Kupper": "1779668557986486641531663771328",
+      "negativeDegrees": 423,
+      "cancellations": 275
+    }
+  ],
+  "rejected": 2
+}
