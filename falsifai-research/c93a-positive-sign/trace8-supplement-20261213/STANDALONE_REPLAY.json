@@ -1,0 +1,37 @@
+{
+  "schema": "falsifai.author-side-replay.v1",
+  "local_date": "2026-12-13",
+  "scope": "Executed the actual published standalone Node wrapper in a local tool environment, not native falsIF.ai or independent third-party verification. Source and input were transcribed from authenticated GitHub contents and exact Git blob IDs matched before executing. No underlying Gaussian/compact proof data copied or replayed.",
+  "source": {
+    "commit": "b827702698180f862de49b5910fc63f4e62bd46c",
+    "path": "falsifai-research/c93a-positive-sign/trace8-supplement-20261213/verify-trace8.cjs",
+    "git_blob": "69c53c3a873236a863af970e4fa86db3e4b9fb44",
+    "sha256": "1911350d425b2882ea3a43ae0f3d99bf89d291b70c1c19effe2d03f3c357b502"
+  },
+  "input": {
+    "commit": "f2cd54473552265459ae5197a2c7850c0fb85ceb",
+    "git_blob": "71173d91f6bd3537662dfe9a612a74e29f05c083",
+    "sha256": "134d363da634f9f046f005dc6fc677b2badc018b27e2e797e99def82e1566f89"
+  },
+  "execution": {
+    "node": "v22.16.0",
+    "command": "node verify-trace8.cjs RESULT.json > replay.json",
+    "output_git_blob": "59ee848b46a1e017c42e727ad2989d6402c6ce09",
+    "published_output_git_blob": "59ee848b46a1e017c42e727ad2989d6402c6ce09",
+    "output_sha256": "41f1f8017d88b47292f4759d04a5f85966384f6b01980098cb87cb4b6a911066",
+    "byte_identical": true,
+    "endpoint": "302940834289911211377025/10^24",
+    "successful_shift": "12546/10^12",
+    "failed_shift": "12547/10^12",
+    "tampered_input": {
+      "mutation": "increase first h0 lower integer by one",
+      "exit": 1,
+      "stderr": "Error: source pin"
+    }
+  },
+  "failure_recovery": "Initial manual input transcription produced Git blob 130d552add992ba0ad95cbf8a91f6de065fd35b9; line fingerprints identified two differences (phase scale and final bad slack endpoint). Corrected from exact fetched lines; final blob matched before execution.",
+  "limitations": [
+    "Source-dependent proof; full inherited compact Arb replay [r,106] still not executed.",
+    "No full native or Lean proof, independent admission, Governor release or external confirmation; retain asterisk."
+  ]
+}
