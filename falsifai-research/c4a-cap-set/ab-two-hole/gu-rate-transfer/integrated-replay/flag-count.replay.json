@@ -1,0 +1,57 @@
+{
+  "out": {
+    "counts": [
+      1,
+      127,
+      2667,
+      11811
+    ],
+    "edges": 114,
+    "arcCount": 332,
+    "mutualDirected": 32,
+    "triChecks": 1492,
+    "cosets": 267970,
+    "selectedCosets": 97450,
+    "rankMass": [
+      {
+        "r": 0,
+        "mass": 64,
+        "selectedCosets": 64
+      },
+      {
+        "r": 1,
+        "mass": 44352,
+        "selectedCosets": 3168
+      },
+      {
+        "r": 2,
+        "mass": 5099136,
+        "selectedCosets": 30352
+      },
+      {
+        "r": 3,
+        "mass": 85835904,
+        "selectedCosets": 63866
+      }
+    ],
+    "mass": 90979456,
+    "windowTotal": 252111637,
+    "planePairs": 91,
+    "planeAreaNumerator": "72785",
+    "eta": "10661655/33554432",
+    "nonzeroFloor": "320731/1000000",
+    "nonzeroStrictMarginFloor1e12": "224073"
+  },
+  "controls": [
+    {
+      "i": 1,
+      "rejected": true,
+      "reason": "Error: invalid mask bit"
+    },
+    {
+      "i": 2,
+      "rejected": true,
+      "reason": "Error: edge count"
+    }
+  ]
+}

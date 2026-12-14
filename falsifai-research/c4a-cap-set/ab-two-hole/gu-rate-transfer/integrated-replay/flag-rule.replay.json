@@ -1,0 +1,55 @@
+{
+  "small": {
+    "matrices": 4,
+    "subspaces": 4096,
+    "pivotSolves": 236196,
+    "profiles": 16384,
+    "mixedPairs": 993,
+    "cycleCandidates": 115200,
+    "violations": 0,
+    "rejectedRankControls": 4
+  },
+  "linearPrngRankControl": "rejected",
+  "large": [
+    {
+      "b": 144,
+      "rows": 299,
+      "zeroFreeTested": 40,
+      "acceptedZeroFree": 16,
+      "mixedPairs": 15,
+      "oneZeroTests": 188
+    },
+    {
+      "b": 182,
+      "rows": 375,
+      "zeroFreeTested": 40,
+      "acceptedZeroFree": 11,
+      "mixedPairs": 9,
+      "oneZeroTests": 130
+    },
+    {
+      "b": 183,
+      "rows": 377,
+      "zeroFreeTested": 40,
+      "acceptedZeroFree": 13,
+      "mixedPairs": 16,
+      "oneZeroTests": 156
+    },
+    {
+      "b": 252,
+      "rows": 515,
+      "zeroFreeTested": 40,
+      "acceptedZeroFree": 7,
+      "mixedPairs": 2,
+      "oneZeroTests": 84
+    },
+    {
+      "b": 641,
+      "rows": 1293,
+      "zeroFreeTested": 40,
+      "acceptedZeroFree": 11,
+      "mixedPairs": 8,
+      "oneZeroTests": 132
+    }
+  ]
+}

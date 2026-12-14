@@ -1,0 +1,75 @@
+{
+  "source_blob": "57f231d7846da6195f0bce23b5779efb80757313",
+  "source_edges": 114,
+  "subspace_census": [
+    1,
+    127,
+    2667,
+    11811
+  ],
+  "A": [
+    {
+      "d": 0,
+      "bases": 1,
+      "pairTests": 8001,
+      "arcCount": 6336,
+      "twoPathTests": 292864,
+      "triangles": 0
+    },
+    {
+      "d": 1,
+      "bases": 127,
+      "pairTests": 248031,
+      "arcCount": 182112,
+      "twoPathTests": 3934464,
+      "triangles": 0
+    },
+    {
+      "d": 2,
+      "bases": 2667,
+      "pairTests": 1240155,
+      "arcCount": 894124,
+      "twoPathTests": 9225232,
+      "triangles": 0
+    }
+  ],
+  "B": [
+    {
+      "d": 0,
+      "bases": 1,
+      "cosetTests": 127,
+      "selectedCount": 64,
+      "pairTests": 2016,
+      "zeroSumTriples": 0
+    },
+    {
+      "d": 1,
+      "bases": 127,
+      "cosetTests": 8001,
+      "selectedCount": 3168,
+      "pairTests": 43472,
+      "zeroSumTriples": 0
+    },
+    {
+      "d": 2,
+      "bases": 2667,
+      "cosetTests": 82677,
+      "selectedCount": 30352,
+      "pairTests": 189880,
+      "zeroSumTriples": 0
+    },
+    {
+      "d": 3,
+      "bases": 11811,
+      "cosetTests": 177165,
+      "selectedCount": 63866,
+      "pairTests": 191257,
+      "zeroSumTriples": 0
+    }
+  ],
+  "controls": {
+    "unrestricted_triangle": true,
+    "unrestricted_sumfree_failure": true
+  },
+  "cached_profiles": 26417
+}

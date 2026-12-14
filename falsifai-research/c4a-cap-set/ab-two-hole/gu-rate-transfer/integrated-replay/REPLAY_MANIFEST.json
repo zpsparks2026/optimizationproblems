@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-14",
+  "scope": "All eleven integrated review components replayed freshly; split V8 and local Python execution, not a single original harness process, not native execution or human attestation.",
+  "prior_public_commit": "afd29cf4b5cb7eed8ae15129e2dbfe56f8503c33",
+  "source_flag_blob": "57f231d7846da6195f0bce23b5779efb80757313",
+  "lu_table4_canonical_sha256": "01e78f0c9b4f24a941c41bc731f46293926611f8ecca2dbc423c0291bac93d44",
+  "matched": 11,
+  "components": [
+    {
+      "name": "flag-count",
+      "engine": "connector V8 isolate; pinned data read-only adapter; original checker body",
+      "source_commit": "b5527deefa45581947032cbf689b4b43f21fbe41",
+      "source_path": "falsifai-research/c4a-cap-set/ab-two-hole/gu-rate-transfer/finite-node-law/actual_subspace_audit.cjs",
+      "source_blob": "73d1ca44154dae65032bbe8e995194c128aa64af",
+      "expected_blob": "aef377c48d37b3f53a7d029bdf9c43b4072012de",
+      "observed_stdout_blob": "454ed246b6d7099601bd775ddc05ee47643752b1",
+      "result": "MATCHED_JSON",
+      "note": "stdout bytes reconstructed from exact matched object and checked against observed digest; no third-party table included"
+    },
+    {
+      "name": "flag-reader",
+      "engine": "connector V8 isolate; pinned data read-only adapter; original checker body",
+      "source_commit": "b5527deefa45581947032cbf689b4b43f21fbe41",
+      "source_path": "falsifai-research/c4a-cap-set/ab-two-hole/gu-rate-transfer/finite-node-law/actual_reader_stress.cjs",
+      "source_blob": "4dbe44d2fc7847adedd58669ed4965a9eae61232",
+      "expected_blob": "4bde8bf31d77eb565d96e6fa3b21b35977515f22",
+      "observed_stdout_blob": "63789ab77da4514e6fd98827f5af3e1af360b213",
+      "result": "MATCHED_JSON",
+      "note": "stdout bytes reconstructed from exact matched object and checked against observed digest; no third-party table included"
+    },
+    {
+      "name": "flag-rule",
+      "engine": "connector V8 isolate; pinned data read-only adapter; original checker body",
+      "source_commit": "b5527deefa45581947032cbf689b4b43f21fbe41",
+      "source_path": "falsifai-research/c4a-cap-set/ab-two-hole/gu-rate-transfer/finite-node-law/finite_node_rule.cjs",
+      "source_blob": "0b0bc14710e711df0da8d5b98d786ec6261d75a7",
+      "expected_blob": "632adb5fd2d551c15c293762fdea73e905f334b4",
+      "observed_stdout_blob": "632adb5fd2d551c15c293762fdea73e905f334b4",
+      "result": "MATCHED_JSON",
+      "note": "stdout bytes reconstructed from exact matched object and checked against observed digest; no third-party table included"
+    },
+    {
+      "name": "flag-cycle",
+      "engine": "connector V8 isolate; pinned data read-only adapter; original checker body",
+      "source_commit": "b5527deefa45581947032cbf689b4b43f21fbe41",
+      "source_path": "falsifai-research/c4a-cap-set/ab-two-hole/gu-rate-transfer/cycle-window/cycle_window_audit.cjs",
+      "source_blob": "fe93269a731a4533b7f4225660a23c1520df990a",
+      "expected_blob": "10fb8e04942cce9998a9f3c2977408cbf43a024f",
+      "observed_stdout_blob": "10fb8e04942cce9998a9f3c2977408cbf43a024f",
+      "result": "MATCHED_JSON",
+      "note": "stdout bytes reconstructed from exact matched object and checked against observed digest; no third-party table included"
+    },
+    {
+      "name": "flag-bijection",
+      "engine": "local Python 3.13.5; assertions enabled",
+      "source_commit": "b5527deefa45581947032cbf689b4b43f21fbe41",
+      "source_path": "falsifai-research/c4a-cap-set/ab-two-hole/gu-rate-transfer/window-bijection/window_bijection.py",
+      "source_blob": "f85d9d6903c6deaa4b72ce0656fe47cb77916843",
+      "observed_stdout_blob": "873d8fa85d561a21341d9df4959e444b9de2f70b",
+      "observed_stdout_sha256": "46ea7153c22bf59f1e445accef27a937a1368207127b05f347f75ca185b5ac9e",
+      "wall_seconds": 6.87,
+      "peak_rss_KiB": 129300,
+      "exit": 0,
+      "result": "MATCHED_PINNED_OUTPUT"
+    },
+    {
+      "name": "geometry",
+      "engine": "local Python 3.13.5; assertions enabled",
+      "source_commit": "b5527deefa45581947032cbf689b4b43f21fbe41",
+      "source_path": "falsifai-research/c4a-cap-set/ab-two-hole/self-contained-review/source-geometry/geometry_reconstruct.py",
+      "source_blob": "05c98c84c9abce8ed41282029efc957dcfb793b3",
+      "observed_stdout_blob": "304a05dbd5f7a43b4bf38b80359d552bc3a8389d",
+      "observed_stdout_sha256": "bd50ee98fda2d5effe3a519bd8fec76cfb7d00bc3231783d7b4699cb010d1e3f",
+      "wall_seconds": 1.58,
+      "peak_rss_KiB": 96792,
+      "exit": 0,
+      "result": "MATCHED_PINNED_OUTPUT"
+    },
+    {
+      "name": "forest",
+      "engine": "local Python 3.13.5; assertions enabled",
+      "source_commit": "a2266f5857b0426684062ec1e234965e687a2048",
+      "source_path": "falsifai-research/c4a-cap-set/ab-two-hole/gu-rate-transfer/forest-transfer/forest_binding.py",
+      "source_blob": "9fb7a802089293d3cea3e267076dd885e2c0bd46",
+      "observed_stdout_blob": "816689f614052ece75702c7be1beb27d30efa221",
+      "observed_stdout_sha256": "0cda48909d0887064621902cd247dd549e45437cf3f1ee173e3b635387888578",
+      "wall_seconds": 1.21,
+      "peak_rss_KiB": 97308,
+      "exit": 0,
+      "result": "MATCHED_PINNED_OUTPUT"
+    },
+    {
+      "name": "trace-source",
+      "engine": "local Python 3.13.5; assertions enabled",
+      "source_commit": "b69ee4fa2c0d030041befb30ea063fc3e25c8403",
+      "source_path": "falsifai-research/c4a-cap-set/ab-two-hole/gu-rate-transfer/forest-transfer/trace_source_binding.py",
+      "source_blob": "a77613ebe19f86d6be290a723de61df994514fc0",
+      "observed_stdout_blob": "aabe84329ff3a572938e2b8a72a871cca44c9c5f",
+      "observed_stdout_sha256": "85fa93e7ef57feff7867bc597f250ac9a3ad3d2b23ce55493f3a555d812e2e4a",
+      "wall_seconds": 1.03,
+      "peak_rss_KiB": 96668,
+      "exit": 0,
+      "result": "MATCHED_PINNED_OUTPUT"
+    },
+    {
+      "name": "old-numerical",
+      "engine": "local Python 3.13.5; assertions enabled",
+      "source_commit": "b5527deefa45581947032cbf689b4b43f21fbe41",
+      "source_path": "falsifai-research/c4a-cap-set/ab-two-hole/self-contained-review/alternate-standalone/alternate_standalone.py",
+      "source_blob": "ad387d93b3bcf19ff5e1786672296eabef102b91",
+      "observed_stdout_blob": "ed7adee8022781b9ac55ad6862d3baaa2cc910bf",
+      "observed_stdout_sha256": "34e2a25427945f1a2653c9eef19b414dec4e3eaf96826562f78a6211b789d16a",
+      "wall_seconds": 5.34,
+      "peak_rss_KiB": 106632,
+      "exit": 0,
+      "result": "MATCHED_PINNED_OUTPUT"
+    },
+    {
+      "name": "gu-numerical",
+      "engine": "local Python 3.13.5; assertions enabled",
+      "source_commit": "b5527deefa45581947032cbf689b4b43f21fbe41",
+      "source_path": "falsifai-research/c4a-cap-set/ab-two-hole/gu-rate-transfer/frontier_check.py",
+      "source_blob": "7fbf5d16d565feff65d80fac91c1f8cca19b9187",
+      "observed_stdout_blob": "16a897e580bcc862ff6162b3054b77efbf314988",
+      "observed_stdout_sha256": "b58b84815b1a42aa59c81d9e80e8f660f5a00b239b151deb142dbb6bc65f98bc",
+      "wall_seconds": 2.83,
+      "peak_rss_KiB": 106616,
+      "exit": 0,
+      "result": "MATCHED_PINNED_OUTPUT"
+    },
+    {
+      "name": "binary-bootstrap",
+      "engine": "local Python 3.13.5; assertions enabled",
+      "source_commit": "b5527deefa45581947032cbf689b4b43f21fbe41",
+      "source_path": "falsifai-research/c4a-cap-set/ab-two-hole/gu-rate-transfer/finite-node-law/binary_bootstrap.py",
+      "source_blob": "0a453d6feddf0005a0a1fe92ee4d059808a1c7e4",
+      "observed_stdout_blob": "6abf4d7817180a81d21d7d9485ca90550eeeb63d",
+      "observed_stdout_sha256": "90d6e3048a06100465aa926d1a13601e8e336d69716bfb99e9e11e3e9cb18244",
+      "wall_seconds": 2.17,
+      "peak_rss_KiB": 106320,
+      "exit": 0,
+      "result": "MATCHED_PINNED_OUTPUT"
+    }
+  ],
+  "catalogue": {
+    "verified": "2.229671139787",
+    "starred": "2.229710563",
+    "shorter_candidate": "2.2297185",
+    "primary_candidate": "2.2297192",
+    "open_prs_checked": [
+      820,
+      819,
+      818,
+      817,
+      816,
+      815,
+      803,
+      771,
+      688
+    ],
+    "same_scope_pending": []
+  },
+  "publication": {
+    "route": "C candidate evidence",
+    "human_review": false,
+    "upstream_pr": null,
+    "record_count_increment": 0,
+    "native_receipt": null,
+    "kernel": false,
+    "governor_release": false
+  }
+}
