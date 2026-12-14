@@ -1,0 +1,25 @@
+{
+  "overlap": 102,
+  "shifted_controls_rejected": 102,
+  "second_output_sha256": "3300fbdfb922cdfe0534b9a5de6bbaee911b1b3e3189f180a103e3251e5432c3",
+  "second_meta": {
+    "nodes": 3585,
+    "scale_bits": 100,
+    "h_inv": 224,
+    "R": 16,
+    "strip_a": "1/8",
+    "max_quant_A": 1,
+    "max_quant_T": 1,
+    "max_abs_1d_error": "2.830258854688900895246497824433693624935279099114797449260144003682734E-27",
+    "max_round_error": "2.830258854688877366306155033754131911238441031959073740355214004488614E-27",
+    "max_strip_error": "2.352894034276350310835138494572420433799979417252654904934399428082079E-41",
+    "max_discrete_tail_error": "2.717645336231189234295138570911075747264507143417973712969705123603708E-53",
+    "seconds": 22.907215265999866
+  },
+  "second_max_width": "5.43348853e-22",
+  "intersection_max_width_scaled": "543348853",
+  "failed_run": {
+    "h_inv": 320,
+    "reason": "execution ceiling after node 5120; no output persisted"
+  }
+}
