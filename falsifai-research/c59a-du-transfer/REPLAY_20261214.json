@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-14",
+  "author": "Zach Sparks (falsIF.ai)",
+  "assistance": "GPT-6.2",
+  "claim": "K_2 >= 0.3028250815267585",
+  "priorPublicProof": "https://github.com/zpsparks2026/optimizationproblems/blob/6e8a008f8ee0af1ec46de7dd7ed9038d040cecf1/falsifai-research/c59a-du-transfer/GRAM_RESERVE.md",
+  "sourceAttribution": "G. Du's degree-12 certificate; prior Agler–Herglotz work of Bassem Abi-Farah and Will Kirschenman; Newman coefficient estimate and Andô dilation. No original upstream certificate bytes included.",
+  "method": "Author-side execution of the exact mathematical functions extracted without alteration from the pinned matrix and Gram checkers; source ingestion through GitHub instead of filesystem, independent UTF-8 Git object SHA-1 calculation, scalar check translated exactly to rational BigInt. The one-process attempt hit a tool-call limit after the first six shards. Their exact sums were recovered from already verified pinned arrays and the remaining 16 shards checked in three batches. All four derived sums were hash-checked and passed the original global assembly function. This is not a completed run of the original standalone Node filesystem wrapper.",
+  "inputs": [
+    {
+      "repo": "zpsparks2026/optimizationproblems",
+      "ref": "6e8a008f8ee0af1ec46de7dd7ed9038d040cecf1",
+      "path": "falsifai-research/c59a-du-transfer/verify_matrix.mjs",
+      "gitBlob": "1a97c9034e9dd5e4f84e774b7384a640d19e4ad9",
+      "bytes": 7527
+    },
+    {
+      "repo": "zpsparks2026/optimizationproblems",
+      "ref": "6e8a008f8ee0af1ec46de7dd7ed9038d040cecf1",
+      "path": "falsifai-research/c59a-du-transfer/verify_gram.mjs",
+      "gitBlob": "6e0f029eda173341627893d063b1ded47dc8fbfd",
+      "bytes": 3561
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/MainData.lean",
+      "gitBlob": "14c8dc685b8cbd5761ccee3fd08596d329bf0c1d",
+      "bytes": 524435
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard00.lean",
+      "gitBlob": "a4bac3afdd56bb3b3fba17ade0bc39780f0b9549",
+      "bytes": 2887836
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard01.lean",
+      "gitBlob": "dfaedac81276f138715060fcff95e12644b2c8fb",
+      "bytes": 2878471
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard02.lean",
+      "gitBlob": "7605ddf455c9823254f31bf014f60de05f6b406d",
+      "bytes": 2877115
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard03.lean",
+      "gitBlob": "be01b764c461156fdfa5febbf7a80aacb3795e40",
+      "bytes": 2866771
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard04.lean",
+      "gitBlob": "1609f81e5216cbcd769f48b36160414a9f8680a9",
+      "bytes": 2818886
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard05.lean",
+      "gitBlob": "ec1a145d806959253f766cd3f5ac2de500181bdf",
+      "bytes": 2734555
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard06.lean",
+      "gitBlob": "3b2845064e2165ef36af6e3047f32d9781247a31",
+      "bytes": 2684268
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard07.lean",
+      "gitBlob": "6b2b03286cf28d0e4c3554f48bd0f767996973c2",
+      "bytes": 2579392
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard08.lean",
+      "gitBlob": "d2a2d39289d4735f6f8b7f628f51e6503045f308",
+      "bytes": 2501644
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard09.lean",
+      "gitBlob": "0bb7816dceb5157a0ad0d36daaf056e7ab142835",
+      "bytes": 2385460
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard10.lean",
+      "gitBlob": "200f59a2d14ad567319f3c12106010ecf5f8d992",
+      "bytes": 2365991
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard11.lean",
+      "gitBlob": "3a89ce1fe5099267163a334dbd1c3f143b353120",
+      "bytes": 2329817
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard12.lean",
+      "gitBlob": "2e9400107fd0d27382d994602c6c5275a421d009",
+      "bytes": 2322212
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard13.lean",
+      "gitBlob": "bd8c11fcd98aaf01e7ad0bdde2c623088ccb679a",
+      "bytes": 2293765
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard14.lean",
+      "gitBlob": "e3fee25b0ba08e0bf11acf65c7560f3749861688",
+      "bytes": 2399506
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard15.lean",
+      "gitBlob": "3bdaf97fa8d073465b7c18fa6201fbeb85c1af4f",
+      "bytes": 2509228
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard16.lean",
+      "gitBlob": "68e15a8f6a48c39d8f40146fd95dc1ad10730760",
+      "bytes": 2480916
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard17.lean",
+      "gitBlob": "5bfa480008a35b4a3c0707a169020a26fd7c736e",
+      "bytes": 2610981
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard18.lean",
+      "gitBlob": "378e8423911d0f476c81fc0612daabca32de8054",
+      "bytes": 2763381
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard19.lean",
+      "gitBlob": "6d399c85474029206daa0a09364382c7a1e25c6a",
+      "bytes": 2711946
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard20.lean",
+      "gitBlob": "2881382d654f2e8075880a59fb5aedf80c68b438",
+      "bytes": 2957159
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/Shard21.lean",
+      "gitBlob": "1be28f0e836ef91187962d68aff1efe667eb82ad",
+      "bytes": 2911657
+    },
+    {
+      "repo": "math-optimization-problems/c59a-bidisc-bohr",
+      "ref": "f471853a0a46d3bf26b132b6d80ce0d8521d6351",
+      "path": "lower-bound-lean/BidiscBohr/Cert/AssemblyCheck.lean",
+      "gitBlob": "3b747e675539e352a7905fdd8d91c19eef1f01da",
+      "bytes": 161862
+    },
+    {
+      "repo": "zpsparks2026/optimizationproblems",
+      "ref": "6e8a008f8ee0af1ec46de7dd7ed9038d040cecf1",
+      "path": "falsifai-research/c59a-du-transfer/verify_gram_scalar.py",
+      "gitBlob": "6db630d867d53f4b282266e635ec50c2d9474715",
+      "bytes": 766
+    }
+  ],
+  "results": {
+    "matrixInputCount": 24,
+    "shards": 22,
+    "blocks": 88,
+    "packedRows": 8008,
+    "globalRows": 91,
+    "rank": "6852",
+    "gram": {
+      "d0": "684894345794",
+      "base_d0": "333104571737",
+      "k": "26000000000",
+      "extra": "13789774057",
+      "pivots": 91,
+      "reversePivots": 91,
+      "negativeExcessPivot": 89,
+      "negativeAsymmetry": true,
+      "determinantDigits": 1208,
+      "determinantSha1": "d440edf8b2dd03b9b9b6e4e9c1d573a52c646564"
+    },
+    "scalar": {
+      "bound": "0.3028250815267585",
+      "budget": [
+        "1152918950788387551",
+        "1152921504606846976"
+      ],
+      "slackLower": "3.599359743e-16",
+      "exactSlack": [
+        "18550339358817118376905273424817690449756372723615330101760848068066071824795985141405751523670008208772670183130567613336293169511432631636081833158200358021992923494889361678719044945620262489733691320313526415688842873745734797140229383856468055323138314482419524648229315422854073689621619966985012355610114726871937937909627698787123714632018212243245338108287466817200245002893588418925742931334642260551580355131786917686869064125001860155686379128657570821572661179708297356418839660004937039732138648320359895202737161904894688791742693662653110318923408764224755734298103077537532672448730582711950494305741350325035527470675578963014492481899623296433483589679284907808077046479288902368450073903402061946261695366335364152022469382462252110352085908674612029211437547059075245092663482906103482658547396112881063167144474768937448118440678258920847493486867516184124108105467737086880697608259658654593692912692278187860585279955386559677719478740612477668857442913713194011417377581",
+        "51537886408615346157529436983105203411450612514359542312176959096352656681445295144514355200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      ],
+      "nextGridRejected": true
+    },
+    "negativeControls": {
+      "excessReserveRejectedAtPivot": 89,
+      "asymmetryRejected": true,
+      "nextGridSufficientTestRejected": true,
+      "sha1KnownVectors": 2
+    },
+    "globalLogs": [
+      "main minimum residual margin 25195569474",
+      "all 88 cube blocks; total factor rank 6852 global rows 91"
+    ]
+  },
+  "reproduction": [
+    "Obtain the exact upstream source lawfully at f471853a0a46d3bf26b132b6d80ce0d8521d6351.",
+    "From the pinned proof directory: node verify_matrix.mjs /path/to/BidiscBohr",
+    "node verify_gram.mjs /path/to/BidiscBohr/Cert/MainData.lean",
+    "python3 verify_gram_scalar.py"
+  ],
+  "limitations": "No new numerical improvement, outside independent verification, Lean certification of the refinement, claim-specific native falsIF.ai receipt or Governor release. Asterisk retained. Original local filesystem wrapper remains unexecuted in this session."
+}
