@@ -1,0 +1,176 @@
+{
+  "source": "047483ec8440c8ce7e9f420874a43bdddf065df3",
+  "source_projection": "10 amplitudes and frequencies independently compared exactly to pinned full JSON; N,F from master; L,M from source",
+  "ranges": [
+    [
+      1,
+      735
+    ],
+    [
+      736,
+      1100
+    ],
+    [
+      1101,
+      1408
+    ]
+  ],
+  "interval_count": 2258432,
+  "bytes": 36134912,
+  "sha256": "853b91a4f97e62d7ff1aa5d0a577c0a7a880659209eec0816880fff0d830c9ad",
+  "max_width": "0x1.0000000000000p-51",
+  "binary_layout": "row-major n=1..1408, degree=0..1603, little-endian binary64 lo,hi",
+  "shards": [
+    [
+      1,
+      64,
+      "8d14e14ef599381bde5d43378b6258f102272df8752047a581bb68900f5510c6"
+    ],
+    [
+      65,
+      128,
+      "4c76857427459f0c5935c5ba0ec34d73d57c6c3a57a3009ee62bf39992aa9d9b"
+    ],
+    [
+      129,
+      192,
+      "e808499e69eefc9442ed746f00c2d97fbacab44268c14e6c26f25644630bacc2"
+    ],
+    [
+      193,
+      256,
+      "3e485bfd028c295e22f89c14661c8e76262aceec02bf46e71b87c60cab1a24c8"
+    ],
+    [
+      257,
+      320,
+      "defb78e47a9f020db315c96c15cacedd309cc851311db002674a0c32ebf98e2d"
+    ],
+    [
+      321,
+      384,
+      "8375af0cef8be9d15e2530d62e05ca9cb6ae2f46668b06f0731f60547919fb94"
+    ],
+    [
+      385,
+      448,
+      "20506cc453f38cf41d3863c25923852cea200c28570bdfa412942ae2c9ab2177"
+    ],
+    [
+      449,
+      512,
+      "4bbc93e90437fcb9383d773f63a19fb7916514453144b94876201d0891dd95c3"
+    ],
+    [
+      513,
+      576,
+      "cdf8303464a6f77292f3cc2bda5054510bfd9bc5819d763a09372e301c24cf77"
+    ],
+    [
+      577,
+      640,
+      "5c3bf11d3b2e738842944dc68a35aca665f22f8ab2e3dcba5dd08c3ff0afd65f"
+    ],
+    [
+      641,
+      704,
+      "a9f3d7906f7231147f5e1e952073dbe8a6bf415297e2287ae971e99bac16de4a"
+    ],
+    [
+      705,
+      735,
+      "661924a79fef952dc488df78a46fd28385b884e5d45d213348f1e6655eda8a9c"
+    ],
+    [
+      736,
+      799,
+      "7ffe07d4e5f1833059ffd642f27b589d44137fe61f971c11b779bb33c7e30259"
+    ],
+    [
+      800,
+      863,
+      "d9fc47a618c20aabcf0bda98a728ac58cb2a850b5d3b03e1e397e284eba63c27"
+    ],
+    [
+      864,
+      927,
+      "1ceb56bcdb0b17b79c3789e093a61896be57b18eabf9f21493e590bd22137d61"
+    ],
+    [
+      928,
+      991,
+      "b11668e275b5879a9bc5d04d459bc4ceeac257c1aac89cb2c2c0803fad551fb2"
+    ],
+    [
+      992,
+      1055,
+      "fc6f4ad2feb286a467b841c6a048a2cdc3418346fe802bbc739e57914f8cc718"
+    ],
+    [
+      1056,
+      1100,
+      "139965aa9d7504323b3ef8be4a13adeb129d291cfdb6a7422185f91ff7e84e4d"
+    ],
+    [
+      1101,
+      1164,
+      "83ec7f919785bb6de09911aa2598f29ae64fb1e43776c3ee7589e8988a9419d2"
+    ],
+    [
+      1165,
+      1228,
+      "b8642693a8f57674ba28078234e11bc1cdc0d3d0004d9bce5c43f311e837c5c6"
+    ],
+    [
+      1229,
+      1292,
+      "68dc1f21498be4120307d8a1cd24b2b54a68971024e61c6d23a482f679ad96d2"
+    ],
+    [
+      1293,
+      1356,
+      "f26a100cb1874983572d88193fac92ea49295897dc033bcd4f5f3f2742d293a8"
+    ],
+    [
+      1357,
+      1408,
+      "66bc89c1add65f8106b5bd17758095b5cf244ee94a32e6ecbd01b66cfc39d006"
+    ]
+  ],
+  "local_source_git_blob": "2c53d323aaf1912d426979a4e8c91e08952a945e",
+  "local_direct_checker_git_blob": "944ddec35953c91b6982e414e1cddc883823ace0",
+  "local_t_checker_git_blob": "49adebfab90678821457fb2fad9af68312f3cafb",
+  "direct_formula": {
+    "checks": 96,
+    "strict_containment": 96,
+    "rows": [
+      1,
+      255,
+      509,
+      510,
+      511,
+      735,
+      736,
+      1018,
+      1019,
+      1100,
+      1101,
+      1408
+    ],
+    "degrees": [
+      0,
+      1,
+      2,
+      3,
+      7,
+      101,
+      801,
+      1603
+    ],
+    "precision": 120,
+    "includes_six_shifts": true,
+    "reversed_interval_rejected": true
+  },
+  "execution": "Local OS Python Decimal at precision80, source-linked exact input projection, outward conversion; first command timeout recovered 31 complete unlogged rows with shape, hash, sample cross-check; second returned timeout after complete manifest; final completed. No FLINT, MPFR original head, native receipt or pair replay.",
+  "custody": "Local actual 36MB binary produced and verified; Git stores source and full SHA256/shard hashes, not the raw binary. Reconstruct with source-pinned script; no unlicensed original arrays copied."
+}
