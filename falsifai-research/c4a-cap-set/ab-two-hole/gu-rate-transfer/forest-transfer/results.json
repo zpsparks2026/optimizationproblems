@@ -1,0 +1,73 @@
+{
+  "scope": "actual four production forest step topology, exact symbolic lower transfer; not a native receipt or proof of the source node law",
+  "counts": {
+    "s": {
+      "fresh_marked_or_inner": 251,
+      "fresh_ordinary": 0,
+      "nodes_per_step": 1,
+      "steps_checked": [
+        1,
+        2,
+        3
+      ],
+      "symbolic_terms_at_step_3": [
+        4,
+        3
+      ]
+    },
+    "v": {
+      "fresh_marked_or_inner": 640,
+      "fresh_ordinary": 0,
+      "nodes_per_step": 1,
+      "steps_checked": [
+        1,
+        2,
+        3
+      ],
+      "symbolic_terms_at_step_3": [
+        4,
+        3
+      ]
+    },
+    "ray1": {
+      "fresh_marked_or_inner": 137,
+      "fresh_ordinary": 6,
+      "nodes_per_step": 1,
+      "steps_checked": [
+        1,
+        2,
+        3
+      ],
+      "symbolic_terms_at_step_3": [
+        10,
+        6
+      ]
+    },
+    "ray2": {
+      "fresh_marked_or_inner": 9,
+      "fresh_ordinary": 718,
+      "nodes_per_step": 4,
+      "steps_checked": [
+        1,
+        2,
+        3
+      ],
+      "symbolic_terms_at_step_3": [
+        64,
+        47
+      ]
+    }
+  },
+  "symbolic_matrix_equalities": 24,
+  "malformed_topology_and_orientation_controls": 12,
+  "cone_partition_examples": 64,
+  "cone_determinant": 98312,
+  "loss": {
+    "seed_translate_exponent_per_d": 8,
+    "seed_zero_fiber_extra": 1,
+    "s_exponent_per_d": 1004,
+    "v_exponent_per_d": 1280,
+    "p_exponent_per_d": 146,
+    "q_exponent_per_d": 724
+  }
+}
