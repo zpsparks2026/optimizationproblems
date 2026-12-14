@@ -1,0 +1,10 @@
+{
+  "recurrence_rows": 45,
+  "degree_checks": 45,
+  "stabilization_checks": 243,
+  "zero_defect_coefficients": 54,
+  "reversed_product_negative_controls": 2,
+  "tail_integer_controls": 28,
+  "finite_field_DFT_orthogonality_controls": 1360,
+  "scope": "exact local rational formal-word and integer arithmetic; finite field control not complex norm proof; not native/kernel execution"
+}
