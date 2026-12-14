@@ -1,0 +1,127 @@
+{
+  "scope": "source prices and A.6 only; source walk tests cited, not replayed",
+  "selected_fields_canonical_sha256": "d32a14881a7f6a7efebf09e3b8eef218d52c271b1237000ae498413c4ab0e37c",
+  "inflated_price_controls_rejected": 20,
+  "incremented_grid_controls_rejected": 5,
+  "source_rounds": [
+    {
+      "round": 0,
+      "A6_both_strict": true,
+      "relative_growth_slack_gt_1e-30": true,
+      "price_cases": [
+        {
+          "arity": 252,
+          "relative_price_margin_floor_1e35": 112074
+        },
+        {
+          "arity": 641,
+          "relative_price_margin_floor_1e35": 300909
+        },
+        {
+          "arity": 144,
+          "relative_price_margin_floor_1e35": 107709
+        },
+        {
+          "arity": 182,
+          "relative_price_margin_floor_1e35": 639869
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "A6_both_strict": true,
+      "relative_growth_slack_gt_1e-30": true,
+      "price_cases": [
+        {
+          "arity": 252,
+          "relative_price_margin_floor_1e35": 123039
+        },
+        {
+          "arity": 641,
+          "relative_price_margin_floor_1e35": 632602
+        },
+        {
+          "arity": 144,
+          "relative_price_margin_floor_1e35": 120841
+        },
+        {
+          "arity": 182,
+          "relative_price_margin_floor_1e35": 676443
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "A6_both_strict": true,
+      "relative_growth_slack_gt_1e-30": true,
+      "price_cases": [
+        {
+          "arity": 252,
+          "relative_price_margin_floor_1e35": 130524
+        },
+        {
+          "arity": 641,
+          "relative_price_margin_floor_1e35": 298635
+        },
+        {
+          "arity": 144,
+          "relative_price_margin_floor_1e35": 112336
+        },
+        {
+          "arity": 182,
+          "relative_price_margin_floor_1e35": 183463
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "A6_both_strict": true,
+      "relative_growth_slack_gt_1e-30": true,
+      "price_cases": [
+        {
+          "arity": 252,
+          "relative_price_margin_floor_1e35": 13494
+        },
+        {
+          "arity": 641,
+          "relative_price_margin_floor_1e35": 513141
+        },
+        {
+          "arity": 144,
+          "relative_price_margin_floor_1e35": 44296
+        },
+        {
+          "arity": 182,
+          "relative_price_margin_floor_1e35": 500761
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "A6_both_strict": true,
+      "relative_growth_slack_gt_1e-30": true,
+      "price_cases": [
+        {
+          "arity": 252,
+          "relative_price_margin_floor_1e35": 220552
+        },
+        {
+          "arity": 641,
+          "relative_price_margin_floor_1e35": 284480
+        },
+        {
+          "arity": 144,
+          "relative_price_margin_floor_1e35": 28427
+        },
+        {
+          "arity": 182,
+          "relative_price_margin_floor_1e35": 541068
+        }
+      ]
+    }
+  ],
+  "common_chain_height": "10000000000000000000000000000000000000000",
+  "relative_chain_slack": "1/100000000000000000000000000000000000",
+  "initial_mass_factor": "1/2",
+  "seed_dimension_recurrence": "m0=3; d=10^40; E=(8*d+1)*m+3154*d; next=1000*10^6000*2^(E+2); repeat five times"
+}
