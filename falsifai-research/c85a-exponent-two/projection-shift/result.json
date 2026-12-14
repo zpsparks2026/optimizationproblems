@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-14",
+  "normal_form_identities": 68,
+  "projection_matching_identities": 34,
+  "inverse_identities": 170,
+  "coefficient_comparisons": 12030,
+  "rational_radius_checks": 68,
+  "negative_controls_rejected": 51,
+  "scope": "exact local symbolic coefficient comparisons and radius inequalities, not kernel/native or full scalar commutator proof"
+}
