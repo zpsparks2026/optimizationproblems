@@ -170,7 +170,7 @@ theorem positive_of_threshold (ls : List Bool) (xs : List R)
     admittedPositive ls xs := by
   intro hb
   obtain ⟨hl,hh⟩ := h hb
-  simp only [threshold, Bool.false_eq_true, if_false, if_true] at hl hh
+  simp [threshold] at hl hh
   constructor <;> omega
 
 -- In a layout beginning in A, raw head bit 0 is the start port.
