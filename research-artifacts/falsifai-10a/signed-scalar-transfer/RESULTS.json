@@ -1,0 +1,22 @@
+{
+  "scope": "conditional scalar/LDL transfer; graph base receipts not authenticated",
+  "counts": {
+    "rows": 22,
+    "caps": 44,
+    "signPatterns": 7040,
+    "positiveLDL": 1056,
+    "pivots": 11572,
+    "panels": 607,
+    "tangents": 603,
+    "sourceReceiptReads": 66
+  },
+  "active": 32,
+  "upperDecimal55": "5639485157885345760335899376184992171410061595879173397",
+  "strictFrozenReciprocal": true,
+  "minPivotQ256": "54734637260043961631734699189078322034245496303318994560564368305429",
+  "sourceLinkRequiredMatches": 17990,
+  "sourceLinkAllComparedMatches": 18130,
+  "sourceLinkUnusedCDifferences": 35,
+  "executed": "V8 computational functions against pinned source; Node filesystem/crypto wrapper staged, not separately executed",
+  "publication": "Category C, no established record or catalogue submission"
+}
