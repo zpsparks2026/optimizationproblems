@@ -1,0 +1,21 @@
+# Positive sign uncertainty (93a): eighth-power trace supplement
+
+Zach Sparks (falsIF.ai), 13 December 2026 local date; GPT-6.2 assisted mathematical derivation and arithmetic. Source-dependent computational proof supplement for review. No independent third-party replay, full native falsIF.ai receipt, Governor release or Lean theorem is asserted.
+
+The new strict candidate is **C93 > 302940834289911211377025/10^24 = 0.302940834289911211377025**, using the catalogue's squared positive-sign convention. It exceeds Feng's listed 0.30294082048036 by 13809551211377025/10^24 and our prior public 0.30294083357989442161 by 710016789767025/10^24.
+
+## Mathematical change
+
+Retain the entire mathematical argument, source pins, interval estimates and definitions in the [previous transfer supplement](https://github.com/zpsparks2026/optimizationproblems/tree/f2cd54473552265459ae5197a2c7850c0fb85ceb/falsifai-research/c93a-positive-sign/shift-supplement-20261213). The only change is a better upper bound for the restricted cosine operator K_R on L2([-R,R]). Set Rmax = 0.550400613. For each R <= Rmax the operator is a compression of K_Rmax by zero extension, so its norm is at most the norm at Rmax.
+
+On the maximal square approximate cos(2*pi*x*y) by the degree-28 polynomial P(x,y) = sum_{i=0}^{14} c_i x^(2i) y^(2i), where c_i=(-1)^i(2*pi)^(2i)/(2i)!. Since 2*pi*Rmax^2 < 2, the alternating tail after degree 28 gives uniform error <= 2^30/30!, and the Hilbert-Schmidt bound on K-P is eta=2*Rmax*2^30/30! < 4.46e-24.
+
+P is real self-adjoint with range in the 15-dimensional monomial span. Its matrix on that span in the monomial basis is A_ij=c_i*2*Rmax^(2(i+j)+1)/(2(i+j)+1). The matrix is not symmetric in this nonorthonormal basis, but represents the self-adjoint operator exactly; all eigenvalues are real. The operator vanishes on the span's orthogonal complement. Thus ||P||^8 <= tr(P^8)=tr(A^8). Compute A^2,A^4,A^8 by directed integer interval products; enclose pi using Machin's formula and 100 terms of each alternating arctangent. The resulting trace upper bound is < 0.553806814, whereas (0.928795-eta)^8 > 0.553807649. Hence ||K_R|| < 0.928795 throughout the radius range. No sampled eigenvalue estimate enters the proof.
+
+Substitute this contraction bound in the four band, shell, residual and dual exclusion formulas in the previous supplement, using its pinned outward arithmetic result. The radius displacement 12546/10^12 passes all four inequalities; the next grid point 12547/10^12 fails the first sufficient margin (not a counterexample to the proposed bound). The minimum successful margin surplus is >7.3497e-10. This excludes admissible self-Fourier functions at R=0.550400612546 under the inherited certificate and gives C93 >= R^2 by the same dilation/symmetrization. The reported endpoint is the strictly smaller square of 0.550400612545. We do not assert strictness at R^2 itself.
+
+## Reproduction and inherited scope
+
+Download the [pinned prior RESULT.json](https://github.com/zpsparks2026/optimizationproblems/blob/f2cd54473552265459ae5197a2c7850c0fb85ceb/falsifai-research/c93a-positive-sign/shift-supplement-20261213/RESULT.json), Git blob 71173d91f6bd3537662dfe9a612a74e29f05c083. Run `node verify-trace8.cjs RESULT.json`. The arithmetic body was executed author-side; the standalone Node wrapper has not been separately executed. The exact scaled output is TRACE_RESULT.json. An initial syntax error in constructing the matrix was repaired before the successful runs.
+
+The earlier supplement gives the original Feng/Tomar source pins, source-rights-respecting reconstruction, all preceding transfer and tail proofs, and fresh-receipt instructions for the inherited compact Arb proof W_r >= 10^-5 on [r,106]. That full compact replay has still not been executed independently by the author. The present trace and transfer are exact conditional on those pinned numerical proof inputs; no new underlying Gaussian or polynomial data is redistributed. Attribution: Bassem Abi-Farah (Gaussian triples), Kairui Feng (refitted polynomial and compact certificate), Tejasvi Singh Tomar (dual method and checker). Treat as source-dependent and asterisked pending complete external review; this supplement alone is not a new independent verification of the inherited proof.
