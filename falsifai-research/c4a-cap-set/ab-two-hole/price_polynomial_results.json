@@ -1,0 +1,68 @@
+[
+  {
+    "seed": "2.229206468135",
+    "target": "2.2296877",
+    "positive": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "coordinatewise_order_corners": 1024,
+    "inflated_parameter_failure_indices": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "bottom_rate_shrink_rejected": true
+  },
+  {
+    "seed": "2.229673076",
+    "target": "2.2296884",
+    "positive": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "coordinatewise_order_corners": 1024,
+    "inflated_parameter_failure_indices": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "bottom_rate_shrink_rejected": true
+  }
+]
