@@ -1,0 +1,65 @@
+{
+  "sourceBlob": "52d0b9b3399b6233ea815dc6f5838473f2ce62cf",
+  "struct": [
+    {
+      "entries": 22,
+      "edges": 36,
+      "twoStepPaths": 66
+    },
+    {
+      "entries": 386,
+      "edges": 1300,
+      "twoStepPaths": 4630
+    }
+  ],
+  "cases": [
+    {
+      "m": 2,
+      "w": 6,
+      "count": "93248",
+      "denominator": "262144"
+    },
+    {
+      "m": 3,
+      "w": 10,
+      "count": "367422078976",
+      "denominator": "1099511627776"
+    },
+    {
+      "m": 4,
+      "w": 10,
+      "count": "364305053745152",
+      "denominator": "1125899906842624"
+    }
+  ],
+  "controls": 6,
+  "rankCount": 697,
+  "rankSummaries": [
+    {
+      "arity": 144,
+      "rankAtMinimum": 71,
+      "lowerFloor18": "313456390457758970"
+    },
+    {
+      "arity": 182,
+      "rankAtMinimum": 90,
+      "lowerFloor18": "313456390457758971"
+    },
+    {
+      "arity": 183,
+      "rankAtMinimum": 91,
+      "lowerFloor18": "313456390457758971"
+    },
+    {
+      "arity": 252,
+      "rankAtMinimum": 125,
+      "lowerFloor18": "313456390457758971"
+    },
+    {
+      "arity": 641,
+      "rankAtMinimum": 320,
+      "lowerFloor18": "313456390457758971"
+    }
+  ],
+  "uniformLowerFloor18": "313456390457758970"
+}
