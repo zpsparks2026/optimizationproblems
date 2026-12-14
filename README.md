@@ -145,7 +145,7 @@ Bounds for which the level of available verification is currently at minimal lev
 | [89d](https://teorth.github.io/optimizationproblems/constants/89d.html) | Ramsey multiplicity constant of $K\_7$ | $1/\binom{539}{6}$ ($1.69556 \times 10^{-9}$\*) | $0.6869 \cdot 2^{-20}$ ($0.661372438711 \cdot 2^{-20}$*) |
 | [91](https://teorth.github.io/optimizationproblems/constants/91a.html) | Average edit distance between two random binary strings | 0.216276 (0.265988*) | 0.315514 (0.2993752*) |
 | [92](https://teorth.github.io/optimizationproblems/constants/92a.html) | Largest probability that X1+X2+X3 < 2X4 for iid nonnegative variables | 0.4006953723 | 0.4006953723 |
-| [93](https://teorth.github.io/optimizationproblems/constants/93a.html) | Positive sign uncertainty constant in dimension one | >0.30294082048036* | 0.303479908505028455* |
+| [93](https://teorth.github.io/optimizationproblems/constants/93a.html) | Positive sign uncertainty constant in dimension one | >0.302940834289911211377025* | 0.303479908505028455* |
 | [94](https://teorth.github.io/optimizationproblems/constants/94a.html) | Online bin packing asymptotic competitive ratio | 1.5427809064 | 1.570479158429 (1.570399837926*) |
 | [95](https://teorth.github.io/optimizationproblems/constants/95a.html) | Schrijver–Seymour–Winkler ring loading constant | 9/8 | 13/10 (19999/16000*) |
 | [96](https://teorth.github.io/optimizationproblems/constants/96a.html) | Caccetta–Häggkvist directed triangle constant | 1/3 | 0.3390 (0.3385*) |
@@ -157,6 +157,8 @@ Bounds for which the level of available verification is currently at minimal lev
 
 
 ## Recent progress
+
+- [93](https://teorth.github.io/optimizationproblems/constants/93a.html) **improved lower bound (unverified):** $C\_{93}>0.302940834289911211377025$\* [Sparks2026-93aT] by Zach Sparks (falsIF.ai), 13 Dec 2026. Source-dependent continuation of [Feng2026f], moving the point mass and cosine to $R=0.550400612546$ using a certified eighth-power trace contraction bound $\kappa_R<0.928795$. [Mathematical proof and exact replay](https://github.com/zpsparks2026/optimizationproblems/tree/b827702698180f862de49b5910fc63f4e62bd46c/falsifai-research/c93a-positive-sign/trace8-supplement-20261213); inherited compact interval replay and outside verification pending. Prepared with GPT-6.2 assistance.
 
 - [101](https://teorth.github.io/optimizationproblems/constants/101a.html) **upper bound** $C\_{101} \le 200{,}000$\* by [André Röhrig](https://github.com/AndreRoehrig), 13 Dec 2026. [Proof and Lean formalization](https://github.com/AndreRoehrig/optimization-constants-certificates/tree/08f9d3795bdcbfa2bdba6e7b618c4f0b4083fdf8/balanced-coloring-200000).
 - [101](https://teorth.github.io/optimizationproblems/constants/101a.html) **upper bound** $C\_{101} \le 2{,}980{,}000$\* by Robert Sneiderman, 13 Dec 2026. [Proof and Lean source](https://github.com/Robby955/erdos-617-fixed-cases/releases/tag/cutoff-2980000).
