@@ -1,0 +1,6 @@
+{
+  "cases": 48,
+  "positive_exact_checks": 1965,
+  "negative_controls_rejected": 97,
+  "scope": "integer polynomial identities and scalar constants only, not universal proof or native execution"
+}
