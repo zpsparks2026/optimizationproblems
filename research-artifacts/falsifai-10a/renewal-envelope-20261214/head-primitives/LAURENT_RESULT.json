@@ -1,0 +1,54 @@
+{
+  "source": "047483ec8440c8ce7e9f420874a43bdddf065df3",
+  "execution": "connector-side V8 exact BigInt; standalone CLI staged",
+  "counts": {
+    "rows": 61,
+    "coefficients": 36661,
+    "nonzero": 36631,
+    "parity": 36661,
+    "zeros": 30,
+    "denominatorOver1024": 28965,
+    "numeratorOver1024": 18754,
+    "maxDenBits": 2326,
+    "maxNumBits": 1906,
+    "minParseSlack": 228,
+    "maxShift": 600,
+    "shiftCount": 1201,
+    "maxL1NumeratorBits": 1920
+  },
+  "sample": [
+    {
+      "m": 0,
+      "slots": 1,
+      "nonzero": 1,
+      "rawDenBits": 1,
+      "L1Upper": "1 decimal digits / denominator"
+    },
+    {
+      "m": 1,
+      "slots": 21,
+      "nonzero": 20,
+      "rawDenBits": 35,
+      "L1Upper": "10 decimal digits / denominator"
+    },
+    {
+      "m": 30,
+      "slots": 601,
+      "nonzero": 601,
+      "rawDenBits": 1135,
+      "L1Upper": "293 decimal digits / denominator"
+    },
+    {
+      "m": 60,
+      "slots": 1201,
+      "nonzero": 1201,
+      "rawDenBits": 2326,
+      "L1Upper": "585 decimal digits / denominator"
+    }
+  ],
+  "den": "20000000000",
+  "M": 60,
+  "sourceParse": "4*max(decimal string lengths)+64 or 1024",
+  "proof": "coefficient recurrence from A*(A^m)'=m*A'*(A^m)",
+  "structuralNegativeControls": 3
+}
