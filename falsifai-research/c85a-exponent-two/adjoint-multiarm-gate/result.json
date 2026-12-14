@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-14",
+  "gram_and_flux_checks": 640,
+  "maximal_group_checks": 184,
+  "wrong_alpha_controls": 635,
+  "wrong_cross_term_controls": 437,
+  "scalar_threshold_checks": 45056,
+  "scope": "exact local integer Gram/flux identities and scalar threshold fixtures; not native or kernel"
+}
