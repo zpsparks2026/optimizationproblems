@@ -1,0 +1,51 @@
+{
+  "controls": [
+    {
+      "name": "P norm",
+      "rejected": true,
+      "msg": "Error: exact P norm"
+    },
+    {
+      "name": "Q sign",
+      "rejected": true,
+      "msg": "Error: Q"
+    },
+    {
+      "name": "missing degree",
+      "rejected": true,
+      "msg": "Error: head count"
+    },
+    {
+      "name": "parity",
+      "rejected": true,
+      "msg": "Error: overlap 2"
+    },
+    {
+      "name": "disjoint",
+      "rejected": true,
+      "msg": "Error: overlap 1"
+    },
+    {
+      "name": "missing panel",
+      "rejected": true,
+      "msg": "Error: panel count"
+    },
+    {
+      "name": "duplicate panel",
+      "rejected": true,
+      "msg": "Error: panel index"
+    },
+    {
+      "name": "negative radius",
+      "rejected": true,
+      "msg": "Error: radius"
+    }
+  ],
+  "checks": {
+    "parent": true,
+    "bisect": true,
+    "parentOvertightRejected": true,
+    "bisectOvertightRejected": true
+  },
+  "limitations": "Code-mode replay executed. Standalone Node byte-hash CLI staged, not OS-run. Numeric source authenticity does not establish head/derivative witness validity. Over-tight checks reject this envelope, not the mathematical inequality."
+}
