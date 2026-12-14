@@ -5,7 +5,7 @@ from fractions import Fraction as Q
 def check(x,m):
     if not x:raise ValueError(m)
 a,b,t=map(Path,sys.argv[1:]); x=json.loads(a.read_text());y=json.loads(b.read_text());raw=t.read_bytes()
-check(hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\\0'+raw).hexdigest()=='958268fddb917f442a15c5e589ab45ce04d1d169','source tail blob')
+check(hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()=='958268fddb917f442a15c5e589ab45ce04d1d169','source tail blob')
 z=json.loads(raw)['M_cos_exact'];check(x['input_subset_sha256']==y['input_subset_sha256']=='fa2036194ab1928733eb39c3a5f5e8b8abffb2a66e9827d07efef66173956d45','physical digest')
 check(len(x['rows'])==len(y['rows'])==len(z)==102 and x['rows'].keys()==y['rows'].keys(),'key coverage')
 overlap=contains=reject=0
