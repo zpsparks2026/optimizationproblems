@@ -1,0 +1,25 @@
+{
+  "scope": "pinned source/replay harness; no human or native certification",
+  "results": [
+    {
+      "component": "forest",
+      "status": "PIN_VERIFIED_NOT_REPLAYED"
+    },
+    {
+      "component": "trace-source",
+      "status": "PIN_VERIFIED_NOT_REPLAYED"
+    },
+    {
+      "component": "old-numerical",
+      "status": "PIN_VERIFIED_NOT_REPLAYED"
+    },
+    {
+      "component": "gu-numerical",
+      "status": "PIN_VERIFIED_NOT_REPLAYED"
+    },
+    {
+      "component": "binary-bootstrap",
+      "status": "PIN_VERIFIED_NOT_REPLAYED"
+    }
+  ]
+}

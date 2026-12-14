@@ -1,0 +1,15 @@
+{
+  "scope": "pinned source/replay harness; no human or native certification",
+  "results": [
+    {
+      "component": "forest",
+      "status": "REPLAY_MATCHED",
+      "stdout_sha256": "0cda48909d0887064621902cd247dd549e45437cf3f1ee173e3b635387888578"
+    },
+    {
+      "component": "trace-source",
+      "status": "REPLAY_MATCHED",
+      "stdout_sha256": "85fa93e7ef57feff7867bc597f250ac9a3ad3d2b23ce55493f3a555d812e2e4a"
+    }
+  ]
+}
