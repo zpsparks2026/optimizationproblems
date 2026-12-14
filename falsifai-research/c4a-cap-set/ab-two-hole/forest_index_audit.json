@@ -1,0 +1,16 @@
+{
+  "scenarios": 124,
+  "leaves": 417600,
+  "nodes": 2400,
+  "internalEdges": 2016,
+  "inverseChecks": 417600,
+  "giantChecks": 144,
+  "controls": 2,
+  "arities": [
+    144,
+    182,
+    183
+  ],
+  "status": "PASS",
+  "scope": "Exact actual-arity wiring and index implementation checks; universal proof is by quotient/remainder; not a cap witness or native receipt."
+}
