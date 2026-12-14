@@ -1,0 +1,66 @@
+{
+  "source": "Gupta 7fde3e396f2da64eee0d7d503fae08d4ca5d377c",
+  "skeleton": 104866,
+  "extras": 864,
+  "sets": 105730,
+  "boxCount": 27,
+  "factorTriples": 1771561,
+  "skeletonTriples": 3654,
+  "pairFactorTests": 1634355,
+  "localPairEntries": 1048576,
+  "ternaryStates": 59049,
+  "extraSkeleton": 864,
+  "extraPairs": 373680,
+  "extraTriples": 107868960,
+  "controls": 11024,
+  "negativeControls": 4,
+  "allStrong": true,
+  "candidateCount": 0,
+  "classCounts": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "perCore": [],
+  "allExtrasInCandidates": null,
+  "proof": "factorwise no-doubleton triple; disjoint product boxes; exact mixed repeated and distinct checks; candidate enumeration from exact forbidden signatures",
+  "remove": [
+    5963806,
+    5963817,
+    5963822
+  ],
+  "add": [
+    5963799,
+    5963834,
+    5963836
+  ],
+  "oldCounts": [
+    16046,
+    26499,
+    26499,
+    36686
+  ],
+  "counts": [
+    16047,
+    26498,
+    26498,
+    36687
+  ],
+  "radicand": "588716289",
+  "lower": "1.570593974214809544",
+  "upper": "1.570593974214809545",
+  "comparator": "26499+sqrt(588663556)",
+  "scale": "100000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "rounds": 56,
+  "blocks": "72057594037927936",
+  "coordinates": "1729382256910270466",
+  "matrix": [
+    "69271903785962812784283561197379461144602153957999435599981769828711451934798038",
+    "104740898954926100910639542434416938546796248325040359667207956172232275254362827",
+    "45813972402477693496689092524466121864977768606643297396344374647581195546290495",
+    "69271903785962812784283561197379461144602153957999435599981769828711451934798038"
+  ],
+  "finiteMargin": "3995537031350256747168955328209970116497832484768252826351587047723637467024939800000000000000000000000000000000000000",
+  "finiteStrict": true
+}
