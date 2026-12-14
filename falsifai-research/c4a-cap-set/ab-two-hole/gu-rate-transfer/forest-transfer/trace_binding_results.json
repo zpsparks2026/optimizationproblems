@@ -1,0 +1,26 @@
+{
+  "scope": "exact binding of real frozen trace source rows to the physical layout and outward rounding; no new spectral or native claim",
+  "decode_matches": 54,
+  "head_threshold_matches": 26,
+  "rounds": [
+    {
+      "seed": "2",
+      "target": "2.2293447",
+      "ordered_rows_matched": 8748,
+      "groups_matched": 336
+    },
+    {
+      "seed": "2.229206468135",
+      "target": "2.2297185",
+      "ordered_rows_matched": 8748,
+      "groups_matched": 336
+    },
+    {
+      "seed": "2.2297185",
+      "target": "2.2297192",
+      "ordered_rows_matched": 8748,
+      "groups_matched": 336
+    }
+  ],
+  "distinct_perturbations": 4
+}
