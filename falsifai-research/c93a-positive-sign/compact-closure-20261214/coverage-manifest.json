@@ -1,0 +1,377 @@
+{
+  "scope": "Author-side computational coverage audit, not third-party replay or native validation",
+  "scale": "100000000000000000000000000000000000000000000000000",
+  "lo": "79808087/145000000",
+  "hi": "212/2",
+  "cells": 1353,
+  "leaves": 1662,
+  "minimumLowerScaled": "1465572958904986895118611885627691400624446466",
+  "groups": [
+    {
+      "name": "low",
+      "ref": "481e0179814e4a8da11af8ded41cd11a525d6435",
+      "scale": "100000000000000000000000000000000000000000000000000",
+      "lo": "79808087/145000000",
+      "hi": "128/64",
+      "cells": 93,
+      "leaves": 100,
+      "minLowerScaled": "7219372051471574381848681519238142983955954266",
+      "files": [
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-compact-polynomial/low-cells-00-09.json",
+          "blob": "d2a487aabe8284eab3b56f618c5c6cdc2ef2ee87",
+          "lo": "79808087/145000000",
+          "hi": "102288057/145000000",
+          "count": 10
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-compact-polynomial/low-cells-10-19.json",
+          "blob": "bb17ac4914f502167184bbfbcd7b8bff63893ca6",
+          "lo": "102288057/145000000",
+          "hi": "124768027/145000000",
+          "count": 10
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-compact-polynomial/low-cells-20-28.json",
+          "blob": "14bf7a726a973d992dabffff634fc66f960be6f7",
+          "lo": "124768027/145000000",
+          "hi": "145000000/145000000",
+          "count": 9
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-compact-polynomial/cells-00-03.json",
+          "blob": "580843a4ff2ce1b5484dec869ccbf804e8d5e52a",
+          "lo": "64/64",
+          "hi": "68/64",
+          "count": 4
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-compact-polynomial/cells-04-11.json",
+          "blob": "1dfe6ccb81ed6d0a19caa908dac5c80b7ec93c96",
+          "lo": "68/64",
+          "hi": "76/64",
+          "count": 8
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-compact-polynomial/cells-12-19.json",
+          "blob": "f5527798d66ba560f5b35fea561ecfc740007be4",
+          "lo": "76/64",
+          "hi": "84/64",
+          "count": 8
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-compact-polynomial/cells-20-35.json",
+          "blob": "d54183f69d9e188a080724fc9f122ae63f9f7e63",
+          "lo": "84/64",
+          "hi": "100/64",
+          "count": 16
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-compact-polynomial/cells-36-51.json",
+          "blob": "6fe4f9c345e8cbe5105b25b2449205f9dccc9fb3",
+          "lo": "100/64",
+          "hi": "116/64",
+          "count": 16
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-compact-polynomial/cells-52-63.json",
+          "blob": "da086dc9071004ebe6532787e53dd5ced4dae068",
+          "lo": "116/64",
+          "hi": "128/64",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "name": "osc-a",
+      "ref": "11c7e07e8c75353e95c5ca376c6fe645aa21ea68",
+      "scale": "100000000000000000000000000000000000000000000000000",
+      "lo": "128/64",
+      "hi": "320/64",
+      "cells": 192,
+      "leaves": 333,
+      "minLowerScaled": "2133281217915518525604522440042947540983982905",
+      "files": [
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-oscillatory-interpolation/high-cells-0000-0015.json",
+          "blob": "ed9e1e10576f525b261299b49e443938bac675e6",
+          "lo": "128/64",
+          "hi": "144/64",
+          "count": 16
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-oscillatory-interpolation/high-cells-0016-0031.json",
+          "blob": "8f631b0334cfa9c59456a322c8230948ddb83f14",
+          "lo": "144/64",
+          "hi": "160/64",
+          "count": 16
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-oscillatory-interpolation/high-cells-0032-0047.json",
+          "blob": "b7275b1e22e34503624266efe97a497508e945be",
+          "lo": "160/64",
+          "hi": "176/64",
+          "count": 16
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-oscillatory-interpolation/high-cells-0048-0063.json",
+          "blob": "78e4c4de35ed345cb07c3ec44ceac3a0f2ea5493",
+          "lo": "176/64",
+          "hi": "192/64",
+          "count": 16
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-oscillatory-interpolation/high-cells-0064-0095.json",
+          "blob": "7c820fe54b3177410d84ca342aece03987063dfb",
+          "lo": "192/64",
+          "hi": "224/64",
+          "count": 32
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-oscillatory-interpolation/high-cells-0096-0127.json",
+          "blob": "ae450ff79743137886bfacd63a1e75760a964271",
+          "lo": "224/64",
+          "hi": "256/64",
+          "count": 32
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-oscillatory-interpolation/high-cells-0128-0191.json",
+          "blob": "ab38dc6cc30878c8645cc03bc7f5c2b47bb953bc",
+          "lo": "256/64",
+          "hi": "320/64",
+          "count": 64
+        }
+      ]
+    },
+    {
+      "name": "osc-b",
+      "ref": "11c7e07e8c75353e95c5ca376c6fe645aa21ea68",
+      "scale": "100000000000000000000000000000000000000000000000000",
+      "lo": "320/64",
+      "hi": "768/64",
+      "cells": 448,
+      "leaves": 461,
+      "minLowerScaled": "2436931396003356030728366366203814035957186937",
+      "files": [
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-oscillatory-interpolation/high-cells-0192-0255.json",
+          "blob": "3f7bf480829423c77156f509d6ad3d7e2e065be1",
+          "lo": "320/64",
+          "hi": "384/64",
+          "count": 64
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-oscillatory-interpolation/high-cells-0256-0319.json",
+          "blob": "c13aa22054f661c3503a3a4f778ccb259c8e0493",
+          "lo": "384/64",
+          "hi": "448/64",
+          "count": 64
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-oscillatory-interpolation/high-cells-0320-0383.json",
+          "blob": "a3228338b1830286aa86941b5cb51f5199bc5d5d",
+          "lo": "448/64",
+          "hi": "512/64",
+          "count": 64
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-oscillatory-interpolation/high-cells-0384-0447.json",
+          "blob": "9304769e924d2f847b08fbdb7b1b9e1a9b5a80d7",
+          "lo": "512/64",
+          "hi": "576/64",
+          "count": 64
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-oscillatory-interpolation/high-cells-0448-0511.json",
+          "blob": "facfbd492a14d9c810a5f0e9c3954dcad23f6d52",
+          "lo": "576/64",
+          "hi": "640/64",
+          "count": 64
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-oscillatory-interpolation/high-cells-0512-0575.json",
+          "blob": "72cecdfb27df358e064522ac99087c409a46abd9",
+          "lo": "640/64",
+          "hi": "704/64",
+          "count": 64
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-oscillatory-interpolation/high-cells-0576-0639.json",
+          "blob": "b8430b831df77b820ed18fbb9bcea9ed6917c50a",
+          "lo": "704/64",
+          "hi": "768/64",
+          "count": 64
+        }
+      ]
+    },
+    {
+      "name": "direct-a",
+      "ref": "fe125927144d7f103a03767751831d249c4bf0cc",
+      "scale": "100000000000000000000000000000000000000000000000000",
+      "lo": "192/16",
+      "hi": "440/16",
+      "cells": 248,
+      "leaves": 253,
+      "minLowerScaled": "7641103430011830662456423786316924354126204152",
+      "files": [
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-12-15-0-15.json",
+          "blob": "cfdabe36eeeb4cb656b0e43e3ea5e271d0e455e1",
+          "lo": "192/16",
+          "hi": "208/16",
+          "count": 16
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-12-15-16-47.json",
+          "blob": "01329062fad8d3372270162111a3828d48ea5aae",
+          "lo": "208/16",
+          "hi": "240/16",
+          "count": 32
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-15-20-0-39.json",
+          "blob": "7ed1063c2592392bab7a05f932a554e960ab9034",
+          "lo": "240/16",
+          "hi": "280/16",
+          "count": 40
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-15-20-40-79.json",
+          "blob": "ba168d1667b4644ef20d2cfbee12c3ad133246f1",
+          "lo": "280/16",
+          "hi": "320/16",
+          "count": 40
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-20-25-0-39.json",
+          "blob": "e87fa80bd0478bdc6d92ecc3c2f4e315b8d6d39a",
+          "lo": "320/16",
+          "hi": "360/16",
+          "count": 40
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-20-25-40-79.json",
+          "blob": "2449e7466f17840970854a2eee7bad393a61fd3c",
+          "lo": "360/16",
+          "hi": "400/16",
+          "count": 40
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-25-30-0-39.json",
+          "blob": "f941501a13be7f13efe5f5ef715686e3ec3dc7d9",
+          "lo": "400/16",
+          "hi": "440/16",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "name": "direct-b",
+      "ref": "fe125927144d7f103a03767751831d249c4bf0cc",
+      "scale": "100000000000000000000000000000000000000000000000000",
+      "lo": "440/16",
+      "hi": "240/4",
+      "cells": 240,
+      "leaves": 307,
+      "minLowerScaled": "1465572958904986895118611885627691400624446466",
+      "files": [
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-25-30-40-79.json",
+          "blob": "7960ebdeb63de6964876d817e1989b7a9b37e7e6",
+          "lo": "440/16",
+          "hi": "480/16",
+          "count": 40
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-30-35-0-39.json",
+          "blob": "eeaf85b61126f04a457e65f718ae26bd1940cb70",
+          "lo": "240/8",
+          "hi": "280/8",
+          "count": 40
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-35-40-0-39.json",
+          "blob": "d03c2bb65481c99d9871eb2071105f2b7bf3d198",
+          "lo": "280/8",
+          "hi": "320/8",
+          "count": 40
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-40-50-0-39.json",
+          "blob": "9faec1e3cf306bc59a8bceee374416d26a55abe4",
+          "lo": "320/8",
+          "hi": "360/8",
+          "count": 40
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-40-50-40-79.json",
+          "blob": "2196b690e338fe018642953a7819692e60aa8380",
+          "lo": "360/8",
+          "hi": "400/8",
+          "count": 40
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-50-60-0-39.json",
+          "blob": "0ea2b867dcb58a750b49d9c91e320067cbb0fdd7",
+          "lo": "200/4",
+          "hi": "240/4",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "name": "direct-c",
+      "ref": "fe125927144d7f103a03767751831d249c4bf0cc",
+      "scale": "100000000000000000000000000000000000000000000000000",
+      "lo": "240/4",
+      "hi": "212/2",
+      "cells": 132,
+      "leaves": 208,
+      "minLowerScaled": "3100803833159981038720574421432200992040181879",
+      "files": [
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-60-75-0-29.json",
+          "blob": "9aba7566c04db26ecb2cc284e602e00c7176bc30",
+          "lo": "240/4",
+          "hi": "270/4",
+          "count": 30
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-60-75-30-59.json",
+          "blob": "21c5e88ed7bf71f83212986816a5ae14e43d8839",
+          "lo": "270/4",
+          "hi": "300/4",
+          "count": 30
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-75-80-0-19.json",
+          "blob": "80b81d94d5019d5150cc690dbd682fd33bbdb6ba",
+          "lo": "300/4",
+          "hi": "320/4",
+          "count": 20
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-80-106-0-11.json",
+          "blob": "042d0ab2ac14530e1002829ea83acb364797889e",
+          "lo": "160/2",
+          "hi": "172/2",
+          "count": 12
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-80-106-12-31.json",
+          "blob": "2aab31f6f7bc82ebc4c45fe3d6efa53f04619314",
+          "lo": "172/2",
+          "hi": "192/2",
+          "count": 20
+        },
+        {
+          "path": "research/odd_cycles/publication-audits/20261214-93a-direct-fourier/band-80-106-32-51.json",
+          "blob": "adcdcf8d6591986122b759d4d4af8dd3d614ef5c",
+          "lo": "192/2",
+          "hi": "212/2",
+          "count": 20
+        }
+      ]
+    }
+  ]
+}

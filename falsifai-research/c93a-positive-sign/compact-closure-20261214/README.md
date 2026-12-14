@@ -1,0 +1,5 @@
+# 93a compact interval closure (14 December 2026)
+
+Zach Sparks / falsIF.ai; builds on Kairui Feng's pinned witness and earlier work credited in the main proof. Author-side exact directed-integer calculations, not independent third-party verification, native falsIF.ai validation, Governor release, or Lean certification. The previous proposed strict lower endpoint 0.302940834289911211377025 is unchanged. The remaining [12,20] gap has been evaluated, and the coverage audit checks every stored cell for exact contiguous endpoints and strictly positive certified lower margin exceeding 1e-5. See coverage-manifest.json. Original witness bytes are not redistributed. Source pins and executable reproduction files are provided separately in this supplement as available. This is additional verification evidence, not a new numerical record or catalogue acceptance.
+
+The preceding proof and provenance are in the repository's existing 93a research supplements. The manifest includes private evidence paths as audit identifiers, not public download links; public replay uses the authored source and lawful pinned original witness.
