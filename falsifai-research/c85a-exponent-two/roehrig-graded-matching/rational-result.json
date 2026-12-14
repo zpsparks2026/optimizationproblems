@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "parent_tail": 11232,
+    "parent_identity": 11232,
+    "iteration_error": 2500,
+    "rational_radius": 2400,
+    "negative": 20
+  },
+  "total_positive": 27364,
+  "negative": 20,
+  "scope": "Exact rational checks of finite parent-inverse identities and scalar error/radius estimates. Not an infinite-operator, Lean, or native execution."
+}
