@@ -1,0 +1,17 @@
+[
+  {
+    "mutated": "verifier/build_block.py",
+    "exit_code": 1,
+    "diagnostic": "Error: Git blob hash mismatch verifier/build_block.py 769a820faee7008ed66c2bd0810dea0f1cb48bfb"
+  },
+  {
+    "mutated": "certificate/extras_masks.txt",
+    "exit_code": 1,
+    "diagnostic": "Error: Git blob hash mismatch certificate/extras_masks.txt cda43fe6b08c6a964424590ce962372d4ed5f4ba"
+  },
+  {
+    "mutated": "certificate/block_masks.txt",
+    "exit_code": 1,
+    "diagnostic": "Error: Git blob hash mismatch certificate/block_masks.txt a8ef2ab87b8ea85fcf29f2b5c8f1dd0051fa8445"
+  }
+]
