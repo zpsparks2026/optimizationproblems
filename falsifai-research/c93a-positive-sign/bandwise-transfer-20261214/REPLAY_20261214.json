@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-14",
+  "author": "Zach Sparks / falsIF.ai; GPT-6.2-assisted author-side reproduction",
+  "scope": "Standalone Node filesystem and exact scalar verification of existing bandwise transfer; not full compact-domain reconstruction, third-party verification, native validation, Governor release or Lean theorem.",
+  "source_commit": "daee1480b2014c28d3db6dfcdc0633278d0f27f1",
+  "node": "v22.16.0",
+  "command": "node verify-bandwise.cjs SHIFT_RESULT.json COVERAGE_MANIFEST.json > replay.json",
+  "elapsed_seconds_first": 0.11,
+  "inputs": [
+    {
+      "name": "verify-bandwise.cjs",
+      "blob": "66cecdb9b27820790a21e6c0b0cc0974c7be11b2",
+      "bytes": 4217,
+      "sha256": "88670f46b7485d1a9287ae8edb0792801e88a1b036485b2c5da44e5ab8b9426c"
+    },
+    {
+      "name": "SHIFT_RESULT.json",
+      "blob": "71173d91f6bd3537662dfe9a612a74e29f05c083",
+      "bytes": 8208,
+      "sha256": "134d363da634f9f046f005dc6fc677b2badc018b27e2e797e99def82e1566f89"
+    },
+    {
+      "name": "COVERAGE_MANIFEST.json",
+      "blob": "3f2a39b7ffb6b7bc89854014d9effb77b88d9198",
+      "bytes": 13897,
+      "sha256": "634dd525544c5884d7eab7f246b3fe072495c22e3b8eb5f1a990aedcdd461b09"
+    }
+  ],
+  "output": {
+    "blob": "d53b7f0a7710da9809fff3201a94a10f35c13d26",
+    "sha256": "a5cbe87cd7f3a3447ee812617ad9b7ed018971e30e2a95f519d63b5a8604e01a",
+    "byte_identical_twice": true,
+    "endpoint": "302940844561487529759376/1000000000000000000000000",
+    "accepted_shift": 21877,
+    "rejected_shift": 21878,
+    "minimum_positive_slack_scaled": "73243847877445349216251909474093450239040252182986765109948946393588055",
+    "scale": "10^80"
+  },
+  "controls": {
+    "modified_shift_pin_rejected": true,
+    "modified_manifest_pin_rejected": true,
+    "missing_arguments_rejected": true,
+    "next_grid_point_rejected": true
+  },
+  "transport": "GitHub connector fetched public author-owned files; local DNS failed. Lossless transport and source transcription independently checked using exact Git blob hash before execution. Initial compression attempt timed out and a malformed transport of script was rejected; corrected using exact source text. No upstream witness redistributed.",
+  "limitations": "No numerical change. Compact manifest is a summary of previous interval receipts; full fresh elementary-function and compact-driver replay still outstanding; independent native/Lean/third-party evidence still absent."
+}
