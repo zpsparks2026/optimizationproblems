@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-14",
+  "status": "LOCAL_SOURCE_MATCHED_ANALYTIC_ALLOWANCE_PASS_ONLY",
+  "physical_blob": "047483ec8440c8ce7e9f420874a43bdddf065df3",
+  "spec_blob": "d004678ec512416f44a7a30973feeaa608a63425",
+  "subset_sha256": "fa2036194ab1928733eb39c3a5f5e8b8abffb2a66e9827d07efef66173956d45",
+  "subset_match": "V8 independent SHA-256 and OS Python SHA-256 match; raw full checkout unavailable locally",
+  "ehead_script_blob": "15afb9fa144af73995e6a5a845c1dc42948e2437",
+  "ehead_script_sha256": "3889dfbb528a0c3bc8c0c5d3abcd58782ba7ca14532ce2760234cd62d052a8bb",
+  "runs": [
+    {
+      "precision": 60,
+      "seconds": 5.271436948999963,
+      "phase_upper": "4.42299826412166757689536991339146153762249132745818534123299E-22",
+      "alias_l2_upper": "2.21401908767836285342143352731856154474670495845427300658618E-18",
+      "frequency_l2_upper": "4.65264962843852214170415906614314560235901740985719474618592E-16",
+      "inner_l2_upper": "7.86479347199144550966546923367524980429402128472029444930624E-71",
+      "E_head_upper": "1.46779493685710996051616827356346457208639482748360980241035E-15"
+    },
+    {
+      "precision": 90,
+      "seconds": 7.394429820000028,
+      "phase_upper": "4.42299826412166757689536991339146153762249132745818534122549577108291327259229755130479713E-22",
+      "alias_l2_upper": "2.21401908767836285342143352731856154474670495845427300654343499467432875137493091314986341E-18",
+      "frequency_l2_upper": "4.65264962843852214170415906614314560235901740985719474610282024816934129746999132111073304E-16",
+      "inner_l2_upper": "7.86479347199144550966546923367524980429402128472029444915414281690618637817345930264553734E-71",
+      "E_head_upper": "1.46779493685710996051616827356346457208639482748360980238409534610536231111600507582131857E-15"
+    }
+  ],
+  "checks": {
+    "arithmetic_rational_enclosures": 4000,
+    "exact_factorial_ratio": 1060,
+    "precision_comparison": true,
+    "tighter_certificate_ceiling": "1.467795e-15",
+    "rejects_too_small_certificate_ceiling": "1e-15 (upper does not certify this ceiling; not a lower bound on actual error)"
+  },
+  "adaptive": {
+    "source_anchors": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "source_blob": "cb290404ada6b733af3f0400b3331622a799d74e",
+    "adapter_blob": "501574668222ea3a5b17a123e4ed90003aca6fac",
+    "stored_panel_count": 2048,
+    "stored_endpoint_exact_squared_relative_slack_floor_at_1e15": "14645868",
+    "stored_rms_approx": "827160.4539036957",
+    "stored_cap_pass": true,
+    "simulated_44_root_failures": {
+      "accepted": 2092,
+      "evaluations": 2136
+    },
+    "synthetic_controls_rejected": 7,
+    "independent_mixed_depth_cases": 20,
+    "physical_execution": false
+  },
+  "limitations": [
+    "E_head evaluates the cited Du/Peng analytic formula; does not independently establish all analytic derivation hypotheses or physical head coefficients.",
+    "No fresh M_cos, Loewner or derivative magnitudes; FLINT absent, direct raw source download unavailable.",
+    "No native receipt or independent execution admission. Render workspace contains no workflows; two existing web services, no changes.",
+    "No actual adaptive tail execution or AST parse of full patched source locally. Six exact anchor matches and independent coverage tests are not physical validation.",
+    "Initial adapter nine-field source bundle unpacking defect corrected before production.",
+    "Du source license CC BY-NC-SA 4.0; do not publicly redistribute literal source patch or upstream data without appropriate rights review. Independently authored arithmetic and abstract mathematical proof contain no upstream data."
+  ]
+}
