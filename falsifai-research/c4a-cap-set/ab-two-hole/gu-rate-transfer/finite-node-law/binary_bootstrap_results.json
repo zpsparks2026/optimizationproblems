@@ -1,0 +1,42 @@
+{
+  "scope": "ordinary finite bootstrap from binary cap; model/local proof reconstruction; no human or native certification",
+  "new_digits": false,
+  "source_geometry_required": "Lu seven-dimensional finite geometry only; no Lu numerical seed theorem",
+  "node_law": "finite Gu/Wu simultaneous law, independently reconstructed in FINITE_NODE_LAW.md",
+  "weak_rate_floors": [
+    "313456390457/1000000000000",
+    "72197/250000"
+  ],
+  "strong_rate_floors": [
+    "10661655/33554432",
+    "320731/1000000"
+  ],
+  "strict_inner_entry_dominance_checks": 12,
+  "weak_inner_certificate_count": 4,
+  "recomputed_old_matrix_entries": 12,
+  "gu_exact_inner_checks": 8,
+  "gu_exact_outer_coordinate_checks": 16,
+  "seed_chain": [
+    "2",
+    "2.2293447",
+    "2.2297185",
+    "2.2297192"
+  ],
+  "actual_seeds": [
+    "2",
+    "2.229206468135",
+    "2.2297185"
+  ],
+  "sufficient_dimensions": [
+    "82392593998400994",
+    "8587660916283936209170922600000",
+    "895079477829057541253339559650827948445400000"
+  ],
+  "negative_controls": 2,
+  "source_digests": {
+    "alternate_standalone.py": "ab5b197715bed54ed58ad65565af1e43a4c905fbb43eadd89638ea6673e17cb0",
+    "old_results.json": "34e2a25427945f1a2653c9eef19b414dec4e3eaf96826562f78a6211b789d16a",
+    "frontier_check.py": "a5d5660f23058017eb1e2a09670bb08b38046e567c734e070a5b690a353f55f6",
+    "gu_results.json": "b58b84815b1a42aa59c81d9e80e8f660f5a00b239b151deb142dbb6bc65f98bc"
+  }
+}
