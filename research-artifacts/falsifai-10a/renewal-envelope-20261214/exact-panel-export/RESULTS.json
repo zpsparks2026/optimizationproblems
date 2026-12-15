@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-15",
+  "category": "C",
+  "local_source_blob": "b06878383ddb33688e2c3eb4691688d53c2913b2",
+  "local_source_sha256": "fdb8341b578fbbc32072d832d909a1de0d0f5b531ce04087c505fb324ff90e03",
+  "integration_blob": "6af9c72340f93562f2076604d069f6eb1e829458",
+  "source_anchors": {
+    "unique_capture": 1,
+    "unique_guard": 1,
+    "ordered_parent_indices": 2048
+  },
+  "actual_local": {
+    "selftest_positive": 6,
+    "selftest_negative": [
+      "missing",
+      "duplicate",
+      "negative",
+      "parent exceed",
+      "noncanonical",
+      "bad exponent",
+      "anchor mutation",
+      "anchor mutation",
+      "anchor mutation"
+    ],
+    "synthetic_roundtrips": 2,
+    "rows_per_roundtrip": 4096,
+    "integration_negative": [
+      "summary",
+      "source_digest",
+      "missing",
+      "mode",
+      "source mutation"
+    ],
+    "physical_replay": false
+  },
+  "native_receipts": [],
+  "governor_release": false,
+  "catalogue_submission": null
+}
