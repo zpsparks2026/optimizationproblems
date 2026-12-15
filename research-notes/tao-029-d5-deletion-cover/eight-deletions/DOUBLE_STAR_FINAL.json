@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "bases": 6028880,
+    "singular": 3658592,
+    "retainedCases": 145,
+    "skippedK": 4,
+    "redundancy": 34,
+    "blocking": 18
+  },
+  "hist": {
+    "4": 28,
+    "5": 4,
+    "6": 25,
+    "7": 12,
+    "8": 24,
+    "9": 14,
+    "10": 38
+  },
+  "residual": []
+}
