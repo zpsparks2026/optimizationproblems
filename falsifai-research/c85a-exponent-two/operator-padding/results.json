@@ -1,0 +1,14 @@
+{
+  "cases": 330,
+  "singular_padding_cases": 165,
+  "padding_identities": 330,
+  "quotient_scalar_entries": 11880,
+  "wrong_order_rejected": 330,
+  "derivative_omission_rejected": 330,
+  "noncommuting_padding_rejected": 330,
+  "spectral_cubic_checks": 6,
+  "resolvent_checks": 6,
+  "matched_eigenvector_checks": 1,
+  "wrong_sign_control_rejected": 1,
+  "tradeoff_checks": 4224
+}
