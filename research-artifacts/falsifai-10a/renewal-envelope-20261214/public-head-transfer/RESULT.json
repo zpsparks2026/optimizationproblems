@@ -1,0 +1,109 @@
+{
+  "category": "C",
+  "source_commit": "ed68015ea7e61bdfcbac35adeb7af9b971d92245",
+  "cpu_blob": "cc3c48376b87887d3dc40b27882af8cf54092ef0",
+  "gpu_blob": "451c5042befaf4e5eff96d778aa75af1d9beaa5b",
+  "results": [
+    {
+      "mode": "cpu",
+      "intervals": 802,
+      "overlaps": 802,
+      "convolution_products": 643204,
+      "even_zero": 1604,
+      "midpoint_l1_error_upper": "0.000000000009069255815462",
+      "mass_C_upper": "0.115776782209666459483199",
+      "W_polynomial_lower_scaled": "1173223864365815751950929569212543312",
+      "base_scaled": "1173223864337317833232030203593058008",
+      "weight_upper_scaled": "3475676288875",
+      "pi_upper_scaled": "4175892906503776358826876457663558432",
+      "scale_bits": 120,
+      "caps": {
+        "17796685580": {
+          "cap": "828603",
+          "at_cap": "1.779668557997768419158254",
+          "next": "1.779668558001028872463591"
+        },
+        "17796685552": {
+          "cap": "827744",
+          "at_cap": "1.779668555197039034286399",
+          "next": "1.779668555200299487581474"
+        },
+        "17796685465": {
+          "cap": "825076",
+          "at_cap": "1.779668546498149685561922",
+          "next": "1.779668546501410138825124"
+        }
+      },
+      "original_C4": {
+        "rational": "847012311/1024",
+        "conditional_K_upper": "1.779668553294433993154430",
+        "passes": [
+          true,
+          true,
+          false
+        ]
+      },
+      "Gu_reported_C4": {
+        "rational": "824519",
+        "conditional_K_upper": "1.779668544682077219815386",
+        "passes": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "mode": "hull",
+      "intervals": 802,
+      "overlaps": 802,
+      "convolution_products": 643204,
+      "even_zero": 1604,
+      "midpoint_l1_error_upper": "0.000000000132938612098846",
+      "mass_C_upper": "0.115776782209666459483199",
+      "W_polynomial_lower_scaled": "1173223864365855009770808794990428129",
+      "base_scaled": "1173223864172706593994755756896109845",
+      "weight_upper_scaled": "3475676288875",
+      "pi_upper_scaled": "4175892906503776358826876457663558432",
+      "scale_bits": 120,
+      "caps": {
+        "17796685580": {
+          "cap": "828527",
+          "at_cap": "1.779668557999673876372819",
+          "next": "1.779668558002934329678163"
+        },
+        "17796685552": {
+          "cap": "827668",
+          "at_cap": "1.779668555198944491494966",
+          "next": "1.779668555202204944790048"
+        },
+        "17796685465": {
+          "cap": "824999",
+          "at_cap": "1.779668546496794689488666",
+          "next": "1.779668546500055142751862"
+        }
+      },
+      "original_C4": {
+        "rational": "847012311/1024",
+        "conditional_K_upper": "1.779668553544133900289374",
+        "passes": [
+          true,
+          true,
+          false
+        ]
+      },
+      "Gu_reported_C4": {
+        "rational": "824519",
+        "conditional_K_upper": "1.779668544931777124533582",
+        "passes": [
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  ],
+  "native_receipt": null,
+  "governor_release": false,
+  "negative_controls": 4
+}
