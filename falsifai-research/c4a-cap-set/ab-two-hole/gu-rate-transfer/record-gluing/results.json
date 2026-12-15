@@ -1,0 +1,87 @@
+{
+  "generated": {
+    "module_sha256": {
+      "SlotGeometryCert.lean": "67a0ee1a9c0487a2d05ac061e90fa07b6aa83e148e5afe886dddc84fc3a034ef",
+      "SlotGeometryData.lean": "d303a776178dea2c3ea39304f615cea129f894757772dee7b4ef8f08f9b3e888",
+      "SlotGeometryShard00.lean": "b00e890b0212f51f84ce5aa3f864c5c375a378dcf9de1ac70289286ca3569df9",
+      "SlotGeometryShard01.lean": "bf20aaa6f99ee4fdd17c01c5b5b148f58ee019cfb2455e4d8b163e5acc88e104",
+      "SlotGeometryShard02.lean": "c1843cd4501ff5cc39fcc01e08661533bdb01a288f1e9d8968c9619c06caffa7",
+      "SlotGeometryShard03.lean": "6e99fc80e6d36040c04b286d900a40f7e848259cd3576832bfed635615c0e44f",
+      "SlotGeometryShard04.lean": "379ebbdf6f3976a1ba704348e43093eab9e8df4a25f3e8f4cdcb1468eddef008",
+      "SlotGeometryShard05.lean": "a90ce6a7c9aea08ca0314dc63cc50388247d5be5491aee3fc2c216a2531d25b6",
+      "SlotGeometryShard06.lean": "1fbb562d6670d67dbdc88a751b8273c4e50f39b79ad4fbe2355c774a500c8d53",
+      "SlotGeometryShard07.lean": "b0bb8d4dec3f649cb84d5ef388edb650d5ea75c4ae4d746559d97b9c55bb5e30",
+      "SlotGeometryShard08.lean": "db9ab1a9a41e48c398d8046826eeb7327bb1b4d770d73bcd907f58f64587387e",
+      "SlotGeometryShard09.lean": "c9cb22fd2aa78d63b1a0107ddc8ebc0c33ce1a01a5bea08aa6950c073ecb8f0f",
+      "SlotGeometryShard10.lean": "14fd93a86b50369cafe96d798a66523dcea5be3bd6bb638829e9d5a22acca875",
+      "SlotGeometryShard11.lean": "15916b28f1d32de820e7fe93cbb55c17c868b0b6fe416a089fe266db9744d986",
+      "SlotGeometryShard12.lean": "a7c715f304dcaa1bdcee51a1278e256b73ec75aa24b93b1bc734ff870c07a34c",
+      "SlotGeometryShard13.lean": "2240ae548711df2bd002cef0410cc46f640e9011d95be07266e00b71de9e14fa",
+      "SlotGeometryShard14.lean": "8482c1be57d2bbea91a4d9d519d3ca72577bb0b09526d04878ff7eff2c92f160",
+      "SlotGeometryShard15.lean": "f41336a8f15d143c65e307b0aed680fd5aed7a66eb9c42f0f2b334437b47ad89",
+      "SlotGeometryShard16.lean": "d2c3ad1fd90dfe0f6ee869bea4d525c11909b826f33804594abbe6059b09dbcd",
+      "SlotGeometryShard17.lean": "06ee0d228d22847f12134b7f4b67f8fdf2de161df6dbf8f43d1b3a77458788e5",
+      "SlotGeometryShard18.lean": "2257b2274be50a63adb3ed7abd74a648c6f764fc07aa6d93cb74fd21c1704986",
+      "SlotGeometryShard19.lean": "2505d8f9f2f14f3b7647f43cef19f36ae9fccadd26b0f96eb68194e1a9867e4d",
+      "SlotGeometryShard20.lean": "a3892d93ab6f450227140b6299031ee422f6fe4b45c15c28d4c2cc9788db42ca",
+      "SlotGeometryShard21.lean": "2f1d27380ec75e0f3e0547f0c513fe4ceb718a59b21583178bd1ac37eb9a144b",
+      "SlotGeometryShard22.lean": "4802cd07c5951736f0c834cc35f981a85ddec431a3bf472e5102552297f87bd1",
+      "SlotGeometryShard23.lean": "de92454329164525325947149d916eabd405c751e5adfb598ba4cb622be98fcb",
+      "SlotGeometryShard24.lean": "ab4215cb02979528912f7da709a7813d1a187127ca01cd91f8a48f28bd98eab6",
+      "SlotGeometryShard25.lean": "c4b89680a7b291e131000661b8f9e0dee8873565dfe61b5ff337b8576d1c7a22",
+      "SlotGeometryShard26.lean": "2ab695fa9a62956494f8b9655165b8657bc7706bf96b367033512e969a4f7df1",
+      "SlotGeometryShard27.lean": "68998c0c31a1808104a176574c584f00fc1971b13a0b8b379efa292e14bd4428",
+      "SlotGeometryShard28.lean": "f1615e6e6f803ebde9d935649b1a042d6e832f16987db240a630f9767770326f",
+      "SlotGeometryShard29.lean": "a43fd71feef9112148ebe90fdf0cb5e8246df0a725dc8a0ab32c36ad07340f19",
+      "SlotGeometryShard30.lean": "8b8760309e7046727ccad48fb5eda46c1ef85233bdc4f89db7dcbef7a8a27436",
+      "SlotGeometryShard31.lean": "bc4116027ee2a916125cbba83a25f1784a72b909a0b464572acfa70b1332b1ed"
+    },
+    "point_shards": 382,
+    "shard_modules": 32,
+    "source_local_files": 34
+  },
+  "scalar": {
+    "by_mark_count": {
+      "0": 2,
+      "1": 6,
+      "2": 0,
+      "3": 1
+    },
+    "controls": {
+      "scalar_labels_injective": true
+    },
+    "independent_unordered_count_agrees": true,
+    "ordered_pairs_checked": 9,
+    "points": 3,
+    "same_layout_tags": {
+      "0:fixed": 2,
+      "3:fixed": 1
+    },
+    "zero_sum_ordered_triples": 9
+  },
+  "seven_dimensional": {
+    "by_mark_count": {
+      "0": 680,
+      "1": 15756,
+      "2": 0,
+      "3": 2198
+    },
+    "controls": {
+      "active_mislabel_detected": true,
+      "fixed_tag_encoding_injective": true,
+      "overlap_detected_by_repetition": true,
+      "reversed_mark_count_rejected": true
+    },
+    "independent_unordered_count_agrees": true,
+    "ordered_pairs_checked": 145924,
+    "points": 382,
+    "same_layout_tags": {
+      "0:fixed": 64,
+      "0:open": 616,
+      "3:open": 2198
+    },
+    "zero_sum_ordered_triples": 18634
+  },
+  "source": "Lu arXiv:2611.30110v1 Table 4",
+  "source_hash": "01e78f0c9b4f24a941c41bc731f46293926611f8ecca2dbc423c0291bac93d44"
+}
