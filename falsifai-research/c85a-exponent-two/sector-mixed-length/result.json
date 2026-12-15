@@ -1,0 +1,10 @@
+{
+  "weights": 2240,
+  "moments": 2240,
+  "jet": 2240,
+  "cheb": 128,
+  "negative": 256,
+  "sector": 14641,
+  "sectorNegative": 1,
+  "c030": 125247
+}
