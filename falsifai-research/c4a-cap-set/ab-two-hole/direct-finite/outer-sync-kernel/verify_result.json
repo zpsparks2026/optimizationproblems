@@ -1,0 +1,337 @@
+{
+  "assembly": {
+    "all_actual_layout_row_pairs": true,
+    "assembly_references": 54,
+    "definition_bytes_preserved": 1390,
+    "independently_parsed_shards": 54
+  },
+  "assembly_controls": {
+    "definition_mutation": true,
+    "missing_kernel_leaf": true,
+    "wrong_assembly_reference": true,
+    "wrong_row_in_shard_body": true
+  },
+  "global_finite_state_proof": {
+    "bad_terminal_reachable": false,
+    "closure_rounds": 1,
+    "counterexample": null,
+    "initial_states": 4,
+    "local_states": 16,
+    "reachable_states": [
+      [
+        0,
+        false
+      ],
+      [
+        2,
+        false
+      ],
+      [
+        2,
+        true
+      ],
+      [
+        3,
+        false
+      ]
+    ],
+    "transition_checks": 10
+  },
+  "global_negative_controls": {
+    "complement": {
+      "bad_terminal_reachable": true,
+      "closure_rounds": 2,
+      "counterexample": [
+        [
+          0,
+          2,
+          false
+        ],
+        [
+          2,
+          0,
+          false
+        ]
+      ],
+      "initial_states": 4,
+      "local_states": 16,
+      "reachable_states": [
+        [
+          0,
+          false
+        ],
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          3,
+          true
+        ]
+      ],
+      "transition_checks": 53
+    },
+    "equal_left": {
+      "bad_terminal_reachable": true,
+      "closure_rounds": 2,
+      "counterexample": [
+        [
+          0,
+          2,
+          false
+        ],
+        [
+          1,
+          0,
+          true
+        ]
+      ],
+      "initial_states": 4,
+      "local_states": 19,
+      "reachable_states": [
+        [
+          0,
+          false
+        ],
+        [
+          0,
+          true
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          3,
+          true
+        ]
+      ],
+      "transition_checks": 40
+    },
+    "equal_right": {
+      "bad_terminal_reachable": true,
+      "closure_rounds": 2,
+      "counterexample": [
+        [
+          0,
+          1,
+          true
+        ],
+        [
+          2,
+          0,
+          false
+        ]
+      ],
+      "initial_states": 5,
+      "local_states": 19,
+      "reachable_states": [
+        [
+          0,
+          false
+        ],
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          false
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          3,
+          true
+        ]
+      ],
+      "transition_checks": 58
+    },
+    "left": {
+      "bad_terminal_reachable": true,
+      "closure_rounds": 1,
+      "counterexample": [
+        [
+          2,
+          0,
+          false
+        ]
+      ],
+      "initial_states": 7,
+      "local_states": 16,
+      "reachable_states": [
+        [
+          0,
+          false
+        ],
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          3,
+          true
+        ]
+      ],
+      "transition_checks": 25
+    },
+    "local": {
+      "bad_terminal_reachable": true,
+      "closure_rounds": 1,
+      "counterexample": [
+        [
+          0,
+          0,
+          false
+        ]
+      ],
+      "initial_states": 7,
+      "local_states": 25,
+      "reachable_states": [
+        [
+          0,
+          false
+        ],
+        [
+          0,
+          true
+        ],
+        [
+          1,
+          true
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          false
+        ],
+        [
+          3,
+          true
+        ]
+      ],
+      "transition_checks": 43
+    },
+    "right": {
+      "bad_terminal_reachable": true,
+      "closure_rounds": 1,
+      "counterexample": [
+        [
+          0,
+          2,
+          false
+        ]
+      ],
+      "initial_states": 4,
+      "local_states": 16,
+      "reachable_states": [
+        [
+          0,
+          false
+        ],
+        [
+          2,
+          false
+        ],
+        [
+          2,
+          true
+        ],
+        [
+          3,
+          false
+        ]
+      ],
+      "transition_checks": 10
+    }
+  },
+  "lean_compiled": false,
+  "macro_root_classes": [
+    {
+      "all_rows_diagonal": true,
+      "constant_rank_count_walks": 134217728,
+      "root_count": 0
+    },
+    {
+      "admission_impossible": true,
+      "aggregate_relevant_score_upper": 0,
+      "blockers_possible": false,
+      "constant_rank_count_walks": 1,
+      "root_count": 1
+    },
+    {
+      "admission_impossible": true,
+      "aggregate_relevant_score_upper": 0,
+      "blockers_possible": false,
+      "constant_rank_count_walks": 1,
+      "root_count": 2
+    },
+    {
+      "all_rows_diagonal": true,
+      "constant_rank_count_walks": 134217728,
+      "root_count": 3
+    }
+  ],
+  "scope": "conditional local-law interface; not a Lean receipt or finite cap bound"
+}
