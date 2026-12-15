@@ -1,0 +1,6 @@
+{
+  "scope": "independent bottom-up reconstruction of seven finite calls per template, not a capacity certificate",
+  "templates": 12,
+  "finite_calls": 84,
+  "controls_rejected": 12
+}
