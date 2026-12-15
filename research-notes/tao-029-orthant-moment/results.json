@@ -1,0 +1,77 @@
+{
+  "rows": [
+    {
+      "D": 4,
+      "vectors": 10,
+      "checks": 55,
+      "small": 5,
+      "compatible": 46,
+      "minCompatibleHeightNumerator": 8,
+      "denominator": 16
+    },
+    {
+      "D": 8,
+      "vectors": 26,
+      "checks": 351,
+      "small": 5,
+      "compatible": 338,
+      "minCompatibleHeightNumerator": 32,
+      "denominator": 64
+    },
+    {
+      "D": 12,
+      "vectors": 88,
+      "checks": 3916,
+      "small": 17,
+      "compatible": 3865,
+      "minCompatibleHeightNumerator": 72,
+      "denominator": 144
+    },
+    {
+      "D": 16,
+      "vectors": 142,
+      "checks": 10153,
+      "small": 5,
+      "compatible": 10076,
+      "minCompatibleHeightNumerator": 128,
+      "denominator": 256
+    },
+    {
+      "D": 20,
+      "vectors": 356,
+      "checks": 63546,
+      "small": 142,
+      "compatible": 63043,
+      "minCompatibleHeightNumerator": 164,
+      "denominator": 400
+    },
+    {
+      "D": 24,
+      "vectors": 500,
+      "checks": 125250,
+      "small": 17,
+      "compatible": 124955,
+      "minCompatibleHeightNumerator": 288,
+      "denominator": 576
+    },
+    {
+      "D": 32,
+      "vectors": 1042,
+      "checks": 543403,
+      "small": 45,
+      "compatible": 542826,
+      "minCompatibleHeightNumerator": 512,
+      "denominator": 1024
+    }
+  ],
+  "total": 746674,
+  "eligible": 236,
+  "compatible": 745149,
+  "scalar": 22801,
+  "aggregate": 4500,
+  "sharp": {
+    "sum": "3/8",
+    "dot": "1/2"
+  },
+  "normalMoment43": "15/2"
+}
