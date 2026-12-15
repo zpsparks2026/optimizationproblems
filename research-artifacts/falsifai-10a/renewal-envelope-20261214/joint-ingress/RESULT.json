@@ -1,0 +1,99 @@
+{
+  "tests": [
+    {
+      "rms": "824519",
+      "target": 0,
+      "max": "6605085"
+    },
+    {
+      "rms": "824519",
+      "target": 1,
+      "max": "5216412"
+    },
+    {
+      "rms": "824519",
+      "target": 2,
+      "max": "901607"
+    },
+    {
+      "rms": "825000",
+      "target": 0,
+      "max": "5827290"
+    },
+    {
+      "rms": "825000",
+      "target": 1,
+      "max": "4438617"
+    },
+    {
+      "rms": "825000",
+      "target": 2,
+      "max": "123812"
+    },
+    {
+      "rms": "825076",
+      "target": 0,
+      "max": "5704395"
+    },
+    {
+      "rms": "825076",
+      "target": 1,
+      "max": "4315722"
+    },
+    {
+      "rms": "825076",
+      "target": 2,
+      "max": "917"
+    },
+    {
+      "rms": "827160",
+      "target": 0,
+      "max": "2334490"
+    },
+    {
+      "rms": "827160",
+      "target": 1,
+      "max": "945818"
+    },
+    {
+      "rms": "827160",
+      "target": 2,
+      "max": null
+    },
+    {
+      "rms": "827744",
+      "target": 0,
+      "max": "1390141"
+    },
+    {
+      "rms": "827744",
+      "target": 1,
+      "max": "1468"
+    },
+    {
+      "rms": "827744",
+      "target": 2,
+      "max": null
+    },
+    {
+      "rms": "828603",
+      "target": 0,
+      "max": "1106"
+    },
+    {
+      "rms": "828603",
+      "target": 1,
+      "max": null
+    },
+    {
+      "rms": "828603",
+      "target": 2,
+      "max": null
+    }
+  ],
+  "malformed_rejected": 6,
+  "negative_gap_rejected": true,
+  "physical_replay": false,
+  "previous_conservative_unit_factor_commit": "8d65bef961a954295ad9d989b5f353014e1c3e4a",
+  "all_original_caps_match": true
+}
