@@ -1,0 +1,35 @@
+{
+  "source_blob": "57f231d7846da6195f0bce23b5779efb80757313",
+  "source_sha256": "735c11d69be4a5001eb8c19f93e4216a599132d0a6e5321cf35bf6804d481b52",
+  "summary": [
+    {
+      "rank": 0,
+      "spaces": 1,
+      "vertices": 127,
+      "unorderedPairs": 8001,
+      "selectedArcs": 6336,
+      "cycleIntersectionTests": 6336,
+      "cycles": 0
+    },
+    {
+      "rank": 1,
+      "spaces": 127,
+      "vertices": 8001,
+      "unorderedPairs": 248031,
+      "selectedArcs": 182112,
+      "cycleIntersectionTests": 182112,
+      "cycles": 0
+    },
+    {
+      "rank": 2,
+      "spaces": 2667,
+      "vertices": 82677,
+      "unorderedPairs": 1240155,
+      "selectedArcs": 894124,
+      "cycleIntersectionTests": 894124,
+      "cycles": 0
+    }
+  ],
+  "unique_profiles": 26416,
+  "all_transitions_control": "('cyclic witness', [0], 1, 2, 3)"
+}

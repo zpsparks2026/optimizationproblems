@@ -1,0 +1,50 @@
+{
+  "edgeCount": 114,
+  "profileChecks": 26416,
+  "summary": [
+    {
+      "rank": 0,
+      "spaces": 1,
+      "vertices": 127,
+      "unorderedPairs": 8001,
+      "selectedArcs": 6336,
+      "cycleIntersectionTests": 6336,
+      "cycles": 0
+    },
+    {
+      "rank": 1,
+      "spaces": 127,
+      "vertices": 8001,
+      "unorderedPairs": 248031,
+      "selectedArcs": 182112,
+      "cycleIntersectionTests": 182112,
+      "cycles": 0
+    },
+    {
+      "rank": 2,
+      "spaces": 2667,
+      "vertices": 82677,
+      "unorderedPairs": 1240155,
+      "selectedArcs": 894124,
+      "cycleIntersectionTests": 894124,
+      "cycles": 0
+    }
+  ],
+  "quotientCases": 21,
+  "controls": {
+    "allExtensionsCycle": {
+      "K": [
+        0
+      ],
+      "a": 1,
+      "b": 2,
+      "c": 3
+    },
+    "threeLineZeroSum": [
+      1,
+      2,
+      3
+    ]
+  },
+  "sourceCycle": null
+}
