@@ -1,0 +1,42 @@
+{
+  "coefficient_sha256": "37090f8247575b546dca8797f7fb46271ae8fb1e16283401ce63dd9c0571c840",
+  "cycle_count": 3,
+  "cycle_exponent_sum": 294517083,
+  "finite_macro_count": "100000*(E+2)",
+  "finite_width": "994*100000*(E+2)",
+  "four_matrix_lower_witnesses": [
+    518686534612,
+    321898529998,
+    775477272549,
+    481448960372
+  ],
+  "four_rate_witnesses": [
+    "10078330938906928591568",
+    "10078187380532472761307",
+    "10078150719478091149006",
+    "10078369277386373585950"
+  ],
+  "initial_vector_margins": [
+    "37363069224",
+    "17921709538109116849804"
+  ],
+  "matrix_slack": "29397471428544029238",
+  "negative_controls": [
+    "lowered upper ratio 249",
+    "lowered upper ratio 637",
+    "lowered upper ratio 141",
+    "lowered upper ratio 181",
+    "overstated grid entry 0",
+    "overstated grid entry 1",
+    "overstated grid entry 2",
+    "overstated grid entry 3",
+    "changed coefficient bytes",
+    "overstated target"
+  ],
+  "scope": "one-row exact certificate consumer; source law, physical fibers and trace semantics still require complete review",
+  "seed_floor": "2229/1000",
+  "source_or_human_or_native_verification_claimed": false,
+  "source_price_row": "Gu row with seed 2.229; target here is not Gu original row target",
+  "target": "4459437/2000000",
+  "uniform_loss_E_per_seed_dimension": 13099742869976353
+}
