@@ -1,0 +1,218 @@
+[
+  {
+    "p": 1009,
+    "omega": 374,
+    "centers": [
+      "0,0,0",
+      "0,1,0",
+      "0,2,0",
+      "1,0,0",
+      "1,1,0",
+      "1,2,0",
+      "1,2,1"
+    ],
+    "support": [
+      "0,0,0",
+      "0,0,1",
+      "0,0,2",
+      "0,1,1",
+      "0,1,3",
+      "0,2,0",
+      "1,1,0",
+      "1,2,0",
+      "1,2,1"
+    ],
+    "degree": 324,
+    "root_t2": 1007,
+    "root_t4": 2,
+    "checks": {
+      "rootChecks": 3423,
+      "matchChecks": 1141,
+      "eigenChecks": 11700,
+      "inverseChecks": 8775,
+      "parityChecks": 1461
+    },
+    "ranks": [
+      {
+        "R": 2,
+        "columns": 6,
+        "rank": 6,
+        "augmented_rank": 7,
+        "rows": 10,
+        "positive_control": true
+      },
+      {
+        "R": 3,
+        "columns": 9,
+        "rank": 9,
+        "augmented_rank": 10,
+        "rows": 13,
+        "positive_control": true
+      },
+      {
+        "R": 4,
+        "columns": 15,
+        "rank": 15,
+        "augmented_rank": 16,
+        "rows": 19,
+        "positive_control": true
+      },
+      {
+        "R": 6,
+        "columns": 24,
+        "rank": 24,
+        "augmented_rank": 25,
+        "rows": 28,
+        "positive_control": true
+      },
+      {
+        "R": 8,
+        "columns": 33,
+        "rank": 33,
+        "augmented_rank": 34,
+        "rows": 37,
+        "positive_control": true
+      },
+      {
+        "R": 12,
+        "columns": 51,
+        "rank": 51,
+        "augmented_rank": 52,
+        "rows": 55,
+        "positive_control": true
+      },
+      {
+        "R": 16,
+        "columns": 69,
+        "rank": 69,
+        "augmented_rank": 70,
+        "rows": 73,
+        "positive_control": true
+      },
+      {
+        "R": 20,
+        "columns": 87,
+        "rank": 87,
+        "augmented_rank": 88,
+        "rows": 91,
+        "positive_control": true
+      },
+      {
+        "R": 32,
+        "columns": 141,
+        "rank": 141,
+        "augmented_rank": 142,
+        "rows": 145,
+        "positive_control": true
+      }
+    ]
+  },
+  {
+    "p": 1093,
+    "omega": 151,
+    "centers": [
+      "0,0,0",
+      "0,1,0",
+      "0,2,0",
+      "1,0,0",
+      "1,1,0",
+      "1,2,0",
+      "1,2,1"
+    ],
+    "support": [
+      "0,0,0",
+      "0,0,1",
+      "0,0,2",
+      "0,1,1",
+      "0,1,3",
+      "0,2,0",
+      "1,1,0",
+      "1,2,0",
+      "1,2,1"
+    ],
+    "degree": 324,
+    "root_t2": 1091,
+    "root_t4": 2,
+    "checks": {
+      "rootChecks": 3423,
+      "matchChecks": 1141,
+      "eigenChecks": 11700,
+      "inverseChecks": 8775,
+      "parityChecks": 1461
+    },
+    "ranks": [
+      {
+        "R": 2,
+        "columns": 6,
+        "rank": 6,
+        "augmented_rank": 7,
+        "rows": 10,
+        "positive_control": true
+      },
+      {
+        "R": 3,
+        "columns": 9,
+        "rank": 9,
+        "augmented_rank": 10,
+        "rows": 13,
+        "positive_control": true
+      },
+      {
+        "R": 4,
+        "columns": 15,
+        "rank": 15,
+        "augmented_rank": 16,
+        "rows": 19,
+        "positive_control": true
+      },
+      {
+        "R": 6,
+        "columns": 24,
+        "rank": 24,
+        "augmented_rank": 25,
+        "rows": 28,
+        "positive_control": true
+      },
+      {
+        "R": 8,
+        "columns": 33,
+        "rank": 33,
+        "augmented_rank": 34,
+        "rows": 37,
+        "positive_control": true
+      },
+      {
+        "R": 12,
+        "columns": 51,
+        "rank": 51,
+        "augmented_rank": 52,
+        "rows": 55,
+        "positive_control": true
+      },
+      {
+        "R": 16,
+        "columns": 69,
+        "rank": 69,
+        "augmented_rank": 70,
+        "rows": 73,
+        "positive_control": true
+      },
+      {
+        "R": 20,
+        "columns": 87,
+        "rank": 87,
+        "augmented_rank": 88,
+        "rows": 91,
+        "positive_control": true
+      },
+      {
+        "R": 32,
+        "columns": 141,
+        "rank": 141,
+        "augmented_rank": 142,
+        "rows": 145,
+        "positive_control": true
+      }
+    ]
+  }
+]
