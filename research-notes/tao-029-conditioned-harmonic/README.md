@@ -1,0 +1,20 @@
+# Conditioned harmonic determinant and polynomial matching rows — Tao 29
+2026-12-15. Zach Sparks, falsIF.ai research workflow; GPT-6.2 derivation and exact local replay. Method note, no new unrestricted bound or priority claim. Native admission/execution pending.
+
+## Exact polynomial localizer
+For a spherical code C of size N>=4, let P_k be the normalized Gegenbauer kernel on S^4, with P_k(1)=1. By the spherical addition formula (Delsarte–Goethals–Seidel 1977), write P_k(x·y)=<phi(x),phi(y)> for unit feature vectors. Fix an unordered anchor pair a,b, let R=C minus {a,b}, m=N-2, h=m-1, p=P_k(a·b), and S=sum_{x in R} phi(x). Let A=<phi(a),S>, B=<phi(b),S>, H=||S||². The determinant of the Gram matrix of phi(a),phi(b),S is nonnegative:
+D=(1-p²)H-A²-B²+2pAB>=0.
+This holds at singular p=+/-1 by PSD, with no division and no rank assumption.
+For residual distinct x,y, write c=P_k(x·y), u=P_k(a·x), v=P_k(b·x), s=P_k(a·y), t=P_k(b·y). Define
+F=(1-p²)(c+1/h)-us-vt+p(ut+vs) - (u²+v²+s²+t²-2p(uv+st))/(2h).
+Then sum over ordered distinct x,y in R of F equals D exactly: the constant produces m, the pair products produce the off-diagonal square/cross terms, and the last correction supplies the diagonal terms. F is symmetric in a,b and x,y. For any polynomial q>=0 on [-1,1/2], sum over unordered four-subsets U of C of G(U)>=0, where G(U)=sum over the six choices of unordered anchor pair in U of q(a·b) F(a,b,x,y). In fact this total equals (1/2)sum over anchors qD. Choose q(t)=(1+t)^i(1-2t)^j. Total degree <=3k+i+j; 441 rows with k=1..6, i+j<=20-3k. k=1,i=0,j=1 is degree four. Do not require G or F to be pointwise nonnegative; only their summed value is. No assumption of antipodes.
+For a normalized measure on unordered quartets, the exact expectation of G must be nonnegative. The scaling is not a count or a sum over ordered quadruples. In fixed-43 residual verification, if the existing quartet residual F0 satisfies F0(U)>=L+sum alpha_i G_i(U) with alpha_i>=0 everywhere, the summed lower bound F0>=binom(43,4)L follows. A fixed-N transfer then applies only if the actual PSD kernel, residual and objective are fully bound. This is a classical Gram-positivity specialization; it may be redundant in a full sufficiently rich four-point cone. No strict containment of current full cone asserted. See Musin, arXiv:2309.13854v4, and Leijenhorst thesis DOI 10.4233/uuid:91af805a-376c-4ef8-aec5-e6ce08ae20a7 for related multipoint methods.
+
+## Polynomial-only outer relaxation of matching counts
+For t in [-1,1/2], u=(1-2t)/3. Let B_{l,j}(u)=sum_{k=j}^l binom(l,k)u^k(1-u)^{l-k}, 1<=j<=l. B>=0 and B'=l binom(l-1,j-1)u^{j-1}(1-u)^{l-j}>=0. For threshold a in (0,1), q_a(t)=B(u)/B((1+2a)/3) is a polynomial with positive denominator and q_a(t)>=1{t<-a}. Thus sum over unordered quartets and their six ordered disjoint-edge assignments of q_a(t_e) q_b(t_f)>=D_ab>=L_ab using the prior exact disjoint-edge table aa288c2d343b3e37c148fdc579c31db7d30af8b3. This is a necessary polynomial row, not an equivalence to the indicator partition. For l<=10 the degree is <=20. The weights of the two threshold factors use the same l,j here, but can differ in general. This relaxation need not be tight.
+
+
+## Conditional complement counts
+For each anchor in a hypothetical 43-code, its complement is a 41-code with at least 16,11,3 pairs strictly below -.60,-.65,-.70 respectively, by the prior exact table. For nonnegative w of the anchor dot, sum over all quartets and their six anchor assignments of w(a·b)(1{t_xy<-b0}-L/820)>=0. First sum over the 820 unordered complement pairs. Six half-open anchor bins with endpoints -1,-.73,-.72,-.70,-.65,-.60,.5 (last closed at .5) give 18 aggregate rows. Preserve strict threshold semantics. Not pointwise inequalities.
+
+Run node verify.js for exact generated D5 regression, not a 43-code witness. No new bound, novelty claim, independent or native certification.
