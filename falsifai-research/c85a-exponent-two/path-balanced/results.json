@@ -1,0 +1,8 @@
+{
+  "segment_checks": 152096,
+  "opposite_gap_checks": 73696,
+  "first_edge_checks": 6960,
+  "weighted_row_column_checks": 4800,
+  "scalar_checks": 50000,
+  "nonalternating_negative_rejected": 46
+}
