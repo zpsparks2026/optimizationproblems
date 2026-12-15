@@ -1,0 +1,6 @@
+{
+  "source_blob": "3c766ab878b0c018ba208a490dcb6fc2d46c14a4",
+  "input_mass_identities": 12,
+  "greedy_non_decrease_checks": 10,
+  "scope": "exact implementation unit controls only; no real production lift or competitive cap enumeration"
+}
