@@ -1,0 +1,32 @@
+{
+  "tests": 786,
+  "eligible": 160,
+  "patterns": 30,
+  "mean": 14,
+  "poly": 16,
+  "closed": 19,
+  "normalizedClosed": 1028,
+  "remain": 157,
+  "remainingMasks": 10482,
+  "closedIndices": [
+    21,
+    24,
+    40,
+    67,
+    78,
+    79,
+    103,
+    104,
+    116,
+    123,
+    124,
+    131,
+    132,
+    133,
+    152,
+    153,
+    156,
+    167,
+    175
+  ]
+}
