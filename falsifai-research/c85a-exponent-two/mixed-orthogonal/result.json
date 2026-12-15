@@ -1,0 +1,10 @@
+{
+  "normal_order_word_checks": 23368,
+  "orthogonal_domain_checks": 23368,
+  "range_prefix_checks": 21114,
+  "lower_norm_witness_checks": 184,
+  "exact_squared_profile_checks": 171520,
+  "omitted_term_negative_rejections": 2160,
+  "c030_scalar_checks": 125247,
+  "scope": "exact finite Fock word actions and integer inequalities; not independent or native certification"
+}
