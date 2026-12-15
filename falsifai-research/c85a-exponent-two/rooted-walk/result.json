@@ -1,0 +1,6 @@
+{
+  "polynomial_cases": 144,
+  "coefficients": 1704,
+  "derivative_omission_rejected": 144,
+  "scalar_controls": 20001
+}
