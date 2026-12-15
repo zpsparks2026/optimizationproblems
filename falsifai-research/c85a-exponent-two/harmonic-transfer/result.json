@@ -1,0 +1,9 @@
+{
+  "harmonic_dyadic": 24589,
+  "static_rational": 10240,
+  "differential_rational": 8192,
+  "coefficient_bounds": 4096,
+  "transfer_rational": 65536,
+  "negative_controls": 2033,
+  "scope": "Finite exact rational/integer controls for scalar inequalities only; not proof of complex operator norms or a native receipt."
+}
