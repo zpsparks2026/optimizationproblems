@@ -1,0 +1,32 @@
+{
+  "classification": "CONDITIONAL_ONLY_NO_AUTHENTICATION",
+  "reported_width": "1.290e-11",
+  "conservative_width": "1291/100000000000000",
+  "additional_error_numerator": 12910,
+  "additional_error_denominator": 1000000000000000,
+  "strongest_budget_numerator": 2020713,
+  "remaining_budget_numerator": 2007803,
+  "targets": [
+    {
+      "numerator": 17796685580,
+      "denominator": 10000000000,
+      "passes": true
+    },
+    {
+      "numerator": 17796685552,
+      "denominator": 10000000000,
+      "passes": true
+    },
+    {
+      "numerator": 17796685465,
+      "denominator": 10000000000,
+      "passes": true
+    }
+  ],
+  "controls": {
+    "integer_cases": 169884,
+    "sharp_cases": 11154,
+    "disjoint_pairs": 2706,
+    "malformed_log_rejections": 7
+  }
+}
