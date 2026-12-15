@@ -1,0 +1,10 @@
+{
+  "cases": 600,
+  "compression_entries": 5800,
+  "gram_entries": 11600,
+  "mobius_entries": 11550,
+  "polynomial_entries": 11600,
+  "negative_missing_leakage": 600,
+  "negative_mobius_order": 598,
+  "negative_polynomial_order": 600
+}
