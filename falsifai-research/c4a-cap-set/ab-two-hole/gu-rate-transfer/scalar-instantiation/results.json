@@ -1,0 +1,386 @@
+{
+  "scope": "restricted actual-arity scalar forest tests, deterministic matrices, not random-rate evidence or competitive witness",
+  "sourceBlob": "57f231d7846da6195f0bce23b5779efb80757313",
+  "ruleBlob": "0b0bc14710e711df0da8d5b98d786ec6261d75a7",
+  "run": [
+    {
+      "name": "star-chain",
+      "arity": [
+        252,
+        252
+      ],
+      "physicalFreshLeaves": 502,
+      "freeLeaves": 4,
+      "weights": [
+        "s",
+        "s",
+        "s",
+        "s"
+      ],
+      "commonDenominator": "3748096",
+      "fixedLeafFactorPowerOfTwo": 498,
+      "translateCount": 54,
+      "pairTests": 72,
+      "pointwiseIncidencesChecked": 17,
+      "signedSumChecks": 127,
+      "records": [
+        {
+          "trial": 0,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 1,
+          "pretranslateWords": 1,
+          "pretranslateMass": "234256",
+          "sumTranslatedMass": "937024",
+          "bestMass": "234256"
+        },
+        {
+          "trial": 2,
+          "pretranslateWords": 8,
+          "pretranslateMass": "15488",
+          "sumTranslatedMass": "61952",
+          "bestMass": "15488"
+        },
+        {
+          "trial": 3,
+          "pretranslateWords": 2,
+          "pretranslateMass": "3872",
+          "sumTranslatedMass": "15488",
+          "bestMass": "3872"
+        },
+        {
+          "trial": 4,
+          "pretranslateWords": 2,
+          "pretranslateMass": "3872",
+          "sumTranslatedMass": "15488",
+          "bestMass": "3872"
+        },
+        {
+          "trial": 5,
+          "pretranslateWords": 4,
+          "pretranslateMass": "937024",
+          "sumTranslatedMass": "3748096",
+          "bestMass": "937024"
+        }
+      ],
+      "best": {
+        "mass": "937024",
+        "cap": [
+          40,
+          41,
+          49,
+          50
+        ],
+        "trial": 5,
+        "tr": [
+          1,
+          2
+        ]
+      },
+      "unrestrictedLineRejected": true
+    },
+    {
+      "name": "side-chain",
+      "arity": [
+        641,
+        641
+      ],
+      "physicalFreshLeaves": 1280,
+      "freeLeaves": 4,
+      "weights": [
+        "v",
+        "v",
+        "v",
+        "v"
+      ],
+      "commonDenominator": "62239306076629208438622778574795829070464502827814159299056783708756184437134077999780028487690256",
+      "fixedLeafFactorPowerOfTwo": 1276,
+      "translateCount": 9,
+      "pairTests": 16,
+      "pointwiseIncidencesChecked": 4,
+      "signedSumChecks": 22,
+      "records": [
+        {
+          "trial": 0,
+          "pretranslateWords": 4,
+          "pretranslateMass": "15559826519157302109655694643698957267616125706953539824764195927189046109283519499945007121922564",
+          "sumTranslatedMass": "62239306076629208438622778574795829070464502827814159299056783708756184437134077999780028487690256",
+          "bestMass": "15559826519157302109655694643698957267616125706953539824764195927189046109283519499945007121922564"
+        }
+      ],
+      "best": {
+        "mass": "15559826519157302109655694643698957267616125706953539824764195927189046109283519499945007121922564",
+        "cap": [
+          41,
+          44,
+          77,
+          80
+        ],
+        "trial": 0,
+        "tr": [
+          0,
+          0
+        ]
+      },
+      "unrestrictedLineRejected": true
+    },
+    {
+      "name": "first-ray",
+      "arity": [
+        144,
+        144
+      ],
+      "physicalFreshLeaves": 286,
+      "freeLeaves": 4,
+      "weights": [
+        "x",
+        "y",
+        "x",
+        "y"
+      ],
+      "commonDenominator": "732973359774792029942088966798501874610385680730015027747227346359105071215853281678009209327616",
+      "fixedLeafFactorPowerOfTwo": 282,
+      "translateCount": 9,
+      "pairTests": 94,
+      "pointwiseIncidencesChecked": 11,
+      "signedSumChecks": 58,
+      "records": [
+        {
+          "trial": 0,
+          "pretranslateWords": 11,
+          "pretranslateMass": "414405513344270809562820553835358898254459413690005783965351062326996602558917470943880180246784",
+          "sumTranslatedMass": "1657622053377083238251282215341435593017837654760023135861404249307986410235669883775520720987136",
+          "bestMass": "274865009915547011228283362549438202978894630273755635405210254884664401705944980629253453497856"
+        }
+      ],
+      "best": {
+        "mass": "274865009915547011228283362549438202978894630273755635405210254884664401705944980629253453497856",
+        "cap": [
+          50,
+          52,
+          68,
+          70,
+          77,
+          79
+        ],
+        "trial": 0,
+        "tr": [
+          1,
+          0
+        ]
+      },
+      "unrestrictedLineRejected": true
+    },
+    {
+      "name": "second-ray",
+      "arity": [
+        183,
+        183,
+        183,
+        182
+      ],
+      "physicalFreshLeaves": 727,
+      "freeLeaves": 4,
+      "weights": [
+        "x",
+        "x",
+        "x",
+        "y"
+      ],
+      "commonDenominator": "612819151006847360215964481623750096031814693509085404976314335905666161852877645286067135356192486506608191527026384008074309624824500948736",
+      "fixedLeafFactorPowerOfTwo": 723,
+      "translateCount": 1944,
+      "pairTests": 0,
+      "pointwiseIncidencesChecked": 1,
+      "signedSumChecks": 712,
+      "records": [
+        {
+          "trial": 0,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 1,
+          "pretranslateWords": 1,
+          "pretranslateMass": "991957837459671247915428706709999540517117445553273334368489687515185600000000000000000000000000000000000000000000000000000000000000000000",
+          "sumTranslatedMass": "15871325399354739966646859307359992648273879128852373349895835000242969600000000000000000000000000000000000000000000000000000000000000000000",
+          "bestMass": "991957837459671247915428706709999540517117445553273334368489687515185600000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        {
+          "trial": 2,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 3,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 4,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 5,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 6,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 7,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 8,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 9,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 10,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 11,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 12,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 13,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 14,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 15,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 16,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 17,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 18,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 19,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 20,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 21,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 22,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        },
+        {
+          "trial": 23,
+          "pretranslateWords": 0,
+          "pretranslateMass": "0",
+          "sumTranslatedMass": "0",
+          "bestMass": "0"
+        }
+      ],
+      "best": {
+        "mass": "991957837459671247915428706709999540517117445553273334368489687515185600000000000000000000000000000000000000000000000000000000000000000000",
+        "cap": [
+          20
+        ],
+        "trial": 1,
+        "tr": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "unrestrictedLineRejected": true
+    }
+  ]
+}
