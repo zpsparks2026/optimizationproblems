@@ -1,0 +1,41 @@
+{
+  "stats": [
+    {
+      "block": 0,
+      "states": 16,
+      "mass": 16
+    },
+    {
+      "block": 1,
+      "states": 272,
+      "mass": 4096
+    },
+    {
+      "block": 2,
+      "states": 1419,
+      "mass": 1048576
+    },
+    {
+      "block": 3,
+      "states": 2311,
+      "mass": 16777216
+    },
+    {
+      "block": 4,
+      "states": 3518,
+      "mass": 268435456
+    }
+  ],
+  "kernelTransitionCache": 133,
+  "profilePairs": 619,
+  "selected": 114,
+  "total": 90979456,
+  "removedFirstEdge": 90979392,
+  "planes": 14,
+  "shift": "72785/65536",
+  "eta": "10661655/33554432",
+  "strictNozeroSlackLower": "224073/1000000000000",
+  "nozeroFiniteCutoffBound": "2^-135",
+  "onezeroSlackCoefficient": "8564503/33554432",
+  "status": "finite window count and probability constants, not universal node recovery or capacity certification"
+}
