@@ -1,0 +1,19 @@
+{
+  "arity": 131,
+  "rows": 273,
+  "matrices": 2,
+  "ranks": [
+    131,
+    131
+  ],
+  "acceptedNozero": 34,
+  "acceptedOne": 98,
+  "mixed_admitted_pairs": 17,
+  "swapChecks": 34,
+  "three_onezero_cycles_checked": 230,
+  "two_edges_admitted": 60,
+  "claim": "implementation controls only, not proof",
+  "source_blob": "57f231d7846da6195f0bce23b5779efb80757313",
+  "implementation_blob": "a45c8422176a2aca4ed54d19a4a530106358a2e8",
+  "first_control": "INVALID: xorshift bitstream is linear, columns have rank at most 32; empty maps caused zero coverage. No evidence claimed."
+}
