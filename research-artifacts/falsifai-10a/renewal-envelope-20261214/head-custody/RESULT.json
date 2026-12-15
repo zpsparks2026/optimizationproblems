@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-15",
+  "category": "C",
+  "source_pins": [
+    "cc3c48376b87887d3dc40b27882af8cf54092ef0",
+    "451c5042befaf4e5eff96d778aa75af1d9beaa5b"
+  ],
+  "endpoint_strings": 6416,
+  "rows": 1604,
+  "overlaps": 1604,
+  "cpu_inside_cuda": 1604,
+  "cuda_inside_cpu": 802,
+  "cpu_width": "183905796430281936583/2^103",
+  "cuda_width": "172561588346274043764929/2^109",
+  "extension": "80419679431526408325633/2^109",
+  "extension_ceil_1e15": 123907,
+  "remaining_1e15": 1896806,
+  "conditional_gates": [
+    1.779668558,
+    1.7796685552,
+    1.7796685465
+  ],
+  "physical_execution": false,
+  "native_receipt": false,
+  "catalogue_submission": false
+}
