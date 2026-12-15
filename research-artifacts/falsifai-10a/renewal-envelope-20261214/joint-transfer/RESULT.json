@@ -1,0 +1,26 @@
+{
+  "scope": "conditional joint head-cancellation gate only; no derivative proof or native receipt",
+  "date_utc": "2026-12-15",
+  "input_head_sha256": "f8f401468de57dd9063cddaa1ee5fd7146efb0e98b17be4e6a2a92c10513b8bc",
+  "input_low_sha256": "749aa92e1315e2e1799a8c84c9ad77f620d28ef3e52db7dd8654c834ef5e7ae2",
+  "local_result_sha256": "3ed0ce40074fd10054bc36d58e9a04502ac1133b24b5d93fa2aa1dc4449734eb",
+  "independent_result_sha256": "185887cd2d58b5a096cd5a069a8558bebe7df5a302ca13517cbb866cf3165c03",
+  "replay_sha256": "de6e1d7ceb71894feaaf1bb21c5298c895d23040a2894278d4c910b80bc33348",
+  "replay_git_blob": "6c039c7ea2052037f6654bacc0a0276b2e63a17d",
+  "shifts_independently_equal": 801,
+  "direct_moment_and_asin_checks": 20,
+  "rational_stress_cases": 10000,
+  "negative_shift_rejected": true,
+  "adverse_cap_rejected": true,
+  "joint_gain_lower": "1.758094041398711490432979963e-9",
+  "tail_weight_ratio_upper": "0.9999963729273783004883322576",
+  "conditional_caps": {
+    "1.7796685580": 828604,
+    "1.7796685552": 827745,
+    "1.7796685465": 825077
+  },
+  "original_cap_conditional_upper": "1.779668553291420328325173493",
+  "reported_repaired_cap_conditional_upper": "1.779668544679063555015887933",
+  "actual_derivative": false,
+  "record": false
+}
