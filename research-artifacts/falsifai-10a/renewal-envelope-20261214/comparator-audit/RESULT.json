@@ -1,0 +1,118 @@
+{
+  "scope": "Conditional precision audit of Gu's six-term proof; no physical certificate or new record; fixed Gu parameters, no candidate optimization",
+  "scale_bits": 160,
+  "source_intervals": 802,
+  "head_lower": "0.882635364499790880545803728271",
+  "results": [
+    {
+      "name": "Gu published decimal premises, sharpened constants",
+      "W_lower": "0.882634195990245761355777852868",
+      "K_upper": "1.779668557972181638715254409113",
+      "M_lower": "0.000000183164271887921598853442",
+      "tail_upper": null,
+      "candidate_comparison": [
+        {
+          "target": "1.7796685580",
+          "beats_audited_conditional_upper": false,
+          "approx_margin_upper_minus_target": "-0.000000000027818361284745590887"
+        },
+        {
+          "target": "1.7796685552",
+          "beats_audited_conditional_upper": true,
+          "approx_margin_upper_minus_target": "0.000000002772181638715254409112"
+        },
+        {
+          "target": "1.7796685465",
+          "beats_audited_conditional_upper": true,
+          "approx_margin_upper_minus_target": "0.000000011472181638715254409112"
+        }
+      ],
+      "exact_scaled": {
+        "W": "1289971322603989247413316091905050197831609418210",
+        "K": "2600988511382670384712025455387577646026500030151",
+        "M": "267694883264720089330330626426558076451662"
+      }
+    },
+    {
+      "name": "same source hull and original derivative cap",
+      "W_lower": "0.882634196099803866977679162289",
+      "K_upper": "1.779668557751277988360599408801",
+      "M_lower": "0.000000183194692434856515796184",
+      "tail_upper": "0.000001337551381873412813681143",
+      "candidate_comparison": [
+        {
+          "target": "1.7796685580",
+          "beats_audited_conditional_upper": false,
+          "approx_margin_upper_minus_target": "-0.000000000248722011639400591199"
+        },
+        {
+          "target": "1.7796685552",
+          "beats_audited_conditional_upper": true,
+          "approx_margin_upper_minus_target": "0.000000002551277988360599408800"
+        },
+        {
+          "target": "1.7796685465",
+          "beats_audited_conditional_upper": true,
+          "approx_margin_upper_minus_target": "0.000000011251277988360599408800"
+        }
+      ],
+      "exact_scaled": {
+        "W": "1289971322764108598162596855540309535620533827684",
+        "K": "2600988511059819338026323879316924037856233947145",
+        "M": "267739342943873972022360101063771294316983"
+      }
+    },
+    {
+      "name": "same source hull and Gu reported repaired derivative ceiling",
+      "W_lower": "0.882634200371146618952471160824",
+      "K_upper": "1.779668549138905624053959259872",
+      "M_lower": "0.000000183194692434856515796184",
+      "tail_upper": "0.000001333280035995634645217014",
+      "candidate_comparison": [
+        {
+          "target": "1.7796685580",
+          "beats_audited_conditional_upper": false,
+          "approx_margin_upper_minus_target": "-0.000000008861094375946040740128"
+        },
+        {
+          "target": "1.7796685552",
+          "beats_audited_conditional_upper": false,
+          "approx_margin_upper_minus_target": "-0.000000006061094375946040740128"
+        },
+        {
+          "target": "1.7796685465",
+          "beats_audited_conditional_upper": true,
+          "approx_margin_upper_minus_target": "0.000000002638905624053959259871"
+        }
+      ],
+      "exact_scaled": {
+        "W": "1289971329006683023775240125410380468870830161337",
+        "K": "2600988498472823026288749783680933105004405910825",
+        "M": "267739342943873972022360101063771294316983"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "label": "reversed",
+      "reason": "Error: reversed"
+    },
+    {
+      "label": "parity",
+      "reason": "Error: parity"
+    },
+    {
+      "label": "disjoint",
+      "reason": "Error: disjoint"
+    },
+    {
+      "label": "profile",
+      "reason": "Error: profile"
+    }
+  ],
+  "source_blobs": [
+    "cc3c48376b87887d3dc40b27882af8cf54092ef0",
+    "451c5042befaf4e5eff96d778aa75af1d9beaa5b"
+  ],
+  "source_revision": "ed68015ea7e61bdfcbac35adeb7af9b971d92245"
+}
