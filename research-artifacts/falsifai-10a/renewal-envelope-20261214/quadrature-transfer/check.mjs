@@ -1,0 +1,28 @@
+// Independently authored checker. node check.mjs /path/to/pinned/Du/repo
+import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
+function check(phys,spec,ver,cpp) {
+ const gcd=(a,b)=>{a=a<0n?-a:a;b=b<0n?-b:b;while(b)[a,b]=[b,a%b];return a};
+ const R=(a,b)=>{if(!b)throw Error("denominator");if(b<0n){a=-a;b=-b}const g=gcd(a,b);return [a/g,b/g]};
+ const q=s=>{let [a,b="1"]=String(s).split("/");return R(BigInt(a),BigInt(b))};
+ const add=(a,b)=>R(a[0]*b[1]+b[0]*a[1],a[1]*b[1]), neg=a=>[-a[0],a[1]], sub=(a,b)=>add(a,neg(b)), mul=(a,b)=>R(a[0]*b[0],a[1]*b[1]), div=(a,b)=>R(a[0]*b[1],a[1]*b[0]), sq=a=>mul(a,a), abs=a=>a[0]<0n?neg(a):a, cmp=(a,b)=>a[0]*b[1]-b[0]*a[1], eq=(a,b)=>cmp(a,b)===0n, show=a=>a.join("/");
+ const sum=xs=>xs.reduce(add,q(0)), one=q(1),zero=q(0), req=(c,m)=>{if(!c)throw Error(m)};
+ req(spec.parameters.N===1603&&spec.parameters.F===1408&&spec.parameters.dimension===4&&phys.dimension===4,"dimensions");
+ const start=ver.indexOf("def verify_e_head_flint"),end=ver.indexOf("\ndef _exact_laurent_exp_outer",start),e=ver.slice(start,end),s=ver.slice(ver.indexOf("def recompute_head_cpp"));
+ const anchors=[[s,"M, L_int, hx_inv, cut_val = 60, 40, 640, 32"],[e,"M, L_int, hx_inv, cut_val, J_b = 60, 40, 640, 32, 72"],[s,"x_cutoff = cut_val * hx_inv"],[e,"x_cutoff = cut_val * hx_inv"],[s,"rows = _exact_laurent_exp_outer(phys, M)"],[s,"ws_q = [step_q * (i + 1) for i in range(len(sines_q))]"],[s,"q_terms == {1: Q(-1)}"],[cpp,"for (int ix = 0; ix <= x_cutoff; ++ix)"],[cpp,"if (ix > 0) {"],[cpp,"mpfr_mul_ui(base_w.lo, base_w.lo, 2, MPFR_RNDD)"],[cpp,"miv_mul(dB, Delta, B"],[cpp,"for (int n_idx = 0; n_idx < F; ++n_idx)"],[cpp,"T[k] = Iv("],[cpp,"Z[j] = Iv("],[e,"xbin = mass *"],[e,"xstrip + xtail + xbin"],[e,"tensor = arb(4) * eta"],[e,"phase + integ"],[e,"E_arb = (pi_a / arb(2)) * delta * (arb(2) + delta)"]];
+ for(const [t,a] of anchors)req(t.includes(a),"anchor "+a);
+ const beta=q("1/3"),t=q("997/1000"),a=add(one,t),L=q(40),sig2=mul(q(4),sq(q(phys.linear))),D=mul(q(4),sum(phys.sine_coefficients.map(v=>abs(q(v))))),lam=div(beta,a),C=div(mul(beta,sq(D)),mul(q(2),mul(a,sub(one,beta)))),cL=div(mul(beta,sq(L)),mul(q(2),add(a,mul(q(2),mul(beta,sig2))))),mu2=div(mul(beta,sig2),mul(q(2),a)),pnorm=sum(Object.values(phys.P).map(v=>abs(q(v))));
+ req(cmp(mul(q(3),cL),one)>0,"alias convergence");req(eq(div(q(20480),q(640)),q(32)),"mesh");req(cmp(pnorm,one)<=0&&Object.keys(phys.P).every(k=>+k>0&&+k%2===1&&+k<=181),"P");req(eq(q(phys.Q["1"]),q(-1))&&Object.entries(phys.Q).filter(([k,v])=>!eq(q(v),zero)).length===1,"Q");req(phys.sine_coefficients.length===14&&phys.outer_profile.length===10&&phys.outer_profile.every((v,i)=>eq(q(v.frequency),q(2*(i+1)))),"profiles");
+ let completion=0,mean=0,pointwise=0,ratio=0,translation=0,tensor=0;
+ for(let i=0;i<=100;i++)for(const j of [-120,-40,-1,0,1,40,120]){const v=q(`${i}/100`),d=q(j),A=add(one,mul(q(2),mul(lam,mul(sig2,sq(v))))),m=neg(div(mul(q(2),mul(lam,mul(sig2,mul(v,d)))),A)),quad=div(A,mul(q(2),sig2));req(eq(quad,add(div(one,mul(q(2),sig2)),mul(lam,sq(v)))),"quad");req(eq(neg(mul(q(2),mul(quad,m))),mul(q(2),mul(lam,mul(v,d)))),"linear");req(eq(add(mul(quad,sq(m)),div(mul(lam,sq(d)),A)),mul(lam,sq(d))),"constant");completion+=3;req(cmp(div(sig2,A),sig2)<=0&&cmp(sq(m),mul(mu2,sq(d)))<=0,"tilt");mean+=2}
+ for(const d of [D,q(0),q(1),q("7/3")])for(let i=0;i<=400;i++){const x=q(`${i}/20`),z=cmp(x,d)>0?sub(x,d):zero;req(cmp(sq(z),sub(mul(beta,sq(x)),div(mul(beta,sq(d)),sub(one,beta))))>=0,"pointwise");pointwise++}
+ for(let m=1;m<=1000;m++){req((m+1)**2-m*m>=3&&m+1<=2*m,"ratio");ratio+=2}
+ const fact=[1n];for(let i=1;i<=64;i++)fact.push(fact[i-1]*BigInt(i));for(let n=0;n<=64;n++)for(let k=0;k<=n;k++){const b=fact[n]/(fact[k]*fact[n-k]);req(eq(R(b*b*fact[n-k],fact[n]),R(b,fact[k])),"translation");translation++}
+ for(const eta of ["0","1/1000","1/17","1/2","1","4"].map(q)){const p=sq(sq(add(one,eta))),x=add(one,add(mul(q(4),eta),add(mul(q(6),sq(eta)),add(mul(q(4),mul(eta,sq(eta))),sq(sq(eta))))));req(eq(p,x),"tensor");tensor++}
+ const x=div(D,sub(one,beta));req(cmp(sq(sub(x,D)),mul(beta,sq(x)))<0,"missing alias constant");
+ const v=q("1/2"),d=q(40),A=add(one,mul(q(2),mul(lam,mul(sig2,sq(v))))),m=div(mul(q(2),mul(lam,mul(sig2,mul(v,d)))),A);req(cmp(sq(m),div(mul(mu2,sq(d)),q(4)))>0,"mean underbound");req(!eq(div(q(20480),q(639)),q(32)),"mesh mutant");
+ return {source_anchors:anchors.length,actual_profile:{N:1603,F:1408,M:60,L:40,hx:"1/640",cut:32,x_cutoff:20480,Pnorm:show(pnorm),sigma2:show(sig2),D:show(D),C:show(C),cL:show(cL),mu2:show(mu2),alias_convergence:"3*cL>1 implies 2 exp(-3 cL)<1",direct_spatial_grid:"no binning; existing nonnegative bin allowance safe"},completion,mean,pointwise,ratio,translation,tensor,red_controls:3};
+}
+const root=process.argv[2]; if(!root)throw Error('pinned source directory required');
+const rel=["upper-bound-exact/certificate/c10a_v2_physical.json","upper-bound-exact/certificate/cert_exact.json","upper-bound-exact/verify_c10a.py","upper-bound-exact/head_engine/c10a_head_feupward.cpp"], hashes=["047483ec8440c8ce7e9f420874a43bdddf065df3","d004678ec512416f44a7a30973feeaa608a63425","cb290404ada6b733af3f0400b3331622a799d74e","b85b1f21fe63503ed88449bc7b738b61030f18b3"];
+const data=rel.map((p,i)=>{const b=fs.readFileSync(path.join(root,p));const h=crypto.createHash('sha1').update('blob '+b.length).update(Buffer.from([0])).update(b).digest('hex');if(h!==hashes[i])throw Error('source blob mismatch '+p);return b.toString('utf8')});
+console.log(JSON.stringify(check(JSON.parse(data[0]),JSON.parse(data[1]),data[2],data[3]),null,2));

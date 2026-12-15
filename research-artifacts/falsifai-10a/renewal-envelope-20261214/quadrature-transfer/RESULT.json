@@ -1,0 +1,36 @@
+{
+  "source_anchors": 19,
+  "actual_profile": {
+    "N": 1603,
+    "F": 1408,
+    "M": 60,
+    "L": 40,
+    "hx": "1/640",
+    "cut": 32,
+    "x_cutoff": 20480,
+    "Pnorm": "1/1",
+    "sigma2": "2970559235502295369/1000000000000000000",
+    "D": "6218448577/625000000",
+    "C": "38669102704793324929/3120312500000000000",
+    "cL": "400000000000000000000/5966059235502295369",
+    "mu2": "2970559235502295369/11982000000000000000",
+    "alias_convergence": "3*cL>1 implies 2 exp(-3 cL)<1",
+    "direct_spatial_grid": "no binning; existing nonnegative bin allowance safe"
+  },
+  "completion": 2121,
+  "mean": 1414,
+  "pointwise": 1604,
+  "ratio": 2000,
+  "translation": 2145,
+  "tensor": 6,
+  "red_controls": 3,
+  "source_blobs": [
+    "047483ec8440c8ce7e9f420874a43bdddf065df3",
+    "d004678ec512416f44a7a30973feeaa608a63425",
+    "cb290404ada6b733af3f0400b3331622a799d74e",
+    "b85b1f21fe63503ed88449bc7b738b61030f18b3"
+  ],
+  "execution": "V8 exact checker executed with connector-pinned files; standalone Node wrapper not independently OS-executed",
+  "date": "2026-12-15",
+  "failure_repaired": "First anchor extractor split on nested def and omitted remainder; corrected function boundaries. No mathematical test had run in failed attempt."
+}
