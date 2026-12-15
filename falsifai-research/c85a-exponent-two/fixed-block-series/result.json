@@ -1,0 +1,10 @@
+{
+  "field": 1009,
+  "primitiveCubeRoot": 374,
+  "formula": 70992,
+  "jet": 141984,
+  "negative": 11136,
+  "discrepancy": 2784,
+  "scalar": 509,
+  "scope": "finite algebraic controls, not native execution or full operator transfer"
+}
