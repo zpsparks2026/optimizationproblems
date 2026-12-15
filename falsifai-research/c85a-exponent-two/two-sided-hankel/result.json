@@ -1,0 +1,14 @@
+{
+  "cases": 270,
+  "zeroLeading": 90,
+  "singularLeading": 180,
+  "recurrence": 67680,
+  "lastRow": 8640,
+  "leftHankel": 8640,
+  "commutator": 8640,
+  "fullResidual": 76320,
+  "highDegree": 9720,
+  "wrongOrderRejected": 270,
+  "wrongRightRejected": 270,
+  "wrongDerivativeRejected": 270
+}
