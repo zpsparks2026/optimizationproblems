@@ -1,0 +1,212 @@
+{
+  "binary_bootstrap_chain": [
+    "2",
+    "2.229",
+    "2.2297185",
+    "2.2297192"
+  ],
+  "coefficient_sha256": "37090f8247575b546dca8797f7fb46271ae8fb1e16283401ce63dd9c0571c840",
+  "cycle_exponent_sum": "294517083",
+  "cycles": 3,
+  "finite_height_checks": 12,
+  "homogeneous_horner_matches": 12,
+  "negative_controls": 15,
+  "outer_checks": 3,
+  "rate_checks": 12,
+  "rate_grid": "10000000000000000000000",
+  "rows": [
+    {
+      "macro_count": "1309974286997635500000",
+      "outer": {
+        "det_margin": "181053718901528457021247",
+        "exact_sign": 1,
+        "finite_initial_margins": [
+          "224975679472",
+          "308853749683560169966110"
+        ],
+        "finite_pass": true,
+        "finite_slack_margin": "181045530682560597021247",
+        "matrix_grid": [
+          612492839736,
+          380011523885,
+          916254825643,
+          568695263478
+        ],
+        "pass": true
+      },
+      "overstatement_control": "223/100",
+      "overstatement_sign": -1,
+      "physical_weights": [
+        "161.39369675",
+        "192.62447556"
+      ],
+      "prices": [
+        "1.0035460262314",
+        "1.0013881008206",
+        "1.0057690398289",
+        "1.0048787153601"
+      ],
+      "rate_tests": [
+        {
+          "b": 249,
+          "finite_height_pass": true,
+          "upper_grid": "10069930209107372615741",
+          "weighted_length": "1258424372925969"
+        },
+        {
+          "b": 637,
+          "finite_height_pass": true,
+          "upper_grid": "10069760453082578779917",
+          "weighted_length": "3219342672906997"
+        },
+        {
+          "b": 141,
+          "finite_height_pass": true,
+          "upper_grid": "10075335713652581638874",
+          "weighted_length": "712601753343621"
+        },
+        {
+          "b": 181,
+          "finite_height_pass": true,
+          "upper_grid": "10069968515769753385218",
+          "weighted_length": "914758279114861"
+        }
+      ],
+      "seed": "2",
+      "seed_dimension": "1",
+      "sufficient_dimension": "1302114441275649687000000",
+      "target": "2.229",
+      "uniform_loss_exponent": "13099742869976353"
+    },
+    {
+      "macro_count": "1705736436799393459170313640185151100000200000",
+      "outer": {
+        "det_margin": "39396216478704029238",
+        "exact_sign": 1,
+        "finite_initial_margins": [
+          "37363069224",
+          "17921709538109116849804"
+        ],
+        "finite_pass": true,
+        "finite_slack_margin": "29397471428544029238",
+        "matrix_grid": [
+          518686534612,
+          321898529998,
+          775477272549,
+          481448960372
+        ],
+        "pass": true
+      },
+      "overstatement_control": "55743/25000",
+      "overstatement_sign": -1,
+      "physical_weights": [
+        "161.66047314",
+        "192.70212832"
+      ],
+      "prices": [
+        "1.0039863924292",
+        "1.0015593062833",
+        "1.0070672748188",
+        "1.0054853775003"
+      ],
+      "rate_tests": [
+        {
+          "b": 249,
+          "finite_height_pass": true,
+          "upper_grid": "10078330938906928591568",
+          "weighted_length": "1638612549240157943328543629021703000000"
+        },
+        {
+          "b": 637,
+          "finite_height_pass": true,
+          "upper_grid": "10078187380532472761307",
+          "weighted_length": "4191952585807151043776234103159939000000"
+        },
+        {
+          "b": 141,
+          "finite_height_pass": true,
+          "upper_grid": "10078150719478091149006",
+          "weighted_length": "927889033907077389595681332096627000000"
+        },
+        {
+          "b": 181,
+          "finite_height_pass": true,
+          "upper_grid": "10078369277386373585950",
+          "weighted_length": "1191119965511922039126371071698507000000"
+        }
+      ],
+      "seed": "2.229",
+      "seed_dimension": "1302114441275649687000000",
+      "sufficient_dimension": "1695502018178597098415291758344040193400198800000",
+      "target": "2.2297185",
+      "uniform_loss_exponent": "17057364367993934591703136401851511000000"
+    },
+    {
+      "macro_count": "2221064047366559419034453722475087712627811376842922149897640000200000",
+      "outer": {
+        "det_margin": "181192236777292061993",
+        "exact_sign": 1,
+        "finite_initial_margins": [
+          "37510625542",
+          "18137073668575288831616"
+        ],
+        "finite_pass": true,
+        "finite_slack_margin": "171194909952652061993",
+        "matrix_grid": [
+          518760312771,
+          321944576194,
+          775586250432,
+          481517004765
+        ],
+        "pass": true
+      },
+      "overstatement_control": "55743/25000",
+      "overstatement_sign": -1,
+      "physical_weights": [
+        "161.66126071",
+        "192.70235619"
+      ],
+      "prices": [
+        "1.0039876846115",
+        "1.0015598085901",
+        "1.0070711124520",
+        "1.0054871577980"
+      ],
+      "rate_tests": [
+        {
+          "b": 249,
+          "finite_height_pass": true,
+          "upper_grid": "10078355594205068408724",
+          "weighted_length": "2133661064021115945685103102813383834504476273407742282637200000"
+        },
+        {
+          "b": 637,
+          "finite_height_pass": true,
+          "upper_grid": "10078212112773464296748",
+          "weighted_length": "5458401999122292600005665367438255030439162193416593711003600000"
+        },
+        {
+          "b": 141,
+          "finite_height_pass": true,
+          "upper_grid": "10078158693144594201982",
+          "weighted_length": "1208217710951716258399998142556976388213378130724866111854800000"
+        },
+        {
+          "b": 181,
+          "finite_height_pass": true,
+          "upper_grid": "10078393933024674031951",
+          "weighted_length": "1550974508384827253690777757466756923876747813200005434366800000"
+        }
+      ],
+      "seed": "2.229709",
+      "seed_dimension": "1695502018178597098415291758344040193400198800000",
+      "sufficient_dimension": "2207737663082360062520247000140237186352044508581864616998254160198800000",
+      "target": "2.2297192",
+      "uniform_loss_exponent": "22210640473665594190344537224750877126278113768429221498976400000"
+    }
+  ],
+  "scope": "Exact direct Gu-rate arithmetic on pinned two-hole coefficients. Explicit finite-height transfer and source law/geometry required; not native or human verification.",
+  "shorter_citation_route": "Lu or Qian >2.229; one direct round to 2.2297185",
+  "spectral_grid": "1000000000000",
+  "spectral_slack_checks": 3
+}
