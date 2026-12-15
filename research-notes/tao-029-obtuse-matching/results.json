@@ -20,7 +20,8 @@
           9,
           6
         ]
-      ]
+      ],
+      "maximumMatching": 7
     },
     {
       "a": 65,
@@ -42,7 +43,8 @@
           15,
           8
         ]
-      ]
+      ],
+      "maximumMatching": 4
     },
     {
       "a": 70,
@@ -64,7 +66,8 @@
           16,
           8
         ]
-      ]
+      ],
+      "maximumMatching": 3
     },
     {
       "a": 72,
@@ -86,7 +89,8 @@
           16,
           8
         ]
-      ]
+      ],
+      "maximumMatching": 2
     },
     {
       "a": 73,
@@ -108,7 +112,8 @@
           15,
           8
         ]
-      ]
+      ],
+      "maximumMatching": 1
     }
   ],
   "negativeControl": true
