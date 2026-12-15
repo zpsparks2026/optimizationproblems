@@ -1,0 +1,10 @@
+{
+  "identities": 32400,
+  "extremal": 21952,
+  "circle": 17280,
+  "nonextremal": 10448,
+  "derivative": 48,
+  "mutation": 48,
+  "mixture": 240,
+  "decay": 172
+}
