@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-15",
+  "category": "C",
+  "source_commit": "ed68015ea7e61bdfcbac35adeb7af9b971d92245",
+  "CPU": {
+    "upper": "52586.296725930458001203",
+    "max_rms_reduction": "0.031787259581818877",
+    "required": "3442370593.789689064025878906"
+  },
+  "hull": {
+    "upper": "52588.883210845122588151",
+    "max_rms_reduction": "0.031788823055052511",
+    "required": "3569426522.789689064025878906"
+  },
+  "scope": "conditional exact head subtraction screen only; no record"
+}

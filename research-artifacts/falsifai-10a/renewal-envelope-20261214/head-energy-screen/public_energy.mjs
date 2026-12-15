@@ -1,0 +1,11 @@
+// Exact public-source screen. No source data redistribution.
+import fs from 'node:fs';
+import path from 'node:path';
+import {createHash} from 'node:crypto';
+const S=1n<<120n,abs=x=>x<0n?-x:x,max=(a,b)=>a>b?a:b,min=(a,b)=>a<b?a:b,floor=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b),ceil=(a,b)=>-floor(-a,b);
+function hex(x){let m=/^(-?)0x([0-9a-f]+)(?:\.([0-9a-f]+))?p([+-]?\d+)$/i.exec(x);if(!m)throw Error('hex');let f=m[3]||"",n=BigInt('0x'+m[2]+f)*(m[1]?-1n:1n),k=120+Number(m[4])-4*f.length;return k>=0?[n<<BigInt(k),n<<BigInt(k)]:[floor(n,1n<<BigInt(-k)),ceil(n,1n<<BigInt(-k))]}
+function read(x){let a=JSON.parse(x);if(a.N!==1603||a.F!==1408||a.coefficients_hex.length!==1604)throw Error('profile');return a.coefficients_hex.map((v,k)=>{let l=hex(v[0])[0],u=hex(v[1])[1];if(l>u||(k%2===0&&(l!==0n||u!==0n)))throw Error('interval');return[l,u]})}
+function screen(C,G){let e=ceil(2n*S,10n**15n),parent=847012311n,den=1024n,results=[];for(let mode of ['CPU','hull']){let A=0n,B=0n,M=0n,overlaps=0;for(let k=1;k<=1603;k+=2){let[l,u]=C[k],[v,w]=G[k];if(max(l,v)<=min(u,w))overlaps++;if(mode==='hull'){l=min(l,v);u=max(u,w)}let a=l<=0n&&u>=0n?0n:min(abs(l),abs(u)),b=max(abs(l),abs(u)),z=BigInt(k)**8n;A+=z*a*a;B+=z*b*b;M=max(M,z*b)}let L=A-2n*e*M,U=B+2n*e*M+e*e*1603n**8n,threshold=mode==='CPU'?825077n:825000n,gap=parent*parent-(threshold*den)**2n;if(!(L>0n&&U*den*den<gap*S*S&&U*den<(2n*parent-den)*S*S/10n))throw Error('screen');const fmt=(n,d,up)=>{let z=(up?ceil:floor)(n*10n**18n,d);return String(z/10n**18n)+'.'+String(z%10n**18n).padStart(18,'0')};results.push({mode,overlaps,coefficients:802,lower:fmt(L,S*S,false),upper:fmt(U,S*S,true),required:fmt(gap,den*den,false),ratio_lower:fmt(gap*S*S,den*den*U,false),max_RMS_decrease:fmt(U*den,S*S*(2n*parent-den),true),next_failing_threshold:String(threshold)})}return results}
+const root=process.argv[2];if(!root)throw Error('usage: node public_energy.mjs /path/to/Du/upper-bound-exact/certificate');
+function input(n,d){let raw=fs.readFileSync(path.join(root,n));if(createHash('sha256').update(raw).digest('hex')!==d)throw Error('source digest '+n);return read(raw.toString('utf8'))}
+console.log(JSON.stringify(screen(input('c10a_v2_eng1_p181.json','ee9cca7c93460020d03d04ac35974d4b6fd594800507cbe8d52365233eea21df'),input('c10a_v2_eng2_p181.json','460999bb417804c055096a4e7caaa1efcc54bb2ac190924d6c18c18ee90e63fe')),null,2));
