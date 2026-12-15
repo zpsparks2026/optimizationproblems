@@ -1,0 +1,1208 @@
+{
+  "from": 110,
+  "to": 310,
+  "results": [
+    {
+      "key": "417_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "417_0_2",
+      "leaves": 175,
+      "tests": 222,
+      "maxdepth": 5
+    },
+    {
+      "key": "417_0_3",
+      "leaves": 177,
+      "tests": 226,
+      "maxdepth": 6
+    },
+    {
+      "key": "417_0_4",
+      "leaves": 199,
+      "tests": 270,
+      "maxdepth": 6
+    },
+    {
+      "key": "417_1_1",
+      "leaves": 194,
+      "tests": 260,
+      "maxdepth": 5
+    },
+    {
+      "key": "417_1_2",
+      "leaves": 170,
+      "tests": 212,
+      "maxdepth": 5
+    },
+    {
+      "key": "417_1_3",
+      "leaves": 177,
+      "tests": 226,
+      "maxdepth": 6
+    },
+    {
+      "key": "417_2_1",
+      "leaves": 182,
+      "tests": 236,
+      "maxdepth": 4
+    },
+    {
+      "key": "417_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "417_3_1",
+      "leaves": 182,
+      "tests": 236,
+      "maxdepth": 4
+    },
+    {
+      "key": "418_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "418_0_2",
+      "leaves": 172,
+      "tests": 216,
+      "maxdepth": 5
+    },
+    {
+      "key": "418_0_3",
+      "leaves": 175,
+      "tests": 222,
+      "maxdepth": 6
+    },
+    {
+      "key": "418_0_4",
+      "leaves": 199,
+      "tests": 270,
+      "maxdepth": 6
+    },
+    {
+      "key": "418_1_1",
+      "leaves": 194,
+      "tests": 260,
+      "maxdepth": 5
+    },
+    {
+      "key": "418_1_2",
+      "leaves": 170,
+      "tests": 212,
+      "maxdepth": 5
+    },
+    {
+      "key": "418_1_3",
+      "leaves": 177,
+      "tests": 226,
+      "maxdepth": 6
+    },
+    {
+      "key": "418_2_1",
+      "leaves": 182,
+      "tests": 236,
+      "maxdepth": 4
+    },
+    {
+      "key": "418_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "418_3_1",
+      "leaves": 182,
+      "tests": 236,
+      "maxdepth": 4
+    },
+    {
+      "key": "419_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "419_0_2",
+      "leaves": 172,
+      "tests": 216,
+      "maxdepth": 5
+    },
+    {
+      "key": "419_0_3",
+      "leaves": 175,
+      "tests": 222,
+      "maxdepth": 6
+    },
+    {
+      "key": "419_0_4",
+      "leaves": 199,
+      "tests": 270,
+      "maxdepth": 6
+    },
+    {
+      "key": "419_1_1",
+      "leaves": 193,
+      "tests": 258,
+      "maxdepth": 5
+    },
+    {
+      "key": "419_1_2",
+      "leaves": 170,
+      "tests": 212,
+      "maxdepth": 5
+    },
+    {
+      "key": "419_1_3",
+      "leaves": 177,
+      "tests": 226,
+      "maxdepth": 6
+    },
+    {
+      "key": "419_2_1",
+      "leaves": 182,
+      "tests": 236,
+      "maxdepth": 4
+    },
+    {
+      "key": "419_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "419_3_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "420_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "420_0_2",
+      "leaves": 172,
+      "tests": 216,
+      "maxdepth": 5
+    },
+    {
+      "key": "420_0_3",
+      "leaves": 175,
+      "tests": 222,
+      "maxdepth": 6
+    },
+    {
+      "key": "420_0_4",
+      "leaves": 197,
+      "tests": 266,
+      "maxdepth": 6
+    },
+    {
+      "key": "420_1_1",
+      "leaves": 192,
+      "tests": 256,
+      "maxdepth": 5
+    },
+    {
+      "key": "420_1_2",
+      "leaves": 170,
+      "tests": 212,
+      "maxdepth": 5
+    },
+    {
+      "key": "420_1_3",
+      "leaves": 177,
+      "tests": 226,
+      "maxdepth": 6
+    },
+    {
+      "key": "420_2_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "420_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "420_3_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "421_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "421_0_2",
+      "leaves": 172,
+      "tests": 216,
+      "maxdepth": 5
+    },
+    {
+      "key": "421_0_3",
+      "leaves": 175,
+      "tests": 222,
+      "maxdepth": 6
+    },
+    {
+      "key": "421_0_4",
+      "leaves": 197,
+      "tests": 266,
+      "maxdepth": 6
+    },
+    {
+      "key": "421_1_1",
+      "leaves": 192,
+      "tests": 256,
+      "maxdepth": 5
+    },
+    {
+      "key": "421_1_2",
+      "leaves": 170,
+      "tests": 212,
+      "maxdepth": 5
+    },
+    {
+      "key": "421_1_3",
+      "leaves": 177,
+      "tests": 226,
+      "maxdepth": 6
+    },
+    {
+      "key": "421_2_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "421_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "421_3_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "422_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "422_0_2",
+      "leaves": 172,
+      "tests": 216,
+      "maxdepth": 5
+    },
+    {
+      "key": "422_0_3",
+      "leaves": 175,
+      "tests": 222,
+      "maxdepth": 6
+    },
+    {
+      "key": "422_0_4",
+      "leaves": 197,
+      "tests": 266,
+      "maxdepth": 6
+    },
+    {
+      "key": "422_1_1",
+      "leaves": 192,
+      "tests": 256,
+      "maxdepth": 5
+    },
+    {
+      "key": "422_1_2",
+      "leaves": 170,
+      "tests": 212,
+      "maxdepth": 5
+    },
+    {
+      "key": "422_1_3",
+      "leaves": 177,
+      "tests": 226,
+      "maxdepth": 6
+    },
+    {
+      "key": "422_2_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "422_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "422_3_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "423_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "423_0_2",
+      "leaves": 172,
+      "tests": 216,
+      "maxdepth": 5
+    },
+    {
+      "key": "423_0_3",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 6
+    },
+    {
+      "key": "423_0_4",
+      "leaves": 197,
+      "tests": 266,
+      "maxdepth": 6
+    },
+    {
+      "key": "423_1_1",
+      "leaves": 192,
+      "tests": 256,
+      "maxdepth": 5
+    },
+    {
+      "key": "423_1_2",
+      "leaves": 170,
+      "tests": 212,
+      "maxdepth": 5
+    },
+    {
+      "key": "423_1_3",
+      "leaves": 177,
+      "tests": 226,
+      "maxdepth": 6
+    },
+    {
+      "key": "423_2_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "423_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "423_3_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "424_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "424_0_2",
+      "leaves": 172,
+      "tests": 216,
+      "maxdepth": 5
+    },
+    {
+      "key": "424_0_3",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 6
+    },
+    {
+      "key": "424_0_4",
+      "leaves": 197,
+      "tests": 266,
+      "maxdepth": 6
+    },
+    {
+      "key": "424_1_1",
+      "leaves": 192,
+      "tests": 256,
+      "maxdepth": 5
+    },
+    {
+      "key": "424_1_2",
+      "leaves": 170,
+      "tests": 212,
+      "maxdepth": 5
+    },
+    {
+      "key": "424_1_3",
+      "leaves": 177,
+      "tests": 226,
+      "maxdepth": 6
+    },
+    {
+      "key": "424_2_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "424_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "424_3_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "425_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "425_0_2",
+      "leaves": 172,
+      "tests": 216,
+      "maxdepth": 5
+    },
+    {
+      "key": "425_0_3",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 6
+    },
+    {
+      "key": "425_0_4",
+      "leaves": 197,
+      "tests": 266,
+      "maxdepth": 6
+    },
+    {
+      "key": "425_1_1",
+      "leaves": 191,
+      "tests": 254,
+      "maxdepth": 5
+    },
+    {
+      "key": "425_1_2",
+      "leaves": 170,
+      "tests": 212,
+      "maxdepth": 5
+    },
+    {
+      "key": "425_1_3",
+      "leaves": 177,
+      "tests": 226,
+      "maxdepth": 6
+    },
+    {
+      "key": "425_2_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "425_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "425_3_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "426_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "426_0_2",
+      "leaves": 172,
+      "tests": 216,
+      "maxdepth": 5
+    },
+    {
+      "key": "426_0_3",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 6
+    },
+    {
+      "key": "426_0_4",
+      "leaves": 197,
+      "tests": 266,
+      "maxdepth": 6
+    },
+    {
+      "key": "426_1_1",
+      "leaves": 191,
+      "tests": 254,
+      "maxdepth": 5
+    },
+    {
+      "key": "426_1_2",
+      "leaves": 170,
+      "tests": 212,
+      "maxdepth": 5
+    },
+    {
+      "key": "426_1_3",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 6
+    },
+    {
+      "key": "426_2_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "426_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "426_3_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "427_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "427_0_2",
+      "leaves": 172,
+      "tests": 216,
+      "maxdepth": 5
+    },
+    {
+      "key": "427_0_3",
+      "leaves": 174,
+      "tests": 220,
+      "maxdepth": 6
+    },
+    {
+      "key": "427_0_4",
+      "leaves": 197,
+      "tests": 266,
+      "maxdepth": 6
+    },
+    {
+      "key": "427_1_1",
+      "leaves": 191,
+      "tests": 254,
+      "maxdepth": 5
+    },
+    {
+      "key": "427_1_2",
+      "leaves": 170,
+      "tests": 212,
+      "maxdepth": 5
+    },
+    {
+      "key": "427_1_3",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 6
+    },
+    {
+      "key": "427_2_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "427_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "427_3_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "428_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "428_0_2",
+      "leaves": 172,
+      "tests": 216,
+      "maxdepth": 5
+    },
+    {
+      "key": "428_0_3",
+      "leaves": 174,
+      "tests": 220,
+      "maxdepth": 6
+    },
+    {
+      "key": "428_0_4",
+      "leaves": 196,
+      "tests": 264,
+      "maxdepth": 6
+    },
+    {
+      "key": "428_1_1",
+      "leaves": 190,
+      "tests": 252,
+      "maxdepth": 5
+    },
+    {
+      "key": "428_1_2",
+      "leaves": 170,
+      "tests": 212,
+      "maxdepth": 5
+    },
+    {
+      "key": "428_1_3",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 6
+    },
+    {
+      "key": "428_2_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "428_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "428_3_1",
+      "leaves": 180,
+      "tests": 232,
+      "maxdepth": 4
+    },
+    {
+      "key": "429_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "429_0_2",
+      "leaves": 172,
+      "tests": 216,
+      "maxdepth": 5
+    },
+    {
+      "key": "429_0_3",
+      "leaves": 174,
+      "tests": 220,
+      "maxdepth": 6
+    },
+    {
+      "key": "429_0_4",
+      "leaves": 196,
+      "tests": 264,
+      "maxdepth": 6
+    },
+    {
+      "key": "429_1_1",
+      "leaves": 190,
+      "tests": 252,
+      "maxdepth": 5
+    },
+    {
+      "key": "429_1_2",
+      "leaves": 170,
+      "tests": 212,
+      "maxdepth": 5
+    },
+    {
+      "key": "429_1_3",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 6
+    },
+    {
+      "key": "429_2_1",
+      "leaves": 181,
+      "tests": 234,
+      "maxdepth": 4
+    },
+    {
+      "key": "429_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "429_3_1",
+      "leaves": 180,
+      "tests": 232,
+      "maxdepth": 4
+    },
+    {
+      "key": "430_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "430_0_2",
+      "leaves": 172,
+      "tests": 216,
+      "maxdepth": 5
+    },
+    {
+      "key": "430_0_3",
+      "leaves": 174,
+      "tests": 220,
+      "maxdepth": 6
+    },
+    {
+      "key": "430_0_4",
+      "leaves": 196,
+      "tests": 264,
+      "maxdepth": 6
+    },
+    {
+      "key": "430_1_1",
+      "leaves": 189,
+      "tests": 250,
+      "maxdepth": 5
+    },
+    {
+      "key": "430_1_2",
+      "leaves": 169,
+      "tests": 210,
+      "maxdepth": 5
+    },
+    {
+      "key": "430_1_3",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 6
+    },
+    {
+      "key": "430_2_1",
+      "leaves": 180,
+      "tests": 232,
+      "maxdepth": 4
+    },
+    {
+      "key": "430_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "430_3_1",
+      "leaves": 180,
+      "tests": 232,
+      "maxdepth": 4
+    },
+    {
+      "key": "431_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "431_0_2",
+      "leaves": 171,
+      "tests": 214,
+      "maxdepth": 5
+    },
+    {
+      "key": "431_0_3",
+      "leaves": 174,
+      "tests": 220,
+      "maxdepth": 6
+    },
+    {
+      "key": "431_0_4",
+      "leaves": 194,
+      "tests": 260,
+      "maxdepth": 6
+    },
+    {
+      "key": "431_1_1",
+      "leaves": 188,
+      "tests": 248,
+      "maxdepth": 5
+    },
+    {
+      "key": "431_1_2",
+      "leaves": 169,
+      "tests": 210,
+      "maxdepth": 5
+    },
+    {
+      "key": "431_1_3",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 6
+    },
+    {
+      "key": "431_2_1",
+      "leaves": 180,
+      "tests": 232,
+      "maxdepth": 4
+    },
+    {
+      "key": "431_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "431_3_1",
+      "leaves": 179,
+      "tests": 230,
+      "maxdepth": 4
+    },
+    {
+      "key": "432_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "432_0_2",
+      "leaves": 171,
+      "tests": 214,
+      "maxdepth": 5
+    },
+    {
+      "key": "432_0_3",
+      "leaves": 174,
+      "tests": 220,
+      "maxdepth": 6
+    },
+    {
+      "key": "432_0_4",
+      "leaves": 193,
+      "tests": 258,
+      "maxdepth": 6
+    },
+    {
+      "key": "432_1_1",
+      "leaves": 188,
+      "tests": 248,
+      "maxdepth": 5
+    },
+    {
+      "key": "432_1_2",
+      "leaves": 169,
+      "tests": 210,
+      "maxdepth": 5
+    },
+    {
+      "key": "432_1_3",
+      "leaves": 175,
+      "tests": 222,
+      "maxdepth": 6
+    },
+    {
+      "key": "432_2_1",
+      "leaves": 179,
+      "tests": 230,
+      "maxdepth": 4
+    },
+    {
+      "key": "432_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "432_3_1",
+      "leaves": 179,
+      "tests": 230,
+      "maxdepth": 4
+    },
+    {
+      "key": "433_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "433_0_2",
+      "leaves": 171,
+      "tests": 214,
+      "maxdepth": 5
+    },
+    {
+      "key": "433_0_3",
+      "leaves": 174,
+      "tests": 220,
+      "maxdepth": 6
+    },
+    {
+      "key": "433_0_4",
+      "leaves": 193,
+      "tests": 258,
+      "maxdepth": 6
+    },
+    {
+      "key": "433_1_1",
+      "leaves": 188,
+      "tests": 248,
+      "maxdepth": 5
+    },
+    {
+      "key": "433_1_2",
+      "leaves": 169,
+      "tests": 210,
+      "maxdepth": 5
+    },
+    {
+      "key": "433_1_3",
+      "leaves": 175,
+      "tests": 222,
+      "maxdepth": 6
+    },
+    {
+      "key": "433_2_1",
+      "leaves": 179,
+      "tests": 230,
+      "maxdepth": 4
+    },
+    {
+      "key": "433_2_2",
+      "leaves": 167,
+      "tests": 206,
+      "maxdepth": 5
+    },
+    {
+      "key": "433_3_1",
+      "leaves": 178,
+      "tests": 228,
+      "maxdepth": 4
+    },
+    {
+      "key": "434_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "434_0_2",
+      "leaves": 172,
+      "tests": 216,
+      "maxdepth": 5
+    },
+    {
+      "key": "434_0_3",
+      "leaves": 174,
+      "tests": 220,
+      "maxdepth": 6
+    },
+    {
+      "key": "434_0_4",
+      "leaves": 192,
+      "tests": 256,
+      "maxdepth": 6
+    },
+    {
+      "key": "434_1_1",
+      "leaves": 188,
+      "tests": 248,
+      "maxdepth": 5
+    },
+    {
+      "key": "434_1_2",
+      "leaves": 169,
+      "tests": 210,
+      "maxdepth": 5
+    },
+    {
+      "key": "434_1_3",
+      "leaves": 175,
+      "tests": 222,
+      "maxdepth": 6
+    },
+    {
+      "key": "434_2_1",
+      "leaves": 179,
+      "tests": 230,
+      "maxdepth": 4
+    },
+    {
+      "key": "434_2_2",
+      "leaves": 166,
+      "tests": 204,
+      "maxdepth": 5
+    },
+    {
+      "key": "434_3_1",
+      "leaves": 178,
+      "tests": 228,
+      "maxdepth": 4
+    },
+    {
+      "key": "435_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "435_0_2",
+      "leaves": 172,
+      "tests": 216,
+      "maxdepth": 5
+    },
+    {
+      "key": "435_0_3",
+      "leaves": 174,
+      "tests": 220,
+      "maxdepth": 6
+    },
+    {
+      "key": "435_0_4",
+      "leaves": 191,
+      "tests": 254,
+      "maxdepth": 6
+    },
+    {
+      "key": "435_1_1",
+      "leaves": 187,
+      "tests": 246,
+      "maxdepth": 5
+    },
+    {
+      "key": "435_1_2",
+      "leaves": 169,
+      "tests": 210,
+      "maxdepth": 5
+    },
+    {
+      "key": "435_1_3",
+      "leaves": 175,
+      "tests": 222,
+      "maxdepth": 6
+    },
+    {
+      "key": "435_2_1",
+      "leaves": 179,
+      "tests": 230,
+      "maxdepth": 4
+    },
+    {
+      "key": "435_2_2",
+      "leaves": 166,
+      "tests": 204,
+      "maxdepth": 5
+    },
+    {
+      "key": "435_3_1",
+      "leaves": 178,
+      "tests": 228,
+      "maxdepth": 4
+    },
+    {
+      "key": "436_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "436_0_2",
+      "leaves": 171,
+      "tests": 214,
+      "maxdepth": 5
+    },
+    {
+      "key": "436_0_3",
+      "leaves": 174,
+      "tests": 220,
+      "maxdepth": 6
+    },
+    {
+      "key": "436_0_4",
+      "leaves": 191,
+      "tests": 254,
+      "maxdepth": 6
+    },
+    {
+      "key": "436_1_1",
+      "leaves": 187,
+      "tests": 246,
+      "maxdepth": 5
+    },
+    {
+      "key": "436_1_2",
+      "leaves": 169,
+      "tests": 210,
+      "maxdepth": 5
+    },
+    {
+      "key": "436_1_3",
+      "leaves": 175,
+      "tests": 222,
+      "maxdepth": 6
+    },
+    {
+      "key": "436_2_1",
+      "leaves": 178,
+      "tests": 228,
+      "maxdepth": 4
+    },
+    {
+      "key": "436_2_2",
+      "leaves": 166,
+      "tests": 204,
+      "maxdepth": 5
+    },
+    {
+      "key": "436_3_1",
+      "leaves": 178,
+      "tests": 228,
+      "maxdepth": 4
+    }
+  ],
+  "geometry": 434,
+  "pointCount": 848
+}

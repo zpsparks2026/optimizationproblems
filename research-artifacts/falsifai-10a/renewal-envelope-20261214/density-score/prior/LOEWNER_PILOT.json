@@ -1,0 +1,68 @@
+{
+  "from": 0,
+  "to": 10,
+  "results": [
+    {
+      "key": "406_0_1",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 4
+    },
+    {
+      "key": "406_0_2",
+      "leaves": 175,
+      "tests": 222,
+      "maxdepth": 5
+    },
+    {
+      "key": "406_0_3",
+      "leaves": 180,
+      "tests": 232,
+      "maxdepth": 6
+    },
+    {
+      "key": "406_0_4",
+      "leaves": 201,
+      "tests": 274,
+      "maxdepth": 6
+    },
+    {
+      "key": "406_1_1",
+      "leaves": 199,
+      "tests": 270,
+      "maxdepth": 5
+    },
+    {
+      "key": "406_1_2",
+      "leaves": 170,
+      "tests": 212,
+      "maxdepth": 5
+    },
+    {
+      "key": "406_1_3",
+      "leaves": 176,
+      "tests": 224,
+      "maxdepth": 6
+    },
+    {
+      "key": "406_2_1",
+      "leaves": 186,
+      "tests": 244,
+      "maxdepth": 5
+    },
+    {
+      "key": "406_2_2",
+      "leaves": 168,
+      "tests": 208,
+      "maxdepth": 5
+    },
+    {
+      "key": "406_3_1",
+      "leaves": 186,
+      "tests": 244,
+      "maxdepth": 5
+    }
+  ],
+  "geometry": 426,
+  "pointCount": 796
+}
