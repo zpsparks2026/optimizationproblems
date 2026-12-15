@@ -1,0 +1,31 @@
+{
+  "source_alphabet_sizes": [
+    182,
+    200
+  ],
+  "sample_macro_count": 8,
+  "results": [
+    {
+      "macros": 1,
+      "dimension": 994,
+      "paths": 2,
+      "points": 32,
+      "unordered_distinct_pairs": 496,
+      "cross_path_pairs": 256,
+      "duplicates": 0,
+      "nontrivial_lines": 0,
+      "added_third_control_rejected": true
+    },
+    {
+      "macros": 2,
+      "dimension": 1988,
+      "paths": 8,
+      "points": 128,
+      "unordered_distinct_pairs": 8128,
+      "cross_path_pairs": 7168,
+      "duplicates": 0,
+      "nontrivial_lines": 0,
+      "added_third_control_rejected": true
+    }
+  ]
+}
