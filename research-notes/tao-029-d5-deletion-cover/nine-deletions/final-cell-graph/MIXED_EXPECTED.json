@@ -1,0 +1,267 @@
+{
+  "mixed": [
+    {
+      "index": 3,
+      "depth": 7,
+      "cells": 438,
+      "edges": 41188,
+      "cuts": [
+        41569,
+        6243,
+        3259,
+        2178,
+        1266
+      ],
+      "independent": true,
+      "independent_calls": 27,
+      "primary": {
+        "calls": 1755,
+        "color_prunes": 1755,
+        "max_search_depth": 9
+      },
+      "graph_sha256": "f1d428065103ea1d8f892855528412695e041a3095429230bfa11078e467ddd2",
+      "history": [
+        [
+          0,
+          14,
+          10
+        ],
+        [
+          1,
+          24,
+          18
+        ],
+        [
+          2,
+          38,
+          18
+        ],
+        [
+          3,
+          52,
+          12
+        ],
+        [
+          4,
+          60,
+          4
+        ],
+        [
+          5,
+          120,
+          4
+        ],
+        [
+          6,
+          228,
+          4
+        ],
+        [
+          7,
+          438,
+          0
+        ]
+      ]
+    },
+    {
+      "index": 6,
+      "depth": 7,
+      "cells": 452,
+      "edges": 45644,
+      "cuts": [
+        40005,
+        6942,
+        4348,
+        3147,
+        1840
+      ],
+      "independent": true,
+      "independent_calls": 11,
+      "primary": {
+        "calls": 16387,
+        "color_prunes": 16387,
+        "max_search_depth": 9
+      },
+      "graph_sha256": "f5ab312bd6620de70ef2db7fe5ea1520c01a842ac7c0fb5a072802784c34d24c",
+      "history": [
+        [
+          0,
+          14,
+          12
+        ],
+        [
+          1,
+          25,
+          18
+        ],
+        [
+          2,
+          42,
+          17
+        ],
+        [
+          3,
+          54,
+          7
+        ],
+        [
+          4,
+          60,
+          7
+        ],
+        [
+          5,
+          120,
+          8
+        ],
+        [
+          6,
+          231,
+          3
+        ],
+        [
+          7,
+          452,
+          0
+        ]
+      ]
+    },
+    {
+      "index": 8,
+      "depth": 7,
+      "cells": 612,
+      "edges": 64871,
+      "cuts": [
+        84119,
+        17784,
+        10391,
+        6643,
+        3158
+      ],
+      "independent": true,
+      "independent_calls": 1,
+      "primary": {
+        "calls": 173,
+        "color_prunes": 173,
+        "max_search_depth": 4
+      },
+      "graph_sha256": "00890c9a36054d6b8081c4bba9b3e9b610fbded34312d7926e4a3d0a79c48e97",
+      "history": [
+        [
+          0,
+          13,
+          10
+        ],
+        [
+          1,
+          23,
+          16
+        ],
+        [
+          2,
+          39,
+          28
+        ],
+        [
+          3,
+          63,
+          22
+        ],
+        [
+          4,
+          81,
+          12
+        ],
+        [
+          5,
+          162,
+          6
+        ],
+        [
+          6,
+          314,
+          4
+        ],
+        [
+          7,
+          612,
+          0
+        ]
+      ]
+    },
+    {
+      "index": 10,
+      "depth": 7,
+      "cells": 546,
+      "edges": 41809,
+      "cuts": [
+        54982,
+        25756,
+        14770,
+        7768,
+        3700
+      ],
+      "independent": false,
+      "independent_calls": 64,
+      "primary": null,
+      "graph_sha256": "568cc6b86d5d860a9cd6fae920cec9c3f583371f79b1772bb2871ae9866c907d",
+      "history": [
+        [
+          0,
+          14,
+          12
+        ],
+        [
+          1,
+          26,
+          18
+        ],
+        [
+          2,
+          40,
+          22
+        ],
+        [
+          3,
+          58,
+          14
+        ],
+        [
+          4,
+          72,
+          16
+        ],
+        [
+          5,
+          142,
+          16
+        ],
+        [
+          6,
+          276,
+          4
+        ],
+        [
+          7,
+          546,
+          0
+        ]
+      ]
+    }
+  ],
+  "asymmetric": {
+    "depth": 7,
+    "cells": 546,
+    "edges": 41070,
+    "checks": 41809,
+    "removed": 739,
+    "no_K13": true,
+    "independent_calls": 61,
+    "primary": {
+      "calls": 167632,
+      "color_prunes": 167632,
+      "max_search_depth": 11
+    },
+    "graph_sha256": "f2523bc6db94269e683259dda73bd3c5386859173b7994ac5244a0b5b990c0b6"
+  }
+}
