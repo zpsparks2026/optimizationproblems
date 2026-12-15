@@ -1,0 +1,20 @@
+{
+  "mass_matches_exactly": true,
+  "new_width_upper_decimal": "1.7031176282069211e-14",
+  "old_minus_new_width_decimal": "4.5604568608306886e-27",
+  "new_width_le_previous": true,
+  "controls": [
+    {
+      "test": "weight_bit_flip",
+      "rejected": true,
+      "stderr": "weight mismatch",
+      "returncode": 1
+    },
+    {
+      "test": "omit_bit_flip",
+      "rejected": true,
+      "stderr": "weight mismatch",
+      "returncode": 1
+    }
+  ]
+}
