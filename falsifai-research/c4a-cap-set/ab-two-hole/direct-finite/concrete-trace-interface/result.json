@@ -1,0 +1,212 @@
+{
+  "admitted_row_events": 2916,
+  "coefficient_bound": "3213847572497959030234600121921242722786959425536",
+  "coefficient_bound_bit_length": 162,
+  "cumulative_abs_score_bounds": [
+    308,
+    322
+  ],
+  "events_checked": 3024,
+  "key_controls_checked": 796480,
+  "maximum_marked_degree": 138,
+  "mutations": {
+    "count_deleted_inlet": {
+      "first": {
+        "actual": [
+          0,
+          0,
+          0,
+          16,
+          2,
+          0,
+          0
+        ],
+        "event": [
+          85,
+          14,
+          1,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          16,
+          1,
+          0,
+          0
+        ]
+      },
+      "mismatches": 30
+    },
+    "original": {
+      "first": null,
+      "mismatches": 0
+    },
+    "uncomplemented_outlet": {
+      "first": {
+        "actual": [
+          0,
+          0,
+          0,
+          16,
+          2,
+          0,
+          0
+        ],
+        "event": [
+          209,
+          27,
+          0,
+          0
+        ],
+        "expected": null
+      },
+      "mismatches": 108
+    },
+    "wrong_B_ports": {
+      "first": {
+        "actual": [
+          1,
+          1,
+          0,
+          16,
+          2,
+          0,
+          0
+        ],
+        "event": [
+          209,
+          14,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          16,
+          2,
+          0,
+          0
+        ]
+      },
+      "mismatches": 1404
+    },
+    "wrong_blocker": {
+      "first": {
+        "actual": [
+          0,
+          1,
+          6,
+          7,
+          5,
+          1,
+          0
+        ],
+        "event": [
+          236,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          1,
+          6,
+          7,
+          5,
+          1,
+          1
+        ]
+      },
+      "mismatches": 216
+    },
+    "wrong_inlet_bit": {
+      "first": {
+        "actual": null,
+        "event": [
+          57,
+          14,
+          0,
+          0
+        ],
+        "expected": [
+          0,
+          0,
+          0,
+          16,
+          2,
+          0,
+          0
+        ]
+      },
+      "mismatches": 56
+    },
+    "wrong_scalar": {
+      "first": {
+        "actual": [
+          1,
+          1,
+          16,
+          -6,
+          2,
+          1,
+          0
+        ],
+        "event": [
+          209,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          1,
+          1,
+          16,
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      "mismatches": 2916
+    },
+    "wrong_score": {
+      "first": {
+        "actual": [
+          1,
+          0,
+          6,
+          -1,
+          2,
+          1,
+          0
+        ],
+        "event": [
+          99,
+          0,
+          0,
+          0
+        ],
+        "expected": [
+          1,
+          0,
+          2,
+          -1,
+          2,
+          1,
+          0
+        ]
+      },
+      "mismatches": 616
+    }
+  },
+  "radix_bits": 192,
+  "rejected_row_events": 108,
+  "rows_sha256": "57f87eb5d98fa7c7be81ec1a4d11b73954e7e90886eefb4b519448e344114f65",
+  "scope": "extracted actual C++ row builder and score-key/predicate logic only; full coefficient DP not rerun; no Lean/native receipt",
+  "score_delta_types": 11,
+  "source_git_blob": "7633a37e064e496e77acbdb9b708ebf5e649efc5",
+  "source_sha256": "fd04e3c2a5bc808b62c6149d4d4f5e084567245aeb75139fb98a7fc0b9cdb609"
+}
