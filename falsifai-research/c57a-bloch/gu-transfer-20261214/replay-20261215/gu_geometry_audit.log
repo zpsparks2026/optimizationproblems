@@ -1,0 +1,8 @@
+center residual [0.0, 3.2000491415532085455243001527769560098224065939352e-43]
+center residual [0.0, 3.4246799202200566063014866822180395943552993921905e-43]
+PASS: all infinitely many strip vertices inside their sector; exactly three listed boundary incidences by adjacency
+PASS: T and T1 lie on inner side of both strip bases
+PASS: exact integer angular-label propagation for all 8 classes
+PASS: 42 distinct disks by explicit neighbor coordinates and central dihedral action
+PASS: intersection incidence and no extra reflected strip for interior vertex seeds
+PASS: incorrect-sector negative control rejected

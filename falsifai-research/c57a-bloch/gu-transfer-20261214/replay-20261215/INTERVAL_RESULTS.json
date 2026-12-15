@@ -1,0 +1,43 @@
+{
+  "source": {
+    "pr": 841,
+    "merged_at": "2026-12-15T06:02:21Z",
+    "merge": "489bc2f5c6ccbdc36695eac405944dd507993d77",
+    "bound": "<0.47185675*",
+    "source": "https://github.com/FireflySentinel/optimization-constants-llm-experiment/tree/93d0b95156ebb653abf58e8f7fa80616efc75eb7/bloch-constant",
+    "proof_blob": "8561257400df8024ec3f1ee680e5532a014fd0cf",
+    "checker_blob": "ff09f8901ad426368f932b4f3d244dc227d35ace"
+  },
+  "backend": {
+    "backend": "mpmath 1.3.0 iv 45 dps, author-side translation; original Arb not executed",
+    "script_blob": "d5e07a6dd61f21b14bae86953f1bfb3690e4e272",
+    "sha256": "724112d6a57181517ab7de57c62bb34edaf0e34cdfc8aa971f9677c91b499b66",
+    "q": [
+      "0.00045706135531662569096705388850264599292286604465738",
+      "0.00045742030086887960815723769760775591461861082035412"
+    ],
+    "W": [
+      "0.50074522355746631819034158021178147296801440442668",
+      "0.50074522355746631819034158021178147296802077674386"
+    ],
+    "c1": [
+      "0.038148982587981447029360334386300550716988234858025",
+      "0.038177590257308235429331235142886750369092053627198"
+    ],
+    "c2": [
+      "0.00095047513162947703330778496005602047364158684080494",
+      "0.0010068999526063583086185959677385744319461314708507"
+    ],
+    "A": [
+      "0.47186165345268178487446879361131614907701262144509",
+      "0.47186165345268178487446879361131614907701262201437"
+    ],
+    "tail": [
+      "0.00000020292254281275241184217877176287366290154533196466",
+      "0.00000020292254281275241184217877176287366290154533250757"
+    ],
+    "controls": "unsupported q>0.00046 and W<0.50070 not certified",
+    "limitations": "Uses inherited analytic Fourier and strip-tail error bounds; mpmath interval backend alternative, not full proof certification. No original flint installation. mpmath complex conjugate failed; explicit interval conjugation fixed it. Incorrect initial repo lookup 422 corrected."
+  },
+  "status": "Author-side alternate numerical replay; not native, not independent third-party verification, no new record"
+}
