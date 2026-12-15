@@ -1,0 +1,13 @@
+{
+  "prime": 1009,
+  "omega": 374,
+  "eigenvector_entries": 4320,
+  "inverse_row_cases": 480,
+  "nonzero_leading_entries": 960,
+  "regular_child_transitions": 2000,
+  "wrong_inverse_rows_rejected": 480,
+  "laurent_identity_entries": 5632,
+  "wrong_laurent_sign_rejected": 128,
+  "c030_weighted_rows": 124749,
+  "scope": "finite exact arithmetic only; no native, Lean, independent verification, or algebraic continuation proof"
+}
