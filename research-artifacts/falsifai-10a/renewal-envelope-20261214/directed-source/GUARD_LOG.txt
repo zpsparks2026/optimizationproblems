@@ -1,0 +1,3 @@
+PASS: eight workers and serial; no FTZ/DAZ; directed arithmetic probes
+FE_UPWARD missing
+PASS: wrong rounding mode rejected

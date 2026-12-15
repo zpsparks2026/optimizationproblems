@@ -1,0 +1,6 @@
+{
+  "threads":8, "random_cases":200000, "random_failed_operations":0,
+  "edge_cases":38416, "edge_failed_operations":0,
+  "up_add":true, "up_mul":true, "nearest_rejected":true, "ftz_rejected":true,
+  "profile":[{"mxcsr":"5f80","x87":"0b7f"},{"mxcsr":"5f80","x87":"0b7f"},{"mxcsr":"5f80","x87":"0b7f"},{"mxcsr":"5f80","x87":"0b7f"},{"mxcsr":"5f80","x87":"0b7f"},{"mxcsr":"5f80","x87":"0b7f"},{"mxcsr":"5f80","x87":"0b7f"},{"mxcsr":"5f80","x87":"0b7f"}]
+}

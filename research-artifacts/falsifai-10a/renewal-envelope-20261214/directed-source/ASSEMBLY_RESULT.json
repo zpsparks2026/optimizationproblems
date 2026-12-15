@@ -1,0 +1,19 @@
+{
+  "synthetic_cases": 60,
+  "exact_output_coefficients": 360,
+  "mutated_cases_rejected": {
+    "drop_frequency_double": 59,
+    "wrong_Q": 60,
+    "drop_square_diag": 60,
+    "drop_aux_four": 59,
+    "wrong_aux_sign": 59,
+    "drop_cross": 58
+  },
+  "N": 1603,
+  "F": 1408,
+  "actual_index_cells": 644006,
+  "frequency_pairs": 991936,
+  "offdiagonal_products_per_square": 643204,
+  "diagonal_products_per_square": 802,
+  "power_cells": 644006
+}
