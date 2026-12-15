@@ -1,3 +1,5 @@
+> **Later update, 15 December 2026:** [source review and proof status](PROOF_STATUS_20261215.md) supersedes the conditional assessment in this historical replay note. The claimed bound remains starred and not independently verified.
+
 # 15 December 2026 — alternate replay supplement (conditional 57a)
 
 Zach Sparks (falsIF.ai), GPT-6.2-assisted research. This supplement documents author-side alternate checks of the inherited premises of the [preceding scalar transfer](../README.md), which remains conditional. It is not a new catalogue record, independent third-party review, native falsIF.ai receipt, Governor release or kernel certification.
