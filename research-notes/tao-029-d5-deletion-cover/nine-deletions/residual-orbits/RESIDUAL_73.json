@@ -1,0 +1,3141 @@
+[
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 72,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 72,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 72,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 72,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 14
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 72,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 72,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 14
+  },
+  {
+    "extra": [
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ]
+    ],
+    "normalizedCount": 72,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 72,
+    "distinctStarCenters": 2,
+    "fourCliques": 1,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 72,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 72,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 16
+  },
+  {
+    "extra": [
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 72,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 14
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 60,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 14
+  },
+  {
+    "extra": [
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 60,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 14
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 48,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 48,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 48,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 48,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 48,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 48,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 48,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 14
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 48,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "normalizedCount": 48,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 48,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 48,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 48,
+    "distinctStarCenters": 1,
+    "fourCliques": 1,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 48,
+    "distinctStarCenters": 1,
+    "fourCliques": 0,
+    "bestTestedUpper": null
+  },
+  {
+    "extra": [
+      [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 48,
+    "distinctStarCenters": 1,
+    "fourCliques": 0,
+    "bestTestedUpper": null
+  },
+  {
+    "extra": [
+      [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 48,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 14
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 36,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 36,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 36,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        0,
+        1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "normalizedCount": 36,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 36,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 36,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 36,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 15
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 36,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 36,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ]
+    ],
+    "normalizedCount": 36,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 36,
+    "distinctStarCenters": 2,
+    "fourCliques": 1,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        0,
+        0,
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ]
+    ],
+    "normalizedCount": 36,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 36,
+    "distinctStarCenters": 3,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 1,
+    "fourCliques": 0,
+    "bestTestedUpper": null
+  },
+  {
+    "extra": [
+      [
+        1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 1,
+    "fourCliques": 0,
+    "bestTestedUpper": null
+  },
+  {
+    "extra": [
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        0,
+        0,
+        0,
+        1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "normalizedCount": 24,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 14
+  },
+  {
+    "extra": [
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 18,
+    "distinctStarCenters": 3,
+    "fourCliques": 0,
+    "bestTestedUpper": 14
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 12,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 13
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 12,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ]
+    ],
+    "normalizedCount": 12,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 12,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 12,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 20
+  },
+  {
+    "extra": [
+      [
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "normalizedCount": 12,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 12
+  },
+  {
+    "extra": [
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "normalizedCount": 12,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 14
+  },
+  {
+    "extra": [
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 12,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 14
+  },
+  {
+    "extra": [
+      [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 8,
+    "distinctStarCenters": 2,
+    "fourCliques": 0,
+    "bestTestedUpper": 14
+  },
+  {
+    "extra": [
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "normalizedCount": 6,
+    "distinctStarCenters": 3,
+    "fourCliques": 2,
+    "bestTestedUpper": 16
+  }
+]
