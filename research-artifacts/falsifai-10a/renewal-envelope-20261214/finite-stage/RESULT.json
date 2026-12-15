@@ -1,0 +1,39 @@
+{
+  "date_utc": "2026-12-15",
+  "category": "C",
+  "frozen_targets": {
+    "1.7796685580": {
+      "cap": 828607,
+      "upper_at_cap": "1.779668557999533883606653700",
+      "upper_next": "1.779668558002794336911997300"
+    },
+    "1.7796685552": {
+      "cap": 827748,
+      "upper_at_cap": "1.779668555198804498729242283",
+      "upper_next": "1.779668555202064952024323694"
+    },
+    "1.7796685465": {
+      "cap": 825080,
+      "upper_at_cap": "1.779668546499915149987506655",
+      "upper_next": "1.779668546503175603250714353"
+    }
+  },
+  "actual_local": {
+    "head_coefficients": 802,
+    "continuation_coefficients": 802,
+    "output_coefficients": 1603,
+    "schoolbook_products": 643204,
+    "packed_equals_schoolbook": true,
+    "exact_synthetic_polynomial_controls": 10000,
+    "drop_residual_control_rejected": true,
+    "unexamined_pilot_W_entries_checked": 769920,
+    "binary64_conversion_boundary_controls": 22038,
+    "profile_mismatches": 0
+  },
+  "actual_repaired_C4": false,
+  "record": false,
+  "native": false,
+  "governor_release": false,
+  "source_head_sha256": "f8f401468de57dd9063cddaa1ee5fd7146efb0e98b17be4e6a2a92c10513b8bc",
+  "script_sha256": "66e08045d1cdc92fdcc2f1cc8e470c944660048e60e7055640a9ef597ce67017"
+}
