@@ -1,0 +1,9 @@
+{
+  "cases": 330,
+  "padding_identities": 330,
+  "quotient_entries": 11880,
+  "wrong_order_rejected": 330,
+  "derivative_omission_rejected": 330,
+  "scalar_thresholds": 1010,
+  "tradeoff_checks": 8000
+}
