@@ -1,0 +1,66 @@
+{
+  "results": [
+    {
+      "arity": 131,
+      "rows": 273,
+      "full": {
+        "rank": 131,
+        "representatives": 131
+      },
+      "subset": {
+        "rank": 69,
+        "representatives": 69
+      }
+    },
+    {
+      "arity": 141,
+      "rows": 293,
+      "full": {
+        "rank": 141,
+        "representatives": 141
+      },
+      "subset": {
+        "rank": 70,
+        "representatives": 70
+      }
+    },
+    {
+      "arity": 181,
+      "rows": 373,
+      "full": {
+        "rank": 181,
+        "representatives": 181
+      },
+      "subset": {
+        "rank": 88,
+        "representatives": 88
+      }
+    },
+    {
+      "arity": 249,
+      "rows": 509,
+      "full": {
+        "rank": 249,
+        "representatives": 249
+      },
+      "subset": {
+        "rank": 109,
+        "representatives": 109
+      }
+    },
+    {
+      "arity": 637,
+      "rows": 1285,
+      "full": {
+        "rank": 637,
+        "representatives": 637
+      },
+      "subset": {
+        "rank": 333,
+        "representatives": 333
+      }
+    }
+  ],
+  "seed": 173946713,
+  "claim": "actual arity implementation control, not a universal proof or native receipt"
+}
