@@ -1,0 +1,41 @@
+{
+  "patterns": 53130,
+  "accepted": 2466,
+  "maxDeficitNumerator": 596,
+  "denominator": 400,
+  "witness": [
+    0,
+    6,
+    20,
+    20,
+    20
+  ],
+  "sharpAbstract": {
+    "L": "28/9",
+    "distanceSquared": "26/9"
+  },
+  "equicorrelationPrincipalMinors": [
+    [
+      5,
+      5
+    ],
+    [
+      24,
+      25
+    ],
+    [
+      112,
+      125
+    ],
+    [
+      512,
+      625
+    ],
+    [
+      2304,
+      3125
+    ]
+  ],
+  "strictDistanceBound": "1898/1925",
+  "negative": 1
+}
