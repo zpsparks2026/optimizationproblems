@@ -1,0 +1,34 @@
+{
+  "cube_scalar_tests": 10201,
+  "equality_patterns": [
+    [
+      0,
+      100
+    ],
+    [
+      100,
+      0
+    ],
+    [
+      100,
+      100
+    ]
+  ],
+  "rayleigh_grid_tests": 778131,
+  "identity_tests": 778131,
+  "rayleigh_minimum_numerator": 4080,
+  "rayleigh_denominator": 400,
+  "rayleigh_arg_numerators": [
+    48,
+    88,
+    10
+  ],
+  "general_branch_identity_tests": 3131740,
+  "energy_quadrant_tests": 116232,
+  "energy_minimum_numerator": 27166,
+  "energy_denominator": 540000,
+  "rational_energy": "13583/270000",
+  "radical_strict_square_margin": 481,
+  "negative_controls": 3,
+  "anchor_spectrum": "3/5,11/10 x4"
+}
