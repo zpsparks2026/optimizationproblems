@@ -1,0 +1,34 @@
+[
+  {
+    "id": 11,
+    "rule": "commonSignedFree",
+    "center": 4,
+    "free": [
+      0,
+      1
+    ],
+    "constrained": [
+      2,
+      3
+    ],
+    "admissibleSupportPatterns": 10,
+    "signOrSupportTests": 90,
+    "excluded": 90
+  },
+  {
+    "id": 12,
+    "rule": "cleanConstrainedLeaf",
+    "center": 4,
+    "free": [
+      1,
+      2
+    ],
+    "constrained": [
+      0,
+      3
+    ],
+    "admissibleSupportPatterns": 2,
+    "signOrSupportTests": 2,
+    "excluded": 2
+  }
+]
