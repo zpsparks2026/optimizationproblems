@@ -1,0 +1,156 @@
+{
+  "schema": "row-span-cycle-audit-v1",
+  "sourceBlob": "57f231d7846da6195f0bce23b5779efb80757313",
+  "results": [
+    {
+      "diagram": "common-prefix-clears-in-K",
+      "stages": [
+        {
+          "block": 1,
+          "inputStates": 1,
+          "transitions": 32,
+          "outputStates": 32,
+          "rawPrefixesBeforeFilter": "32",
+          "rawPrefixesAfterFilter": "32",
+          "excludedFullMatrices": "0"
+        },
+        {
+          "block": 2,
+          "inputStates": 32,
+          "transitions": 8960,
+          "outputStates": 1912,
+          "rawPrefixesBeforeFilter": "32768",
+          "rawPrefixesAfterFilter": "28688",
+          "excludedFullMatrices": "4278190080"
+        },
+        {
+          "block": 3,
+          "inputStates": 1912,
+          "transitions": 108352,
+          "outputStates": 4245,
+          "rawPrefixesBeforeFilter": "29376512",
+          "rawPrefixesAfterFilter": "1926468",
+          "excludedFullMatrices": "28108845056"
+        },
+        {
+          "block": 4,
+          "inputStates": 4245,
+          "transitions": 17148,
+          "outputStates": 1421,
+          "rawPrefixesBeforeFilter": "61646976",
+          "rawPrefixesAfterFilter": "5696448",
+          "excludedFullMatrices": "1790416896"
+        },
+        {
+          "block": 5,
+          "inputStates": 1421,
+          "transitions": 4082,
+          "outputStates": 0,
+          "rawPrefixesBeforeFilter": "182286336",
+          "rawPrefixesAfterFilter": "0",
+          "excludedFullMatrices": "182286336"
+        }
+      ],
+      "excludedRawMatrices": "34359738368",
+      "acceptedRawMatrices": "0",
+      "positiveControlRows": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        20
+      ],
+      "positiveControlEdges": [
+        [
+          50,
+          150
+        ],
+        [
+          50,
+          150
+        ],
+        [
+          100,
+          150
+        ]
+      ]
+    },
+    {
+      "diagram": "common-prefix-one-dimension-outside-K",
+      "stages": [
+        {
+          "block": 1,
+          "inputStates": 1,
+          "transitions": 32,
+          "outputStates": 32,
+          "rawPrefixesBeforeFilter": "32",
+          "rawPrefixesAfterFilter": "32",
+          "excludedFullMatrices": "0"
+        },
+        {
+          "block": 2,
+          "inputStates": 32,
+          "transitions": 8960,
+          "outputStates": 1369,
+          "rawPrefixesBeforeFilter": "32768",
+          "rawPrefixesAfterFilter": "30716",
+          "excludedFullMatrices": "2151677952"
+        },
+        {
+          "block": 3,
+          "inputStates": 1369,
+          "transitions": 91024,
+          "outputStates": 2886,
+          "rawPrefixesBeforeFilter": "31453184",
+          "rawPrefixesAfterFilter": "2567712",
+          "excludedFullMatrices": "29578723328"
+        },
+        {
+          "block": 4,
+          "inputStates": 2886,
+          "transitions": 13056,
+          "outputStates": 995,
+          "rawPrefixesBeforeFilter": "82166784",
+          "rawPrefixesAfterFilter": "9268224",
+          "excludedFullMatrices": "2332753920"
+        },
+        {
+          "block": 5,
+          "inputStates": 995,
+          "transitions": 3014,
+          "outputStates": 0,
+          "rawPrefixesBeforeFilter": "296583168",
+          "rawPrefixesAfterFilter": "0",
+          "excludedFullMatrices": "296583168"
+        }
+      ],
+      "excludedRawMatrices": "34359738368",
+      "acceptedRawMatrices": "0",
+      "positiveControlRows": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        16
+      ],
+      "positiveControlEdges": [
+        [
+          0,
+          50
+        ],
+        [
+          0,
+          100
+        ],
+        [
+          0,
+          50
+        ]
+      ]
+    }
+  ]
+}
