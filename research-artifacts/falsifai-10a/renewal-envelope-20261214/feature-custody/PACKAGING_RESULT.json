@@ -1,0 +1,33 @@
+{
+  "status": "PASS_FRESH_PUBLIC_PACKAGE_BYTE_IDENTICAL",
+  "public_source_commit": "cffd0514c93129795f676612189c00afae940539",
+  "source_zip_hashes": {
+    "10a_feature_original_sources.zip": "d6d5b8c69f99b4f3b056b44a00d762d0195540930d7ddc5cd97bc28c79774d16",
+    "10a_feature_independent_sources.zip": "ae92cc87be01f7d2432aa72d8be2d1c1286e6b9fe342cd84157d06778bb318cd"
+  },
+  "reused_factor_shards": 72,
+  "factor_hashes_verified_by_assembler_each_parity": 72,
+  "factor_regeneration_preceded_packaging_test": true,
+  "new_pair_convolutions": 0,
+  "num_threads": 2,
+  "parity0_sha256": "d6f0f4f4804fb33e19ae20b243404a99904df802b2c0c46f8a24ccd55d58781b",
+  "parity1_sha256": "6fdea3cde3589a97d599675d4a98be1940c1b4e618948b8fcde176a5790dd367",
+  "full_feat_sha256": "cff94b9e5878fe8075af42ba99534eeddf5790d1056e8b9eb6a98ab492d9cb47",
+  "full_bytes": 36134912,
+  "full_intervals": 2258432,
+  "max_width_hex": "0x1.0000000000000p-52",
+  "actual_byte_compare_to_archive": "PASS",
+  "parity0_integer_controls": 160,
+  "parity1_integer_controls": 160,
+  "interruption": "First multi-step command interrupted after parity 0 completed; verified parity 0 digest and absence of live process; resumed only parity 1.",
+  "scope": "Local replay from exact public source ZIP bytes, using previously regenerated verified factors; independently authored review was executed before fresh extraction. No full physical theorem or external/native review claimed.",
+  "log_archive_sha256": "9e2591600ad422a3282c05f59d8086a5ac9ef0d29628871d9a6749b593eff4bd",
+  "log_hashes": {
+    "assemble_0.log": "b359bca79fd8b8dd42da8248715bfbc4c5e5f2b702ed6cf1ccf575602b45f585",
+    "assemble_1.log": "c6196c23f4bf3a474a36f43ec3b837dd86b952a283effd365d4aa66c2155a3aa",
+    "assemble_1_resume.log": "f079448aa2a28071a9acf0f20d2fa519e21e057959d6e536b696c72bbae50fdd",
+    "merge.log": "4b7c7072c01dc9efb21530e04568246ef38fa57caf7b2b8a67936b07ac7906f4",
+    "previous-source/feat_0.json": "4106ac02828a19fbf33ba98b208e21a1d77d7de9420e8a3ef2c3c59b6c81a4d6",
+    "previous-source/feat_1.json": "09aa469d239abae69a52f9331d4fad62a2a75a530f195d5d2d50fc6facf0da16"
+  }
+}
