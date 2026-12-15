@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-15",
+  "actual": {
+    "far_panels": 960,
+    "near_macroblocks": 544,
+    "radius_products": 3240,
+    "radial_levels": 55,
+    "partial_bounds": 770,
+    "moment_keys": 102,
+    "loewner_keys": 890,
+    "inherited_leaves": 155395,
+    "inherited_tests": 196870,
+    "independent_rational_complex_four_group_cases": 16,
+    "single_group_gram_checks": 64,
+    "exact_full_gram_entries": 400,
+    "norm_mutation_rejected": true,
+    "aggregate_negative_controls": 6,
+    "combined_mean_square_fixed": "820486840641416542445405529825988194",
+    "scale": "1208925819614629174706176",
+    "strict_cap": 823827,
+    "combined_rms_upper": "823826.928082267373",
+    "additional_head_error": "2020713/1000000000000000",
+    "next_unit_rejected": true
+  },
+  "limits": [
+    "Physical head interval validity remains open.",
+    "Standalone Node wrapper not separately OS-executed.",
+    "Prior moment and Loewner evidence inherited, not reexecuted in this run.",
+    "No native receipt or Governor release."
+  ]
+}
