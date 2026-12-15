@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-14 CST",
+  "scope": "Author-side exact directed arithmetic reconstruction; not independent review, native falsIF.ai admission, or Lean certification.",
+  "prior_public_proof": "e889aba95170f067628d3985d568c07966e4c3c7",
+  "unchanged_strict_lower_bound": "0.302940851649546779739225",
+  "source": "kelvinfkr/tao-93a-certificate-20261207@b297386770dc3bec3042062442ee39325517ec00:continued.json",
+  "source_blob": "20619f5bca2f11c91b847f197a8cb15171502e87",
+  "replay": {
+    "direct_result_blob": "e70b2e5d40d4a67e205ddb42785942ae411b4f78",
+    "transfer_result_blob": "a943eee8a2903d06a5332f5e4511a99204ddd830",
+    "both_byte_identical": true,
+    "grid_triples": 1130,
+    "weighted_cells": 1249,
+    "quadrature_identities": 49,
+    "old_grid_intervals": 961,
+    "old_moment_fields": 18,
+    "panel_moments": 2820,
+    "panel_identities": 11711,
+    "inherited_compact_cells": {
+      "low": 93,
+      "direct": 620,
+      "oscillatory": 192,
+      "total": 905,
+      "expected": 1353
+    },
+    "new_direct_cells": 4,
+    "all_replayed_cells_positive": true,
+    "next_oscillatory_index": 192
+  },
+  "limitations": [
+    "V8 arithmetic with pinned source; wrapper file and hash operations adapted in memory, not a standalone Node execution.",
+    "448 inherited oscillatory cells remain to be freshly replayed at this checkpoint.",
+    "Full phase-tail, norm, residual shift and independent/native review not established by this receipt.",
+    "No original third-party witness or private grid data redistributed."
+  ],
+  "reproduction": "Use the existing public proof wrappers and their source pins. Archived receipt comparison excluded only explicitly identified extra explanatory metadata fields; all numerical fields matched."
+}
