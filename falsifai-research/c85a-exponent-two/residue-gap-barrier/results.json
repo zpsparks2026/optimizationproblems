@@ -1,0 +1,10 @@
+{
+  "moments": 1404,
+  "cheb_nodes": 1404,
+  "cheb_identity": 156,
+  "geometric_identity": 156,
+  "fejer_identity": 156,
+  "reciprocal_real": 156,
+  "c030_rows": 124749,
+  "negative_controls": 312
+}
