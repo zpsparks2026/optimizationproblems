@@ -1,0 +1,12 @@
+{
+  "scope": "Exact modular field and integer supporting controls only; not native or kernel certification.",
+  "counts": {
+    "complete": 89439,
+    "complement": 89439,
+    "affine": 349440,
+    "ordered": 2079,
+    "rank": 4600,
+    "negative": 2079,
+    "c030": 125759
+  }
+}
