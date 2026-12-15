@@ -1,0 +1,382 @@
+{
+  "scope": "actual source rule, fixed finite library; conditional expectation identity and restricted caps only; no capacity bound or rate claim",
+  "sourceBlob": "57f231d7846da6195f0bce23b5779efb80757313",
+  "ruleBlob": "0b0bc14710e711df0da8d5b98d786ec6261d75a7",
+  "librarySize": 8,
+  "output": [
+    {
+      "name": "star-chain",
+      "arity": [
+        252,
+        252
+      ],
+      "physicalLeaves": 502,
+      "tableEntries": 288,
+      "nodeEvaluations": 224,
+      "jointChoices": 64,
+      "nonemptyChoices": 53,
+      "exactTotal": "1783903",
+      "jointMaximum": "132253",
+      "greedyPretranslateMass": "132253",
+      "greedyPretranslateWords": 13,
+      "greedyChoice": [
+        7,
+        0
+      ],
+      "stages": [
+        {
+          "node": 0,
+          "choice": 7,
+          "parentNumerator": "1783903",
+          "scores": [
+            "162624",
+            "323312",
+            "324522",
+            "161051",
+            "324885",
+            "1210",
+            "0",
+            "486299"
+          ],
+          "chosenNumerator": "486299"
+        },
+        {
+          "node": 1,
+          "choice": 0,
+          "parentNumerator": "486299",
+          "scores": [
+            "132253",
+            "87846",
+            "88330",
+            "44407",
+            "44407",
+            "44407",
+            "242",
+            "44407"
+          ],
+          "chosenNumerator": "132253"
+        }
+      ],
+      "translateStages": [
+        {
+          "layer": 0,
+          "arity": 1,
+          "translate": [
+            2
+          ],
+          "mass": "131769"
+        },
+        {
+          "layer": 1,
+          "arity": 1,
+          "translate": [
+            1
+          ],
+          "mass": "131769"
+        }
+      ],
+      "finalMass": "131769",
+      "finalPoints": [
+        41,
+        43,
+        44,
+        68,
+        70,
+        71,
+        77,
+        79,
+        80
+      ],
+      "pairChecks": 36
+    },
+    {
+      "name": "side-chain",
+      "arity": [
+        641,
+        641
+      ],
+      "physicalLeaves": 1280,
+      "tableEntries": 288,
+      "nodeEvaluations": 224,
+      "jointChoices": 64,
+      "nonemptyChoices": 36,
+      "exactTotal": "55407632",
+      "jointMaximum": "7385280",
+      "greedyPretranslateMass": "7385280",
+      "greedyPretranslateWords": 24,
+      "greedyChoice": [
+        1,
+        4
+      ],
+      "stages": [
+        {
+          "node": 0,
+          "choice": 1,
+          "parentNumerator": "55407632",
+          "scores": [
+            "15680",
+            "22158976",
+            "16616096",
+            "21168",
+            "0",
+            "0",
+            "11063808",
+            "5531904"
+          ],
+          "chosenNumerator": "22158976"
+        },
+        {
+          "node": 1,
+          "choice": 4,
+          "parentNumerator": "22158976",
+          "scores": [
+            "4918816",
+            "0",
+            "3136",
+            "4920384",
+            "7385280",
+            "4704",
+            "4923520",
+            "3136"
+          ],
+          "chosenNumerator": "7385280"
+        }
+      ],
+      "translateStages": [
+        {
+          "layer": 0,
+          "arity": 1,
+          "translate": [
+            0
+          ],
+          "mass": "5536608"
+        },
+        {
+          "layer": 1,
+          "arity": 1,
+          "translate": [
+            1
+          ],
+          "mass": "3691856"
+        }
+      ],
+      "finalMass": "3691856",
+      "finalPoints": [
+        19,
+        20,
+        21,
+        24,
+        28,
+        40,
+        43,
+        67,
+        70,
+        76,
+        79
+      ],
+      "pairChecks": 55
+    },
+    {
+      "name": "first-ray",
+      "arity": [
+        144,
+        144
+      ],
+      "physicalLeaves": 286,
+      "tableEntries": 288,
+      "nodeEvaluations": 224,
+      "jointChoices": 64,
+      "nonemptyChoices": 49,
+      "exactTotal": "507243",
+      "jointMaximum": "28968",
+      "greedyPretranslateMass": "28968",
+      "greedyPretranslateWords": 11,
+      "greedyChoice": [
+        0,
+        4
+      ],
+      "stages": [
+        {
+          "node": 0,
+          "choice": 0,
+          "parentNumerator": "507243",
+          "scores": [
+            "137261",
+            "0",
+            "4973",
+            "43904",
+            "4805",
+            "137261",
+            "89061",
+            "89978"
+          ],
+          "chosenNumerator": "137261"
+        },
+        {
+          "node": 1,
+          "choice": 4,
+          "parentNumerator": "137261",
+          "scores": [
+            "28441",
+            "28658",
+            "0",
+            "19777",
+            "28968",
+            "19777",
+            "10152",
+            "1488"
+          ],
+          "chosenNumerator": "28968"
+        }
+      ],
+      "translateStages": [
+        {
+          "layer": 0,
+          "arity": 1,
+          "translate": [
+            0
+          ],
+          "mass": "19560"
+        },
+        {
+          "layer": 1,
+          "arity": 1,
+          "translate": [
+            2
+          ],
+          "mass": "19560"
+        }
+      ],
+      "finalMass": "19560",
+      "finalPoints": [
+        20,
+        50,
+        52,
+        53,
+        56,
+        68,
+        70,
+        71
+      ],
+      "pairChecks": 28
+    },
+    {
+      "name": "second-ray",
+      "arity": [
+        183,
+        183,
+        183,
+        182
+      ],
+      "physicalLeaves": 727,
+      "tableEntries": 720,
+      "nodeEvaluations": 456,
+      "jointChoices": 4096,
+      "nonemptyChoices": 222,
+      "exactTotal": "162828",
+      "jointMaximum": "3024",
+      "greedyPretranslateMass": "3024",
+      "greedyPretranslateWords": 6,
+      "greedyChoice": [
+        4,
+        0,
+        5,
+        3
+      ],
+      "stages": [
+        {
+          "node": 0,
+          "choice": 4,
+          "parentNumerator": "162828",
+          "scores": [
+            "0",
+            "0",
+            "5040",
+            "0",
+            "42948",
+            "35946",
+            "42948",
+            "35946"
+          ],
+          "chosenNumerator": "42948"
+        },
+        {
+          "node": 1,
+          "choice": 0,
+          "parentNumerator": "42948",
+          "scores": [
+            "17694",
+            "0",
+            "17694",
+            "2520",
+            "0",
+            "0",
+            "2520",
+            "2520"
+          ],
+          "chosenNumerator": "17694"
+        },
+        {
+          "node": 2,
+          "choice": 5,
+          "parentNumerator": "17694",
+          "scores": [
+            "0",
+            "2520",
+            "0",
+            "0",
+            "2520",
+            "10134",
+            "2520",
+            "0"
+          ],
+          "chosenNumerator": "10134"
+        },
+        {
+          "node": 3,
+          "choice": 3,
+          "parentNumerator": "10134",
+          "scores": [
+            "1035",
+            "2016",
+            "2016",
+            "3024",
+            "1035",
+            "0",
+            "1008",
+            "0"
+          ],
+          "chosenNumerator": "3024"
+        }
+      ],
+      "translateStages": [
+        {
+          "layer": 0,
+          "arity": 3,
+          "translate": [
+            0,
+            1,
+            1
+          ],
+          "mass": "2016"
+        },
+        {
+          "layer": 1,
+          "arity": 1,
+          "translate": [
+            2
+          ],
+          "mass": "2016"
+        }
+      ],
+      "finalMass": "2016",
+      "finalPoints": [
+        4,
+        5,
+        7,
+        8
+      ],
+      "pairChecks": 6
+    }
+  ]
+}
