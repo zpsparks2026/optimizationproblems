@@ -1,0 +1,12 @@
+{
+  "new_slack_factor": "200001/200000",
+  "old_slack_factor": "100001/100000",
+  "overstatement_controls": [
+    "-6650069/50000000000",
+    "-24700497/5000000000000"
+  ],
+  "shrink": "99999999/100000000",
+  "slot_count": 138,
+  "status": "conditional transfer arithmetic only",
+  "strict_slack": "18099931/5000000000000"
+}
