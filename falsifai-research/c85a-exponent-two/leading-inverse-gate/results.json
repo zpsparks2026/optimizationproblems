@@ -1,0 +1,9 @@
+{
+  "matrix_cases": 390,
+  "quotient_projection_entries": 17160,
+  "reconstruction_entries": 32760,
+  "hankel_entries": 12480,
+  "wrong_order_rejected": 390,
+  "wrong_hankel_index_rejected": 390,
+  "scalar_majorants": 6488
+}
