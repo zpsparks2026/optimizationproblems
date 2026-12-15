@@ -1,0 +1,32 @@
+{
+  "subspaces": 29212,
+  "rank_spaces": [
+    1,
+    127,
+    2667,
+    11811,
+    11811,
+    2667,
+    127,
+    1
+  ],
+  "quotient_cosets": 387987,
+  "quotient_inverse_checks": 3739136,
+  "complete_vector_cover": 3739136,
+  "rank_one_extensions": 358775,
+  "selected_edges": 114,
+  "selected_mass": 90979456,
+  "selected_rank_mass": [
+    64,
+    44352,
+    5099136,
+    85835904
+  ],
+  "all_extension_mass": 252111637,
+  "rank_preserving_mass": 16323819,
+  "controls": {
+    "noncomplement_rejected": true,
+    "zero_quotient_extension_rejected": true,
+    "all_valid_edges_rejected": true
+  }
+}
