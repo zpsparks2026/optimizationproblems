@@ -1,0 +1,16 @@
+{
+  "D": "655360000000",
+  "A": "3108437753856",
+  "a": "68537945600",
+  "L": "6353951398912",
+  "h43": "3406819738112",
+  "physical_scalar_checks": 2560,
+  "abstract_matrix_checks": 1344,
+  "abstract_sizes": 42,
+  "quartet_subsets_checked": 252,
+  "negative_and_strict_controls": 3,
+  "known_D5_points": 40,
+  "strict_threshold": true,
+  "uniform_at_S15": "93253132615680",
+  "row_vector_sq": "25020366"
+}
