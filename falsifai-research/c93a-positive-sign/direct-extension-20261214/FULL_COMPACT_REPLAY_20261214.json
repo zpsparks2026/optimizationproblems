@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-14 CST",
+  "status": "FULL_COMPACT_REPLAY_COMPLETE_AUTHOR_SIDE",
+  "strict_lower_bound_unchanged": "0.302940851649546779739225",
+  "original_public_proof": "e889aba95170f067628d3985d568c07966e4c3c7",
+  "source_pin": {
+    "repository": "kelvinfkr/tao-93a-certificate-20261207",
+    "commit": "b297386770dc3bec3042062442ee39325517ec00",
+    "file": "continued.json",
+    "blob": "20619f5bca2f11c91b847f197a8cb15171502e87"
+  },
+  "inherited_public_drivers": "160f1ccbee12554fd9192d91a3909f36ca5bf4e1",
+  "reconstruction": {
+    "all_gaussian_triples_rebuilt": 1130,
+    "weighted_grid_cells": 1249,
+    "quadrature_identities": 49,
+    "old_grid_intervals": 961,
+    "old_moment_result_fields": 18,
+    "panel_moments": 2820,
+    "panel_identities": 11711,
+    "inherited_closed_cells": {
+      "low": 93,
+      "oscillatory": 640,
+      "direct": 620,
+      "total": 1353
+    },
+    "new_closed_direct_cells": 4,
+    "total_closed_cells": 1357,
+    "all_pass": true,
+    "all_computed_receipt_fields_exact_match": true,
+    "oscillatory_coverage_indices": "[0,640)",
+    "minimum_inherited_direct_scaled_lower": "1465572958904986895118611885627691400624446466",
+    "minimum_inherited_direct_scale": "10^50",
+    "extension_direct_result_blob": "e70b2e5d40d4a67e205ddb42785942ae411b4f78",
+    "extension_transfer_result_blob": "a943eee8a2903d06a5332f5e4511a99204ddd830",
+    "extension_results_byte_identical": true,
+    "transfer_last_passing_n": 28316,
+    "transfer_next_n_rejected": 28317
+  },
+  "scope": "Author-side V8 exact directed arithmetic replay from pinned inputs; not standalone Node, independent third-party review, Lean/kernel proof, native falsIF.ai receipt or Governor release. No new record or changed endpoint.",
+  "limitations": [
+    "Only the compact-domain closure and extension transfer were freshly reconstructed here; independent phase-tail, residual shift and norm replay remain outstanding.",
+    "For two archive comparisons, extra explanatory metadata was excluded after explicit comparison and reconciliation; no numerical fields differed.",
+    "No original third-party witness or private grid bytes redistributed. Human contributor review and catalogue submission remain outstanding."
+  ]
+}
