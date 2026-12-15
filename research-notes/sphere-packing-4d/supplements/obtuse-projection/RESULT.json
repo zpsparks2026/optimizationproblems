@@ -1,0 +1,17 @@
+{
+  "checks": 1728,
+  "short_simplices": 33,
+  "subface_cases": 495,
+  "nested_area_cases": 660,
+  "B": "581/402",
+  "C": "1608/1027",
+  "X_lower": "13750/49729",
+  "X_upper": "447500/596687",
+  "X_product_lower_margin": "31055932520351/2472973441000000",
+  "X_product_upper_margin": "8465894948159/356035375969000000",
+  "sharp_realizable_radius_witnesses": 2,
+  "negative_controls": 3,
+  "eta": "433/2366",
+  "conditional_endpoint": "81332647671055959243768606848958902775143535542738309549044249208874928487970841723699/129547385954487335185063937709004744399585046966820523086133881646600596817847352482000",
+  "scope": "Exact local geometric proof checks and unchanged conditional endpoint; no new crop sign run, native or human verification."
+}
