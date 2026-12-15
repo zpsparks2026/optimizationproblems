@@ -1,0 +1,254 @@
+{
+  "clippedHalfGridChecks": 26244,
+  "independentAnchoredRankChecks": 117,
+  "clip": [
+    {
+      "name": "two_triangles_adjacent",
+      "feasibleHalfGrid": 27,
+      "equalNormVertices": [
+        [
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "highVertices": [
+        [
+          2,
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "two_triangles_disjoint",
+      "feasibleHalfGrid": 26,
+      "equalNormVertices": [
+        [
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "highVertices": [
+        [
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "double_star_triangle_incident",
+      "feasibleHalfGrid": 32,
+      "equalNormVertices": [
+        [
+          2,
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "highVertices": [
+        [
+          2,
+          2,
+          2,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "double_star_triangle_nonincident",
+      "feasibleHalfGrid": 32,
+      "equalNormVertices": [
+        [
+          2,
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "highVertices": [
+        [
+          2,
+          0,
+          2,
+          2,
+          0
+        ]
+      ]
+    }
+  ],
+  "triTriples": 82160,
+  "triTripleClose": 320,
+  "starPairs": 12720,
+  "starPairClose": 800,
+  "starContainingSixMasks": 89840,
+  "hard": {
+    "two_stars_one_triangle": 2880,
+    "one_star_two_triangles": 2400
+  },
+  "controls": {
+    "rankDeficient": true,
+    "falseHighVertex": true
+  }
+}
