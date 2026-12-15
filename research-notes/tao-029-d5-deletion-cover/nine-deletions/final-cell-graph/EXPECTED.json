@@ -1,0 +1,64 @@
+{
+  "root_count": 40,
+  "retained_count": 31,
+  "initial_vertices": 56,
+  "history": [
+    {
+      "iteration": 0,
+      "cells": 12,
+      "large_diameter_cells": 8
+    },
+    {
+      "iteration": 1,
+      "cells": 20,
+      "large_diameter_cells": 14
+    },
+    {
+      "iteration": 2,
+      "cells": 34,
+      "large_diameter_cells": 12
+    },
+    {
+      "iteration": 3,
+      "cells": 46,
+      "large_diameter_cells": 2
+    },
+    {
+      "iteration": 4,
+      "cells": 48,
+      "large_diameter_cells": 0
+    },
+    {
+      "iteration": 5,
+      "cells": 96,
+      "large_diameter_cells": 0
+    },
+    {
+      "iteration": 6,
+      "cells": 184,
+      "large_diameter_cells": 0
+    },
+    {
+      "iteration": 7,
+      "cells": 356,
+      "large_diameter_cells": 0
+    }
+  ],
+  "graph_vertices": 356,
+  "graph_edges": 28927,
+  "graph_sha256": "b1fb6c63119d8d0ad3ef96aba3acac61e292c1befcc9ecb384127e2682eedeb7",
+  "search": {
+    "calls": 618,
+    "color_prunes": 618,
+    "max_search_depth": 3
+  },
+  "independent_calls": 53,
+  "stats": {
+    "clips": 2224,
+    "sphere_secants": 1436,
+    "empty_or_nonspherical": 12,
+    "splits": 362
+  },
+  "controls_passed": 4,
+  "conclusion": "no 12 nonroot additions for mask 67"
+}
