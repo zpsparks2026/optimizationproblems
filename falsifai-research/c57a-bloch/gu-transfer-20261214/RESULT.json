@@ -1,0 +1,22 @@
+{
+  "status": "conditional; scalar-only",
+  "source": "93d0b95156ebb653abf58e8f7fa80616efc75eb7",
+  "gu_pr": 841,
+  "ceiling": "0.471856745322",
+  "local_fraction_replay": "PASS",
+  "independent_model_authored_bigint_interval": [
+    "0.471856745320836129882808605223457787846604786",
+    "0.471856745320836129882808605223457787846604789"
+  ],
+  "coarse_transfer_upper_display": "0.4718567477690564380212888778",
+  "exact_margin_vs_reported_gu_envelope_lower": "0.0000000023966258",
+  "negative_controls": [
+    "unsupported tighter 0.47185674531",
+    "original coarse estimates insufficient"
+  ],
+  "native_receipt": null,
+  "governor_release": false,
+  "external_verification": false,
+  "upstream_full_checker_executed": false,
+  "blocker": "python-flint missing; package-index DNS failure; full upstream proof review and native validation outstanding"
+}
