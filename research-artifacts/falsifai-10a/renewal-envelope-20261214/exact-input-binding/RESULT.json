@@ -1,0 +1,25 @@
+{
+  "source_commit": "ed68015ea7e61bdfcbac35adeb7af9b971d92245",
+  "physical_blob": "047483ec8440c8ce7e9f420874a43bdddf065df3",
+  "comparisons": 36660,
+  "nonzero": 36630,
+  "zeros": 30,
+  "shifts": 1201,
+  "mpfr_min_precision_slack": 228,
+  "rat_params": {
+    "bytes": 2488,
+    "sha256": "c90d9e01cd1e632ff2b24196b532858a3c39e95a9466282f22c16dce8e72ddb0"
+  },
+  "laurent": {
+    "bytes": 28540381,
+    "sha256": "11805c7722feb6decaac3f10c530eda27ba0e3d76aefb54f025a2aff9f871907"
+  },
+  "negative_file_controls": 8,
+  "patched_guard": {
+    "valid": "reached mocked prelaunch boundary",
+    "mutated_inputs_rejected": 2,
+    "modified_wrapper_rejected": 1
+  },
+  "physical_execution": false,
+  "record": false
+}
