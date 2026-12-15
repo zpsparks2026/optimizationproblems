@@ -1,0 +1,26 @@
+{
+  "literal_declarations": 26,
+  "T_size": 160,
+  "U_size": 200,
+  "M_size": 182,
+  "ordered_pairs": 33124,
+  "U_lines": 80,
+  "M_lines": 336,
+  "star_lines": [
+    11,
+    11,
+    11,
+    11
+  ],
+  "C_projection": [
+    4,
+    4,
+    4
+  ],
+  "controls_rejected": 4,
+  "canonical_table_sha256": "01e78f0c9b4f24a941c41bc731f46293926611f8ecca2dbc423c0291bac93d44",
+  "digest_verification": "separate local sha256sum on first exact reconstruction; repeated reconstruction identical",
+  "source_blob": "a67641f6dec701df9e57609567cf2e560a47adc6",
+  "source_ref": "40245a946caf833a8db44f5215d552ca2c97790d",
+  "executions": "two connector JavaScript runs, identical"
+}
