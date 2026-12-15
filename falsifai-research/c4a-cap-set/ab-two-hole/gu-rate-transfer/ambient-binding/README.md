@@ -1,0 +1,14 @@
+# Actual physical coordinate and ternary packing bridge
+
+14 December 2026 Central / 15 December UTC — Zach Sparks / falsIF.ai; GPT-6.2 mathematical and computational assistance. **Conditional proof supplement, not an established record or a native, kernel, Governor, or human-verification receipt.** Frozen candidate bounds 2.2297185 and 2.2297192.
+
+For n actual 28-row macros, retain real bits 2 through 7 except (row 14, bit 2) and (row 27, bit 5), zero-based. Bit 4 has width 1; every other retained bit has width 7. There are 138 seven-dimensional sites and 28 scalar sites per macro. Put b(2),...,b(7)=(0,7,14,15,22,29). For macro m, row r, retained bit k and local digit j the scalar index is
+
+    994*m+36*r+b(k)+j-7*[r>14]-7*[r>27]
+      -7*[r=14 and k>2]-7*[r=27 and k>5].
+
+This is precisely the preceding retained widths plus j. The consecutive disjoint intervals partition [0,994n); division by 994 and then the interval containing the remainder gives the inverse. Encode each site by its base-three digits, so the source-local recurrence T(0,a,b)=0 and T(w+1,a,b)=(6-a%3-b%3)%3+3*T(w,a/3,b/3) (integer quotients) is coordinatewise negated addition, by induction on w. Therefore concatenating these digit blocks is an exact zero-sum-preserving bijection from the product of actual site spaces to F_3^(994n), preserving cap cardinality and disjointness. No additional physical coordinates are used. This closes the conventional ambient mapping step, not the entire filling theorem.
+
+The executed C++ checker verified all 994 local coordinate identities, 34,790 sample global coordinates, all 4,782,969 ordered pairs in the full seven-dimensional domain, all 33,480,783 digit equations and nine scalar pairs. Integer-carry mutation disagrees on 4,782,960 pairs. Two outputs were byte-identical. The [complete archive](capset-ambient-binding-20261214.zip) contains the detailed proof, source, results, source-local Lean adapter, uncompiled Lean drafts and hashes. SHA256 of ZIP: b9df575fd3500e28724ca4dab75fbd3856ad5d77336da83a737ccffb8a3d5490. Git blob: 80b95ebe7563f2dd6a01405963f3e167cc41cc23. Reproduce by extracting and running the command in AMBIENT_BINDING.md. No third-party table redistributed.
+
+Prior record gluing: e3ae2cb5b281ada96afe16a7f4b1e2331c5f4102. Prior exact integer union: 81e0abea729293d0cd8e56bd51b1171f46c84284. All source attribution and rights preserved; see archive. The full finite witness depends on the pinned actual filling proof, record enumeration and spectral certificate. Lean 4.36.0 compilation, actual ordered-record instantiation, independent native admission and human review remain open. The catalogue's contribution policy requires the human contributor to verify AI-provided information. The existing 2.229710563* and 2.229671139787 bounds are unchanged; new #847 does not touch #4a. No upstream PR or qualifying record increment.
