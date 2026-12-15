@@ -1,0 +1,31 @@
+{
+  "actual_blocked_macros": 8,
+  "base_inverse_checks": 994,
+  "dimension": 994,
+  "empty_path": true,
+  "marked_range": [
+    70,
+    284
+  ],
+  "matched_paths": 170,
+  "negative_controls": [
+    "wrong_hole",
+    "wrong_hole",
+    "wrong_hole",
+    "bad_permutation",
+    "bad_permutation",
+    "bad_permutation",
+    "bad_outer_port"
+  ],
+  "ordinary_scalar_range": [
+    14,
+    60
+  ],
+  "path_coordinate_checks": 622244,
+  "slot_counts": [
+    138,
+    28
+  ],
+  "source_coordinate_label_checks": 26838,
+  "source_sha256": "57f87eb5d98fa7c7be81ec1a4d11b73954e7e90886eefb4b519448e344114f65"
+}
