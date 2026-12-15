@@ -1,0 +1,17 @@
+# Single-share cubic exterior certificate — December 14, 2026
+
+Zach Sparks, falsIF.ai; GPT-6.2 derivation and independent exact computations. Kevin Li retains credit for inherited crop certificates, Alexey Kravatskiy for inherited ridge geometry. Conditional supplement, not a catalogue entry or claim of record.
+
+Keep the exact common crop L=278863530999534667/85899345920000000, unrestricted-density transfer in public f78301cde9a96d22c65f55aa5bd9a7015733d0d8, and universal single-share geometric lemma in public 0144722165797bdaad0706c03dd3ea25c758d5ed. No change to crop signs, weights or retained 37 common reports.
+
+For f(x)=(1+sqrt(1-x))^-4, the cubic P with ascending rational coefficients 2803896/45753125, 38934432/503284375, -57946752/5536128125, 9765287424/60897409375 is a global lower bound. Indeed with s=sqrt(1-x), the polynomial identity
+
+1-(1+s)^4 P(1-s^2) = (6s-5)^4 Q(s)/60897409375,
+
+where the ascending integer coefficients of Q are 69322375, 220293480, 342153864, 315190656, 175888584, 55256256, 7534944, proves the sign on [0,1] since every coefficient is positive. At x=11/36 there is equality; increasing the constant by 10^-15 fails there. The polynomial was generated as a third-order Taylor polynomial at that rational contact; exact coefficient identity rather than derivative approximations proves the full interval. Local Python SymPy independently recovered the cubic and quotient with zero remainder. The fixed contact 11/36 corresponds to s=5/6; this is not a global optimization or minimality claim.
+
+For T in {8/5,1027/625}, use the regular flag integral with D_i=T-2i/(i+1), delta=D_3, b_i=delta/D_i, X=b_0+sum_{i=1}^3(b_i-b_{i-1})t_i^2 where t_i are the ordered tail sums of uniform simplex barycentric coordinates. The exact ordered moments are E[t_1^(2i)t_2^(2j)t_3^(2k)]=6/[(2k+1)(2j+2k+2)(2i+2j+2k+3)]. This follows by integrating on 0<=t_3<=t_2<=t_1<=1 with constant density 6. The floors F_T=delta^4/prod D_i E[P(X)] use only four raw moments per threshold, 70 multinomial terms total rather than 252. Use q=F_0+(433/2366)(F_1-F_0) by the previous one-share lemma (F_1>F_0).
+
+Substitute the previously independently proved rational lower pi=314159265358979323846/10^20 into pi^2(1-q)/(2(9pi^2/8-L)), decreasing in pi^2. The exact endpoint is 81332647671055959243768606848958902775143535542738309549044249208874928487970841723699/129547385954487335185063937709004744399585046966820523086133881646600596817847352482000; its strict upper decimal 0.627821604210 is below the reported December 13 Hashimoto comparator 0.6278220686657682 (secondary listing, DOI primary inaccessible). This reduces moment degree from five to three without adding geometric assumptions. The stronger primary 0.627819960308 and strongest conditional 0.627818833980 remain unchanged. Omitting the single share or using the linear tangent at the same contact is insufficient. No global minimality or novelty asserted.
+
+Actual V8 rational audit: 41 exact assertions, 70 primary terms and 10 linear-control terms; 3 adverse controls. Local independent Python/SymPy exploration found the same approximate endpoint and exact coefficient identity. Run node audit.cjs. All code and data independently authored, no external data redistributed. The shared 37-shard crop certificate and integrated host execution, genuine human contributor review and native scoped admission/receipt remain outstanding. This is a conditional density candidate, not a qualifying submission, Governor release or Lean/kernel theorem.
