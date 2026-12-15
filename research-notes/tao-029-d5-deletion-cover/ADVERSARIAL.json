@@ -1,0 +1,49 @@
+{
+  "reflections": 124960,
+  "normChecks": 124960,
+  "patterns": [
+    {
+      "name": "adjacent",
+      "valid": 170,
+      "low": 105,
+      "high": 65
+    },
+    {
+      "name": "disjoint",
+      "valid": 157,
+      "low": 94,
+      "high": 63
+    },
+    {
+      "name": "double_incident",
+      "valid": 146,
+      "low": 47,
+      "high": 99
+    },
+    {
+      "name": "double_nonincident",
+      "valid": 156,
+      "low": 47,
+      "high": 109
+    },
+    {
+      "name": "K4",
+      "valid": 290,
+      "low": 272,
+      "high": 18
+    },
+    {
+      "name": "star5",
+      "valid": 84,
+      "low": 0,
+      "high": 84
+    },
+    {
+      "name": "star6",
+      "valid": 207,
+      "low": 0,
+      "high": 207
+    }
+  ],
+  "note": "Finite exact rational stress checks, not the universal proof."
+}
