@@ -1,0 +1,9 @@
+{
+  "matrix_covariance": 32868,
+  "diagonal_second_order": 486,
+  "omitted_connection_rejected": 486,
+  "ordered_cycle": 1560,
+  "gauge_cycle": 1560,
+  "regular_polygon": 35872,
+  "pair_difference": 1664
+}
