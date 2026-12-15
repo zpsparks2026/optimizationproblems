@@ -1,0 +1,71 @@
+# Seven-deletion exclusion for the five-dimensional kissing problem
+
+2026-12-14 Central / 2026-12-15 UTC. Zach Sparks / falsIF.ai research, GPT-6.2.
+**Scoped theorem, not an unrestricted kissing-number record; exact computational proof with independent review and full native/kernel verification pending.**
+
+**Theorem.** A spherical kissing code in dimension five containing at least 33 members of an orthogonal copy of the 40-point D5 root code has cardinality at most 42. In particular a hypothetical 43-point code must omit at least eight roots of every such copy. No claim is made that every code is near D5.
+
+We scale to squared norm 2 and mutual inner product <=1. R consists of all signed e_i +/- e_j (i<j). The earlier six-deletion theorem (pinned prior public proof: https://github.com/zpsparks2026/optimizationproblems/blob/7f9fc7ea821c908405f04799090e5b2121ff4edf/research-notes/tao-029-d5-deletion-cover/CAP_SATURATION.md) handles overlap >=34. The argument below is for exactly 33 retained roots, with deletion set S of size seven and remaining (nonroot) points X. It suffices to prove |X|<=9.
+
+## 1. Polar polytope and exact enumeration
+
+Every x in X lies on ||x||²=2 in P(S)={x:r.x<=1 for r in R\S}. This polytope is bounded: for a nonzero direction with k coordinates tied for maximum absolute value, at least 2k(5-k)+k(k-1)/2 >=8 roots have positive dot product with the direction (two choices on each maximum/nonmaximum pair and the aligned choice on a maximum/maximum pair). Thus no nonzero recession direction survives seven deletions.
+
+At a vertex choose five independent active root rows. Their signed two-coordinate graph has, in each component on l vertices, exactly l edges, and the unique cycle is unbalanced: propagation along a spanning tree writes every coordinate as +/-t plus an integer, while a balanced cycle cannot fix t. An unbalanced cycle of length h>=2 gives a half-integer t with absolute value <=h/2. Propagating along the remaining tree edges gives absolute value <=h/2+5-h<=4. This also covers parallel edges. Hence doubled vertex coordinates are integers in [-8,8]. Symmetry reduces the enumeration to the 1,287 nondecreasing absolute 5-tuples from 0 through 8. The attached verify.js checks squared norm >=8 in doubled coordinates, at most seven violated root inequalities, and full rank of the remaining active root rows. Its exhaustive list is
+
+    (0,0,0,2,2)   roots, norm squared 2
+    (0,0,2,2,2)   triangles T, norm squared 3
+    (1,1,1,1,3)   stars, norm squared 13/4
+    (0,2,2,2,2)   four-cliques K, norm squared 4
+    (0,0,0,2,4), (0,0,2,2,4), (0,1,1,2,3), (1,1,1,3,3).
+
+Each high vector's violation mask must be contained in S. A triangle mask contains its three positive signed pair edges; a star mask contains four edges incident to its signed center; a four-clique mask contains all six edges on four aligned signed coordinates. There are 80, 160, 80 such masks respectively. All four additional types contain a star mask, checked exhaustively. All 1,581,580 choices of four distinct triangle masks were checked: if their union has size <=7 it contains a K mask.
+
+A useful clipping fact: with one or two coordinate cut planes x_i=1, every newly created vertex is half-integral and its coordinates have absolute value <=5. Include all active coordinate anchors in an independent basis and extend it with root equations. In each connected component, k vertices need k independent rows; connectivity requires >=k-1 root edges. Hence either there is no anchor and the component is unbalanced unicyclic, or exactly one anchor and a tree. The latter propagates from 1 along at most four edges. This proves the finite clipping grids in verify.js (doubled free coordinates from -10 through 10).
+
+For any bounded polytope containing x of norm squared 2, x is a convex combination of vertices, so at least one vertex v satisfies v.x>=2. If ||v||²<=2, Cauchy-Schwarz forces v=x and equality. In uncut P(S), such vertices are roots. In coordinate-clipped polytopes, new equal-norm vertices lie on the cut plane and cannot equal points strictly below the cuts. Consequently the low nonroots considered below must lie in caps of enumerated high vertices.
+
+## 2. Cap and projection bounds
+
+A cap v.x>=2 with ||v||²<4 holds at most floor(||v||²/(4-||v||²)) code points: sum their n vectors, use squared norm <=n(n+1) and dot with v >=2n. In particular a triangle cap holds at most three. Equality with three points forces each v.x=2 and their sum=2v.
+
+When all deleted roots have both signs positive, a triangle cap holds at most two nonroots. Rotate/permutate the triangle to (1,1,1,0,0). On the equality face b1+b2+b3=2 let the other coordinates be d,e. If d+e<=0, one of the nonpositive outside coordinates has magnitude q=max(|d|,|e|). The retained difference inequalities give each b_i<=1-q. Thus b_i>=2q, q<=1/3, and the norm squared is at most 2(1-q)^2+(2q)^2+2q²=2-4q+8q²<2 for q>0. This maximum follows by transferring mass between coordinates until two reach the upper bound. At q=0 equality of squared norm 2 forces two ones and one zero, a root. Hence every nonroot on the equality face has d+e>0, contradicting the sum=2v for three.
+
+For nonzero pairwise nonpositive vectors in dimension d with r fixed coordinates nonnegative, there are at most 2d-r vectors. To see this, split the Gram matrix into orthogonal components of the graph of strictly negative off-diagonals. Each connected positive-semidefinite block has nullity at most one, and if singular has a strictly positive null vector: taking entrywise absolute values cannot increase the quadratic form, and a zero coordinate of a nonnegative null vector propagates to every neighbor. If nullity were >=2 a nonzero null vector with a zero coordinate would result. A positive null vector gives a positive linear dependence, so all r constrained coordinates vanish on each singular component. The sum of their ranks is at most d-r, and each singular component has rank >=1. The total number equals total rank plus number of singular components, hence <=d+(d-r). With all pairwise products strictly negative, a single connected block gives at most d+1 vectors.
+
+## 3. No K and no star
+
+Only triangle high vertices are possible, at most three by the mask test in section 1. Their caps cover X and each holds at most three, giving |X|<=9.
+
+## 4. No K and all stars at one signed center
+
+Normalize a star so its center a=x0 is positive, and the four deleted roots are e0+ej (j=1,...,4). There are exactly three further deletions. Let q be the number among them equal to e0-ej. For any high point a>=1, the remaining 4-q opposite-leaf inequalities give z_j>=a-1>=0 for those coordinates. The projections z of high points to the four leaves are pairwise nonpositive because z.z'<=1-aa'<=0. If a projection vanishes there can be no other high point. Otherwise:
+- q=0: if at least two high points, a=1 for each, and nonnegative leaf projections of unit norm have disjoint supports. Each nonroot has support at least two, so at most two high points.
+- q=1: at most one projection with positive free coordinate and at most one with negative free coordinate. Projections with zero free coordinate have disjoint supports among the three constrained leaves, each of size >=2 (otherwise a=1 gives a root; if a>1 all three leaves are positive). Thus at most three high points.
+- q=2,3: section 2 gives at most six or seven high points respectively.
+
+For the low points a<1, enumerate the high vertices of P(S) clipped by a<=1. Of all 7,140 extra deletion triples for the normalized star, 36 belong to K or multiple-signed-center cases, handled below. For each of the remaining 7,104 triples, verify.js proves that all high vertices of this clipped polytope are triangle vertices. It checks the original vertices with a<=1 and all 21^4 boundary candidates, with exact active rank; the grid can be prefiltered against the base star because extra deletions cannot increase rank and allow at most three additional violations. Let t be the number of feasible triangle high vertices. In every case the exact computed quantity [2,3,6,7][q]+t*(2 if all seven roots have positive signs, otherwise 3) is <=9. Section 2 and the high-point bounds justify that quantity. Thus |X|<=9 for arbitrary real code points, not merely grid points.
+
+## 5. Stars at two distinct signed centers, no K
+
+Two distinct signed centers share at most one root in their masks. Since their union has size <=7 they share exactly one and exhaust S. Opposite signs on the same coordinate cannot share a root. Normalize to positive centers a=x0,b=x1, common edge e0+e1, three edges e0+ej (j=2,3,4) and three edges e1+s_j e_j. Permute leaves so exactly the first k of the three signs s_j are positive; k=0,1,2,3. Both center groups a>=1 and b>=1 individually contain at most two nonroots by the q=0 projection argument, after appropriate sign changes. Thus at most four high points in their union.
+
+The remaining low points satisfy a,b<1. The double-clipped polytope a<=1,b<=1 has, by the exact grids in verify.js, just k high vertices T_j=e0+e1+ej with s_j=+1, and, for k=3 only, the additional V=(1,1,1/2,1/2,1/2). The enumeration includes all original vertices under both cuts, all one-anchor boundary vertices and all two-anchor boundary vertices. Counts are 0,1,2,4.
+
+For k=0,1 the bounds are 4 and 7. For k=2 each of the two triangle caps contains at most two low nonroots. Indeed at triple-cap equality write triangle coordinates a,b,c, outside d (the other agreeing leaf), e (the disagreeing leaf). Here a,b<1, c<=1 from the retained leaf-pair inequalities, and a+b+c=2 implies all three nonnegative. Suppose d<=0, q=max(|d|,|e|). If the maximum is attained at d, both a,b and c are <=1-q by retained differences. If attained at e<0, a,c<=1-q; if at e>0, b,c<=1-q (the edge b-e is deleted but b+e is retained). In every case two triangle coordinates are <=1-q and the third can be chosen as a or b, strictly <1. Hence q<=1/2 and the norm squared is bounded by 1+(1-q)^2+q²+2q²=2-2q+4q², strictly below 2 for 0<q<1/2. At q=1/2 equality would require the remaining coordinate to equal 1, impossible. At q=0 equality forces a,b,c to be zeros or ones, impossible with a,b<1 and sum 2. Thus d>0 at every low equality point, contradicting the sum=2T_j for three. This gives <=8 total for k=2.
+
+For k=3 all-positive saturation gives at most two points per triangle. The V cap is redundant on the low sphere: suppose V.x>=2 but all triangle caps fail, put u=2-a-b>0. Then every leaf z_j<u and z_j>=max(a,b)-1>=-u/2 by retained differences. Also sum z_j>=2u. If u<=1/2, a,b are positive, strictly below 1, and norm squared <1+(1-u)^2+3u²=2-2u+4u²<=2. If u>1/2, every leaf is positive because any nonpositive leaf would give sum<=1 by the retained leaf-pair constraints. Those constraints give sum<=3/2, hence u<=3/4. All z_j<3/4 and z_i+z_j<=1 imply sum z_j²<=3/4: for max m<=1/2 this is immediate, otherwise use m²+2(1-m)^2<=3/4 on [1/2,3/4]. Since a+b=2-u and a,b<1, a²+b²<1+(1-u)^2<5/4, again a contradiction. Therefore all low points lie in the three triangle caps and number at most six.
+
+If the high union has at most three points, the total is <=9. If it has four, the a>=1 group has exactly two, with a=1 and disjoint leaf supports of size two partitioning all four leaves. In particular one such point has form (1,b,c,0,0) up to leaf permutation, b,c>0, b²+c²=1. It excludes the low triangle cap on that leaf c: any point in that cap has its corresponding three coordinates in [0,1] with sum>=2, so its dot product with (1,b,c,0,0) is >=b+c>1. Thus only two low triangle caps remain, at most four low points, giving total <=8. This finishes the multiple-center case.
+
+## 6. K mask plus one deletion
+
+Normalize K to the six positive pair edges on coordinates 0 through 3. Set p=(1,1,1,1,0). There is one further root deletion. Permutations of the first four coordinates and sign change of the fifth reduce it to four types: (-1,-1,0,0,0), (1,-1,0,0,0), (1,0,0,0,1), (-1,0,0,0,1). High points p.x>2 project to pairwise strictly negative vectors in the four-dimensional orthogonal complement of p, because the component along p/2 exceeds 1. There are at most five (if a projection vanishes, there is at most one), by section 2.
+
+For the low points p.x<=2, clip P(S) by this inequality, including equality. No original high vertices survive the clip, checked via section 1's list. New vertices on p.x=2 are obtained by four independent active root rows plus p, right-hand side (1,1,1,1,2). Enumerate all C(33,4)=40,920 bases per type, solve by exact Cramer's rule and Bareiss determinants, test remaining inequalities and norm. The only nonroot vertices of squared norm >=2 across the four types are respectively none, (3,-1,2,2,0)/3 of squared norm 2, (5,1,1,1,3)/4 of squared norm 37/16, and none. The first exceptional equal-norm vertex can contain at most itself. The second exceptional cap holds at most one by section 2 (floor(37/27)=1). By the convex combination argument all low nonroots are accounted for, so |X|<=6 here.
+
+All deletion cases are exhausted: |X|<=9, hence 33+|X|<=42. This is a scoped exclusion and is not a proof that the unrestricted kissing number is <=42.
+
+## Reproduction and provenance
+
+Run node verify.js; its output must match OBSERVED.json. The finite classification is exact integer/rational arithmetic, not a floating tolerance or optimization witness. The geometric covering arguments apply to arbitrary real points. Code and proof authored for this research, with no redistributed third-party files. The six-deletion theorem is attributed to the pinned earlier research note linked above. Classical spherical-code and D5 background: Korkine–Zolotareff (1873); Cohn and Rajagopal, Variations on Five-Dimensional Sphere Packings, DOI 10.1007/s00454-026-00841-x (2026); related numerical/restricted attack log https://github.com/wustep/maths/blob/main/problems/kissing-5d/ATTACK.md. No claim of novel priority against all literature. The current Tao catalogue gives 40–44; Tomar's reported preprint upper bound is 43. This result restricts a structural subclass only. Independent mathematical review, native falsIF.ai admission/receipt and complete Lean/kernel certification pending. No Governor release claimed.
