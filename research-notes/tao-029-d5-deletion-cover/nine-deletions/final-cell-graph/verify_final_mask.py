@@ -148,7 +148,7 @@ def split(cell,force):
     lu=bounds(v);j=max(range(N),key=lambda j:lu[j][1]-lu[j][0]);l,u=lu[j]
     if l==u:return [cell]
     mid=F(round((u+l)*8),16)
-    if not l<mid<u:mid=(l+u)/2
+    if not l<mid<u:mid=(u+l)/2
     out=[];stats['splits']+=1
     for s in (-1,1):
         z=tighten(clip((v,rows),row(tuple(s*x for x in E[j]),s*mid)))
