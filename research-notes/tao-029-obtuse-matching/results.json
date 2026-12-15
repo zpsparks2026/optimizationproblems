@@ -1,0 +1,115 @@
+{
+  "out": [
+    {
+      "a": 60,
+      "edge": "126979/6250",
+      "ceilEdge": 21,
+      "independent": "3050177/99999",
+      "maxIndependent": 30,
+      "matching": 7,
+      "checks": [
+        [
+          10,
+          5
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          9,
+          6
+        ]
+      ]
+    },
+    {
+      "a": 65,
+      "edge": "3317321/200000",
+      "ceilEdge": 17,
+      "independent": "1215380/33333",
+      "maxIndependent": 36,
+      "matching": 4,
+      "checks": [
+        [
+          13,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          15,
+          8
+        ]
+      ]
+    },
+    {
+      "a": 70,
+      "edge": "439933/50000",
+      "ceilEdge": 9,
+      "independent": "3998333/99999",
+      "maxIndependent": 39,
+      "matching": 2,
+      "checks": [
+        [
+          12,
+          6
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          16,
+          8
+        ]
+      ]
+    },
+    {
+      "a": 72,
+      "edge": "703953/200000",
+      "ceilEdge": 4,
+      "independent": "1396060/33333",
+      "maxIndependent": 41,
+      "matching": 1,
+      "checks": [
+        [
+          13,
+          7
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          16,
+          8
+        ]
+      ]
+    },
+    {
+      "a": 73,
+      "edge": "27907/200000",
+      "ceilEdge": 1,
+      "independent": "4295575/99999",
+      "maxIndependent": 42,
+      "matching": 1,
+      "checks": [
+        [
+          14,
+          7
+        ],
+        [
+          9,
+          8
+        ],
+        [
+          15,
+          8
+        ]
+      ]
+    }
+  ],
+  "negativeControl": true
+}
