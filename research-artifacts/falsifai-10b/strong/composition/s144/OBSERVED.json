@@ -1,0 +1,63 @@
+{
+  "stage": "C",
+  "candidate": "4378/3125",
+  "source": "7100a8b771d7cbd45559d8cb4a3bb4b2cbd697cc",
+  "driver": "62215dcff82df7748bb56e9f6e7dc66cee6f1097",
+  "builder": "63dfe0501e1b964694f2f6c0a62e06e762f0b492",
+  "counts": {
+    "prices": 2206,
+    "integrations": 952,
+    "increases": 7,
+    "decreases": 2,
+    "omittedPriceUses": 967
+  },
+  "cover": {
+    "leaves": 135,
+    "chainEndpoints": 2684,
+    "minStrictSlack": "445731151101451/21890000000000000000000000",
+    "usedPolys": 420
+  },
+  "majorants": {
+    "polys": 420,
+    "chords": 32408,
+    "tails": 420,
+    "bernstein": 36494,
+    "principalMinors": 840,
+    "controls": {
+      "bad_node": "Error: majorant segment not certified",
+      "bad_matrix": "Error: principal minor"
+    }
+  },
+  "exactRootSetMatches": true,
+  "controls": [
+    {
+      "kind": "duplicate-root",
+      "rejected": true,
+      "reason": "Error: duplicate or invalid root"
+    },
+    {
+      "kind": "bad-original-scale",
+      "rejected": true,
+      "reason": "Error: unmodified cap/scale"
+    },
+    {
+      "kind": "bad-donor",
+      "rejected": true,
+      "reason": "Error: donor bounds"
+    },
+    {
+      "kind": "lost-root",
+      "rejected": true,
+      "reason": "Error: cover scope"
+    },
+    {
+      "kind": "wrong-slack",
+      "rejected": true,
+      "reason": "Error: strict transfer slack"
+    }
+  ],
+  "newPhysicalIntegrations": 0,
+  "physicalReplay": false,
+  "nativeReceipt": null,
+  "scope": "actual patched pure function composition over pinned lawful source and cover; exported filesystem CLI not executed; raw plan omitted to preserve rights"
+}
