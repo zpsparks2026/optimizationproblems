@@ -1,0 +1,14 @@
+{
+  "prime": 1009,
+  "cases": 420,
+  "nonlast_columns": 2856,
+  "remainder_scalar_entries": 13104,
+  "terminal_recurrences": 420,
+  "tail_convolution_identities": 1428,
+  "forced_highest_blocks": 420,
+  "wrong_order_rejected": 420,
+  "derivative_omission_rejected": 420,
+  "highest_coefficient_omission_rejected": 420,
+  "scalar": 497,
+  "row_reconstruction": 26964
+}
