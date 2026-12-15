@@ -1,0 +1,18 @@
+{
+  "scope": "symbolic source transfer only; no physical moment or panel magnitudes evaluated",
+  "actual_moment_keys": 102,
+  "alpha_partitions": 11,
+  "direct_chain_terms": 69,
+  "grouped_inner_partitions": 25,
+  "outer_laurent_entries": 81,
+  "unordered_moment_cross_terms": 339,
+  "laurent_reflection_checks": 12876,
+  "forced_zero_terms": 30,
+  "distinct_1d_moment_symbols": 2306,
+  "source_anchors": 12,
+  "sobolev_weights": 11,
+  "ordered_derivative_words": 340,
+  "jet_monomials": 20,
+  "jet_coloured_partitions": 94,
+  "density_bell_monomials": 11
+}
