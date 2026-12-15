@@ -1,0 +1,13 @@
+{
+  "cases": 390,
+  "singular_or_zero_leading": 260,
+  "nonlast_entries": 109200,
+  "last_column_entries": 12480,
+  "last_row_entries": 12480,
+  "arbitrary_residual_entries": 121680,
+  "high_degree_entries": 121680,
+  "wrong_order_rejected": 380,
+  "wrong_residual_sign_rejected": 390,
+  "omitted_h1_rejected": 380,
+  "omitted_h0_rejected": 390
+}
