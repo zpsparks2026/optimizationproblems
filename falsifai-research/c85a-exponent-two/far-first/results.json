@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "geometry": 3414180,
+    "log_margins": 420473,
+    "segment": 31072,
+    "scalar": 396,
+    "c030": 126243,
+    "negative": 99,
+    "chord_diagnostic": 22958
+  },
+  "scope": "finite integer controls and floating chord diagnostics; not kernel or universal proof"
+}
