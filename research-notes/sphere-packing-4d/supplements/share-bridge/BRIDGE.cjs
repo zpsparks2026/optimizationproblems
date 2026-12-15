@@ -1,0 +1,34 @@
+'use strict';
+function bridge(turn,cubic,cap){
+  let checks=0;const need=(v,m)=>{if(!v)throw Error(m);checks++};
+  const gcd=(a,b)=>{if(a<0n)a=-a;while(b)[a,b]=[b,a%b];return a||1n};
+  const q=(a,b=1n)=>{if(Array.isArray(a))return a;if(String(a).includes("/"))[a,b]=String(a).split("/");a=BigInt(a);b=BigInt(b);if(b===0n)throw Error("zero denom");if(b<0n){a=-a;b=-b}let g=gcd(a,b);return[a/g,b/g]};
+  const plus=(a,b)=>{a=q(a);b=q(b);return q(a[0]*b[1]+b[0]*a[1],a[1]*b[1])},mul=(a,b)=>{a=q(a);b=q(b);return q(a[0]*b[0],a[1]*b[1])},minus=(a,b)=>plus(a,mul(b,-1)),div=(a,b)=>{a=q(a);b=q(b);return q(a[0]*b[1],a[1]*b[0])},cmp=(a,b)=>{a=q(a);b=q(b);let n=a[0]*b[1]-b[0]*a[1];return n<0n?-1:n>0n?1:0},eq=(a,b)=>cmp(a,b)===0,sq=a=>mul(a,a),str=a=>q(a).join("/");
+  const T=q(cubic.rows[1].T),T0=q(cubic.rows[0].T),E=minus(mul(25,T),40);
+  need(eq(T0,"8/5")&&eq(E,"27/25")&&cmp(T,2)<0&&cmp(T,T0)>0,"matched short-radius turning domain");
+  need(turn.totalCoefficients===75&&Object.keys(turn.rows).sort().join(",")==="Da,Db,N,dot_lower,turn","turning coverage");
+  for(const [k,v] of Object.entries(turn.rows))need(v.nonpositive===0&&v.coefficients===(k==="turn"?35:10)&&cmp(v.min,0)>0,"positive "+k);
+  need(cmp(sq(plus(1,mul(4,q("309/1000")))),5)<0,"cos72");
+  const bmin=q("4/3"),cmin=q("3/2"),bmax=minus(3,div(1,minus(T,1))),cmax=minus(4,div(4,T));
+  need(cmp(bmax,cmin)<0&&cmp(cmax,T0)<0&&cmp(cmax,T)<0,"actual interior pivot exclusions");
+  const xl=div(minus(cmin,bmax),minus(T,bmax)),xh=div(minus(cmax,bmin),minus(T,bmin));
+  need(cmp(xl,0)>0&&cmp(xh,1)<0&&cmp(xl,xh)<=0,"entire area interval");
+  const z=q("433/1000"),z2=sq(z),p=x=>mul(x,minus(1,x));
+  need(cmp(p(xl),z2)>0&&cmp(p(xh),z2)>0,"continuous concave area lower");
+  need(cmp(p(xl),sq("434/1000"))<0||cmp(p(xh),sq("434/1000"))<0,"inflated z fails this certificate");
+  const shortMax=4,halves=2*shortMax,transitions=2,remaining=halves-transitions;
+  const longMin=mul(transitions,div(z,2)),shortExtra=q(remaining,4),eta=div(longMin,plus(mul(2,longMin),shortExtra));
+  need(eq(eta,cubic.eta),"derived share matches cubic");
+  const F0=q(cubic.rows[0].F),F1=q(cubic.rows[1].F),ext=plus(F0,mul(eta,minus(F1,F0)));
+  need(cmp(F1,F0)>0&&cmp(F0,0)>0&&cmp(F1,1)<0,"positive layers");
+  need(eq(ext,cubic.exterior),"derived exterior matches cubic");
+  need(cap.checks===5&&cap.controls===4,"cap and Machin check");
+  const L=q(cubic.L),pi=q("314159265358979323846/100000000000000000000"),p2=sq(pi),den=minus(mul("9/8",p2),L);
+  need(eq(L,"278863530999534667/85899345920000000")&&cmp(den,0)>0,"crop and denominator");
+  const density=div(mul(div(p2,2),minus(1,ext)),den);
+  need(eq(density,cubic.exactConditionalUpper)&&cmp(density,cubic.rounded)<0&&cmp(cubic.rounded,cubic.reportedComparator)<0,"same strict conditional endpoint");
+  const required=div(minus(minus(1,div(mul(cubic.reportedComparator,den),div(p2,2))),F0),minus(F1,F0));
+  need(cmp(required,0)>0&&cmp(required,eta)<0,"strict comparator share margin");
+  return {checks,turningCoefficients:75,base:T0.join("/"),T:str(T),E:str(E),bmax:str(bmax),cmax:str(cmax),xLower:str(xl),xUpper:str(xh),areaMargins:[str(minus(p(xl),z2)),str(minus(p(xh),z2))],eta:str(eta),requiredShareForReportedComparator:str(required),shareMargin:str(minus(eta,required)),exterior:str(ext),density:str(density),rounded:cubic.rounded,scope:"Exact arithmetic connection from proved geometric inequalities and fresh pinned component computations to cubic endpoint; not full crop execution or native receipt."};
+}
+module.exports=bridge;
