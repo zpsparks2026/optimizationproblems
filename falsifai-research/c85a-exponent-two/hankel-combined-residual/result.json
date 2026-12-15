@@ -1,0 +1,142 @@
+[
+  {
+    "p": 1009,
+    "omega": 374,
+    "centers": 8,
+    "row_support": 9,
+    "col_support": 9,
+    "degree": 638,
+    "results": [
+      {
+        "R": 2,
+        "columns": 26,
+        "rank": 26,
+        "augmented_rank": 27,
+        "inconsistent": true,
+        "full_rank": true,
+        "positive_control": true
+      },
+      {
+        "R": 4,
+        "columns": 43,
+        "rank": 43,
+        "augmented_rank": 44,
+        "inconsistent": true,
+        "full_rank": true,
+        "positive_control": true
+      },
+      {
+        "R": 8,
+        "columns": 77,
+        "rank": 77,
+        "augmented_rank": 78,
+        "inconsistent": true,
+        "full_rank": true,
+        "positive_control": true
+      },
+      {
+        "R": 12,
+        "columns": 111,
+        "rank": 111,
+        "augmented_rank": 112,
+        "inconsistent": true,
+        "full_rank": true,
+        "positive_control": true
+      },
+      {
+        "R": 16,
+        "columns": 145,
+        "rank": 145,
+        "augmented_rank": 146,
+        "inconsistent": true,
+        "full_rank": true,
+        "positive_control": true
+      },
+      {
+        "R": 32,
+        "columns": 281,
+        "rank": 281,
+        "augmented_rank": 282,
+        "inconsistent": true,
+        "full_rank": true,
+        "positive_control": true
+      }
+    ],
+    "root_t2": 1007,
+    "root_t4": 2,
+    "root_checks": 7680,
+    "match_checks": 2560,
+    "eigen_checks": 34506,
+    "inverse_checks": 17253
+  },
+  {
+    "p": 1093,
+    "omega": 151,
+    "centers": 8,
+    "row_support": 9,
+    "col_support": 9,
+    "degree": 638,
+    "results": [
+      {
+        "R": 2,
+        "columns": 26,
+        "rank": 26,
+        "augmented_rank": 27,
+        "inconsistent": true,
+        "full_rank": true,
+        "positive_control": true
+      },
+      {
+        "R": 4,
+        "columns": 43,
+        "rank": 43,
+        "augmented_rank": 44,
+        "inconsistent": true,
+        "full_rank": true,
+        "positive_control": true
+      },
+      {
+        "R": 8,
+        "columns": 77,
+        "rank": 77,
+        "augmented_rank": 78,
+        "inconsistent": true,
+        "full_rank": true,
+        "positive_control": true
+      },
+      {
+        "R": 12,
+        "columns": 111,
+        "rank": 111,
+        "augmented_rank": 112,
+        "inconsistent": true,
+        "full_rank": true,
+        "positive_control": true
+      },
+      {
+        "R": 16,
+        "columns": 145,
+        "rank": 145,
+        "augmented_rank": 146,
+        "inconsistent": true,
+        "full_rank": true,
+        "positive_control": true
+      },
+      {
+        "R": 32,
+        "columns": 281,
+        "rank": 281,
+        "augmented_rank": 282,
+        "inconsistent": true,
+        "full_rank": true,
+        "positive_control": true
+      }
+    ],
+    "root_t2": 1091,
+    "root_t4": 2,
+    "root_checks": 7680,
+    "match_checks": 2560,
+    "eigen_checks": 34506,
+    "inverse_checks": 17253
+  }
+]
