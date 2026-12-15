@@ -1,0 +1,124 @@
+[
+  {
+    "id": 9,
+    "diagonal": {
+      "n": [
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "d": 2,
+      "centers": [
+        0,
+        4
+      ],
+      "leaves": [
+        1,
+        2,
+        3
+      ],
+      "signs": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "retainedWitnesses": [
+      {
+        "leaf": 1,
+        "retainedCenters": [
+          0
+        ]
+      },
+      {
+        "leaf": 2,
+        "retainedCenters": [
+          0,
+          4
+        ]
+      },
+      {
+        "leaf": 3,
+        "retainedCenters": [
+          0,
+          4
+        ]
+      }
+    ],
+    "slices": [
+      {
+        "normal": [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "denominator": 1,
+        "vertices": 15,
+        "small": 9,
+        "roots": 3,
+        "strictCut": 3
+      }
+    ],
+    "occupancies": 6
+  },
+  {
+    "id": 34,
+    "diagonal": {
+      "n": [
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "d": 2,
+      "centers": [
+        0,
+        4
+      ],
+      "leaves": [
+        1,
+        2,
+        3
+      ],
+      "signs": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "retainedWitnesses": [
+      {
+        "leaf": 1,
+        "retainedCenters": [
+          0,
+          4
+        ]
+      },
+      {
+        "leaf": 2,
+        "retainedCenters": [
+          0,
+          4
+        ]
+      },
+      {
+        "leaf": 3,
+        "retainedCenters": [
+          0,
+          4
+        ]
+      }
+    ],
+    "slices": [],
+    "occupancies": 6
+  }
+]
