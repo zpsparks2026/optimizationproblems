@@ -1,0 +1,89 @@
+{
+  "rootPairs": 780,
+  "hist": {
+    "0": 280,
+    "1": 240,
+    "-2": 20,
+    "-1": 240
+  },
+  "sortedHalfGrid": 1287,
+  "independentRankAgreements": 1287,
+  "roots": [
+    {
+      "v": [
+        0,
+        0,
+        0,
+        2,
+        2
+      ],
+      "squared4": 8,
+      "missing": 1
+    }
+  ],
+  "high": [
+    {
+      "v": [
+        0,
+        0,
+        2,
+        2,
+        2
+      ],
+      "squared4": 12,
+      "missing": 3
+    },
+    {
+      "v": [
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      "squared4": 16,
+      "missing": 6
+    },
+    {
+      "v": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "squared4": 13,
+      "missing": 4
+    }
+  ],
+  "triangleMasks": 80,
+  "starMasks": 160,
+  "fourCliqueMasks": 80,
+  "nonemptyHighDeletionMasks": {
+    "3": 80,
+    "4": 3120,
+    "5": 57160
+  },
+  "maskPatternHistogram": {
+    "3": {
+      "1,0": 80
+    },
+    "4": {
+      "1,0": 2960,
+      "0,1": 160
+    },
+    "5": {
+      "1,0": 51120,
+      "2,0": 600,
+      "1,1": 960,
+      "0,2": 320,
+      "0,1": 4160
+    }
+  },
+  "maskChecks": 60360,
+  "controls": {
+    "rankDeficient": true,
+    "wrongNorm": true,
+    "oversizedStarMask": true
+  }
+}
