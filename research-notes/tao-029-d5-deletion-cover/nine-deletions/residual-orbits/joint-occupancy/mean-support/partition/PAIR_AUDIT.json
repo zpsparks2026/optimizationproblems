@@ -1,0 +1,68 @@
+[
+  {
+    "id": 19,
+    "reduced": [
+      {
+        "n": [
+          2,
+          -1,
+          1,
+          1,
+          2
+        ],
+        "d": 2,
+        "pairs": 484,
+        "minDot": [
+          "7",
+          "6"
+        ],
+        "h": 1,
+        "largerBoundRejected": true
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "reduced": [
+      {
+        "n": [
+          2,
+          -1,
+          1,
+          1,
+          2
+        ],
+        "d": 2,
+        "pairs": 484,
+        "minDot": [
+          "7",
+          "6"
+        ],
+        "h": 1,
+        "largerBoundRejected": true
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "reduced": [
+      {
+        "n": [
+          2,
+          -2,
+          1,
+          1,
+          1
+        ],
+        "d": 2,
+        "pairs": 484,
+        "minDot": [
+          "7",
+          "6"
+        ],
+        "h": 1,
+        "largerBoundRejected": true
+      }
+    ]
+  }
+]

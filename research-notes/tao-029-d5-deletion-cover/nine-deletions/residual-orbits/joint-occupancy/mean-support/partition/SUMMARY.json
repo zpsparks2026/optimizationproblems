@@ -1,0 +1,355 @@
+{
+  "closed": 3,
+  "normalizedClosed": 104,
+  "tests": 32,
+  "baselineClosed": 0,
+  "remaining": 5,
+  "selected": [
+    {
+      "id": 19,
+      "m": 3,
+      "count": 6,
+      "controls": 6,
+      "capacity": 13,
+      "groupCaps": [
+        {
+          "n": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "d": 1,
+          "old": 2,
+          "cell": 8,
+          "h": 2,
+          "vertices": 18
+        },
+        {
+          "n": [
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "d": 1,
+          "old": 2,
+          "cell": 8,
+          "h": 2,
+          "vertices": 18
+        },
+        {
+          "n": [
+            1,
+            -1,
+            0,
+            0,
+            1
+          ],
+          "d": 1,
+          "old": 2,
+          "cell": 7,
+          "h": 2,
+          "vertices": 18
+        },
+        {
+          "n": [
+            2,
+            -1,
+            1,
+            1,
+            2
+          ],
+          "d": 2,
+          "old": 2,
+          "cell": 11,
+          "h": 1,
+          "vertices": 22
+        },
+        {
+          "n": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "d": 1,
+          "old": 3,
+          "cell": 12,
+          "h": 3,
+          "vertices": 15
+        },
+        {
+          "n": [
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "d": 1,
+          "old": 3,
+          "cell": 12,
+          "h": 3,
+          "vertices": 15
+        }
+      ],
+      "proofTypes": [
+        [
+          "jointMeanSupport"
+        ],
+        [
+          "jointMeanSupport"
+        ],
+        [
+          "jointMeanSupport"
+        ],
+        [
+          "jointMeanSupport"
+        ],
+        [
+          "jointMeanSupport"
+        ],
+        [
+          "jointMeanSupport"
+        ]
+      ]
+    },
+    {
+      "id": 27,
+      "m": 3,
+      "count": 6,
+      "controls": 6,
+      "capacity": 13,
+      "groupCaps": [
+        {
+          "n": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "d": 1,
+          "old": 2,
+          "cell": 9,
+          "h": 2,
+          "vertices": 18
+        },
+        {
+          "n": [
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "d": 1,
+          "old": 2,
+          "cell": 8,
+          "h": 2,
+          "vertices": 18
+        },
+        {
+          "n": [
+            1,
+            -1,
+            0,
+            0,
+            1
+          ],
+          "d": 1,
+          "old": 2,
+          "cell": 8,
+          "h": 2,
+          "vertices": 18
+        },
+        {
+          "n": [
+            2,
+            -1,
+            1,
+            1,
+            2
+          ],
+          "d": 2,
+          "old": 2,
+          "cell": 11,
+          "h": 1,
+          "vertices": 22
+        },
+        {
+          "n": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "d": 1,
+          "old": 3,
+          "cell": 12,
+          "h": 3,
+          "vertices": 16
+        },
+        {
+          "n": [
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "d": 1,
+          "old": 3,
+          "cell": 12,
+          "h": 3,
+          "vertices": 16
+        }
+      ],
+      "proofTypes": [
+        [
+          "jointMeanSupport"
+        ],
+        [
+          "jointMeanSupport"
+        ],
+        [
+          "jointMeanSupport"
+        ],
+        [
+          "jointMeanSupport"
+        ],
+        [
+          "jointMeanSupport"
+        ],
+        [
+          "jointMeanSupport"
+        ]
+      ]
+    },
+    {
+      "id": 71,
+      "m": 3,
+      "count": 6,
+      "controls": 6,
+      "capacity": 13,
+      "groupCaps": [
+        {
+          "n": [
+            1,
+            -1,
+            0,
+            0,
+            1
+          ],
+          "d": 1,
+          "old": 2,
+          "cell": 7,
+          "h": 2,
+          "vertices": 18
+        },
+        {
+          "n": [
+            1,
+            -1,
+            0,
+            1,
+            0
+          ],
+          "d": 1,
+          "old": 2,
+          "cell": 7,
+          "h": 2,
+          "vertices": 18
+        },
+        {
+          "n": [
+            1,
+            -1,
+            1,
+            0,
+            0
+          ],
+          "d": 1,
+          "old": 2,
+          "cell": 7,
+          "h": 2,
+          "vertices": 18
+        },
+        {
+          "n": [
+            2,
+            -2,
+            1,
+            1,
+            1
+          ],
+          "d": 2,
+          "old": 2,
+          "cell": 11,
+          "h": 1,
+          "vertices": 22
+        },
+        {
+          "n": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "d": 1,
+          "old": 3,
+          "cell": 12,
+          "h": 3,
+          "vertices": 15
+        },
+        {
+          "n": [
+            0,
+            -2,
+            0,
+            0,
+            0
+          ],
+          "d": 1,
+          "old": 3,
+          "cell": 12,
+          "h": 3,
+          "vertices": 15
+        }
+      ],
+      "proofTypes": [
+        [
+          "jointMeanSupport"
+        ],
+        [
+          "jointMeanSupport"
+        ],
+        [
+          "jointMeanSupport"
+        ],
+        [
+          "jointMeanSupport"
+        ],
+        [
+          "jointMeanSupport"
+        ],
+        [
+          "jointMeanSupport"
+        ]
+      ]
+    }
+  ],
+  "residual": [
+    9,
+    11,
+    12,
+    34,
+    67
+  ]
+}
