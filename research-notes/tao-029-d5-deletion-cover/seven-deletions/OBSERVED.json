@@ -1,0 +1,93 @@
+{
+  "original": 1287,
+  "types": [
+    "0,0,0,2,2",
+    "0,0,0,2,4",
+    "0,0,2,2,2",
+    "0,0,2,2,4",
+    "0,1,1,2,3",
+    "0,2,2,2,2",
+    "1,1,1,1,3",
+    "1,1,1,3,3"
+  ],
+  "high": 1920,
+  "fourTriangleChecks": 1581580,
+  "closeFourTriangleSets": 80,
+  "singleStarGrid": 194481,
+  "singleStarClipCandidates": 32,
+  "singleStarCases": 7140,
+  "singleStarExcluded": 36,
+  "singleStarRankChecks": 3924,
+  "singleStarMax": 9,
+  "singleStarHistogram": {
+    "2": 2562,
+    "3": 1012,
+    "5": 1954,
+    "6": 942,
+    "7": 4,
+    "8": 408,
+    "9": 222
+  },
+  "doubleStarGrid": 1592892,
+  "doubleStarHighVertices": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "KclipBases": 163680,
+  "Kclips": [
+    {
+      "extra": [
+        -1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "nonzero": 23008,
+      "feasible": 458,
+      "nonroots": []
+    },
+    {
+      "extra": [
+        1,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "nonzero": 22720,
+      "feasible": 383,
+      "nonroots": [
+        "3,-1,2,2,0,3"
+      ]
+    },
+    {
+      "extra": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "nonzero": 22632,
+      "feasible": 356,
+      "nonroots": [
+        "5,1,1,1,3,4"
+      ]
+    },
+    {
+      "extra": [
+        -1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "nonzero": 22632,
+      "feasible": 458,
+      "nonroots": []
+    }
+  ]
+}
