@@ -1,0 +1,14 @@
+{
+  "scope": "stored CPU and GPU intervals used only as test fixtures; neither is fresh physical output",
+  "overlap": 802,
+  "scale_bits": 120,
+  "cpu_width_scaled": "24104900549709913991806976",
+  "gpu_width_scaled": "353406132933169241630574592",
+  "cpu_width_ceil_1e15": "18135",
+  "gpu_width_ceil_1e15": "265874",
+  "adversarial_example": "stored [0,1], fresh [1,100], true 100: overlap alone not validity; width 99 sufficient extra allowance",
+  "source_blobs": [
+    "cc3c48376b87887d3dc40b27882af8cf54092ef0",
+    "451c5042befaf4e5eff96d778aa75af1d9beaa5b"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-15",
+  "scope": "exact parent RMS arithmetic only; no physical panel recomputation",
+  "sources": [
+    "958268fddb917f442a15c5e589ab45ce04d1d169",
+    "d004678ec512416f44a7a30973feeaa608a63425",
+    "2078df98b5eb2c0f7b69f5e1fbfd71fd47d6f1e2"
+  ],
+  "n": 2048,
+  "children": 4096,
+  "decimal_scale": 99,
+  "mean_square_num": "1401230164996440249997862116620889549238923258131365876959224056655421806727010310635264737803038803778919678575058112192321665496096709002495605461404028812214947492500155273560475399128510651103253966211371832663",
+  "mean_square_den": "2048000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "rms_enclosure_1e12": [
+    "827160453903695815",
+    "827160453903695816"
+  ],
+  "parent_rms_spec": "847012311/1024",
+  "caps": [
+    {
+      "c": 828603,
+      "passes": true
+    },
+    {
+      "c": 827744,
+      "passes": true
+    },
+    {
+      "c": 825076,
+      "passes": false
+    },
+    {
+      "c": 828527,
+      "passes": true
+    },
+    {
+      "c": 827668,
+      "passes": true
+    },
+    {
+      "c": 824999,
+      "passes": false
+    }
+  ],
+  "equal_partition": true,
+  "strict_parent_spec": true,
+  "red_controls": [
+    "duplicate",
+    "negative radius",
+    "missing",
+    "one scaled unit below lower RMS fails:true"
+  ]
+}

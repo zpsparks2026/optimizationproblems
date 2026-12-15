@@ -1,0 +1,24 @@
+{
+  "same_cpu": {
+    "odd": 802,
+    "width_units_1e15": "18135",
+    "extension_units_1e15": "0",
+    "width_pass": true,
+    "extension_pass": true,
+    "scope": "conditional on authenticated fresh physical coefficient enclosures and derivative bound"
+  },
+  "gpu_fixture": {
+    "odd": 802,
+    "width_units_1e15": "265874",
+    "extension_units_1e15": "123907",
+    "width_pass": true,
+    "extension_pass": true,
+    "scope": "conditional on authenticated fresh physical coefficient enclosures and derivative bound"
+  },
+  "controls": [
+    "disjoint",
+    "nonzero even",
+    "reversed",
+    "overlapping but huge width rejected"
+  ]
+}
