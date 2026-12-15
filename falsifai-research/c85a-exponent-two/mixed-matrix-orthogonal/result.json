@@ -1,0 +1,7 @@
+{
+  "cases": 1536,
+  "exact_gram_entry_checks": 23040,
+  "reversed_coefficient_order_rejections": 1046,
+  "row_column_nonidentity_controls": 1152,
+  "scope": "exact finite integer matrix coefficient Gram recurrence; not a norm computation or native certification"
+}
