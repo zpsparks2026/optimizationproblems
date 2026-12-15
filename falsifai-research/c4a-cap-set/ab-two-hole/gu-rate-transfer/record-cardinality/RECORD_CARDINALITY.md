@@ -26,7 +26,7 @@ verify_record_poly.py independently computes backward modular transfers at two e
 
 Reconstruction inputs:
 - alternate_standalone.py at https://github.com/zpsparks2026/optimizationproblems/blob/8e361dfc6896ddfbefcf2c4627e0a6d675da811d/falsifai-research/c4a-cap-set/ab-two-hole/self-contained-review/alternate-standalone/alternate_standalone.py ; SHA256 ab5b197715bed54ed58ad65565af1e43a4c905fbb43eadd89638ea6673e17cb0
-- gu_results.json from the pinned frontier checker at https://github.com/zpsparks2026/optimizationproblems/tree/2fa4a2238703e58c1476b89f1d4107f36be10d8a/falsifai-research/c4a-cap-set/ab-two-hole/gu-rate-transfer ; SHA256 b58b84815b1a42aa59c81d9e80e8f660f5a00b239b151deb142dbb6bc65f98bc.
+- gu_results.json: generate with python3 frontier_check.py > gu_results.json (put it beside the hash-pinned alternate_standalone.py). The pinned checker, not its output file, is at https://github.com/zpsparks2026/optimizationproblems/tree/2fa4a2238703e58c1476b89f1d4107f36be10d8a/falsifai-research/c4a-cap-set/ab-two-hole/gu-rate-transfer ; SHA256 b58b84815b1a42aa59c81d9e80e8f660f5a00b239b151deb142dbb6bc65f98bc.
 
 Use Python 3 with assertions enabled and a C++17 compiler with Boost multiprecision headers. Run:
     
