@@ -1,0 +1,11 @@
+{
+  "cases": 192,
+  "gram_entry_checks": 8640,
+  "quadratic_form_checks": 3456,
+  "wrong_adjoint_rejections": 144,
+  "commutator_entry_checks": 12960,
+  "wrong_order_rejections": 143,
+  "explicit_growth_checks": 1028,
+  "metric_example_checks": 252,
+  "negative_metric_controls": 63
+}
