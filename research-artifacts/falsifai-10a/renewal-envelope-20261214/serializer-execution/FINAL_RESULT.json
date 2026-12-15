@@ -1,0 +1,29 @@
+{
+  "source_commit": "ed68015ea7e61bdfcbac35adeb7af9b971d92245",
+  "verifier_blob": "cb290404ada6b733af3f0400b3331622a799d74e",
+  "excerpt_sha1": "f89039befed330dbe0a1e48caff8aa8244ffd037",
+  "excerpt_bytes": 4652,
+  "excerpt_sha256": "67d5f1313c7f8f7e149c3f4d6abe38fe80712683ce7b11eb05bd04bc90cc4b1e",
+  "physical_blob": "047483ec8440c8ce7e9f420874a43bdddf065df3",
+  "spec_blob": "d004678ec512416f44a7a30973feeaa608a63425",
+  "binding_sha256": "8704ce98bc05f516c030e8ad96f42bc14f13e7d9079e48ff6cc8285c8546f516",
+  "files": {
+    "rat_params.txt": {
+      "bytes": 2488,
+      "sha256": "c90d9e01cd1e632ff2b24196b532858a3c39e95a9466282f22c16dce8e72ddb0"
+    },
+    "laurent.txt": {
+      "bytes": 28540381,
+      "sha256": "11805c7722feb6decaac3f10c530eda27ba0e3d76aefb54f025a2aff9f871907"
+    }
+  },
+  "independent_byte_matches": 2,
+  "power_positions": 36660,
+  "negative_source_controls": 4,
+  "compiler_boundary_count": 1,
+  "compiler_invocations": 0,
+  "physical_head_invocations": 0,
+  "native_receipt": false,
+  "mode": "verified excerpt and noncompilable path marker",
+  "scope": "exact upstream serializer prefix executed, not full upstream module or physical head"
+}
