@@ -1,0 +1,32 @@
+{
+  "edge_count": 114,
+  "incoming_profiles": 98,
+  "outgoing_profiles": 95,
+  "upper_vector_constraints": 114,
+  "lower_functional_constraints": 114,
+  "upper_double_profiles": 16,
+  "lower_double_profiles": 19,
+  "upper_inside_pairs": 19,
+  "lower_inside_pairs": 16,
+  "upper_widths": [
+    35,
+    63
+  ],
+  "lower_widths": [
+    35,
+    60
+  ],
+  "upper_nonunique": 5,
+  "lower_nonunique": 4,
+  "plane_codewords": 14,
+  "plane_pairs": 91,
+  "decode_deletions": 70,
+  "decode_additions": 70,
+  "controls": {
+    "three_incoming_lines_rejected": true,
+    "three_outgoing_lines_rejected": true,
+    "distance_two_code_rejected": true,
+    "zero_vector_rejected": true,
+    "zero_functional_rejected": true
+  }
+}
