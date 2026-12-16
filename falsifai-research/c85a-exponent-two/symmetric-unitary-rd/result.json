@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-15",
+  "runtime": "V8 BigInt same-agent exact finite checks",
+  "stats": {
+    "polar_cases": 36,
+    "polar_entry_checks": 12960,
+    "singular_extension_controls": 24,
+    "wrong_adjoint_controls": 30,
+    "doubling_entry_checks": 4640,
+    "gram_cases": 320,
+    "gram_entry_checks": 2080,
+    "word_distinct_checks": 13600,
+    "wrong_gram_controls": 320,
+    "inverse_letter_collision_controls": 1,
+    "radial_rational_checks": 12480,
+    "intertwining_entry_checks": 1160,
+    "c030_scalar_checks": 125759
+  },
+  "scope": "Not native or independent certification; finite regression/negative controls only."
+}
