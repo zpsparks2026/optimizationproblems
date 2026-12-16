@@ -1,0 +1,11 @@
+{
+  "general": 18000,
+  "physical": 1250,
+  "singular": 420,
+  "singularPhysical": 60,
+  "face": 10000,
+  "facePhysical": 952,
+  "detIdentity": 6671,
+  "sharp": 1,
+  "priorGap": 1
+}
