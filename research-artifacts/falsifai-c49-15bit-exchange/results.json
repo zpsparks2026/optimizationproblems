@@ -1,0 +1,101 @@
+{
+  "source": "44f4759345d070c369faa4b25e743f8c84701044",
+  "sourceBlobs": [
+    "506be8a26c65e86f2ac5f9e208fd7d73d74c5cb4",
+    "47dd559fb6c0dd38036b64db79be8c9a4d289ee6",
+    "a02eb5d6e6c76b77023009c75c4985c6051c54cd",
+    "c2404945fbe3dcd78d66b702fb6f60664ec53a6b",
+    "05c1a98bc0cde1f39921062248453ee430950582",
+    "b18a52463f532c349eb3659dca7dd804df80b744",
+    "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "125c442e43ac5722dc9475cc0fe465db812feb70",
+    "560281cb2624abbf84fea3024c3e2b57f77fe274",
+    "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "d7ee87f2f2f30489fd9cd3a80312205ed6af7ff5",
+    "98e763e6b02aed482b255c085ebcfa15d4b509d5",
+    "3ce36e90cf6690a91cb41317eeb433395eec5483",
+    "8fa4770f98530dca146356d8c3b04f2e50f48a4f"
+  ],
+  "delta": {
+    "remove": [
+      12,
+      28335
+    ],
+    "add": [
+      8,
+      28335
+    ]
+  },
+  "M": [
+    "562",
+    "324",
+    "12",
+    "10",
+    "507",
+    "361",
+    "0",
+    "0",
+    "83",
+    "35",
+    "0",
+    "0",
+    "139",
+    "64",
+    "41",
+    "2"
+  ],
+  "q": "1.57162527229754",
+  "check": {
+    "pairs": 4579600,
+    "compatible": 1436311,
+    "violations": 0,
+    "countsNonzero": 846
+  },
+  "vector": [
+    "1000000000000000000000000",
+    "974015008458217146579416",
+    "132827101959976879514544",
+    "235107210724808279096356"
+  ],
+  "Mv": [
+    "881525860071230160836868872",
+    "858619418053416389915169176",
+    "117090525296037600130279560",
+    "207253086143134565999371640"
+  ],
+  "rNumerator": "881525860071230160836868872",
+  "rDenominator": "1000000000000000000000000",
+  "rowSlacks": [
+    "0",
+    "426197146103024465473661248",
+    "444179763468247543655125632",
+    "678306145299759411374969568"
+  ],
+  "gainPositive": true,
+  "gainDigits": 224,
+  "B": [
+    "886",
+    "868",
+    "118",
+    "203"
+  ],
+  "independentDelta": {
+    "pairs": 2288730,
+    "v": 0
+  },
+  "controls": {
+    "withoutDeletion": {
+      "pairs": 2290870,
+      "v": 2
+    },
+    "oldMatrixFailsNewRate": true
+  },
+  "finite": {
+    "k": "281474976710656",
+    "dimension": "4222124650659842",
+    "inequality": true
+  },
+  "execution": "Connected JavaScript exact core; separately evaluated finite inequality; standalone Node file wrapper not executed; no native receipt or human external verification."
+}
