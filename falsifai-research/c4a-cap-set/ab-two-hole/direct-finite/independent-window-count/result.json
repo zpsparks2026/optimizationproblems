@@ -1,0 +1,33 @@
+{
+  "controls": {
+    "edge_removals_detected": 114,
+    "source_byte_rejected": true
+  },
+  "edgewise_formula_agreement": 114,
+  "full_matrix_mass": 268435456,
+  "full_profile_pairs": 40000,
+  "graph": {
+    "arcs": 332,
+    "opposed_arcs_ordered": 32,
+    "ordered_pairs": 1398
+  },
+  "positive_profile_pairs": 619,
+  "rates": {
+    "B": "320731/1000000",
+    "eta": "10661655/33554432",
+    "finite_rank_cutoff": "R=2b+4; N=R+7",
+    "nozero_finite_lower_decimal_floor_1e12": 320731224073,
+    "nozero_margin_floor_1e12": 224073,
+    "raised_B_control_rejected": true,
+    "shift_sum": "72785/65536"
+  },
+  "selected_edges": 114,
+  "selected_matrix_mass": 90979456,
+  "small_matrix_replay": {
+    "actual_matrices": 65536,
+    "positive_pairs": 84,
+    "profile_pairs": 625
+  },
+  "source_blob": "57f231d7846da6195f0bce23b5779efb80757313",
+  "source_sha256": "735c11d69be4a5001eb8c19f93e4216a599132d0a6e5321cf35bf6804d481b52"
+}
