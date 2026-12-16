@@ -28,8 +28,7 @@ def half(rows, start, indices, s=None,t=None,mut=''):
             by[u].append((v,g,h,RADIX_BITS*m+k,b))
         N=defaultdict(int)
         for (u,x,y,b),w in D.items():
-            for v,g,h,shift,c in by[u]:
-                N[v,x+g,y+h,b or c]+=w<<shift
+            for v,g,h,shift,c in by[u]: N[v,x+g,y+h,b or c]+=w<<shift
         D=N
     return D
 def summarize(D, end):
