@@ -1,0 +1,1 @@
+{"counts":{"0":{"equal_residue":1,"total":1},"1":{"equal_residue":0,"total":6},"2":{"equal_residue":6,"total":12},"3":{"equal_residue":2,"total":8}},"kinds":{"common_lower":3,"common_upper":3,"cycle":2,"diagonal":1,"rejected":18},"mixed_min_k":5,"mixed_rejected_by_integer_equality":6,"negative_controls":6,"orientation_min_b":6,"xor_cases":4}
