@@ -1,0 +1,15 @@
+{
+  "scope": "scoped exact rational regression; no archived compiler binding",
+  "counts": {
+    "geometry": 1225,
+    "physical": 843,
+    "rejected": 382,
+    "cross": 1686,
+    "upper": 4215,
+    "sharp": 2529,
+    "attainment": 147,
+    "curvature": 3372,
+    "strictImprovement": 2190
+  },
+  "oldEndpointLoss": "111069/100"
+}
