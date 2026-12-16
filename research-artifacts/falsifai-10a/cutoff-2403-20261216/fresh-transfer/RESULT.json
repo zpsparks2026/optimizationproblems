@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-16",
+  "scope": "Category C; actual archived metadata/width consistency and exact conditional fresh-transfer budgets",
+  "source_archive_blob": "248190d67fbe5b5b3e34ff7d844570686ca3df50",
+  "source_engine_blob": "b85b1f21fe63503ed88449bc7b738b61030f18b3",
+  "archived_member_crc_checks": 3,
+  "intervals": 2404,
+  "odd": 1202,
+  "even_zero": 1202,
+  "exact_width_decimal_truncated": "0.00000000010167502774889629329287578",
+  "upward_width_decimal_truncated": "0.00000000010167502774890225893294835",
+  "reported_json_width": "1.01676e-10",
+  "reported_log_width": "1.017e-10",
+  "reported_precision_bits": 1536,
+  "reported_threads": 4,
+  "reported_mpfr": "4.2.1",
+  "reported_wall_seconds": "7566.21",
+  "reported_head_width_ceil_1e18": 101675028,
+  "strict_budget_floor_1e18": {
+    "original": 47607254,
+    "hybrid": 115575957
+  },
+  "fresh_width_screen_only": {
+    "original": false,
+    "hybrid": true
+  },
+  "python_selftest": {
+    "projection_cases": 2352,
+    "bad_hex_rejected": 4,
+    "strict_boundary_checks": 2,
+    "source_sha256": "cbf18d06bebe9d6e4ca564653609a564d38f87b16ae9ed9b057941abab37777a",
+    "source_git_blob": "df0ee973d708e8db08998870f3aadc6e801e2cbd"
+  },
+  "actual_fresh_execution": false,
+  "historical_runtime_attested": false,
+  "native_receipt": null,
+  "governor_release": false,
+  "public_record": false
+}
