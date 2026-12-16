@@ -1,0 +1,11 @@
+{
+  "modulus": 1009,
+  "initial_seed": 2815,
+  "cases": 80,
+  "noncommuting": 80,
+  "exact_coefficient_entries": 149760,
+  "negative_wrong_order": 80,
+  "negative_wrong_sign": 80,
+  "degree": 8,
+  "scope": "Finite exact formal coefficient identities, not operator resolvent proof or native execution."
+}
