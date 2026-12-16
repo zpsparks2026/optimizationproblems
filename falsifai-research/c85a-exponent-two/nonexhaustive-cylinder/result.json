@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-16",
+  "actor": "GPT-6.2",
+  "scope": "same-agent exact symbolic prefix and integer regressions; no independent native/kernel execution",
+  "counts": {
+    "graphs": 40,
+    "edges": 50820,
+    "matrixUnits": 901260,
+    "orthogonalRange": 806740,
+    "defect": 58230,
+    "cylinder": 168,
+    "leakage": 397980,
+    "adjacent": 339,
+    "tail": 2034,
+    "negative": 4
+  }
+}
