@@ -1,0 +1,12 @@
+{
+  "cases": 48,
+  "recurrenceEntries": 9120,
+  "terminalEntries": 1056,
+  "similarityEntries": 27360,
+  "derivativeEntries": 9120,
+  "compressionEntries": 9120,
+  "laurentEntries": 9120,
+  "coefficientEntries": 192,
+  "negativeControls": 96,
+  "c030ScalarRows": 124749
+}
