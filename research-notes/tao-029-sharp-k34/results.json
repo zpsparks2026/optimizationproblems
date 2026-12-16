@@ -1,0 +1,14 @@
+{
+  "min_det": "11/25",
+  "loss": "77/1600",
+  "strict_margin": "1091/27200",
+  "adjugate_checks": 26364,
+  "equality": {
+    "rank": 5,
+    "principal_minors": 127
+  },
+  "dimension_control": {
+    "rank": 6,
+    "principal_minors": 127
+  }
+}
