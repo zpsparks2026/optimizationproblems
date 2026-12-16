@@ -1,0 +1,12 @@
+{
+  "deflation_cases": 540,
+  "deflation_entries": 39150,
+  "deflation_wrong_sign_rejected": 540,
+  "angle_cases": 180,
+  "angle_annihilator_checks": 360,
+  "angle_negative_rejected": 180,
+  "lift_cases": 360,
+  "lift_entries": 5760,
+  "lift_noncommuting_cases": 360,
+  "lift_wrong_bottom_rejected": 360
+}
