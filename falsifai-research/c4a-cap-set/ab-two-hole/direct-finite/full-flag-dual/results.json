@@ -1,0 +1,16 @@
+{
+  "all_equal_inside": 1160,
+  "all_equal_outside": 1960,
+  "confined_all_equal": 3120,
+  "confined_cycles": 14196,
+  "confined_distinct": 4962,
+  "confined_two_equal": 6114,
+  "controls": 2,
+  "cyclic_rotation_checks": 42588,
+  "distinct_type_pairs": 5345,
+  "ordered_triples": 145080,
+  "rank_one_pairs": 7440,
+  "rank_trigger_checks": 33228,
+  "same_type_pairs": 2095,
+  "subspaces": 374
+}

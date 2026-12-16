@@ -1,0 +1,15 @@
+{
+  "actual_subspaces": 29212,
+  "codewords": 42,
+  "controls": 3,
+  "degree_swap_checks": 400,
+  "double_duals": 29212,
+  "dual_edges": 114,
+  "dual_profiles": 200,
+  "edge_direction_checks": 114,
+  "local_block_checks": 146060,
+  "one_error_neighbors": 11466,
+  "pivot_checks": 29212,
+  "source_edges": 114,
+  "source_profiles": 200
+}
