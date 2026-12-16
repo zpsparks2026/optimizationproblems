@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-15",
+  "scope": "same-agent exact finite tests, not native validation",
+  "factor": 8712,
+  "reversed": 7200,
+  "radial": 8820,
+  "floors": 8400,
+  "resolvent": 1689,
+  "wrongSign": 1679,
+  "triangular": 256
+}
