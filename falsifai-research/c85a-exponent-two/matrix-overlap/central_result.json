@@ -1,0 +1,6 @@
+{
+  "word_prefix_orthogonality_checks": 16356,
+  "nonorthogonal_negative_controls": 12,
+  "diagonal_determinant_grid_checks": 576,
+  "scope": "exact finite word and scalar controls only; the general theorem is analytical"
+}
