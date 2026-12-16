@@ -1,0 +1,12 @@
+{
+  "graphs": 30,
+  "terminalClusters": 4007,
+  "signSplits": 440,
+  "commutatorEntries": 737746,
+  "offblockEntries": 345450,
+  "diagonalFlowChecks": 900,
+  "coefficientChecks": 120,
+  "c030Rows": 125759,
+  "c030Controls": 123753,
+  "negativeControls": 3
+}
