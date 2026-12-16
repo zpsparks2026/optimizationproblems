@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "eigen": 260,
+    "source": 40,
+    "telescope": 10,
+    "row": 25,
+    "orthogonality": 7,
+    "negative": 40
+  },
+  "scope": "same-agent finite-field regression only"
+}
