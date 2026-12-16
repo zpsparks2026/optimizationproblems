@@ -1,0 +1,37 @@
+{
+  "scale": "68719476736",
+  "leafBoxes": 137,
+  "arcCount": 25740,
+  "originalMinimum": "31066432716",
+  "originalThreshold": "31062234277",
+  "baselineSlack": "4198439",
+  "newMinimum": "31066805822",
+  "newThreshold": "31066805820",
+  "endpoint": "4520815247/10000000000",
+  "gainUnits": "373106",
+  "candidateChecks": 446,
+  "swaps": [
+    {
+      "id": 32,
+      "j": 183,
+      "from": 251,
+      "to": 291,
+      "old": "31066432716",
+      "new": "31066805822"
+    }
+  ],
+  "critical": [
+    {
+      "id": 32,
+      "j": 183,
+      "mc": 291,
+      "value": "31066805822"
+    }
+  ],
+  "controls": {
+    "originalFailsNewThreshold": true,
+    "oneUnitAboveMinimumFails": true,
+    "invalidMinorantRejected": true
+  },
+  "coverLeafBinding": true
+}
