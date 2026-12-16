@@ -1,0 +1,12 @@
+{
+  "scope": "local exact arithmetic, native pending",
+  "date": "2026-12-16",
+  "atoms": 3158,
+  "exact_checks": 66318,
+  "permutation_checks": 75792,
+  "double_pair_checks": 360,
+  "negative_controls": 3,
+  "threshold199_cap4": "51194450087302221/10240000000000000",
+  "full_regenerated_result_sha256": "e77277b1e9608aaa7c811881f5fc1cbc4db42b25bd3d3ae4b9724e359182cf11",
+  "verifier_sha256": "1e3b455533cf640be8cff92f9bc0833f85aacac252860d8a4dc7e2d4bbe1d426"
+}
