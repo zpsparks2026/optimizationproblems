@@ -1,0 +1,10 @@
+{
+  "graph_cases": 36,
+  "orthonormal_vectors": 1228,
+  "gram_entries": 118428,
+  "commutator_entries": 163922,
+  "trace_checks": 36,
+  "marker_checks": 9572,
+  "rational_tail_checks": 2074,
+  "negative_controls": 54
+}
