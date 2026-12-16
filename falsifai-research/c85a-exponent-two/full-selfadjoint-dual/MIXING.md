@@ -60,7 +60,15 @@ Here c_i<=1/16 for i>=2. Assume ||D||<=C n with C>=0, and choose an integer J wi
 n(1-eta) <= (41/5)J[n eta+(19/192)L]+n/4.
 For eta<=1/(40J), the remaining numerator is >=n/2, so
 L >= (480/779)n/J > n/(2J).                              (I)
-Thus at a fixed linear norm budget and exponentially small error, a bounded number of early source rows must have cross-inheritance of order n in at least one of these three operator directions. Small o(n) perturbations of a right-supported first column cannot close the witness. This necessary condition is independent of Fock locality and applies to arbitrary orthogonal-isometry representations. It does not prove that the required mixing suffices.
+Thus at a fixed linear norm budget and exponentially small error, some cross-inheritance must be of order n. Equation (I) by itself does not identify the row attaining L.
+
+Early-row localization: choose a fixed integer K>=J+1 with 4^(K+1)>=(328/15) C J and K<=n-1. Let L_K be the same maximum as L but restrict i,k to <=K. The contribution to (C) of k>K is <=(C n/3)4^(-(K+1)). For i<=J+1, all other cross terms in (D) are controlled by L_K. Thus (H) for these i becomes
+c_i||b_(i-1)|| <= n eta+(19/192)L_K+(C n/3)4^(-(K+1)).
+The new contribution to the first-J source sum is <=n/8 by the choice of K. If eta<=1/(80J), then
+n(1-eta) <= (41/5)J[n eta+(19/192)L_K]+n/4+n/8.
+The residual numerator is >=n/2 (since 1-1/80-41/400-1/4-1/8=51/100). Hence L_K>=480n/(779J)>n/(2J). For every fixed C the choices J,K are independent of n, and the conclusion holds for sufficiently large n. This establishes genuine early-row localization rather than inferring it from (I) alone.
+
+Small o(n) perturbations of a right-supported first column cannot close the witness. These necessary conditions are independent of Fock locality and apply to arbitrary orthogonal-isometry representations. They do not prove that the required mixing suffices.
 
 ## 5. Evidence and next obligation
 
