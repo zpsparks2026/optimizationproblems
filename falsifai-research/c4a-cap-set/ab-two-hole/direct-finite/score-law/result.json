@@ -1,0 +1,138 @@
+{
+  "groupSizes": [
+    6,
+    6,
+    5,
+    10
+  ],
+  "fiveLabelInjective": 27,
+  "forbidden": [
+    {
+      "types": [
+        0,
+        0,
+        2
+      ],
+      "tests": 105
+    },
+    {
+      "types": [
+        0,
+        1,
+        1
+      ],
+      "tests": 126
+    },
+    {
+      "types": [
+        0,
+        1,
+        3
+      ],
+      "tests": 360
+    },
+    {
+      "types": [
+        1,
+        1,
+        2
+      ],
+      "tests": 105
+    },
+    {
+      "types": [
+        1,
+        1,
+        3
+      ],
+      "tests": 210
+    },
+    {
+      "types": [
+        2,
+        3,
+        3
+      ],
+      "tests": 275
+    }
+  ],
+  "homogeneous": [
+    {
+      "type": 0,
+      "tests": 50
+    },
+    {
+      "type": 1,
+      "tests": 50
+    },
+    {
+      "type": 2,
+      "tests": 30
+    },
+    {
+      "type": 3,
+      "tests": 210
+    }
+  ],
+  "rankDecreaseChecks": 1181,
+  "nonidenticalExtremeChecks": 340,
+  "exceptionalQChecks": 150,
+  "scalarCases": 5,
+  "scalarRejected": 3,
+  "wrongScoreWitnesses": [
+    {
+      "mode": 0,
+      "count": 1,
+      "indices": [
+        20,
+        20,
+        7
+      ],
+      "scoreSums": [
+        0,
+        6
+      ]
+    },
+    {
+      "mode": 1,
+      "count": 2,
+      "indices": [
+        20,
+        20,
+        7
+      ],
+      "scoreSums": [
+        6,
+        0
+      ]
+    },
+    {
+      "mode": 0,
+      "count": 2,
+      "indices": [
+        20,
+        0,
+        6
+      ],
+      "scoreSums": [
+        24,
+        0
+      ]
+    },
+    {
+      "mode": 1,
+      "count": 1,
+      "indices": [
+        20,
+        0,
+        6
+      ],
+      "scoreSums": [
+        0,
+        24
+      ]
+    }
+  ],
+  "blockerParityCases": 4,
+  "localCertificate": "PASS"
+}

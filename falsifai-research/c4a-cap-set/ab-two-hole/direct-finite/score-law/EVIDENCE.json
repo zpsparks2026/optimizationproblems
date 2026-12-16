@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-16",
+  "scope": "grouped local score law and arbitrary finite puncture induction",
+  "source_sha256": "57f87eb5d98fa7c7be81ec1a4d11b73954e7e90886eefb4b519448e344114f65",
+  "checker_sha256": "726a8fd466357750b51756f27a7aaba13345b66c0f532d8fda81bd889a9d33a0",
+  "checker_blob": "ba1008315b07a342259b9823ffc7bc62888a2d50",
+  "result_sha256": "96a95c081c78e7fb1be3e118576a65bc547867bb9c7e2d5000dd4327a928ce92",
+  "result_blob": "df49c631cc4b1132ac1077956f813bfefdc5bdb1",
+  "proof_sha256": "6813845bc538717ceee830e136f2636857a41a55a4660466b50ec2398b9552bd",
+  "executions": [
+    "Node v22.16.0 standalone twice, byte-identical",
+    "connector-side execution of same verifier function, same fields",
+    "corrupt source rejected"
+  ],
+  "candidate": [
+    "2.2297185",
+    "2.2297192"
+  ],
+  "native_receipt": null,
+  "independent_human_review": false,
+  "governor_release": false,
+  "publication_status": "Amendment C only"
+}
