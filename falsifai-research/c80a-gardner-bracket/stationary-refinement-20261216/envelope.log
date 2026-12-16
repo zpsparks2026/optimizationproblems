@@ -1,0 +1,2 @@
+PASS exact envelope; quadrature error < 1e-26; stationary correction = 27/40000000000000000000000000000
+PASS exact endpoint ordering; width ratio = 5000
