@@ -1,0 +1,60 @@
+{
+  "coefficient_sha256": "37090f8247575b546dca8797f7fb46271ae8fb1e16283401ce63dd9c0571c840",
+  "det_margin": "156952482124532120537",
+  "finite_vector_bridge": true,
+  "interpolation": "671139/709000",
+  "marked_price_pass": true,
+  "matrix_grid": [
+    518747727132,
+    321936751657,
+    775567504769,
+    481505346028
+  ],
+  "negative_controls": [
+    "price_249",
+    "price_637",
+    "price_141",
+    "price_181",
+    "inflated_target"
+  ],
+  "ordinary_price_pass": true,
+  "pass_": true,
+  "price_tests": [
+    {
+      "b": 249,
+      "finite_height": 2,
+      "pass": true,
+      "r_grid": "10078354251850264395407"
+    },
+    {
+      "b": 637,
+      "finite_height": 2,
+      "pass": true,
+      "r_grid": "10078210766121666749926"
+    },
+    {
+      "b": 141,
+      "finite_height": 2,
+      "pass": true,
+      "r_grid": "10078158229798555080717"
+    },
+    {
+      "b": 181,
+      "finite_height": 2,
+      "pass": true,
+      "r_grid": "10078392590602913258685"
+    }
+  ],
+  "row": [
+    "5019938078041/5000000000000",
+    "5007798908833/5000000000000",
+    "5035354537601/5000000000000",
+    "1005487062729/1000000000000",
+    "3233224373/20000000",
+    "9635117201/50000000"
+  ],
+  "scope": "conditional fixed-target one-round certificate; source universal proof and human review still required",
+  "seed": "2229671139/1000000000",
+  "target": "2787149/1250000",
+  "verified_seed_comparator": "2.229671139787"
+}
