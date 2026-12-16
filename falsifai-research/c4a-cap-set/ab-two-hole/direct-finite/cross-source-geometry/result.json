@@ -1,0 +1,122 @@
+{
+  "C": {
+    "E_isolated": 4,
+    "fibres": [
+      4,
+      4,
+      4
+    ],
+    "lines": 8,
+    "points": 12
+  },
+  "M": {
+    "equations": 468,
+    "fibres": [
+      16,
+      83,
+      83
+    ],
+    "free_bits": 5,
+    "lines": 336,
+    "points": 182,
+    "rank": 161,
+    "sign_mutants_rejected": 166
+  },
+  "M_sign_sides": [
+    {
+      "equations": 79,
+      "fibres": [
+        1,
+        29,
+        29
+      ],
+      "free_bits": 7,
+      "lines": 35,
+      "points": 59,
+      "rank": 51,
+      "sign_mutants_rejected": 58
+    },
+    {
+      "equations": 79,
+      "fibres": [
+        1,
+        29,
+        29
+      ],
+      "free_bits": 7,
+      "lines": 35,
+      "points": 59,
+      "rank": 51,
+      "sign_mutants_rejected": 58
+    }
+  ],
+  "U": {
+    "equations": 80,
+    "fibres": [
+      8,
+      64,
+      64
+    ],
+    "free_bits": 56,
+    "lines": 80,
+    "points": 136,
+    "rank": 72,
+    "sign_mutants_rejected": 128
+  },
+  "U_isolated": 64,
+  "alphabet_sizes": [
+    160,
+    182,
+    200
+  ],
+  "gu_blob_expected": "da9b944b0a9221bae547a89a6f5c4e0249f93be7",
+  "input_mode": "connector-derived SEED extract",
+  "input_sha256": "a926c7c2eea724ee5dab62e99dea1ec586306031746fde026819b5f90f98d132",
+  "marked_pair_exclusions_including_diagonal": 16653,
+  "normalized_lu_sha256": "01e78f0c9b4f24a941c41bc731f46293926611f8ecca2dbc423c0291bac93d44",
+  "scope": "Gu/Lu cross-source finite geometry only; not human review, capacity proof or native receipt",
+  "sign_mutants_rejected": 410,
+  "source_mutant_rejected": true,
+  "stars": [
+    {
+      "active_fibres": [
+        1,
+        11,
+        11
+      ],
+      "isolated": 6,
+      "lines": 11,
+      "points": 29
+    },
+    {
+      "active_fibres": [
+        1,
+        11,
+        11
+      ],
+      "isolated": 6,
+      "lines": 11,
+      "points": 29
+    },
+    {
+      "active_fibres": [
+        1,
+        11,
+        11
+      ],
+      "isolated": 6,
+      "lines": 11,
+      "points": 29
+    },
+    {
+      "active_fibres": [
+        1,
+        11,
+        11
+      ],
+      "isolated": 6,
+      "lines": 11,
+      "points": 29
+    }
+  ]
+}
