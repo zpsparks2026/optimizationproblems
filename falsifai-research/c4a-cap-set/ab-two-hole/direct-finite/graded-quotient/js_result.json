@@ -1,0 +1,13 @@
+{
+  "selected_edges": 114,
+  "rows": 200,
+  "bad_rows": 0,
+  "profiles": 42,
+  "vertices": 261,
+  "ordered_pairs": 1398,
+  "ordered_distinct_triples": 6342,
+  "arcs": 332,
+  "mutual_pairs": 16,
+  "cross_block_mutual_pairs": 0,
+  "directed_triangles": 0
+}
