@@ -1,0 +1,32 @@
+{
+  "cells": {
+    "(0, 0)": {
+      "admitted": "5516662184438601318862167823371616496",
+      "unrestricted": "5630706144011715648903407891479705454"
+    },
+    "(0, 1)": {
+      "admitted": "3566555950274362224642069473829438234",
+      "unrestricted": "3649545228225306639187704759376952566"
+    },
+    "(1, 0)": {
+      "admitted": "7542357348788344697441602085417264640",
+      "unrestricted": "7700930567764882739338983740337425072"
+    },
+    "(1, 1)": {
+      "admitted": "4877617357461260001056894391652778060",
+      "unrestricted": "4991362307692470284689323724413785038"
+    }
+  },
+  "coefficient_sha256": "37090f8247575b546dca8797f7fb46271ae8fb1e16283401ce63dd9c0571c840",
+  "exact_cells": 4,
+  "exact_coefficients": 1112,
+  "half_score_states": 6012,
+  "negative_controls": {
+    "no_blocker": true,
+    "retain_holes": true,
+    "threshold": true,
+    "uncomplemented": true
+  },
+  "nonblock_score_pair_products_avoided": 565040,
+  "radix_bits": 208
+}
