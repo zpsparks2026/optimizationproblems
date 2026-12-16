@@ -1,0 +1,19 @@
+{
+  "source_blob": "047483ec8440c8ce7e9f420874a43bdddf065df3",
+  "N": 2403,
+  "F": 1792,
+  "M": 60,
+  "P_l1": "1",
+  "P_at_1": "202829762059/250000000000",
+  "B": "2790972789/10000000000",
+  "near_shift_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "max_near_shifts": 2,
+  "uniform_omitted_shift_bound": "2^-1070",
+  "next_dyadic_ceiling_rejected": true
+}

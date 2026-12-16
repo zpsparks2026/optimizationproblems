@@ -1,0 +1,17 @@
+{
+  "source_blob": "047483ec8440c8ce7e9f420874a43bdddf065df3",
+  "archive_blob": "248190d67fbe5b5b3e34ff7d844570686ca3df50",
+  "rat_params_sha256": "08eb4e1ee5c43ee80f2a35ed0a9e537fd248531a0f4edd52ce721524739ce8f8",
+  "rat_params_bytes": 2488,
+  "nonzero_P_terms": 80,
+  "laurent_sha256": "11805c7722feb6decaac3f10c530eda27ba0e3d76aefb54f025a2aff9f871907",
+  "laurent_bytes": 28540381,
+  "laurent_shifts": 1201,
+  "positions_m1_60": 36660,
+  "nonzero_m1_60": 36630,
+  "code_blob": "78b0cf0eb939f6fc1e539d13c0138b71467b61b4",
+  "code_sha256": "a42635edc42ff6cb4010fe1127f54e8ad192094fe75e406f903e5a32403696b8",
+  "elapsed_s": 2.54,
+  "RSS_KiB": 115340,
+  "scope": "input binding only, no actual engine execution"
+}
