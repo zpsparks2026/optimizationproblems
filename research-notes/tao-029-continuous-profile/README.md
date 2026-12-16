@@ -1,0 +1,37 @@
+# Exact continuous-weight common-neighbor profile cuts in dimension five
+
+Zach Sparks, falsIF.ai; GPT-6.2 mathematical derivation and Python/JavaScript replay. Research note dated December 16, 2026 UTC (December 15–16 Central). Scoped necessary conditions, not a new unrestricted kissing-number bound. Native admission/execution and external independent verification are pending. No claim of novelty or Governor release.
+
+## Statement and projection cap
+
+Let C be a finite set of unit vectors in R^5 with distinct pairwise dots at most 1/2. Fix distinct anchors x,y, t=x·y<=u<=1/2. A common neighbor z satisfies x·z<-a and y·z<-a, where a>max(u,0), and 4a^2>1+u. If t=-1 no such neighbor exists. Otherwise project orthogonally onto span(x,y), with Gram matrix G(t)=[[1,t],[t,1]]. For two neighbors with positive magnitudes alpha,beta and gamma,delta in (a,1], their projections have dot (alpha gamma+beta delta-t(alpha delta+beta gamma))/(1-t^2). This expression increases in each magnitude because every magnitude exceeds a>max(t,0). Hence the dot exceeds 2a^2/(1+t)>=2a^2/(1+u)>1/2. Their residuals in R^3 have strictly negative pairwise dot. At most four such residuals exist: if five exist there is an affine dependence with coefficients summing to zero; partition its nonzero coefficients into positive and negative sets. The equal sums of residuals would have strictly negative mutual dot, contradicting their squared norm. Thus at most four common neighbors. A singleton with zero residual causes no exception.
+
+More precisely for equal thresholds and m=1,...,4, necessity is 2a^2/(1+t)<(m+1)/(2m), by applying the squared norm bound to the sum of all m neighbors. Sufficiency for a local configuration follows by choosing b>a sufficiently close to a with r=2b^2/(1+t)<(m+1)/(2m), taking all projections p=-b(x+y)/(1+t), and adding equal-length residuals of squared length 1-r arranged as a regular simplex of m points in R^3 (a single residual for m=1). For m>=2 their mutual dot is r-(1-r)/(m-1)<1/2. This yields an exact step-function local maximum in the stated projection-cap regime. Example: t=1/2, b=2/3 gives four common neighbors at a=65/100, residual simplex, neighbor-neighbor dot 37/81. This is sharp locally, not a 43-point construction.
+
+## Continuous weights, not just total counts
+
+Thresholds T are integer hundredths. A profile is a multiset of at most four unordered threshold types (i,j), each recording the greatest crossed strict threshold for each anchor. An orientation assigns each type's lower magnitudes a_i,b_i to the two fixed anchors, where a_i,b_i are integers from T. Actual magnitudes strictly exceed these lower values divided by 100. Use one consistent orientation for all weights. Let w>=0 be any nonzero real vector; A=sum a_i w_i, B=sum b_i w_i. The actual weighted sum of neighbors has squared norm at most ((sum w)^2+sum w_i^2)/2. Its projection has squared norm strictly greater than Q_u(A/100,B/100), where Q_t(A',B')=(A'^2+B'^2-2t A'B')/(1-t^2). For the lower-bound comparison, all ratios of the two positive sums are between min(T)/100 and its reciprocal. Q_t is increasing in both sums because t<=u<min(T)/100 and decreasing in t, since its derivative is -2(A'-tB')(B'-tA')/(1-t^2)^2. These signs hold throughout the comparison box. Consequently every physical profile has an orientation with
+
+w^T H w > 0 for every nonzero w>=0,
+
+H_ij = 100(10000-u^2)(1+delta_ij) - 2[100(a_i a_j+b_i b_j)-u(a_i b_j+b_i a_j)],
+
+where u in this displayed integer formula denotes the anchor cap in hundredths. The old screen tested only w=(1,...,1). This note tests the full continuous nonnegative cone, exactly, and rejects a profile only when every orientation fails.
+
+## Exact finite test for the continuous cone
+
+By homogeneity minimize w^T H w on the standard simplex. A minimizer on its minimal support S has positive coordinates and satisfies H_S w=lambda*1 and sum(w)=1; the objective is lambda. Enumerate every nonempty support, solve the bordered linear system K=[[H_S,-1],[1^T,0]] by Cramer's rule, and reject if a nonsingular system has every coordinate strictly positive and lambda<=0. The lambda numerator is det(H_S). A singular system need not be inverted: if a stationary minimizer exists, a nonzero null vector (d,mu) of K has sum d=0; multiplying H_S d=mu*1 by stationary w shows mu=0. Move along d to the boundary without changing the objective; a smaller support contains a minimizer. Repeated reduction reaches a nonsingular system (a singleton is explicit). Thus the test is complete for the strictly copositive screen, not merely sampled weights. It remains only a necessary condition for actual geometry.
+
+## Transfer to four-point moment inequalities
+
+For nonnegative integer type weights f,g, put F=sum f_i, J=sum g_i and M=FJ-sum f_i g_i=sum_{i!=j} f_i g_j. Define L as the maximum exact ratio M/F over surviving unordered profiles with F>0 (zero if empty). Then M<=L F universally for the selected anchors; F=0 gives M=0. For L=p/q and an N-point configuration, distribute pF across unordered pairs of complementary neighbors: for each unordered pair k,l outside the anchors use p(f_k+f_l)-(N-3)q(f_k g_l+f_l g_k). Here weights are zero outside the common-neighbor set. Summing over complementary pairs gives (N-3)(pF-qM)>=0. Sum over all unordered anchors with t<=u, regroup by unordered four-point sets. This proves the exact optimizer-row sign, for N=43 or any N>=4. It does not prove infeasibility of the unrestricted 43-point relaxation.
+
+Weights n=1, q_h=number of the two anchor magnitudes crossing h, h_h=indicator both cross h, nq_h=1+q_h, graded=1+i+j for zero-based type indices. The two threshold families and eight anchor caps each are in verify.js. All 2536 old/new coefficients are evaluated exactly; 264 profile-selector occurrences are removed and 105 ratios strictly strengthened. Example: base threshold 65, anchor cap 20, weights n and q73, ratio decreases from 1/2 to 0; no common-neighbor pair can contain a q73 crossing in this selector. Base threshold 60, cap 40, h73 to graded falls from 9 to 7. These are scoped four-point constraints, not a new bound on tau_5.
+
+## Reproduction
+
+Run `node verify.js > replay.json` and compare to results.json. Determinants use integer Bareiss elimination with BigInt, ratio comparisons use exact small integers; all magnitudes are below the safe-integer bound. Independent Python implementation used exact integer determinants and fractions and agreed on the profile/ratio counts. No external data required. Prior campaign used finite integer weights and obtained only 59 improved ratios; the continuous test closes that particular screening obligation. No full-cone solver or continuous global exclusion is claimed.
+
+## Context and attribution
+
+Classical projection/simplex bounds: R.A. Rankin, The closest packing of spherical caps in n dimensions (1955); A. Barg and O.R. Musin, Codes in spherical caps (2007), https://doi.org/10.3934/amc.2007.1.131. Prior campaign notes on threshold classes and weighted moments are inherited; no claim of priority for the classical ingredients. Tao #29 catalogue https://teorth.github.io/optimizationproblems/constants/29a.html still lists 40–44 at intake; T.S. Tomar reports upper 43 in the preprint first posted October 27, 2026, https://doi.org/10.5281/zenodo.23638108. No new same-scope improvement established. Kairui Feng same-scope public search did not identify a competing profile theorem; not an exhaustive novelty audit.
