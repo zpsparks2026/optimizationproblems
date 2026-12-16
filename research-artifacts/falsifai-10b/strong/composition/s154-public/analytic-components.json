@@ -1,0 +1,2815 @@
+{
+  "status": "Conditional authored analytic certificate inputs; exact validation still required",
+  "provenance": "Minimal selected author-side Taylor/shell witness parameters, not upstream recipe arrays. Source caps, nodes, grid and penalty are reconstructed from pinned Uyar source at run time; exploratory gap/fit values removed. M is an authored rational majorization parameter, not source data. Exact code and expected prior exact margins retained. No theorem, native or independent verification claim.",
+  "witnesses": [
+    {
+      "driver": {
+        "sha": "7e06e5a35f70977a73f28c87b338f734c715c4ba",
+        "text": "function exactTaylor(extractor,source,manifest,screen){\n const data=new Function(extractor.replace(\"export {extractR3};\",\"return extractR3;\"))()(source);\n const gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a;const q=(n,d=1n)=>{n=BigInt(n);d=BigInt(d);if(!d)throw Error(\"zero\");if(d<0n){n=-n;d=-d}let g=gcd(n,d);return[n/g,d/g]};\n const parse=x=>{let s=String(x);if(s.includes(\"/\"))return q(...s.split(\"/\"));let [a,b=\"\"]=s.split(\".\");return q(BigInt(a+b),10n**BigInt(b.length))};\n const a=(x,y)=>q(x[0]*y[1]+y[0]*x[1],x[1]*y[1]),n=x=>[-x[0],x[1]],s=(x,y)=>a(x,n(y)),m=(x,y)=>q(x[0]*y[0],x[1]*y[1]),d=(x,y)=>q(x[0]*y[1],x[1]*y[0]),cmp=(x,y)=>s(x,y)[0],abs=x=>x[0]<0n?n(x):x,zero=q(0),one=q(1);\n const F=(x,y=zero)=>[x,y],fa=(x,y)=>[a(x[0],y[0]),a(x[1],y[1])],fs=(x,y)=>fa(x,[n(y[0]),n(y[1])]),fm=(x,y)=>[a(m(x[0],y[0]),m(q(2),m(x[1],y[1]))),a(m(x[0],y[1]),m(x[1],y[0]))],scale=(x,y)=>[m(x[0],y),m(x[1],y)];\n const sign=x=>{let [u,v]=x;if(!u[0])return v[0]>0n?1:v[0]<0n?-1:0;if(!v[0]||(u[0]>0n)===(v[0]>0n))return u[0]>0n?1:-1;let t=cmp(m(u,u),m(q(2),m(v,v)));if(!t)throw Error(\"irrational equality\");return t>0n?(u[0]>0n?1:-1):(v[0]>0n?1:-1)};\n const show=x=>x.map(y=>y[0]+\"/\"+y[1]),lcm=(x,y)=>x/gcd(x,y)*y;\n const poly=(...terms)=>{let p=new Map();for(const[i,j,v]of terms){let k=100*i+j;p.set(k,fa(p.get(k)||F(zero),v))}return p};\n const add=(x,y)=>{let p=new Map(x);for(const[k,v]of y)p.set(k,fa(p.get(k)||F(zero),v));return p};\n const sc=(p,t)=>new Map([...p].map(([k,v])=>[k,scale(v,t)])),conj=p=>new Map([...p].map(([k,v])=>[(k%100)*100+Math.floor(k/100),v]));\n const mul=(x,y)=>{let p=new Map();for(const[i,u]of x)for(const[j,v]of y){let k=i+j;p.set(k,fa(p.get(k)||F(zero),fm(u,v)))}return p};\n const fact=k=>{let t=1n;for(let i=2n;i<=BigInt(k);i++)t*=i;return t};\n const E=p=>{let r=F(zero);for(const[k,v]of p)if(Math.floor(k/100)===k%100)r=fa(r,scale(v,q(fact(k%100))));return r};\n function intPoly(p){let D=1n;for(const v of p.values())for(const c of v)D=lcm(D,c[1]);return {D,p:new Map([...p].map(([k,v])=>[k,v.map(c=>c[0]*(D/c[1]))]).filter(([,v])=>v[0]||v[1]))}}\n function imul(x,y){let p=new Map();for(const[i,u]of x)for(const[j,v]of y){let k=i+j,w=p.get(k)||[0n,0n];p.set(k,[w[0]+u[0]*v[0]+2n*u[1]*v[1],w[1]+u[0]*v[1]+u[1]*v[0]])}return p}\n function ie(p,D){let u=0n,v=0n;for(const[k,w]of p)if(Math.floor(k/100)===k%100){let t=fact(k%100);u+=w[0]*t;v+=w[1]*t}return [q(u,D),q(v,D)]}\n function certify(row,pr,best){\n  const S=parse(row.node),b=parse(pr.E[0][0]),e=parse(row.penalty),ell=parse(pr.ell),beta=parse(pr.beta),M=parse(best.M.toFixed(10)),A=s(a(S,b),M);\n  if(A[0]<=0n||cmp(M,e)<0n)throw Error(\"invalid A/M\");\n  for(const mat of [pr.E,pr.R])for(let i=0;i<mat.length;i++){let sum=parse(mat[i][i]);for(let j=0;j<mat.length;j++){if(cmp(parse(mat[i][j]),parse(mat[j][i])))throw Error(\"matrix not symmetric\");if(i!==j)sum=a(sum,abs(parse(mat[i][j])))}if(cmp(M,sum)<0n)throw Error(\"Gershgorin gate\")}\n  const c1=parse(pr.E[0][1]),c2=parse(pr.E[0][2]);\n  const C=poly([1,1,F(c1)],[0,0,F(n(c1))],[2,0,F(zero,m(c2,q(1,2)))]);\n  const L=poly([1,0,F(s(ell,m(q(2),beta)))],[2,1,F(beta)]),J=sc(add(L,sc(conj(L),q(-1))),q(1,2));\n  const h=sc(J,d(parse(best.factor),a(S,b))),X=add(C,add(L,sc(h,n(M))));\n  const Y=add(sc(add(X,conj(X)),d(one,A)),sc(mul(X,conj(X)),d(one,m(A,A))));\n  const yi=intPoly(Y);let power=new Map([[0,[1n,0n]]]),coef=one,v=F(one),den=1n;\n  for(let k=1;k<=best.degree;k++){power=imul(power,yi.p);den*=yi.D;coef=m(coef,q(3-2*k,2*k));v=fa(v,scale(ie(power,den),coef))}\n  const constant=s(a(a(b,d(m(q(2),m(beta,beta)),e)),m(q(2),S)),m(q(2),A));\n  const bound=fa(F(constant),fa(scale(E(mul(h,conj(h))),M),scale(v,m(q(2),A))));\n  const cap=parse(row.cap),gap=fs(F(cap),bound),pass=sign(gap)>0,red=sign(fs(F(s(cap,q(1,10000))),bound))<0;\n  // independent sign check using rational enclosing sqrt(2), not squared norm sign\n  const lo=q(\"141421356237309504880168872420969807856967187537694\",10n**50n),hi=a(lo,q(1,10n**50n));\n  if(cmp(m(lo,lo),q(2))>=0n||cmp(m(hi,hi),q(2))<=0n)throw Error(\"sqrt bracket\");\n  const left=a(gap[0],m(gap[1],gap[1][0]>=0n?lo:hi)),right=a(gap[0],m(gap[1],gap[1][0]>=0n?hi:lo));if(pass!==(left[0]>0n)||(!pass&&right[0]>0n))throw Error(\"sign disagreement\");\n  return {group:row.group,id:row.id,index:row.index,s:row.node,cap:row.cap,M:M[0]+\"/\"+M[1],degree:best.degree,factor:best.factor,pass,red,upper:show(bound),exactMargin:show(gap),marginInterval:[left[0]+\"/\"+left[1],right[0]+\"/\"+right[1]],approxMargin:Number(left[0])/Number(left[1]),terms:yi.p.size};\n }\n let result=[];for(const best of screen.results.filter(x=>x.gap<0)){let en=manifest.entries.find(x=>x.group===best.group&&x.index===best.index),p=en.prices.find(x=>x.id===best.id);let row={...p,group:best.group,index:best.index};let pr=data[row.id];if(JSON.stringify(pr.nodes[row.index].slice(0,2))!==JSON.stringify([row.node,row.cap]))throw Error(\"source mapping\");result.push(certify(row,pr,best))}\n // degree-two Taylor polynomial at y=1 equals 11/8 < sqrt(2): rejects even-order shortcut\n if(cmp(m(q(11,8),q(11,8)),q(2))>=0n)throw Error(\"even Taylor red\");\n return {scope:\"Exact Q(sqrt2) Gaussian polynomial moment expectation; strict Gershgorin bound, odd Taylor upper inequality, no physical integration. Conditional retained price replacement, independent proof/native review pending.\",results:result,evenTaylorRed:true};\n}\nexport {exactTaylor};"
+      },
+      "screenOrigin": "55185a2dac312bedf4ddddcc0f681e619eba26d6",
+      "fn": "exactTaylor",
+      "keys": [
+        "0/123/19",
+        "0/124/19",
+        "0/125/19",
+        "0/126/19",
+        "0/127/19",
+        "1/125/20",
+        "1/126/20",
+        "1/127/20"
+      ],
+      "precision": null,
+      "rows": [
+        {
+          "group": 0,
+          "index": 123,
+          "id": 19,
+          "M": 0.8090730071,
+          "factor": 1,
+          "degree": 7
+        },
+        {
+          "group": 0,
+          "index": 124,
+          "id": 19,
+          "M": 0.8090730071,
+          "factor": 1,
+          "degree": 7
+        },
+        {
+          "group": 0,
+          "index": 125,
+          "id": 19,
+          "M": 0.8090730071,
+          "factor": 1,
+          "degree": 7
+        },
+        {
+          "group": 0,
+          "index": 126,
+          "id": 19,
+          "M": 0.8090730071,
+          "factor": 1,
+          "degree": 7
+        },
+        {
+          "group": 0,
+          "index": 127,
+          "id": 19,
+          "M": 0.8090730071,
+          "factor": 1,
+          "degree": 7
+        },
+        {
+          "group": 1,
+          "index": 125,
+          "id": 20,
+          "M": 0.84663257,
+          "factor": 1,
+          "degree": 7
+        },
+        {
+          "group": 1,
+          "index": 126,
+          "id": 20,
+          "M": 0.84663257,
+          "factor": 1,
+          "degree": 7
+        },
+        {
+          "group": 1,
+          "index": 127,
+          "id": 20,
+          "M": 0.84663257,
+          "factor": 1,
+          "degree": 7
+        }
+      ]
+    },
+    {
+      "driver": {
+        "sha": "64bc685dfbf12ec5a14012a4bb8ba99f3002aa39",
+        "text": "function exactTaylor(extractor,source,manifest,screen){\n const data=new Function(extractor.replace(\"export {extractR3};\",\"return extractR3;\"))()(source);\n const gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a;const q=(n,d=1n)=>{n=BigInt(n);d=BigInt(d);if(!d)throw Error(\"zero\");if(d<0n){n=-n;d=-d}let g=gcd(n,d);return[n/g,d/g]};\n const parse=x=>{let s=String(x);if(s.includes(\"/\"))return q(...s.split(\"/\"));let [a,b=\"\"]=s.split(\".\");return q(BigInt(a+b),10n**BigInt(b.length))};\n const a=(x,y)=>q(x[0]*y[1]+y[0]*x[1],x[1]*y[1]),n=x=>[-x[0],x[1]],s=(x,y)=>a(x,n(y)),m=(x,y)=>q(x[0]*y[0],x[1]*y[1]),d=(x,y)=>q(x[0]*y[1],x[1]*y[0]),cmp=(x,y)=>s(x,y)[0],abs=x=>x[0]<0n?n(x):x,zero=q(0),one=q(1);\n const F=(x,y=zero)=>[x,y],fa=(x,y)=>[a(x[0],y[0]),a(x[1],y[1])],fs=(x,y)=>fa(x,[n(y[0]),n(y[1])]),fm=(x,y)=>[a(m(x[0],y[0]),m(q(2),m(x[1],y[1]))),a(m(x[0],y[1]),m(x[1],y[0]))],scale=(x,y)=>[m(x[0],y),m(x[1],y)];\n const sign=x=>{let [u,v]=x;if(!u[0])return v[0]>0n?1:v[0]<0n?-1:0;if(!v[0]||(u[0]>0n)===(v[0]>0n))return u[0]>0n?1:-1;let t=cmp(m(u,u),m(q(2),m(v,v)));if(!t)throw Error(\"irrational equality\");return t>0n?(u[0]>0n?1:-1):(v[0]>0n?1:-1)};\n const show=x=>x.map(y=>y[0]+\"/\"+y[1]),lcm=(x,y)=>x/gcd(x,y)*y;\n const poly=(...terms)=>{let p=new Map();for(const[i,j,v]of terms){let k=100*i+j;p.set(k,fa(p.get(k)||F(zero),v))}return p};\n const add=(x,y)=>{let p=new Map(x);for(const[k,v]of y)p.set(k,fa(p.get(k)||F(zero),v));return p};\n const sc=(p,t)=>new Map([...p].map(([k,v])=>[k,scale(v,t)])),conj=p=>new Map([...p].map(([k,v])=>[(k%100)*100+Math.floor(k/100),v]));\n const mul=(x,y)=>{let p=new Map();for(const[i,u]of x)for(const[j,v]of y){let k=i+j;p.set(k,fa(p.get(k)||F(zero),fm(u,v)))}return p};\n const fact=k=>{let t=1n;for(let i=2n;i<=BigInt(k);i++)t*=i;return t};\n const E=p=>{let r=F(zero);for(const[k,v]of p)if(Math.floor(k/100)===k%100)r=fa(r,scale(v,q(fact(k%100))));return r};\n function intPoly(p){let D=1n;for(const v of p.values())for(const c of v)D=lcm(D,c[1]);return {D,p:new Map([...p].map(([k,v])=>[k,v.map(c=>c[0]*(D/c[1]))]).filter(([,v])=>v[0]||v[1]))}}\n function imul(x,y){let p=new Map();for(const[i,u]of x)for(const[j,v]of y){let k=i+j,w=p.get(k)||[0n,0n];p.set(k,[w[0]+u[0]*v[0]+2n*u[1]*v[1],w[1]+u[0]*v[1]+u[1]*v[0]])}return p}\n function ie(p,D){let u=0n,v=0n;for(const[k,w]of p)if(Math.floor(k/100)===k%100){let t=fact(k%100);u+=w[0]*t;v+=w[1]*t}return [q(u,D),q(v,D)]}\n function certify(row,pr,best){\n  const S=parse(row.node),b=parse(pr.E[0][0]),e=parse(row.penalty),ell=parse(pr.ell),beta=parse(pr.beta),M=parse(best.M.toFixed(10));\n  const [u,v0,w,t,hfactor,centre]=best.params.map(x=>parse(x.toFixed(8))),ks=[u,v0,w],qv=pr.E.map((row,i)=>row.reduce((z,x,j)=>a(z,m(parse(x),ks[j])),n(m(M,ks[i])))),A=m(a(S,qv[0]),centre);\n  if(A[0]<=0n||cmp(M,e)<0n)throw Error(\"invalid A/M\");\n  const pivots=[];\n  for(const mat of [pr.E,pr.R]){let H=mat.map((row,i)=>row.map((x,j)=>s(i===j?M:zero,parse(x))));for(let i=0;i<H.length;i++)for(let j=0;j<i;j++)if(cmp(H[i][j],H[j][i]))throw Error(\"symmetry\");for(let i=0;i<H.length;i++){let pivot=H[i][i];if(pivot[0]<=0n)throw Error(\"nonpositive LDL\");pivots.push(pivot[0]+\"/\"+pivot[1]);for(let j=i+1;j<H.length;j++)for(let k=i+1;k<H.length;k++)H[j][k]=s(H[j][k],d(m(H[j][i],H[i][k]),pivot));}}\n  const C=poly([0,0,F(s(a(S,qv[0]),A))],[1,1,F(qv[1])],[0,0,F(n(qv[1]))],[2,0,F(zero,m(qv[2],q(1,2)))],[0,2,F(zero,n(m(m(M,t),q(1,2))))]);\n  const L=poly([1,0,F(s(ell,m(q(2),beta)))],[2,1,F(beta)]),J=sc(add(L,sc(conj(L),q(-1))),q(1,2));\n  const h=sc(J,d(hfactor,a(S,b))),X=add(C,add(L,sc(h,n(M))));\n  const Y=add(sc(add(X,conj(X)),d(one,A)),sc(mul(X,conj(X)),d(one,m(A,A))));\n  const yi=intPoly(Y);let power=new Map([[0,[1n,0n]]]),coef=one,v=F(one),den=1n;\n  for(let k=1;k<=best.degree;k++){power=imul(power,yi.p);den*=yi.D;coef=m(coef,q(3-2*k,2*k));v=fa(v,scale(ie(power,den),coef))}\n  const constant=a(a(d(m(q(2),m(beta,beta)),e),M),a(n(ks.reduce((z,x,i)=>a(z,m(x,qv[i])),zero)),m(M,m(t,t))));\n  const bound=fa(F(constant),fa(scale(E(mul(h,conj(h))),M),scale(v,m(q(2),A))));\n  const cap=parse(row.cap),gap=fs(F(cap),bound),pass=sign(gap)>0,red=sign(fs(F(s(cap,q(1,10000))),bound))<0;\n  // independent sign check using rational enclosing sqrt(2), not squared norm sign\n  const lo=q(\"141421356237309504880168872420969807856967187537694\",10n**50n),hi=a(lo,q(1,10n**50n));\n  if(cmp(m(lo,lo),q(2))>=0n||cmp(m(hi,hi),q(2))<=0n)throw Error(\"sqrt bracket\");\n  const left=a(gap[0],m(gap[1],gap[1][0]>=0n?lo:hi)),right=a(gap[0],m(gap[1],gap[1][0]>=0n?hi:lo));if(pass!==(left[0]>0n)||(!pass&&right[0]>0n))throw Error(\"sign disagreement\");\n  return {group:row.group,id:row.id,index:row.index,s:row.node,cap:row.cap,M:M[0]+\"/\"+M[1],degree:best.degree,params:best.params,pivots,pass,red,upper:show(bound),exactMargin:show(gap),marginInterval:[left[0]+\"/\"+left[1],right[0]+\"/\"+right[1]],marginFloor15:String(left[0]*10n**15n/left[1]),marginCeil15:String((right[0]*10n**15n+right[1]-1n)/right[1]),terms:yi.p.size};\n }\n let result=[];for(const best of screen.results.filter(x=>x.gap<0)){let en=manifest.entries.find(x=>x.group===best.group&&x.index===best.index),p=en.prices.find(x=>x.id===best.id);let row={...p,group:best.group,index:best.index};let pr=data[row.id];if(JSON.stringify(pr.nodes[row.index].slice(0,2))!==JSON.stringify([row.node,row.cap]))throw Error(\"source mapping\");result.push(certify(row,pr,best))}\n // degree-two Taylor polynomial at y=1 equals 11/8 < sqrt(2): rejects even-order shortcut\n if(cmp(m(q(11,8),q(11,8)),q(2))>=0n)throw Error(\"even Taylor red\");\n return {scope:\"Exact Q(sqrt2) Gaussian polynomial moment expectation; strict exact LDL spectral bound and variable expansion centre, odd Taylor upper inequality, no physical integration. Conditional retained price replacement, independent proof/native review pending.\",results:result,evenTaylorRed:true};\n}\nexport {exactTaylor};"
+      },
+      "screenOrigin": "47a409dd9962995c4cba7490f490efa26ff0d8bd",
+      "fn": "exactTaylor",
+      "keys": [
+        "1/124/20"
+      ],
+      "precision": null,
+      "rows": [
+        {
+          "group": 1,
+          "index": 124,
+          "id": 20,
+          "M": 0.8432430242,
+          "degree": 11,
+          "params": [
+            0.99921094,
+            -0.00071875,
+            0.00319531,
+            -0.00209375,
+            0.98234375,
+            1.1546875
+          ]
+        }
+      ]
+    },
+    {
+      "driver": {
+        "sha": "bb58ddd860ff2390a6fc9dbbb7ed8ca415ec01df",
+        "text": "function exactTaylor(extractor,source,manifest,screen){\n const data=new Function(extractor.replace(\"export {extractR3};\",\"return extractR3;\"))()(source);\n const gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a;const q=(n,d=1n)=>{n=BigInt(n);d=BigInt(d);if(!d)throw Error(\"zero\");if(d<0n){n=-n;d=-d}let g=gcd(n,d);return[n/g,d/g]};\n const parse=x=>{let s=String(x);if(s.includes(\"/\"))return q(...s.split(\"/\"));let [a,b=\"\"]=s.split(\".\");return q(BigInt(a+b),10n**BigInt(b.length))};\n const a=(x,y)=>q(x[0]*y[1]+y[0]*x[1],x[1]*y[1]),n=x=>[-x[0],x[1]],s=(x,y)=>a(x,n(y)),m=(x,y)=>q(x[0]*y[0],x[1]*y[1]),d=(x,y)=>q(x[0]*y[1],x[1]*y[0]),cmp=(x,y)=>s(x,y)[0],abs=x=>x[0]<0n?n(x):x,zero=q(0),one=q(1);\n const F=(x,y=zero)=>[x,y],fa=(x,y)=>[a(x[0],y[0]),a(x[1],y[1])],fs=(x,y)=>fa(x,[n(y[0]),n(y[1])]),fm=(x,y)=>[a(m(x[0],y[0]),m(q(2),m(x[1],y[1]))),a(m(x[0],y[1]),m(x[1],y[0]))],scale=(x,y)=>[m(x[0],y),m(x[1],y)];\n const sign=x=>{let [u,v]=x;if(!u[0])return v[0]>0n?1:v[0]<0n?-1:0;if(!v[0]||(u[0]>0n)===(v[0]>0n))return u[0]>0n?1:-1;let t=cmp(m(u,u),m(q(2),m(v,v)));if(!t)throw Error(\"irrational equality\");return t>0n?(u[0]>0n?1:-1):(v[0]>0n?1:-1)};\n const show=x=>x.map(y=>y[0]+\"/\"+y[1]),lcm=(x,y)=>x/gcd(x,y)*y;\n const poly=(...terms)=>{let p=new Map();for(const[i,j,v]of terms){let k=100*i+j;p.set(k,fa(p.get(k)||F(zero),v))}return p};\n const add=(x,y)=>{let p=new Map(x);for(const[k,v]of y)p.set(k,fa(p.get(k)||F(zero),v));return p};\n const sc=(p,t)=>new Map([...p].map(([k,v])=>[k,scale(v,t)])),conj=p=>new Map([...p].map(([k,v])=>[(k%100)*100+Math.floor(k/100),v]));\n const mul=(x,y)=>{let p=new Map();for(const[i,u]of x)for(const[j,v]of y){let k=i+j;p.set(k,fa(p.get(k)||F(zero),fm(u,v)))}return p};\n const fact=k=>{let t=1n;for(let i=2n;i<=BigInt(k);i++)t*=i;return t};\n const E=p=>{let r=F(zero);for(const[k,v]of p)if(Math.floor(k/100)===k%100)r=fa(r,scale(v,q(fact(k%100))));return r};\n function intPoly(p){let D=1n;for(const v of p.values())for(const c of v)D=lcm(D,c[1]);return {D,p:new Map([...p].map(([k,v])=>[k,v.map(c=>c[0]*(D/c[1]))]).filter(([,v])=>v[0]||v[1]))}}\n function imul(x,y){let p=new Map();for(const[i,u]of x)for(const[j,v]of y){let k=i+j,w=p.get(k)||[0n,0n];p.set(k,[w[0]+u[0]*v[0]+2n*u[1]*v[1],w[1]+u[0]*v[1]+u[1]*v[0]])}return p}\n function ie(p,D){let u=0n,v=0n;for(const[k,w]of p)if(Math.floor(k/100)===k%100){let t=fact(k%100);u+=w[0]*t;v+=w[1]*t}return [q(u,D),q(v,D)]}\n function certify(row,pr,best){\n  const S=parse(row.node),b=parse(pr.E[0][0]),e=parse(row.penalty),ell=parse(pr.ell),beta=parse(pr.beta),M=parse(best.M.toFixed(10));\n  const [u,v0,w,t,hfactor,centre,hcorr]=best.params.map(x=>parse(x.toFixed(8))),ks=[u,v0,w],qv=pr.E.map((row,i)=>row.reduce((z,x,j)=>a(z,m(parse(x),ks[j])),n(m(M,ks[i])))),A=m(a(S,qv[0]),centre);\n  if(A[0]<=0n||cmp(M,e)<0n)throw Error(\"invalid A/M\");\n  const pivots=[];\n  for(const mat of [pr.E,pr.R]){let H=mat.map((row,i)=>row.map((x,j)=>s(i===j?M:zero,parse(x))));for(let i=0;i<H.length;i++)for(let j=0;j<i;j++)if(cmp(H[i][j],H[j][i]))throw Error(\"symmetry\");for(let i=0;i<H.length;i++){let pivot=H[i][i];if(pivot[0]<=0n)throw Error(\"nonpositive LDL\");pivots.push(pivot[0]+\"/\"+pivot[1]);for(let j=i+1;j<H.length;j++)for(let k=i+1;k<H.length;k++)H[j][k]=s(H[j][k],d(m(H[j][i],H[i][k]),pivot));}}\n  const C=poly([0,0,F(s(a(S,qv[0]),A))],[1,1,F(qv[1])],[0,0,F(n(qv[1]))],[2,0,F(zero,m(qv[2],q(1,2)))],[0,2,F(zero,n(m(m(M,t),q(1,2))))]);\n  const L=poly([1,0,F(s(ell,m(q(2),beta)))],[2,1,F(beta)]),J=sc(add(L,sc(conj(L),q(-1))),q(1,2));\n  const C0=add(C,poly([0,0,F(s(A,a(S,qv[0])))])),CR=sc(add(C0,conj(C0)),q(1,2)),CI=sc(add(C0,sc(conj(C0),q(-1))),q(1,2)),LR=sc(add(L,conj(L)),q(1,2));\n  const correction=add(mul(CI,J),sc(add(mul(CR,J),mul(CI,LR)),q(-1)));\n  const h=add(sc(J,d(hfactor,a(S,b))),sc(correction,d(hcorr,m(a(S,b),a(S,b))))),X=add(C,add(L,sc(h,n(M))));\n  const Y=add(sc(add(X,conj(X)),d(one,A)),sc(mul(X,conj(X)),d(one,m(A,A))));\n  const yi=intPoly(Y);let power=new Map([[0,[1n,0n]]]),coef=one,v=F(one),den=1n;\n  for(let k=1;k<=best.degree;k++){power=imul(power,yi.p);den*=yi.D;coef=m(coef,q(3-2*k,2*k));v=fa(v,scale(ie(power,den),coef))}\n  const constant=a(a(d(m(q(2),m(beta,beta)),e),M),a(n(ks.reduce((z,x,i)=>a(z,m(x,qv[i])),zero)),m(M,m(t,t))));\n  const bound=fa(F(constant),fa(scale(E(mul(h,conj(h))),M),scale(v,m(q(2),A))));\n  const cap=parse(row.cap),gap=fs(F(cap),bound),pass=sign(gap)>0,red=sign(fs(F(s(cap,q(1,10000))),bound))<0;\n  // independent sign check using rational enclosing sqrt(2), not squared norm sign\n  const lo=q(\"141421356237309504880168872420969807856967187537694\",10n**50n),hi=a(lo,q(1,10n**50n));\n  if(cmp(m(lo,lo),q(2))>=0n||cmp(m(hi,hi),q(2))<=0n)throw Error(\"sqrt bracket\");\n  const left=a(gap[0],m(gap[1],gap[1][0]>=0n?lo:hi)),right=a(gap[0],m(gap[1],gap[1][0]>=0n?hi:lo));if(pass!==(left[0]>0n)||(!pass&&right[0]>0n))throw Error(\"sign disagreement\");\n  return {group:row.group,id:row.id,index:row.index,s:row.node,cap:row.cap,M:M[0]+\"/\"+M[1],degree:best.degree,params:best.params,pivots,pass,red,upper:show(bound),exactMargin:show(gap),marginInterval:[left[0]+\"/\"+left[1],right[0]+\"/\"+right[1]],marginFloor15:String(left[0]*10n**15n/left[1]),marginCeil15:String((right[0]*10n**15n+right[1]-1n)/right[1]),terms:yi.p.size};\n }\n let result=[];for(const best of screen.results.filter(x=>x.gap<0)){let en=manifest.entries.find(x=>x.group===best.group&&x.index===best.index),p=en.prices.find(x=>x.id===best.id);let row={...p,group:best.group,index:best.index};let pr=data[row.id];if(JSON.stringify(pr.nodes[row.index].slice(0,2))!==JSON.stringify([row.node,row.cap]))throw Error(\"source mapping\");result.push(certify(row,pr,best))}\n // degree-two Taylor polynomial at y=1 equals 11/8 < sqrt(2): rejects even-order shortcut\n if(cmp(m(q(11,8),q(11,8)),q(2))>=0n)throw Error(\"even Taylor red\");\n return {scope:\"Exact Q(sqrt2) Gaussian polynomial moment expectation; strict exact LDL spectral bound and variable expansion centre, odd Taylor upper inequality, no physical integration. Conditional retained price replacement, independent proof/native review pending.\",results:result,evenTaylorRed:true};\n}\nexport {exactTaylor};"
+      },
+      "screenOrigin": "1dc864f5ebaeae97e3d3d7f435908d267202a04c",
+      "fn": "exactTaylor",
+      "keys": [
+        "0/123/0"
+      ],
+      "precision": null,
+      "rows": [
+        {
+          "group": 0,
+          "index": 123,
+          "id": 0,
+          "M": 0.8090148204,
+          "degree": 15,
+          "params": [
+            0.99961914,
+            -0.00034375,
+            0.00131641,
+            -0.0008125,
+            1.00076563,
+            1.1571875,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "driver": {
+        "sha": "7070bb3fbda80bd418088b806c307faeed10fa02",
+        "text": "function exactShell(extractor,source,manifest,screen,selectors,precision=220){\n const data=new Function(extractor.replace(\"export {extractR3};\",\"return extractR3;\"))()(source);\n const gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a;const q=(n,d=1n)=>{n=BigInt(n);d=BigInt(d);if(!d)throw Error(\"zero\");if(d<0n){n=-n;d=-d}let g=gcd(n,d);return[n/g,d/g]};\n const parse=x=>{let s=String(x);if(s.includes(\"/\"))return q(...s.split(\"/\"));let [a,b=\"\"]=s.split(\".\");return q(BigInt(a+b),10n**BigInt(b.length))};\n const a=(x,y)=>q(x[0]*y[1]+y[0]*x[1],x[1]*y[1]),n=x=>[-x[0],x[1]],s=(x,y)=>a(x,n(y)),m=(x,y)=>q(x[0]*y[0],x[1]*y[1]),d=(x,y)=>q(x[0]*y[1],x[1]*y[0]),cmp=(x,y)=>s(x,y)[0],abs=x=>x[0]<0n?n(x):x,zero=q(0),one=q(1);\n const F=(x,y=zero)=>[x,y],fa=(x,y)=>[a(x[0],y[0]),a(x[1],y[1])],fs=(x,y)=>fa(x,[n(y[0]),n(y[1])]),fm=(x,y)=>[a(m(x[0],y[0]),m(q(2),m(x[1],y[1]))),a(m(x[0],y[1]),m(x[1],y[0]))],scale=(x,y)=>[m(x[0],y),m(x[1],y)];\n const sign=x=>{let [u,v]=x;if(!u[0])return v[0]>0n?1:v[0]<0n?-1:0;if(!v[0]||(u[0]>0n)===(v[0]>0n))return u[0]>0n?1:-1;let t=cmp(m(u,u),m(q(2),m(v,v)));if(!t)throw Error(\"irrational equality\");return t>0n?(u[0]>0n?1:-1):(v[0]>0n?1:-1)};\n const show=x=>x.map(y=>y[0]+\"/\"+y[1]),lcm=(x,y)=>x/gcd(x,y)*y;\n const poly=(...terms)=>{let p=new Map();for(const[i,j,v]of terms){let k=1024*i+j;p.set(k,fa(p.get(k)||F(zero),v))}return p};\n const add=(x,y)=>{let p=new Map(x);for(const[k,v]of y)p.set(k,fa(p.get(k)||F(zero),v));return p};\n const sc=(p,t)=>new Map([...p].map(([k,v])=>[k,scale(v,t)])),conj=p=>new Map([...p].map(([k,v])=>[(k%1024)*1024+Math.floor(k/1024),v]));\n const mul=(x,y)=>{let p=new Map();for(const[i,u]of x)for(const[j,v]of y){let k=i+j;p.set(k,fa(p.get(k)||F(zero),fm(u,v)))}return p};\n const fact=k=>{let t=1n;for(let i=2n;i<=BigInt(k);i++)t*=i;return t};\n const E=p=>{let r=F(zero);for(const[k,v]of p)if(Math.floor(k/1024)===k%1024)r=fa(r,scale(v,q(fact(k%1024))));return r};\n function intPoly(p){let D=1n;for(const v of p.values())for(const c of v)D=lcm(D,c[1]);return {D,p:new Map([...p].map(([k,v])=>[k,v.map(c=>c[0]*(D/c[1]))]).filter(([,v])=>v[0]||v[1]))}}\n function imul(x,y){let p=new Map();for(const[i,u]of x)for(const[j,v]of y){let k=i+j,w=p.get(k)||[0n,0n];p.set(k,[w[0]+u[0]*v[0]+2n*u[1]*v[1],w[1]+u[0]*v[1]+u[1]*v[0]])}return p}\n function ie(p,D){let u=0n,v=0n;for(const[k,w]of p)if(Math.floor(k/1024)===k%1024){let t=fact(k%1024);u+=w[0]*t;v+=w[1]*t}return [q(u,D),q(v,D)]}\n\n const S=10n**BigInt(precision);\n function floor(a,b){if(b<=0n)throw Error(\"den\");return a>=0n?a/b:-((-a+b-1n)/b)}\n const ceil=(a,b)=>-floor(-a,b);\n function isqrt(n){if(n<0n)throw Error(\"sqrt\");if(n<2n)return n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));while(true){let y=(x+n/x)>>1n;if(y>=x)return x;x=y}}\n const root=isqrt(2n*S*S);if(root*root>=2n*S*S||(root+1n)*(root+1n)<=2n*S*S)throw Error(\"sqrt bracket\");\n const plus=(x,y)=>[x[0]+y[0],x[1]+y[1]],minus=(x,y)=>[x[0]-y[1],x[1]-y[0]];\n const product=(x,y)=>{let z=[x[0]*y[0],x[0]*y[1],x[1]*y[0],x[1]*y[1]].sort((a,b)=>a<b?-1:a>b?1:0);return[floor(z[0],S),ceil(z[3],S)]};\n function timesRat(x,r){let z=x.map(v=>v*r[0]);if(r[0]<0n)z.reverse();return[floor(z[0],r[1]),ceil(z[1],r[1])]}\n function fieldInt(u,v,den){let l=u*S+v*(v>=0n?root:root+1n),h=u*S+v*(v>=0n?root+1n:root);return[floor(l,den),ceil(h,den)]}\n function fieldInterval(z){let den=lcm(z[0][1],z[1][1]);return fieldInt(z[0][0]*(den/z[0][1]),z[1][0]*(den/z[1][1]),den)}\n // Exact alternating series bracket for exp(-1/2). Consecutive truncations straddle true value.\n let term=one,partial=one,elo,ehi;\n for(let k=1;k<2000;k++){term=m(term,q(-1,2*k));let next=a(partial,term);if(abs(term)[0]*S<term[1]){let lo=cmp(partial,next)<0n?partial:next,hi=cmp(partial,next)<0n?next:partial;elo=floor(lo[0]*S,lo[1]);ehi=ceil(hi[0]*S,hi[1]);break}partial=next;}\n if(elo===undefined||elo<=0n||ehi>=S||ehi-elo>3n)throw Error(\"exp enclosure\");\n const expHalf=[[S,S]];for(let i=1;i<=64;i++)expHalf.push(product(expHalf[i-1],[elo,ehi]));\n const binom=(n,k)=>{let t=1n;for(let i=1;i<=k;i++)t=t*BigInt(n-i+1)/BigInt(i);return t};\n function taylorCoeffs(n,A){if(!(n>=1&&n%2===1)||A[0]<=0n)throw Error(\"invalid Taylor\");let coef=one,arr=Array.from({length:n+1},()=>zero);for(let j=0;j<=n;j++){if(j)coef=m(coef,q(3-2*j,2*j));for(let k=0;k<=j;k++)arr[k]=a(arr[k],m(coef,q(binom(j,k)*((j-k)%2?-1n:1n))))}let mulA=A,invA2=d(one,m(A,A));for(let k=0;k<=n;k++){arr[k]=m(arr[k],mulA);mulA=m(mulA,invA2)}return arr}\n function diagonalAnti(p,den){let deg=0,coeff=new Map();for(const[k,v]of p){let i=Math.floor(k/1024),j=k%1024;if(i===j&&(v[0]||v[1])){coeff.set(i,v);deg=Math.max(deg,i)}}let arr=Array.from({length:deg+1},()=>[0n,0n]);for(let i=deg;i>=0;i--){let v=coeff.get(i)||[0n,0n],w=i===deg?[0n,0n]:arr[i+1];arr[i]=[v[0]+BigInt(i+1)*w[0],v[1]+BigInt(i+1)*w[1]]}return {arr,den,deg}}\n function antiAt(obj,j){let {arr,den,deg}=obj;if(j===0)return fieldInt(arr[0][0],arr[0][1],den);let u=arr[deg][0],v=arr[deg][1],D=1n;for(let i=deg-1;i>=0;i--){D*=2n;u=u*BigInt(j)+arr[i][0]*D;v=v*BigInt(j)+arr[i][1]*D}return fieldInt(u,v,den*D)}\n function intMoment(anti,j){const val=antiAt(anti,j);return product(expHalf[j],val)}\n function certify(row,pr,best){\n  const N=parse(row.node),b=parse(pr.E[0][0]),e=parse(row.penalty),ell=parse(pr.ell),beta=parse(pr.beta),M=parse(best.M.toFixed(10));\n  const [u,v,w,t,hf,hc,h2,h3]=best.params.map(x=>parse(x.toFixed(8))),ks=[u,v,w],qv=pr.E.map((row,i)=>row.reduce((z,x,j)=>a(z,m(parse(x),ks[j])),n(m(M,ks[i]))));\n  if(cmp(M,e)<0n||M[0]<=0n||e[0]<=0n)throw Error(\"M/e\");\n  const pivots=[];\n  for(const mat of [pr.E,pr.R]){let H=mat.map((row,i)=>row.map((x,j)=>s(i===j?M:zero,parse(x))));for(let i=0;i<H.length;i++)for(let j=0;j<i;j++)if(cmp(H[i][j],H[j][i]))throw Error(\"symmetry\");for(let i=0;i<H.length;i++){let pivot=H[i][i];if(pivot[0]<=0n)throw Error(\"nonpositive LDL\");pivots.push(pivot[0]+\"/\"+pivot[1]);for(let j=i+1;j<H.length;j++)for(let k=i+1;k<H.length;k++)H[j][k]=s(H[j][k],d(m(H[j][i],H[i][k]),pivot));}}\n  const A=poly([1,1,F(one)],[0,0,F(q(-1))]),C=poly([1,1,F(qv[1])],[0,0,F(n(qv[1]))],[2,0,F(zero,m(qv[2],q(1,2)))],[0,2,F(zero,n(m(m(M,t),q(1,2))))]);\n  const L=poly([1,0,F(s(ell,m(q(2),beta)))],[2,1,F(beta)]),J=sc(add(L,sc(conj(L),q(-1))),q(1,2)),CR=sc(add(C,conj(C)),q(1,2)),CI=sc(add(C,sc(conj(C),q(-1))),q(1,2)),LR=sc(add(L,conj(L)),q(1,2));\n  const correction=add(mul(CI,J),sc(add(mul(CR,J),mul(CI,LR)),q(-1))),den=a(N,b);\n  const h=add(add(sc(add(sc(J,hf),sc(mul(A,J),h2)),d(one,den)),sc(correction,d(hc,m(den,den)))),sc(mul(LR,mul(J,J)),n(d(h3,m(den,m(den,den))))));\n  const W=add(poly([0,0,F(a(N,qv[0]))]),add(C,add(L,sc(h,n(M))))),U=mul(W,conj(W)),ui=intPoly(U);\n  // All powers below are exactly in Q(sqrt2); integer exponents encoded base 1024.\n  const maxN=Math.max(...best.shell.map(s=>s.n));if(maxN>21||maxN<1)throw Error(\"degree\");\n  let maxI=0,maxJ=0;for(const k of ui.p.keys()){maxI=Math.max(maxI,Math.floor(k/1024));maxJ=Math.max(maxJ,k%1024)}\n  if(maxI*maxN>=1024||maxJ*maxN>=1024)throw Error(\"exponent collision\");\n  const antis=[diagonalAnti(new Map([[0,[1n,0n]]]),1n)],powerSizes=[1];let power=new Map([[0,[1n,0n]]]),D=1n;\n  for(let k=1;k<=maxN;k++){power=imul(power,ui.p);power=new Map([...power].filter(([,z])=>z[0]||z[1]));D*=ui.D;antis.push(diagonalAnti(power,D));powerSizes.push(power.size)}\n  const tails=antis.map(p=>expHalf.map((_,j)=>intMoment(p,j)));\n  // Check the shell partition and bind every approximation to its exact positive expansion centre.\n  if(best.shell.length!==65)throw Error(\"shell count\");\n  let total=[0n,0n],intervals=[];\n  for(let j=0;j<65;j++){let sh=best.shell[j];if(sh.a!==j/2||sh.b!==(j===64?null:(j+1)/2))throw Error(\"partition\");\n   let center=parse(sh.A.toFixed(6));let coeff=taylorCoeffs(sh.n,center),val=[0n,0n];for(let k=0;k<coeff.length;k++){let mom=j===64?tails[k][j]:minus(tails[k][j],tails[k][j+1]);if(mom[1]<0n)throw Error(\"negative moment\");val=plus(val,timesRat(mom,coeff[k]))}if(val[1]<0n)throw Error(\"negative upper\");total=plus(total,val);intervals.push(val.map(String))\n  }\n  const hnorm=E(mul(h,conj(h)));if(sign(hnorm)<0)throw Error(\"negative norm\");\n  const constant=a(a(d(m(q(2),m(beta,beta)),e),M),a(n(ks.reduce((z,x,i)=>a(z,m(x,qv[i])),zero)),m(M,m(t,t))));\n  const bound=plus(fieldInterval(fa(F(constant),scale(hnorm,M))),timesRat(total,q(2))),cap=parse(row.cap),margin=minus(fieldInterval(F(cap)),bound),red=minus(fieldInterval(F(s(cap,q(1,10000)))),bound);\n  const scaled=(x,k,upper=false)=>(upper?ceil:floor)(x*10n**BigInt(k),S).toString();\n  return {group:row.group,id:row.id,index:row.index,node:row.node,cap:row.cap,M:M[0]+\"/\"+M[1],params:best.params,precision,pivots,maxN,powerSizes,maxRadialDegree:Math.max(...antis.map(x=>x.deg)),pass:margin[0]>0n,red: red[1]<0n,margin15:[scaled(margin[0],15),scaled(margin[1],15,true)],widthScaled:String(margin[1]-margin[0]),bound:bound.map(String),margin:margin.map(String),shellIntervals:intervals,sourceBinding:true};\n }\n let results=[];\n for(const best of screen.result.filter(x=>x.gapWithTaylor<0&&selectors.some(z=>z[0]===x.group&&z[1]===x.index&&z[2]===x.id))){const en=manifest.entries.find(x=>x.group===best.group&&x.index===best.index),p=en?.prices.find(x=>x.id===best.id);if(!p)throw Error(\"manifest\");let row={...p,group:best.group,index:best.index},pr=data[row.id];if(JSON.stringify(pr.nodes[row.index].slice(0,2))!==JSON.stringify([row.node,row.cap]))throw Error(\"source mapping\");results.push(certify(row,pr,best))}\n if(results.length!==selectors.length)throw Error(\"selector coverage\");\n // even Taylor shortcut fails at y=1\n if(cmp(m(q(11,8),q(11,8)),q(2))>=0n)throw Error(\"even Taylor control\");\n return {scope:\"Exact rational/Q(sqrt2) polynomial expansion and outward rational exp(-1/2) shell integration of variational upper envelope. No original physical integration or native receipt.\",precision,expHalfBracket:[elo.toString(),ehi.toString()],sqrt2Floor:root.toString(),evenTaylorRed:true,results};\n}\nexport {exactShell};\n"
+      },
+      "screenOrigin": "d984b1235676b1df2e59aaf71e31510586f64c58",
+      "fn": "exactShell",
+      "keys": [
+        "0/121/0",
+        "0/122/0",
+        "1/123/20",
+        "1/123/1",
+        "1/122/1"
+      ],
+      "precision": 220,
+      "rows": [
+        {
+          "group": 0,
+          "index": 121,
+          "id": 0,
+          "M": 0.8090148204,
+          "params": [
+            0.99867188,
+            -0.00125,
+            0.00226563,
+            -0.00039062,
+            0.9984375,
+            0.7421875,
+            -0.0046875,
+            0.4609375
+          ],
+          "shell": [
+            {
+              "a": 0,
+              "b": 0.5,
+              "A": 0.757058,
+              "n": 9
+            },
+            {
+              "a": 0.5,
+              "b": 1,
+              "A": 0.798978,
+              "n": 11
+            },
+            {
+              "a": 1,
+              "b": 1.5,
+              "A": 0.837444,
+              "n": 13
+            },
+            {
+              "a": 1.5,
+              "b": 2,
+              "A": 0.873568,
+              "n": 13
+            },
+            {
+              "a": 2,
+              "b": 2.5,
+              "A": 0.908818,
+              "n": 15
+            },
+            {
+              "a": 2.5,
+              "b": 3,
+              "A": 0.943401,
+              "n": 15
+            },
+            {
+              "a": 3,
+              "b": 3.5,
+              "A": 0.923888,
+              "n": 15
+            },
+            {
+              "a": 3.5,
+              "b": 4,
+              "A": 0.955154,
+              "n": 15
+            },
+            {
+              "a": 4,
+              "b": 4.5,
+              "A": 0.986097,
+              "n": 15
+            },
+            {
+              "a": 4.5,
+              "b": 5,
+              "A": 1.016755,
+              "n": 15
+            },
+            {
+              "a": 5,
+              "b": 5.5,
+              "A": 1.04716,
+              "n": 13
+            },
+            {
+              "a": 5.5,
+              "b": 6,
+              "A": 1.077338,
+              "n": 13
+            },
+            {
+              "a": 6,
+              "b": 6.5,
+              "A": 1.107311,
+              "n": 13
+            },
+            {
+              "a": 6.5,
+              "b": 7,
+              "A": 1.137099,
+              "n": 13
+            },
+            {
+              "a": 7,
+              "b": 7.5,
+              "A": 1.166718,
+              "n": 13
+            },
+            {
+              "a": 7.5,
+              "b": 8,
+              "A": 1.196183,
+              "n": 11
+            },
+            {
+              "a": 8,
+              "b": 8.5,
+              "A": 1.225505,
+              "n": 11
+            },
+            {
+              "a": 8.5,
+              "b": 9,
+              "A": 1.254695,
+              "n": 11
+            },
+            {
+              "a": 9,
+              "b": 9.5,
+              "A": 1.283764,
+              "n": 11
+            },
+            {
+              "a": 9.5,
+              "b": 10,
+              "A": 1.31272,
+              "n": 9
+            },
+            {
+              "a": 10,
+              "b": 10.5,
+              "A": 1.341571,
+              "n": 9
+            },
+            {
+              "a": 10.5,
+              "b": 11,
+              "A": 1.370324,
+              "n": 9
+            },
+            {
+              "a": 11,
+              "b": 11.5,
+              "A": 1.398984,
+              "n": 7
+            },
+            {
+              "a": 11.5,
+              "b": 12,
+              "A": 1.427558,
+              "n": 7
+            },
+            {
+              "a": 12,
+              "b": 12.5,
+              "A": 1.45605,
+              "n": 7
+            },
+            {
+              "a": 12.5,
+              "b": 13,
+              "A": 1.484466,
+              "n": 7
+            },
+            {
+              "a": 13,
+              "b": 13.5,
+              "A": 1.51281,
+              "n": 5
+            },
+            {
+              "a": 13.5,
+              "b": 14,
+              "A": 1.541086,
+              "n": 5
+            },
+            {
+              "a": 14,
+              "b": 14.5,
+              "A": 1.569297,
+              "n": 5
+            },
+            {
+              "a": 14.5,
+              "b": 15,
+              "A": 1.597446,
+              "n": 5
+            },
+            {
+              "a": 15,
+              "b": 15.5,
+              "A": 1.625537,
+              "n": 3
+            },
+            {
+              "a": 15.5,
+              "b": 16,
+              "A": 1.653573,
+              "n": 3
+            },
+            {
+              "a": 16,
+              "b": 16.5,
+              "A": 1.681556,
+              "n": 3
+            },
+            {
+              "a": 16.5,
+              "b": 17,
+              "A": 1.709488,
+              "n": 3
+            },
+            {
+              "a": 17,
+              "b": 17.5,
+              "A": 1.737373,
+              "n": 3
+            },
+            {
+              "a": 17.5,
+              "b": 18,
+              "A": 1.658361,
+              "n": 1
+            },
+            {
+              "a": 18,
+              "b": 18.5,
+              "A": 1.684531,
+              "n": 1
+            },
+            {
+              "a": 18.5,
+              "b": 19,
+              "A": 1.710666,
+              "n": 1
+            },
+            {
+              "a": 19,
+              "b": 19.5,
+              "A": 1.736768,
+              "n": 1
+            },
+            {
+              "a": 19.5,
+              "b": 20,
+              "A": 1.762837,
+              "n": 1
+            },
+            {
+              "a": 20,
+              "b": 20.5,
+              "A": 1.788876,
+              "n": 1
+            },
+            {
+              "a": 20.5,
+              "b": 21,
+              "A": 1.814885,
+              "n": 1
+            },
+            {
+              "a": 21,
+              "b": 21.5,
+              "A": 1.840866,
+              "n": 1
+            },
+            {
+              "a": 21.5,
+              "b": 22,
+              "A": 1.86682,
+              "n": 1
+            },
+            {
+              "a": 22,
+              "b": 22.5,
+              "A": 1.892747,
+              "n": 1
+            },
+            {
+              "a": 22.5,
+              "b": 23,
+              "A": 1.918641,
+              "n": 1
+            },
+            {
+              "a": 23,
+              "b": 23.5,
+              "A": 1.944505,
+              "n": 1
+            },
+            {
+              "a": 23.5,
+              "b": 24,
+              "A": 1.970318,
+              "n": 1
+            },
+            {
+              "a": 24,
+              "b": 24.5,
+              "A": 1.996095,
+              "n": 1
+            },
+            {
+              "a": 24.5,
+              "b": 25,
+              "A": 2.02185,
+              "n": 1
+            },
+            {
+              "a": 25,
+              "b": 25.5,
+              "A": 2.047583,
+              "n": 1
+            },
+            {
+              "a": 25.5,
+              "b": 26,
+              "A": 2.073267,
+              "n": 1
+            },
+            {
+              "a": 26,
+              "b": 26.5,
+              "A": 2.098895,
+              "n": 1
+            },
+            {
+              "a": 26.5,
+              "b": 27,
+              "A": 2.124503,
+              "n": 1
+            },
+            {
+              "a": 27,
+              "b": 27.5,
+              "A": 2.150092,
+              "n": 1
+            },
+            {
+              "a": 27.5,
+              "b": 28,
+              "A": 2.175661,
+              "n": 1
+            },
+            {
+              "a": 28,
+              "b": 28.5,
+              "A": 2.201211,
+              "n": 1
+            },
+            {
+              "a": 28.5,
+              "b": 29,
+              "A": 2.226744,
+              "n": 1
+            },
+            {
+              "a": 29,
+              "b": 29.5,
+              "A": 2.252259,
+              "n": 1
+            },
+            {
+              "a": 29.5,
+              "b": 30,
+              "A": 2.277684,
+              "n": 1
+            },
+            {
+              "a": 30,
+              "b": 30.5,
+              "A": 2.303085,
+              "n": 1
+            },
+            {
+              "a": 30.5,
+              "b": 31,
+              "A": 2.32847,
+              "n": 1
+            },
+            {
+              "a": 31,
+              "b": 31.5,
+              "A": 2.353838,
+              "n": 1
+            },
+            {
+              "a": 31.5,
+              "b": 32,
+              "A": 2.37919,
+              "n": 1
+            },
+            {
+              "a": 32,
+              "b": null,
+              "A": 3,
+              "n": 1
+            }
+          ]
+        },
+        {
+          "group": 0,
+          "index": 122,
+          "id": 0,
+          "M": 0.8090148204,
+          "params": [
+            0.99917969,
+            -0.00074219,
+            0.00183594,
+            -0.00074218,
+            0.99902344,
+            0.90234375,
+            -0.000625,
+            0.56054688
+          ],
+          "shell": [
+            {
+              "a": 0,
+              "b": 0.5,
+              "A": 1.285275,
+              "n": 7
+            },
+            {
+              "a": 0.5,
+              "b": 1,
+              "A": 1.27178,
+              "n": 9
+            },
+            {
+              "a": 1,
+              "b": 1.5,
+              "A": 1.309423,
+              "n": 9
+            },
+            {
+              "a": 1.5,
+              "b": 2,
+              "A": 1.344768,
+              "n": 9
+            },
+            {
+              "a": 2,
+              "b": 2.5,
+              "A": 1.379351,
+              "n": 9
+            },
+            {
+              "a": 2.5,
+              "b": 3,
+              "A": 1.413361,
+              "n": 9
+            },
+            {
+              "a": 3,
+              "b": 3.5,
+              "A": 1.446896,
+              "n": 11
+            },
+            {
+              "a": 3.5,
+              "b": 4,
+              "A": 1.48003,
+              "n": 11
+            },
+            {
+              "a": 4,
+              "b": 4.5,
+              "A": 1.512821,
+              "n": 11
+            },
+            {
+              "a": 4.5,
+              "b": 5,
+              "A": 1.545314,
+              "n": 11
+            },
+            {
+              "a": 5,
+              "b": 5.5,
+              "A": 1.577545,
+              "n": 11
+            },
+            {
+              "a": 5.5,
+              "b": 6,
+              "A": 1.609543,
+              "n": 9
+            },
+            {
+              "a": 6,
+              "b": 6.5,
+              "A": 1.641332,
+              "n": 9
+            },
+            {
+              "a": 6.5,
+              "b": 7,
+              "A": 1.672933,
+              "n": 9
+            },
+            {
+              "a": 7,
+              "b": 7.5,
+              "A": 1.704361,
+              "n": 9
+            },
+            {
+              "a": 7.5,
+              "b": 8,
+              "A": 1.735633,
+              "n": 9
+            },
+            {
+              "a": 8,
+              "b": 8.5,
+              "A": 1.766759,
+              "n": 9
+            },
+            {
+              "a": 8.5,
+              "b": 9,
+              "A": 1.797752,
+              "n": 9
+            },
+            {
+              "a": 9,
+              "b": 9.5,
+              "A": 1.731279,
+              "n": 7
+            },
+            {
+              "a": 9.5,
+              "b": 10,
+              "A": 1.760198,
+              "n": 7
+            },
+            {
+              "a": 10,
+              "b": 10.5,
+              "A": 1.789028,
+              "n": 7
+            },
+            {
+              "a": 10.5,
+              "b": 11,
+              "A": 1.817775,
+              "n": 7
+            },
+            {
+              "a": 11,
+              "b": 11.5,
+              "A": 1.846443,
+              "n": 7
+            },
+            {
+              "a": 11.5,
+              "b": 12,
+              "A": 1.875037,
+              "n": 5
+            },
+            {
+              "a": 12,
+              "b": 12.5,
+              "A": 1.903561,
+              "n": 5
+            },
+            {
+              "a": 12.5,
+              "b": 13,
+              "A": 1.932019,
+              "n": 5
+            },
+            {
+              "a": 13,
+              "b": 13.5,
+              "A": 1.960413,
+              "n": 5
+            },
+            {
+              "a": 13.5,
+              "b": 14,
+              "A": 1.988748,
+              "n": 5
+            },
+            {
+              "a": 14,
+              "b": 14.5,
+              "A": 2.017026,
+              "n": 3
+            },
+            {
+              "a": 14.5,
+              "b": 15,
+              "A": 2.045249,
+              "n": 3
+            },
+            {
+              "a": 15,
+              "b": 15.5,
+              "A": 2.073421,
+              "n": 3
+            },
+            {
+              "a": 15.5,
+              "b": 16,
+              "A": 2.101543,
+              "n": 3
+            },
+            {
+              "a": 16,
+              "b": 16.5,
+              "A": 2.129617,
+              "n": 3
+            },
+            {
+              "a": 16.5,
+              "b": 17,
+              "A": 2.157646,
+              "n": 3
+            },
+            {
+              "a": 17,
+              "b": 17.5,
+              "A": 2.185632,
+              "n": 3
+            },
+            {
+              "a": 17.5,
+              "b": 18,
+              "A": 2.213575,
+              "n": 1
+            },
+            {
+              "a": 18,
+              "b": 18.5,
+              "A": 2.241479,
+              "n": 1
+            },
+            {
+              "a": 18.5,
+              "b": 19,
+              "A": 2.269344,
+              "n": 1
+            },
+            {
+              "a": 19,
+              "b": 19.5,
+              "A": 2.297172,
+              "n": 1
+            },
+            {
+              "a": 19.5,
+              "b": 20,
+              "A": 2.324964,
+              "n": 1
+            },
+            {
+              "a": 20,
+              "b": 20.5,
+              "A": 2.352722,
+              "n": 1
+            },
+            {
+              "a": 20.5,
+              "b": 21,
+              "A": 2.380445,
+              "n": 1
+            },
+            {
+              "a": 21,
+              "b": 21.5,
+              "A": 2.408122,
+              "n": 1
+            },
+            {
+              "a": 21.5,
+              "b": 22,
+              "A": 2.296322,
+              "n": 1
+            },
+            {
+              "a": 22,
+              "b": 22.5,
+              "A": 2.322312,
+              "n": 1
+            },
+            {
+              "a": 22.5,
+              "b": 23,
+              "A": 2.348277,
+              "n": 1
+            },
+            {
+              "a": 23,
+              "b": 23.5,
+              "A": 2.37422,
+              "n": 1
+            },
+            {
+              "a": 23.5,
+              "b": 24,
+              "A": 2.400075,
+              "n": 1
+            },
+            {
+              "a": 24,
+              "b": 24.5,
+              "A": 2.425896,
+              "n": 1
+            },
+            {
+              "a": 24.5,
+              "b": 25,
+              "A": 2.451696,
+              "n": 1
+            },
+            {
+              "a": 25,
+              "b": 25.5,
+              "A": 2.477474,
+              "n": 1
+            },
+            {
+              "a": 25.5,
+              "b": 26,
+              "A": 2.50323,
+              "n": 1
+            },
+            {
+              "a": 26,
+              "b": 26.5,
+              "A": 2.528967,
+              "n": 1
+            },
+            {
+              "a": 26.5,
+              "b": 27,
+              "A": 2.554619,
+              "n": 1
+            },
+            {
+              "a": 27,
+              "b": 27.5,
+              "A": 2.58022,
+              "n": 1
+            },
+            {
+              "a": 27.5,
+              "b": 28,
+              "A": 2.6058,
+              "n": 1
+            },
+            {
+              "a": 28,
+              "b": 28.5,
+              "A": 2.631362,
+              "n": 1
+            },
+            {
+              "a": 28.5,
+              "b": 29,
+              "A": 2.656905,
+              "n": 1
+            },
+            {
+              "a": 29,
+              "b": 29.5,
+              "A": 2.682431,
+              "n": 1
+            },
+            {
+              "a": 29.5,
+              "b": 30,
+              "A": 2.707938,
+              "n": 1
+            },
+            {
+              "a": 30,
+              "b": 30.5,
+              "A": 2.733429,
+              "n": 1
+            },
+            {
+              "a": 30.5,
+              "b": 31,
+              "A": 2.758903,
+              "n": 1
+            },
+            {
+              "a": 31,
+              "b": 31.5,
+              "A": 2.78436,
+              "n": 1
+            },
+            {
+              "a": 31.5,
+              "b": 32,
+              "A": 2.809756,
+              "n": 1
+            },
+            {
+              "a": 32,
+              "b": null,
+              "A": 3,
+              "n": 1
+            }
+          ]
+        },
+        {
+          "group": 1,
+          "index": 122,
+          "id": 1,
+          "M": 0.8447793271,
+          "params": [
+            0.9971875,
+            -0.0025,
+            0.005625,
+            -0.0015625,
+            0.996875,
+            0.6875,
+            -0.0075,
+            0.421875
+          ],
+          "shell": [
+            {
+              "a": 0,
+              "b": 0.5,
+              "A": 1.227348,
+              "n": 9
+            },
+            {
+              "a": 0.5,
+              "b": 1,
+              "A": 1.302997,
+              "n": 13
+            },
+            {
+              "a": 1,
+              "b": 1.5,
+              "A": 1.372371,
+              "n": 15
+            },
+            {
+              "a": 1.5,
+              "b": 2,
+              "A": 1.359764,
+              "n": 15
+            },
+            {
+              "a": 2,
+              "b": 2.5,
+              "A": 1.417764,
+              "n": 15
+            },
+            {
+              "a": 2.5,
+              "b": 3,
+              "A": 1.474793,
+              "n": 17
+            },
+            {
+              "a": 3,
+              "b": 3.5,
+              "A": 1.530978,
+              "n": 17
+            },
+            {
+              "a": 3.5,
+              "b": 4,
+              "A": 1.586433,
+              "n": 17
+            },
+            {
+              "a": 4,
+              "b": 4.5,
+              "A": 1.64125,
+              "n": 17
+            },
+            {
+              "a": 4.5,
+              "b": 5,
+              "A": 1.695508,
+              "n": 17
+            },
+            {
+              "a": 5,
+              "b": 5.5,
+              "A": 1.749268,
+              "n": 17
+            },
+            {
+              "a": 5.5,
+              "b": 6,
+              "A": 1.802585,
+              "n": 17
+            },
+            {
+              "a": 6,
+              "b": 6.5,
+              "A": 1.855504,
+              "n": 15
+            },
+            {
+              "a": 6.5,
+              "b": 7,
+              "A": 1.908062,
+              "n": 15
+            },
+            {
+              "a": 7,
+              "b": 7.5,
+              "A": 1.960292,
+              "n": 15
+            },
+            {
+              "a": 7.5,
+              "b": 8,
+              "A": 2.012222,
+              "n": 15
+            },
+            {
+              "a": 8,
+              "b": 8.5,
+              "A": 2.063859,
+              "n": 13
+            },
+            {
+              "a": 8.5,
+              "b": 9,
+              "A": 2.115126,
+              "n": 13
+            },
+            {
+              "a": 9,
+              "b": 9.5,
+              "A": 2.166062,
+              "n": 13
+            },
+            {
+              "a": 9.5,
+              "b": 10,
+              "A": 2.216678,
+              "n": 11
+            },
+            {
+              "a": 10,
+              "b": 10.5,
+              "A": 2.267086,
+              "n": 11
+            },
+            {
+              "a": 10.5,
+              "b": 11,
+              "A": 2.317085,
+              "n": 11
+            },
+            {
+              "a": 11,
+              "b": 11.5,
+              "A": 2.36689,
+              "n": 9
+            },
+            {
+              "a": 11.5,
+              "b": 12,
+              "A": 2.416521,
+              "n": 9
+            },
+            {
+              "a": 12,
+              "b": 12.5,
+              "A": 2.465991,
+              "n": 9
+            },
+            {
+              "a": 12.5,
+              "b": 13,
+              "A": 2.515114,
+              "n": 7
+            },
+            {
+              "a": 13,
+              "b": 13.5,
+              "A": 2.564032,
+              "n": 7
+            },
+            {
+              "a": 13.5,
+              "b": 14,
+              "A": 2.61281,
+              "n": 7
+            },
+            {
+              "a": 14,
+              "b": 14.5,
+              "A": 2.661455,
+              "n": 5
+            },
+            {
+              "a": 14.5,
+              "b": 15,
+              "A": 2.709975,
+              "n": 5
+            },
+            {
+              "a": 15,
+              "b": 15.5,
+              "A": 2.758376,
+              "n": 5
+            },
+            {
+              "a": 15.5,
+              "b": 16,
+              "A": 2.628998,
+              "n": 3
+            },
+            {
+              "a": 16,
+              "b": 16.5,
+              "A": 2.673962,
+              "n": 3
+            },
+            {
+              "a": 16.5,
+              "b": 17,
+              "A": 2.718674,
+              "n": 3
+            },
+            {
+              "a": 17,
+              "b": 17.5,
+              "A": 2.763298,
+              "n": 3
+            },
+            {
+              "a": 17.5,
+              "b": 18,
+              "A": 2.807836,
+              "n": 3
+            },
+            {
+              "a": 18,
+              "b": 18.5,
+              "A": 2.659136,
+              "n": 1
+            },
+            {
+              "a": 18.5,
+              "b": 19,
+              "A": 2.70045,
+              "n": 1
+            },
+            {
+              "a": 19,
+              "b": 19.5,
+              "A": 2.741701,
+              "n": 1
+            },
+            {
+              "a": 19.5,
+              "b": 20,
+              "A": 2.78289,
+              "n": 1
+            },
+            {
+              "a": 20,
+              "b": 20.5,
+              "A": 2.82402,
+              "n": 1
+            },
+            {
+              "a": 20.5,
+              "b": 21,
+              "A": 2.865094,
+              "n": 1
+            },
+            {
+              "a": 21,
+              "b": 21.5,
+              "A": 2.906114,
+              "n": 1
+            },
+            {
+              "a": 21.5,
+              "b": 22,
+              "A": 2.947081,
+              "n": 1
+            },
+            {
+              "a": 22,
+              "b": 22.5,
+              "A": 2.987999,
+              "n": 1
+            },
+            {
+              "a": 22.5,
+              "b": 23,
+              "A": 3.028868,
+              "n": 1
+            },
+            {
+              "a": 23,
+              "b": 23.5,
+              "A": 3.069691,
+              "n": 1
+            },
+            {
+              "a": 23.5,
+              "b": 24,
+              "A": 3.110274,
+              "n": 1
+            },
+            {
+              "a": 24,
+              "b": 24.5,
+              "A": 3.150753,
+              "n": 1
+            },
+            {
+              "a": 24.5,
+              "b": 25,
+              "A": 3.191189,
+              "n": 1
+            },
+            {
+              "a": 25,
+              "b": 25.5,
+              "A": 3.231584,
+              "n": 1
+            },
+            {
+              "a": 25.5,
+              "b": 26,
+              "A": 3.271938,
+              "n": 1
+            },
+            {
+              "a": 26,
+              "b": 26.5,
+              "A": 3.312253,
+              "n": 1
+            },
+            {
+              "a": 26.5,
+              "b": 27,
+              "A": 3.35253,
+              "n": 1
+            },
+            {
+              "a": 27,
+              "b": 27.5,
+              "A": 3.392771,
+              "n": 1
+            },
+            {
+              "a": 27.5,
+              "b": 28,
+              "A": 3.432977,
+              "n": 1
+            },
+            {
+              "a": 28,
+              "b": 28.5,
+              "A": 3.473149,
+              "n": 1
+            },
+            {
+              "a": 28.5,
+              "b": 29,
+              "A": 3.513288,
+              "n": 1
+            },
+            {
+              "a": 29,
+              "b": 29.5,
+              "A": 3.553396,
+              "n": 1
+            },
+            {
+              "a": 29.5,
+              "b": 30,
+              "A": 3.593473,
+              "n": 1
+            },
+            {
+              "a": 30,
+              "b": 30.5,
+              "A": 3.63352,
+              "n": 1
+            },
+            {
+              "a": 30.5,
+              "b": 31,
+              "A": 3.673538,
+              "n": 1
+            },
+            {
+              "a": 31,
+              "b": 31.5,
+              "A": 3.713529,
+              "n": 1
+            },
+            {
+              "a": 31.5,
+              "b": 32,
+              "A": 3.753492,
+              "n": 1
+            },
+            {
+              "a": 32,
+              "b": null,
+              "A": 4,
+              "n": 1
+            }
+          ]
+        },
+        {
+          "group": 1,
+          "index": 123,
+          "id": 1,
+          "M": 0.8447793271,
+          "params": [
+            0.99861328,
+            -0.00134766,
+            0.00402344,
+            -0.00212891,
+            0.9984375,
+            0.8125,
+            -0.003125,
+            0.46875
+          ],
+          "shell": [
+            {
+              "a": 0,
+              "b": 0.5,
+              "A": 2.270916,
+              "n": 7
+            },
+            {
+              "a": 0.5,
+              "b": 1,
+              "A": 2.247189,
+              "n": 9
+            },
+            {
+              "a": 1,
+              "b": 1.5,
+              "A": 2.314531,
+              "n": 9
+            },
+            {
+              "a": 1.5,
+              "b": 2,
+              "A": 2.378013,
+              "n": 9
+            },
+            {
+              "a": 2,
+              "b": 2.5,
+              "A": 2.439213,
+              "n": 11
+            },
+            {
+              "a": 2.5,
+              "b": 3,
+              "A": 2.499348,
+              "n": 11
+            },
+            {
+              "a": 3,
+              "b": 3.5,
+              "A": 2.558598,
+              "n": 11
+            },
+            {
+              "a": 3.5,
+              "b": 4,
+              "A": 2.617106,
+              "n": 11
+            },
+            {
+              "a": 4,
+              "b": 4.5,
+              "A": 2.67498,
+              "n": 11
+            },
+            {
+              "a": 4.5,
+              "b": 5,
+              "A": 2.732304,
+              "n": 11
+            },
+            {
+              "a": 5,
+              "b": 5.5,
+              "A": 2.789145,
+              "n": 11
+            },
+            {
+              "a": 5.5,
+              "b": 6,
+              "A": 2.845558,
+              "n": 11
+            },
+            {
+              "a": 6,
+              "b": 6.5,
+              "A": 2.901588,
+              "n": 11
+            },
+            {
+              "a": 6.5,
+              "b": 7,
+              "A": 2.799259,
+              "n": 11
+            },
+            {
+              "a": 7,
+              "b": 7.5,
+              "A": 2.85105,
+              "n": 9
+            },
+            {
+              "a": 7.5,
+              "b": 8,
+              "A": 2.902609,
+              "n": 9
+            },
+            {
+              "a": 8,
+              "b": 8.5,
+              "A": 2.953858,
+              "n": 9
+            },
+            {
+              "a": 8.5,
+              "b": 9,
+              "A": 3.004804,
+              "n": 9
+            },
+            {
+              "a": 9,
+              "b": 9.5,
+              "A": 3.055354,
+              "n": 9
+            },
+            {
+              "a": 9.5,
+              "b": 10,
+              "A": 3.105725,
+              "n": 9
+            },
+            {
+              "a": 10,
+              "b": 10.5,
+              "A": 3.155709,
+              "n": 7
+            },
+            {
+              "a": 10.5,
+              "b": 11,
+              "A": 3.205472,
+              "n": 7
+            },
+            {
+              "a": 11,
+              "b": 11.5,
+              "A": 3.255084,
+              "n": 7
+            },
+            {
+              "a": 11.5,
+              "b": 12,
+              "A": 3.304543,
+              "n": 7
+            },
+            {
+              "a": 12,
+              "b": 12.5,
+              "A": 3.353563,
+              "n": 5
+            },
+            {
+              "a": 12.5,
+              "b": 13,
+              "A": 3.402451,
+              "n": 5
+            },
+            {
+              "a": 13,
+              "b": 13.5,
+              "A": 3.451213,
+              "n": 5
+            },
+            {
+              "a": 13.5,
+              "b": 14,
+              "A": 3.499857,
+              "n": 5
+            },
+            {
+              "a": 14,
+              "b": 14.5,
+              "A": 3.548388,
+              "n": 5
+            },
+            {
+              "a": 14.5,
+              "b": 15,
+              "A": 3.596812,
+              "n": 3
+            },
+            {
+              "a": 15,
+              "b": 15.5,
+              "A": 3.644932,
+              "n": 3
+            },
+            {
+              "a": 15.5,
+              "b": 16,
+              "A": 3.692836,
+              "n": 3
+            },
+            {
+              "a": 16,
+              "b": 16.5,
+              "A": 3.740643,
+              "n": 3
+            },
+            {
+              "a": 16.5,
+              "b": 17,
+              "A": 3.788357,
+              "n": 3
+            },
+            {
+              "a": 17,
+              "b": 17.5,
+              "A": 3.835984,
+              "n": 3
+            },
+            {
+              "a": 17.5,
+              "b": 18,
+              "A": 3.653066,
+              "n": 1
+            },
+            {
+              "a": 18,
+              "b": 18.5,
+              "A": 3.697418,
+              "n": 1
+            },
+            {
+              "a": 18.5,
+              "b": 19,
+              "A": 3.741702,
+              "n": 1
+            },
+            {
+              "a": 19,
+              "b": 19.5,
+              "A": 3.785923,
+              "n": 1
+            },
+            {
+              "a": 19.5,
+              "b": 20,
+              "A": 3.830081,
+              "n": 1
+            },
+            {
+              "a": 20,
+              "b": 20.5,
+              "A": 3.87418,
+              "n": 1
+            },
+            {
+              "a": 20.5,
+              "b": 21,
+              "A": 3.918222,
+              "n": 1
+            },
+            {
+              "a": 21,
+              "b": 21.5,
+              "A": 3.961958,
+              "n": 1
+            },
+            {
+              "a": 21.5,
+              "b": 22,
+              "A": 4.005577,
+              "n": 1
+            },
+            {
+              "a": 22,
+              "b": 22.5,
+              "A": 4.049141,
+              "n": 1
+            },
+            {
+              "a": 22.5,
+              "b": 23,
+              "A": 4.092653,
+              "n": 1
+            },
+            {
+              "a": 23,
+              "b": 23.5,
+              "A": 4.136115,
+              "n": 1
+            },
+            {
+              "a": 23.5,
+              "b": 24,
+              "A": 4.179527,
+              "n": 1
+            },
+            {
+              "a": 24,
+              "b": 24.5,
+              "A": 4.222892,
+              "n": 1
+            },
+            {
+              "a": 24.5,
+              "b": 25,
+              "A": 4.266211,
+              "n": 1
+            },
+            {
+              "a": 25,
+              "b": 25.5,
+              "A": 4.309486,
+              "n": 1
+            },
+            {
+              "a": 25.5,
+              "b": 26,
+              "A": 4.352717,
+              "n": 1
+            },
+            {
+              "a": 26,
+              "b": 26.5,
+              "A": 4.395906,
+              "n": 1
+            },
+            {
+              "a": 26.5,
+              "b": 27,
+              "A": 4.439054,
+              "n": 1
+            },
+            {
+              "a": 27,
+              "b": 27.5,
+              "A": 4.482163,
+              "n": 1
+            },
+            {
+              "a": 27.5,
+              "b": 28,
+              "A": 4.525233,
+              "n": 1
+            },
+            {
+              "a": 28,
+              "b": 28.5,
+              "A": 4.568266,
+              "n": 1
+            },
+            {
+              "a": 28.5,
+              "b": 29,
+              "A": 4.611262,
+              "n": 1
+            },
+            {
+              "a": 29,
+              "b": 29.5,
+              "A": 4.654223,
+              "n": 1
+            },
+            {
+              "a": 29.5,
+              "b": 30,
+              "A": 4.697149,
+              "n": 1
+            },
+            {
+              "a": 30,
+              "b": 30.5,
+              "A": 4.740042,
+              "n": 1
+            },
+            {
+              "a": 30.5,
+              "b": 31,
+              "A": 4.782902,
+              "n": 1
+            },
+            {
+              "a": 31,
+              "b": 31.5,
+              "A": 4.82573,
+              "n": 1
+            },
+            {
+              "a": 31.5,
+              "b": 32,
+              "A": 4.868527,
+              "n": 1
+            },
+            {
+              "a": 32,
+              "b": null,
+              "A": 5,
+              "n": 1
+            }
+          ]
+        },
+        {
+          "group": 1,
+          "index": 123,
+          "id": 20,
+          "M": 0.8432430242,
+          "params": [
+            0.99861328,
+            -0.00125,
+            0.00398438,
+            -0.00214844,
+            0.9984375,
+            0.7890625,
+            -0.0034375,
+            0.3984375
+          ],
+          "shell": [
+            {
+              "a": 0,
+              "b": 0.5,
+              "A": 2.271104,
+              "n": 7
+            },
+            {
+              "a": 0.5,
+              "b": 1,
+              "A": 2.2473,
+              "n": 7
+            },
+            {
+              "a": 1,
+              "b": 1.5,
+              "A": 2.314573,
+              "n": 9
+            },
+            {
+              "a": 1.5,
+              "b": 2,
+              "A": 2.378001,
+              "n": 9
+            },
+            {
+              "a": 2,
+              "b": 2.5,
+              "A": 2.439132,
+              "n": 9
+            },
+            {
+              "a": 2.5,
+              "b": 3,
+              "A": 2.499197,
+              "n": 9
+            },
+            {
+              "a": 3,
+              "b": 3.5,
+              "A": 2.558378,
+              "n": 9
+            },
+            {
+              "a": 3.5,
+              "b": 4,
+              "A": 2.616817,
+              "n": 9
+            },
+            {
+              "a": 4,
+              "b": 4.5,
+              "A": 2.674622,
+              "n": 9
+            },
+            {
+              "a": 4.5,
+              "b": 5,
+              "A": 2.731877,
+              "n": 9
+            },
+            {
+              "a": 5,
+              "b": 5.5,
+              "A": 2.788649,
+              "n": 9
+            },
+            {
+              "a": 5.5,
+              "b": 6,
+              "A": 2.694358,
+              "n": 9
+            },
+            {
+              "a": 6,
+              "b": 6.5,
+              "A": 2.746611,
+              "n": 9
+            },
+            {
+              "a": 6.5,
+              "b": 7,
+              "A": 2.798588,
+              "n": 9
+            },
+            {
+              "a": 7,
+              "b": 7.5,
+              "A": 2.850314,
+              "n": 7
+            },
+            {
+              "a": 7.5,
+              "b": 8,
+              "A": 2.901808,
+              "n": 7
+            },
+            {
+              "a": 8,
+              "b": 8.5,
+              "A": 2.952994,
+              "n": 7
+            },
+            {
+              "a": 8.5,
+              "b": 9,
+              "A": 3.003878,
+              "n": 7
+            },
+            {
+              "a": 9,
+              "b": 9.5,
+              "A": 3.054363,
+              "n": 7
+            },
+            {
+              "a": 9.5,
+              "b": 10,
+              "A": 3.104669,
+              "n": 7
+            },
+            {
+              "a": 10,
+              "b": 10.5,
+              "A": 3.154593,
+              "n": 5
+            },
+            {
+              "a": 10.5,
+              "b": 11,
+              "A": 3.204292,
+              "n": 5
+            },
+            {
+              "a": 11,
+              "b": 11.5,
+              "A": 3.253838,
+              "n": 5
+            },
+            {
+              "a": 11.5,
+              "b": 12,
+              "A": 3.303241,
+              "n": 5
+            },
+            {
+              "a": 12,
+              "b": 12.5,
+              "A": 3.352196,
+              "n": 5
+            },
+            {
+              "a": 12.5,
+              "b": 13,
+              "A": 3.401018,
+              "n": 3
+            },
+            {
+              "a": 13,
+              "b": 13.5,
+              "A": 3.449715,
+              "n": 3
+            },
+            {
+              "a": 13.5,
+              "b": 14,
+              "A": 3.498294,
+              "n": 3
+            },
+            {
+              "a": 14,
+              "b": 14.5,
+              "A": 3.54676,
+              "n": 3
+            },
+            {
+              "a": 14.5,
+              "b": 15,
+              "A": 3.595118,
+              "n": 3
+            },
+            {
+              "a": 15,
+              "b": 15.5,
+              "A": 3.643186,
+              "n": 3
+            },
+            {
+              "a": 15.5,
+              "b": 16,
+              "A": 3.473213,
+              "n": 1
+            },
+            {
+              "a": 16,
+              "b": 16.5,
+              "A": 3.517797,
+              "n": 1
+            },
+            {
+              "a": 16.5,
+              "b": 17,
+              "A": 3.562302,
+              "n": 1
+            },
+            {
+              "a": 17,
+              "b": 17.5,
+              "A": 3.606733,
+              "n": 1
+            },
+            {
+              "a": 17.5,
+              "b": 18,
+              "A": 3.651091,
+              "n": 1
+            },
+            {
+              "a": 18,
+              "b": 18.5,
+              "A": 3.69538,
+              "n": 1
+            },
+            {
+              "a": 18.5,
+              "b": 19,
+              "A": 3.739602,
+              "n": 1
+            },
+            {
+              "a": 19,
+              "b": 19.5,
+              "A": 3.783759,
+              "n": 1
+            },
+            {
+              "a": 19.5,
+              "b": 20,
+              "A": 3.827855,
+              "n": 1
+            },
+            {
+              "a": 20,
+              "b": 20.5,
+              "A": 3.871891,
+              "n": 1
+            },
+            {
+              "a": 20.5,
+              "b": 21,
+              "A": 3.91587,
+              "n": 1
+            },
+            {
+              "a": 21,
+              "b": 21.5,
+              "A": 3.959566,
+              "n": 1
+            },
+            {
+              "a": 21.5,
+              "b": 22,
+              "A": 4.003122,
+              "n": 1
+            },
+            {
+              "a": 22,
+              "b": 22.5,
+              "A": 4.046624,
+              "n": 1
+            },
+            {
+              "a": 22.5,
+              "b": 23,
+              "A": 4.090073,
+              "n": 1
+            },
+            {
+              "a": 23,
+              "b": 23.5,
+              "A": 4.133472,
+              "n": 1
+            },
+            {
+              "a": 23.5,
+              "b": 24,
+              "A": 4.176821,
+              "n": 1
+            },
+            {
+              "a": 24,
+              "b": 24.5,
+              "A": 4.220123,
+              "n": 1
+            },
+            {
+              "a": 24.5,
+              "b": 25,
+              "A": 4.263379,
+              "n": 1
+            },
+            {
+              "a": 25,
+              "b": 25.5,
+              "A": 4.30659,
+              "n": 1
+            },
+            {
+              "a": 25.5,
+              "b": 26,
+              "A": 4.349758,
+              "n": 1
+            },
+            {
+              "a": 26,
+              "b": 26.5,
+              "A": 4.392884,
+              "n": 1
+            },
+            {
+              "a": 26.5,
+              "b": 27,
+              "A": 4.435969,
+              "n": 1
+            },
+            {
+              "a": 27,
+              "b": 27.5,
+              "A": 4.479014,
+              "n": 1
+            },
+            {
+              "a": 27.5,
+              "b": 28,
+              "A": 4.52202,
+              "n": 1
+            },
+            {
+              "a": 28,
+              "b": 28.5,
+              "A": 4.56499,
+              "n": 1
+            },
+            {
+              "a": 28.5,
+              "b": 29,
+              "A": 4.607922,
+              "n": 1
+            },
+            {
+              "a": 29,
+              "b": 29.5,
+              "A": 4.650819,
+              "n": 1
+            },
+            {
+              "a": 29.5,
+              "b": 30,
+              "A": 4.693681,
+              "n": 1
+            },
+            {
+              "a": 30,
+              "b": 30.5,
+              "A": 4.73651,
+              "n": 1
+            },
+            {
+              "a": 30.5,
+              "b": 31,
+              "A": 4.779306,
+              "n": 1
+            },
+            {
+              "a": 31,
+              "b": 31.5,
+              "A": 4.82207,
+              "n": 1
+            },
+            {
+              "a": 31.5,
+              "b": 32,
+              "A": 4.864802,
+              "n": 1
+            },
+            {
+              "a": 32,
+              "b": null,
+              "A": 5,
+              "n": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "driver": {
+        "sha": "c02b261feac66a16fd855645893bf9bd7486662b",
+        "text": "function exactHermiteShell(extractor,source,manifest,screen,selectors,precision=220){\n const data=new Function(extractor.replace(\"export {extractR3};\",\"return extractR3;\"))()(source);\n const gcd=(a,b)=>b?gcd(b,a%b):a<0n?-a:a;const q=(n,d=1n)=>{n=BigInt(n);d=BigInt(d);if(!d)throw Error(\"zero\");if(d<0n){n=-n;d=-d}let g=gcd(n,d);return[n/g,d/g]};\n const parse=x=>{let s=String(x);if(s.includes(\"/\"))return q(...s.split(\"/\"));let [a,b=\"\"]=s.split(\".\");return q(BigInt(a+b),10n**BigInt(b.length))};\n const a=(x,y)=>q(x[0]*y[1]+y[0]*x[1],x[1]*y[1]),n=x=>[-x[0],x[1]],s=(x,y)=>a(x,n(y)),m=(x,y)=>q(x[0]*y[0],x[1]*y[1]),d=(x,y)=>q(x[0]*y[1],x[1]*y[0]),cmp=(x,y)=>s(x,y)[0],abs=x=>x[0]<0n?n(x):x,zero=q(0),one=q(1);\n const F=(x,y=zero)=>[x,y],fa=(x,y)=>[a(x[0],y[0]),a(x[1],y[1])],fs=(x,y)=>fa(x,[n(y[0]),n(y[1])]),fm=(x,y)=>[a(m(x[0],y[0]),m(q(2),m(x[1],y[1]))),a(m(x[0],y[1]),m(x[1],y[0]))],scale=(x,y)=>[m(x[0],y),m(x[1],y)];\n const sign=x=>{let [u,v]=x;if(!u[0])return v[0]>0n?1:v[0]<0n?-1:0;if(!v[0]||(u[0]>0n)===(v[0]>0n))return u[0]>0n?1:-1;let t=cmp(m(u,u),m(q(2),m(v,v)));if(!t)throw Error(\"irrational equality\");return t>0n?(u[0]>0n?1:-1):(v[0]>0n?1:-1)};\n const show=x=>x.map(y=>y[0]+\"/\"+y[1]),lcm=(x,y)=>x/gcd(x,y)*y;\n const poly=(...terms)=>{let p=new Map();for(const[i,j,v]of terms){let k=1024*i+j;p.set(k,fa(p.get(k)||F(zero),v))}return p};\n const add=(x,y)=>{let p=new Map(x);for(const[k,v]of y)p.set(k,fa(p.get(k)||F(zero),v));return p};\n const sc=(p,t)=>new Map([...p].map(([k,v])=>[k,scale(v,t)])),conj=p=>new Map([...p].map(([k,v])=>[(k%1024)*1024+Math.floor(k/1024),v]));\n const mul=(x,y)=>{let p=new Map();for(const[i,u]of x)for(const[j,v]of y){let k=i+j;p.set(k,fa(p.get(k)||F(zero),fm(u,v)))}return p};\n const fact=k=>{let t=1n;for(let i=2n;i<=BigInt(k);i++)t*=i;return t};\n const E=p=>{let r=F(zero);for(const[k,v]of p)if(Math.floor(k/1024)===k%1024)r=fa(r,scale(v,q(fact(k%1024))));return r};\n function intPoly(p){let D=1n;for(const v of p.values())for(const c of v)D=lcm(D,c[1]);return {D,p:new Map([...p].map(([k,v])=>[k,v.map(c=>c[0]*(D/c[1]))]).filter(([,v])=>v[0]||v[1]))}}\n function imul(x,y){let p=new Map();for(const[i,u]of x)for(const[j,v]of y){let k=i+j,w=p.get(k)||[0n,0n];p.set(k,[w[0]+u[0]*v[0]+2n*u[1]*v[1],w[1]+u[0]*v[1]+u[1]*v[0]])}return p}\n function ie(p,D){let u=0n,v=0n;for(const[k,w]of p)if(Math.floor(k/1024)===k%1024){let t=fact(k%1024);u+=w[0]*t;v+=w[1]*t}return [q(u,D),q(v,D)]}\n\n const S=10n**BigInt(precision);\n function floor(a,b){if(b<=0n)throw Error(\"den\");return a>=0n?a/b:-((-a+b-1n)/b)}\n const ceil=(a,b)=>-floor(-a,b);\n function isqrt(n){if(n<0n)throw Error(\"sqrt\");if(n<2n)return n;let x=1n<<BigInt(Math.ceil(n.toString(2).length/2));while(true){let y=(x+n/x)>>1n;if(y>=x)return x;x=y}}\n const root=isqrt(2n*S*S);if(root*root>=2n*S*S||(root+1n)*(root+1n)<=2n*S*S)throw Error(\"sqrt bracket\");\n const plus=(x,y)=>[x[0]+y[0],x[1]+y[1]],minus=(x,y)=>[x[0]-y[1],x[1]-y[0]];\n const product=(x,y)=>{let z=[x[0]*y[0],x[0]*y[1],x[1]*y[0],x[1]*y[1]].sort((a,b)=>a<b?-1:a>b?1:0);return[floor(z[0],S),ceil(z[3],S)]};\n function timesRat(x,r){let z=x.map(v=>v*r[0]);if(r[0]<0n)z.reverse();return[floor(z[0],r[1]),ceil(z[1],r[1])]}\n function fieldInt(u,v,den){let l=u*S+v*(v>=0n?root:root+1n),h=u*S+v*(v>=0n?root+1n:root);return[floor(l,den),ceil(h,den)]}\n function fieldInterval(z){let den=lcm(z[0][1],z[1][1]);return fieldInt(z[0][0]*(den/z[0][1]),z[1][0]*(den/z[1][1]),den)}\n // Exact alternating series bracket for exp(-1/2). Consecutive truncations straddle true value.\n let term=one,partial=one,elo,ehi;\n for(let k=1;k<2000;k++){term=m(term,q(-1,2*k));let next=a(partial,term);if(abs(term)[0]*S<term[1]){let lo=cmp(partial,next)<0n?partial:next,hi=cmp(partial,next)<0n?next:partial;elo=floor(lo[0]*S,lo[1]);ehi=ceil(hi[0]*S,hi[1]);break}partial=next;}\n if(elo===undefined||elo<=0n||ehi>=S||ehi-elo>3n)throw Error(\"exp enclosure\");\n const expHalf=[[S,S]];for(let i=1;i<=64;i++)expHalf.push(product(expHalf[i-1],[elo,ehi]));\n const binom=(n,k)=>{let t=1n;for(let i=1;i<=k;i++)t=t*BigInt(n-i+1)/BigInt(i);return t};\n function taylorCoeffs(n,A){if(!(n>=1&&n%2===1)||A[0]<=0n)throw Error(\"invalid Taylor\");let coef=one,arr=Array.from({length:n+1},()=>zero);for(let j=0;j<=n;j++){if(j)coef=m(coef,q(3-2*j,2*j));for(let k=0;k<=j;k++)arr[k]=a(arr[k],m(coef,q(binom(j,k)*((j-k)%2?-1n:1n))))}let mulA=A,invA2=d(one,m(A,A));for(let k=0;k<=n;k++){arr[k]=m(arr[k],mulA);mulA=m(mulA,invA2)}return arr}\n function diagonalAnti(p,den){let deg=0,coeff=new Map();for(const[k,v]of p){let i=Math.floor(k/1024),j=k%1024;if(i===j&&(v[0]||v[1])){coeff.set(i,v);deg=Math.max(deg,i)}}let arr=Array.from({length:deg+1},()=>[0n,0n]);for(let i=deg;i>=0;i--){let v=coeff.get(i)||[0n,0n],w=i===deg?[0n,0n]:arr[i+1];arr[i]=[v[0]+BigInt(i+1)*w[0],v[1]+BigInt(i+1)*w[1]]}return {arr,den,deg}}\n function antiAt(obj,j){let {arr,den,deg}=obj;if(j===0)return fieldInt(arr[0][0],arr[0][1],den);let u=arr[deg][0],v=arr[deg][1],D=1n;for(let i=deg-1;i>=0;i--){D*=2n;u=u*BigInt(j)+arr[i][0]*D;v=v*BigInt(j)+arr[i][1]*D}return fieldInt(u,v,den*D)}\n function intMoment(anti,j){const val=antiAt(anti,j);return product(expHalf[j],val)}\n function certify(row,pr,best){\n  const N=parse(row.node),b=parse(pr.E[0][0]),e=parse(row.penalty),ell=parse(pr.ell),beta=parse(pr.beta),M=parse(best.M.toFixed(10));\n  const raw=best.raw.map(x=>parse(x.toFixed(10))),ks=raw.slice(0,3);\n  if(cmp(M,e)<0n||M[0]<=0n||e[0]<=0n)throw Error(\"M/e\");\n  const pivots=[];\n  for(const mat of [pr.E,pr.R]){let H=mat.map((row,i)=>row.map((x,j)=>s(i===j?M:zero,parse(x))));for(let i=0;i<H.length;i++)for(let j=0;j<i;j++)if(cmp(H[i][j],H[j][i]))throw Error(\"symmetry\");for(let i=0;i<H.length;i++){let pivot=H[i][i];if(pivot[0]<=0n)throw Error(\"nonpositive LDL\");pivots.push(pivot[0]+\"/\"+pivot[1]);for(let j=i+1;j<H.length;j++)for(let k=i+1;k<H.length;k++)H[j][k]=s(H[j][k],d(m(H[j][i],H[i][k]),pivot));}}\n  const K=best.basis.K,H=best.basis.H,expectedK=[[0,0],[1,1],[2,0],[0,2]];\n  if(JSON.stringify(K.slice(0,4))!==JSON.stringify(expectedK)||raw.length!==K.length+H.length||new Set(K.concat(H).map(x=>x.join(\",\"))).size!==raw.length)throw Error(\"basis\");\n  if(K.some(x=>x[0]<0||x[1]<0||(x[0]+x[1])%2)||H.some(x=>x[0]<0||x[1]<0||(x[0]+x[1])%2!==1))throw Error(\"parity\");\n  function hermite(p,j){return poly(...Array.from({length:Math.min(p,j)+1},(_,k)=>[p-k,j-k,F(q((k%2?-1n:1n)*fact(k)*binom(p,k)*binom(j,k)))]))}\n  function basisAt(pair,i){let b=hermite(...pair);if(i===2||i===3)b=new Map([...b].map(([k,v])=>[k,fm(v,F(zero,q(1,2)))]));return b}\n  let bs=K.concat(H).map(basisAt),k0=new Map(),h=new Map();\n  for(let i=0;i<K.length;i++)k0=add(k0,sc(bs[i],raw[i]));for(let i=K.length;i<bs.length;i++)h=add(h,sc(bs[i],raw[i]));\n  for(let i=0;i<3;i++){let c=E(mul(conj(bs[i]),k0));if(sign(fs(c,F(raw[i])))!==0)throw Error(\"source projection mismatch\")}\n  let D0=sc(k0,n(M));for(let i=0;i<3;i++)D0=add(D0,sc(bs[i],pr.E[i].reduce((z,x,j)=>a(z,m(parse(x),ks[j])),zero)));\n  const L=poly([1,0,F(s(ell,m(q(2),beta)))],[2,1,F(beta)]),W=add(poly([0,0,F(N)]),add(D0,add(L,sc(h,n(M))))),U=mul(W,conj(W)),ui=intPoly(U);\n  const cross=E(mul(conj(D0),k0));if(sign(cross)>0)throw Error(\"D quadratic sign\");\n  // All powers below are exactly in Q(sqrt2); integer exponents encoded base 1024.\n  const maxN=Math.max(...best.shell.map(s=>s.n));if(maxN>31||maxN<1)throw Error(\"degree\");\n  let maxI=0,maxJ=0;for(const k of ui.p.keys()){maxI=Math.max(maxI,Math.floor(k/1024));maxJ=Math.max(maxJ,k%1024)}\n  if(maxI*maxN>=1024||maxJ*maxN>=1024)throw Error(\"exponent collision\");\n  const antis=[diagonalAnti(new Map([[0,[1n,0n]]]),1n)],powerSizes=[1];let power=new Map([[0,[1n,0n]]]),D=1n;\n  for(let k=1;k<=maxN;k++){power=imul(power,ui.p);power=new Map([...power].filter(([,z])=>z[0]||z[1]));D*=ui.D;antis.push(diagonalAnti(power,D));powerSizes.push(power.size)}\n  const tails=antis.map(p=>expHalf.map((_,j)=>intMoment(p,j)));\n  // Check the shell partition and bind every approximation to its exact positive expansion centre.\n  if(best.shell.length!==65)throw Error(\"shell count\");\n  let total=[0n,0n],intervals=[];\n  for(let j=0;j<65;j++){let sh=best.shell[j];if(sh.a!==j/2||sh.b!==(j===64?null:(j+1)/2))throw Error(\"partition\");\n   let center=parse(sh.A.toFixed(6));let coeff=taylorCoeffs(sh.n,center),val=[0n,0n];for(let k=0;k<coeff.length;k++){let mom=j===64?tails[k][j]:minus(tails[k][j],tails[k][j+1]);if(mom[1]<0n)throw Error(\"negative moment\");val=plus(val,timesRat(mom,coeff[k]))}if(val[1]<0n)throw Error(\"negative upper\");total=plus(total,val);intervals.push(val.map(String))\n  }\n  const hnorm=E(mul(h,conj(h)));if(sign(hnorm)<0)throw Error(\"negative norm\");\n  const constant=fs(F(a(d(m(q(2),m(beta,beta)),e),M)),cross);\n  const bound=plus(fieldInterval(fa(constant,scale(hnorm,M))),timesRat(total,q(2))),cap=parse(row.cap),margin=minus(fieldInterval(F(cap)),bound),red=minus(fieldInterval(F(s(cap,q(1,10000)))),bound);\n  const scaled=(x,k,upper=false)=>(upper?ceil:floor)(x*10n**BigInt(k),S).toString();\n  return {group:row.group,id:row.id,index:row.index,node:row.node,cap:row.cap,M:M[0]+\"/\"+M[1],raw:best.raw,basis:best.basis,precision,pivots,maxN,powerSizes,maxRadialDegree:Math.max(...antis.map(x=>x.deg)),pass:margin[0]>0n,red: red[1]<0n,margin15:[scaled(margin[0],15),scaled(margin[1],15,true)],widthScaled:String(margin[1]-margin[0]),bound:bound.map(String),margin:margin.map(String),shellIntervals:intervals,sourceBinding:true};\n }\n let results=[];\n for(const best of screen.result.filter(x=>x.gapWithTaylor<0&&selectors.some(z=>z[0]===x.group&&z[1]===x.index&&z[2]===x.id))){const en=manifest.entries.find(x=>x.group===best.group&&x.index===best.index),p=en?.prices.find(x=>x.id===best.id);if(!p)throw Error(\"manifest\");let row={...p,group:best.group,index:best.index},pr=data[row.id];if(JSON.stringify(pr.nodes[row.index].slice(0,2))!==JSON.stringify([row.node,row.cap]))throw Error(\"source mapping\");results.push(certify(row,pr,best))}\n if(results.length!==selectors.length)throw Error(\"selector coverage\");\n // even Taylor shortcut fails at y=1\n if(cmp(m(q(11,8),q(11,8)),q(2))>=0n)throw Error(\"even Taylor control\");\n return {scope:\"Exact rational/Q(sqrt2) polynomial expansion and outward rational exp(-1/2) shell integration of variational upper envelope. No original physical integration or native receipt.\",precision,expHalfBracket:[elo.toString(),ehi.toString()],sqrt2Floor:root.toString(),evenTaylorRed:true,results};\n}\nexport {exactHermiteShell};\n"
+      },
+      "screenOrigin": "e83fbcf6d9c83bdc3f6fb74cbea39dc4670e832b",
+      "fn": "exactHermiteShell",
+      "keys": [
+        "1/121/1"
+      ],
+      "precision": 250,
+      "rows": [
+        {
+          "group": 1,
+          "index": 121,
+          "id": 1,
+          "M": 0.8447793271,
+          "raw": [
+            0.9951193379,
+            -0.0041796959,
+            0.0066934917,
+            -0.0000489914,
+            -0.0000605103,
+            -0.0001864345,
+            0.0002910264,
+            -0.0000902967,
+            0.0000079783,
+            -0.0697448881,
+            0.0691167483,
+            0.0006002187,
+            0.0025877755,
+            -0.0028815558,
+            -0.0002991952,
+            3.3e-7,
+            -0.0000249526,
+            -0.0001052745,
+            0.0001163914,
+            0.0000181388,
+            9.227e-7
+          ],
+          "basis": {
+            "K": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            "H": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                5,
+                0
+              ]
+            ]
+          },
+          "shell": [
+            {
+              "a": 0,
+              "b": 0.5,
+              "A": 0.745732,
+              "n": 13
+            },
+            {
+              "a": 0.5,
+              "b": 1,
+              "A": 0.786842,
+              "n": 17
+            },
+            {
+              "a": 1,
+              "b": 1.5,
+              "A": 0.851328,
+              "n": 21
+            },
+            {
+              "a": 1.5,
+              "b": 2,
+              "A": 0.912447,
+              "n": 25
+            },
+            {
+              "a": 2,
+              "b": 2.5,
+              "A": 0.971268,
+              "n": 27
+            },
+            {
+              "a": 2.5,
+              "b": 3,
+              "A": 1.028884,
+              "n": 27
+            },
+            {
+              "a": 3,
+              "b": 3.5,
+              "A": 1.085459,
+              "n": 29
+            },
+            {
+              "a": 3.5,
+              "b": 4,
+              "A": 1.141139,
+              "n": 29
+            },
+            {
+              "a": 4,
+              "b": 4.5,
+              "A": 1.196049,
+              "n": 29
+            },
+            {
+              "a": 4.5,
+              "b": 5,
+              "A": 1.250289,
+              "n": 29
+            },
+            {
+              "a": 5,
+              "b": 5.5,
+              "A": 1.303944,
+              "n": 27
+            },
+            {
+              "a": 5.5,
+              "b": 6,
+              "A": 1.357085,
+              "n": 27
+            },
+            {
+              "a": 6,
+              "b": 6.5,
+              "A": 1.40977,
+              "n": 25
+            },
+            {
+              "a": 6.5,
+              "b": 7,
+              "A": 1.462049,
+              "n": 25
+            },
+            {
+              "a": 7,
+              "b": 7.5,
+              "A": 1.513935,
+              "n": 23
+            },
+            {
+              "a": 7.5,
+              "b": 8,
+              "A": 1.565346,
+              "n": 23
+            },
+            {
+              "a": 8,
+              "b": 8.5,
+              "A": 1.616305,
+              "n": 21
+            },
+            {
+              "a": 8.5,
+              "b": 9,
+              "A": 1.666892,
+              "n": 19
+            },
+            {
+              "a": 9,
+              "b": 9.5,
+              "A": 1.717024,
+              "n": 19
+            },
+            {
+              "a": 9.5,
+              "b": 10,
+              "A": 1.7669,
+              "n": 17
+            },
+            {
+              "a": 10,
+              "b": 10.5,
+              "A": 1.816334,
+              "n": 15
+            },
+            {
+              "a": 10.5,
+              "b": 11,
+              "A": 1.865514,
+              "n": 15
+            },
+            {
+              "a": 11,
+              "b": 11.5,
+              "A": 1.914478,
+              "n": 13
+            },
+            {
+              "a": 11.5,
+              "b": 12,
+              "A": 1.963051,
+              "n": 13
+            },
+            {
+              "a": 12,
+              "b": 12.5,
+              "A": 2.011365,
+              "n": 11
+            },
+            {
+              "a": 12.5,
+              "b": 13,
+              "A": 1.961027,
+              "n": 9
+            },
+            {
+              "a": 13,
+              "b": 13.5,
+              "A": 2.006669,
+              "n": 9
+            },
+            {
+              "a": 13.5,
+              "b": 14,
+              "A": 2.0521,
+              "n": 7
+            },
+            {
+              "a": 14,
+              "b": 14.5,
+              "A": 2.097152,
+              "n": 7
+            },
+            {
+              "a": 14.5,
+              "b": 15,
+              "A": 2.142051,
+              "n": 5
+            },
+            {
+              "a": 15,
+              "b": 15.5,
+              "A": 2.186803,
+              "n": 5
+            },
+            {
+              "a": 15.5,
+              "b": 16,
+              "A": 2.231415,
+              "n": 3
+            },
+            {
+              "a": 16,
+              "b": 16.5,
+              "A": 2.16143,
+              "n": 3
+            },
+            {
+              "a": 16.5,
+              "b": 17,
+              "A": 2.203523,
+              "n": 3
+            },
+            {
+              "a": 17,
+              "b": 17.5,
+              "A": 2.24537,
+              "n": 3
+            },
+            {
+              "a": 17.5,
+              "b": 18,
+              "A": 2.165698,
+              "n": 1
+            },
+            {
+              "a": 18,
+              "b": 18.5,
+              "A": 2.204888,
+              "n": 1
+            },
+            {
+              "a": 18.5,
+              "b": 19,
+              "A": 2.243971,
+              "n": 1
+            },
+            {
+              "a": 19,
+              "b": 19.5,
+              "A": 2.282951,
+              "n": 1
+            },
+            {
+              "a": 19.5,
+              "b": 20,
+              "A": 2.321832,
+              "n": 1
+            },
+            {
+              "a": 20,
+              "b": 20.5,
+              "A": 2.360617,
+              "n": 1
+            },
+            {
+              "a": 20.5,
+              "b": 21,
+              "A": 2.39931,
+              "n": 1
+            },
+            {
+              "a": 21,
+              "b": 21.5,
+              "A": 2.437914,
+              "n": 1
+            },
+            {
+              "a": 21.5,
+              "b": 22,
+              "A": 2.476433,
+              "n": 1
+            },
+            {
+              "a": 22,
+              "b": 22.5,
+              "A": 2.514703,
+              "n": 1
+            },
+            {
+              "a": 22.5,
+              "b": 23,
+              "A": 2.552725,
+              "n": 1
+            },
+            {
+              "a": 23,
+              "b": 23.5,
+              "A": 2.590662,
+              "n": 1
+            },
+            {
+              "a": 23.5,
+              "b": 24,
+              "A": 2.62852,
+              "n": 1
+            },
+            {
+              "a": 24,
+              "b": 24.5,
+              "A": 2.666299,
+              "n": 1
+            },
+            {
+              "a": 24.5,
+              "b": 25,
+              "A": 2.704005,
+              "n": 1
+            },
+            {
+              "a": 25,
+              "b": 25.5,
+              "A": 2.74164,
+              "n": 1
+            },
+            {
+              "a": 25.5,
+              "b": 26,
+              "A": 2.779207,
+              "n": 1
+            },
+            {
+              "a": 26,
+              "b": 26.5,
+              "A": 2.816709,
+              "n": 1
+            },
+            {
+              "a": 26.5,
+              "b": 27,
+              "A": 2.854151,
+              "n": 1
+            },
+            {
+              "a": 27,
+              "b": 27.5,
+              "A": 2.891535,
+              "n": 1
+            },
+            {
+              "a": 27.5,
+              "b": 28,
+              "A": 2.928864,
+              "n": 1
+            },
+            {
+              "a": 28,
+              "b": 28.5,
+              "A": 2.966142,
+              "n": 1
+            },
+            {
+              "a": 28.5,
+              "b": 29,
+              "A": 3.003346,
+              "n": 1
+            },
+            {
+              "a": 29,
+              "b": 29.5,
+              "A": 3.040156,
+              "n": 1
+            },
+            {
+              "a": 29.5,
+              "b": 30,
+              "A": 3.076917,
+              "n": 1
+            },
+            {
+              "a": 30,
+              "b": 30.5,
+              "A": 3.113632,
+              "n": 1
+            },
+            {
+              "a": 30.5,
+              "b": 31,
+              "A": 3.150304,
+              "n": 1
+            },
+            {
+              "a": 31,
+              "b": 31.5,
+              "A": 3.186937,
+              "n": 1
+            },
+            {
+              "a": 31.5,
+              "b": 32,
+              "A": 3.223535,
+              "n": 1
+            },
+            {
+              "a": 32,
+              "b": null,
+              "A": 3,
+              "n": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "expected": [
+    {
+      "key": "0/123/19",
+      "lo": "391791326",
+      "hi": "391791327"
+    },
+    {
+      "key": "0/124/19",
+      "lo": "3434722909",
+      "hi": "3434722910"
+    },
+    {
+      "key": "0/125/19",
+      "lo": "5901639150",
+      "hi": "5901639151"
+    },
+    {
+      "key": "0/126/19",
+      "lo": "8028348017",
+      "hi": "8028348018"
+    },
+    {
+      "key": "0/127/19",
+      "lo": "12115815387",
+      "hi": "12115815388"
+    },
+    {
+      "key": "1/125/20",
+      "lo": "2277764197",
+      "hi": "2277764198"
+    },
+    {
+      "key": "1/126/20",
+      "lo": "6077468756",
+      "hi": "6077468757"
+    },
+    {
+      "key": "1/127/20",
+      "lo": "11215539058",
+      "hi": "11215539059"
+    },
+    {
+      "key": "1/124/20",
+      "lo": "3354621399",
+      "hi": "3354621400"
+    },
+    {
+      "key": "0/123/0",
+      "lo": "202927727",
+      "hi": "202927728"
+    },
+    {
+      "key": "0/121/0",
+      "lo": "275803553",
+      "hi": "275803554"
+    },
+    {
+      "key": "0/122/0",
+      "lo": "253301889",
+      "hi": "253301890"
+    },
+    {
+      "key": "1/123/20",
+      "lo": "3539796195",
+      "hi": "3539796196"
+    },
+    {
+      "key": "1/123/1",
+      "lo": "538395777",
+      "hi": "538395778"
+    },
+    {
+      "key": "1/122/1",
+      "lo": "552780685",
+      "hi": "552780686"
+    },
+    {
+      "key": "1/121/1",
+      "lo": "1003083302",
+      "hi": "1003083303"
+    }
+  ]
+}
