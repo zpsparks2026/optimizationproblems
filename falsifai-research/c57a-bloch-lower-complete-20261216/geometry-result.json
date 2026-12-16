@@ -1,0 +1,53 @@
+{
+  "splits": 150,
+  "leaves": 137,
+  "pruned": 14,
+  "arcs": 25740,
+  "original": {
+    "leaf": 32,
+    "index": 183,
+    "ref": 251,
+    "value": "31066432929"
+  },
+  "changed": {
+    "leaf": 32,
+    "index": 183,
+    "ref": 291,
+    "value": "31066806036"
+  },
+  "threshold": "31066805820",
+  "slack": "216",
+  "pruneMargins": [
+    "25061874311",
+    "25062504882",
+    "17858714960",
+    "3656801766",
+    "31120583167",
+    "17256540739",
+    "7520212437",
+    "24224716074",
+    "9335356260",
+    "21736713375",
+    "15002160951",
+    "5196917341",
+    "1773949466",
+    "135727344"
+  ],
+  "a3Margin": "3826825419",
+  "originMargin": "81479370752",
+  "controls": {
+    "oldWitnessFails": true,
+    "oneUnitAboveMinimumFails": true,
+    "invalidReferenceRejected": true,
+    "missingLeafRejected": true
+  },
+  "sourceBlobs": {
+    "Tables": "0a1a6beb702d375d3b987c96594667bad1dd73ac",
+    "Cover": "3bbfc3eb3cc8c70d879484862c5e4d75b3306a57",
+    "Shards/CapShard_0001": "6b322c4fd9c7e72167a542f1582a772ba78f1aae",
+    "Shards/LeafShard_0001": "40b7a0951c3d670bd2e9e98af41eb20aadf77e65",
+    "Shards/LeafShard_0002": "9826ce7c91abb9358500056f5a0bed9527a0e305",
+    "Shards/LeafShard_0003": "0396e38a0b4aee090a723951aa94f00b933e9f91",
+    "Shards/LeafShard_0004": "9367012db6519e1f69adc30ebbc9f9424bcfff06"
+  }
+}
