@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-16",
+  "scope": "Actual exact analytic functions using public minimal witness parameters and locally reconstructed source metadata; not filesystem CLI, physical integrations, native or full theorem",
+  "runner": "5c2a55e43e23dd354e18c7ae3df77f69b1cd4683",
+  "components": "5c17c14398715d5c8c3bd2bc1960404988422ae3",
+  "analytic": "83f8bc9fc2ea820cc448a43916a851cfd62cd815",
+  "source": "7100a8b771d7cbd45559d8cb4a3bb4b2cbd697cc",
+  "rows": [
+    {
+      "key": "0/123/19",
+      "lo": "391791326",
+      "hi": "391791327",
+      "pass": true,
+      "red": true
+    },
+    {
+      "key": "0/124/19",
+      "lo": "3434722909",
+      "hi": "3434722910",
+      "pass": true,
+      "red": true
+    },
+    {
+      "key": "0/125/19",
+      "lo": "5901639150",
+      "hi": "5901639151",
+      "pass": true,
+      "red": true
+    },
+    {
+      "key": "0/126/19",
+      "lo": "8028348017",
+      "hi": "8028348018",
+      "pass": true,
+      "red": true
+    },
+    {
+      "key": "0/127/19",
+      "lo": "12115815387",
+      "hi": "12115815388",
+      "pass": true,
+      "red": true
+    },
+    {
+      "key": "1/125/20",
+      "lo": "2277764197",
+      "hi": "2277764198",
+      "pass": true,
+      "red": true
+    },
+    {
+      "key": "1/126/20",
+      "lo": "6077468756",
+      "hi": "6077468757",
+      "pass": true,
+      "red": true
+    },
+    {
+      "key": "1/127/20",
+      "lo": "11215539058",
+      "hi": "11215539059",
+      "pass": true,
+      "red": true
+    },
+    {
+      "key": "1/124/20",
+      "lo": "3354621399",
+      "hi": "3354621400",
+      "pass": true,
+      "red": true
+    },
+    {
+      "key": "0/123/0",
+      "lo": "202927727",
+      "hi": "202927728",
+      "pass": true,
+      "red": true
+    },
+    {
+      "key": "0/121/0",
+      "lo": "275803553",
+      "hi": "275803554",
+      "pass": true,
+      "red": true
+    },
+    {
+      "key": "0/122/0",
+      "lo": "253301889",
+      "hi": "253301890",
+      "pass": true,
+      "red": true
+    },
+    {
+      "key": "1/122/1",
+      "lo": "552780685",
+      "hi": "552780686",
+      "pass": true,
+      "red": true
+    },
+    {
+      "key": "1/123/1",
+      "lo": "538395777",
+      "hi": "538395778",
+      "pass": true,
+      "red": true
+    },
+    {
+      "key": "1/123/20",
+      "lo": "3539796195",
+      "hi": "3539796196",
+      "pass": true,
+      "red": true
+    },
+    {
+      "key": "1/121/1",
+      "lo": "1003083302",
+      "hi": "1003083303",
+      "pass": true,
+      "red": true
+    }
+  ]
+}
