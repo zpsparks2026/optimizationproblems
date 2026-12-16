@@ -1,0 +1,9 @@
+{
+  "cases": 50,
+  "weightedShiftEntries": 36825,
+  "pencilEntries": 6450,
+  "residueEntries": 30375,
+  "finiteTraceEntries": 27150,
+  "ratioChecks": 200,
+  "negativeControls": 100
+}
