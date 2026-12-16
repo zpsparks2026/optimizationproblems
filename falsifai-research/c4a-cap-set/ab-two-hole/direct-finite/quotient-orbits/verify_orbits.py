@@ -22,6 +22,7 @@ def span(vs):
     return tuple(sorted(s))
 
 def digits(p): return tuple((p//r)%len(LOCAL[w]) for r,w in zip(RAD,WIDTHS))
+
 def split(p):
     return tuple(sorted(sum(x<<s for x,s in zip(xs,START)) for xs in itertools.product(*(LOCAL[w][d] for w,d in zip(WIDTHS,digits(p))))))
 
