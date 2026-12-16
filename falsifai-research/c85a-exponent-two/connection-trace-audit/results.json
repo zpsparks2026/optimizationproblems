@@ -1,0 +1,11 @@
+{
+  "weights": 300,
+  "traces": 6480,
+  "cancellations": 6480,
+  "negative": 3240,
+  "radii": 380,
+  "sums": 4560,
+  "limit_inverse_qA": "9/5",
+  "limit_cost": "9/10",
+  "scope": "exact local scalar and finite rank boundary regressions only"
+}
