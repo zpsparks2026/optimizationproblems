@@ -1,0 +1,54 @@
+{
+  "B": "320731/1000000",
+  "eta": "10661655/33554432",
+  "finite_state_cases": 210,
+  "harmonic_identities_checked": 1319,
+  "negative_controls": 3,
+  "oriented_counts_checked": 1324,
+  "plane_shift": "72785/65536",
+  "rows": [
+    {
+      "all_h_checked": 128,
+      "b": 131,
+      "least_margin_at_h": 130,
+      "nozero_margin_floor_1e12": 224073,
+      "random_rows": 273,
+      "scaled_onezero_margin_floor_1e9": 255242079
+    },
+    {
+      "all_h_checked": 138,
+      "b": 141,
+      "least_margin_at_h": 140,
+      "nozero_margin_floor_1e12": 224073,
+      "random_rows": 293,
+      "scaled_onezero_margin_floor_1e9": 255242079
+    },
+    {
+      "all_h_checked": 178,
+      "b": 181,
+      "least_margin_at_h": 180,
+      "nozero_margin_floor_1e12": 224073,
+      "random_rows": 373,
+      "scaled_onezero_margin_floor_1e9": 255242079
+    },
+    {
+      "all_h_checked": 246,
+      "b": 249,
+      "least_margin_at_h": 248,
+      "nozero_margin_floor_1e12": 224073,
+      "random_rows": 509,
+      "scaled_onezero_margin_floor_1e9": 255242079
+    },
+    {
+      "all_h_checked": 634,
+      "b": 637,
+      "least_margin_at_h": 636,
+      "nozero_margin_floor_1e12": 224073,
+      "random_rows": 1285,
+      "scaled_onezero_margin_floor_1e9": 255242079
+    }
+  ],
+  "scope": "Finite-prefix probability proof; source counts inherited; not a full cap witness or native receipt",
+  "source_blob": "57f231d7846da6195f0bce23b5779efb80757313",
+  "source_sha256": "ee8df1a872c10ecb9156b80f20bab4ec79d6be108025575f0415a2535ec552a1"
+}
