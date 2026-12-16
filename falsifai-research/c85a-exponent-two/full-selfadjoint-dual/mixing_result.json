@@ -1,0 +1,9 @@
+{
+  "cases": 132,
+  "superdiagonalEntries": 990,
+  "sourceTraceEntries": 990,
+  "topRowEntries": 990,
+  "firstColumnEntries": 5940,
+  "negativeControls": 132,
+  "rationalChecks": 105
+}
