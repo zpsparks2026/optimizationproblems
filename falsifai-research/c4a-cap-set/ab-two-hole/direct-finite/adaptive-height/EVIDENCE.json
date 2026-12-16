@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-16",
+  "status": "CONDITIONAL_AMENDMENT_C",
+  "input_blob": "43b0d892952ce578593b621fee7adba7b11854e3",
+  "python_sha256": "0b329102001eb5e2d3127fecd2c059a3f38124b7101e57e8da26563eeae1647a",
+  "python_result_sha256": "4cf35dbe1d49adb4f1e2182db3cc21396d18bf754b3ab3689a1a22b6a0c06ec3",
+  "archive_sha256": "76426d2716be46de2856f8c9b66f82a5ff5aec2916c5e5012001f8d5f590bb72",
+  "python_replays": 2,
+  "connector_independent_width_agreement": true,
+  "controls": {
+    "adaptive_height": 75,
+    "small_matrix_power": 3939,
+    "nonpositive_det_rejected": 667,
+    "nonpositive_price_rejected": 3
+  },
+  "native_receipt": null,
+  "human_attestation": false
+}
