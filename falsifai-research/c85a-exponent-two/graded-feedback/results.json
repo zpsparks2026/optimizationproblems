@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "profile": 3666,
+    "tail": 1269,
+    "radial": 94,
+    "grade_edges": 12062,
+    "flow": 6223,
+    "row_norm": 6031,
+    "negative": 21,
+    "dual": 20,
+    "extension": 160
+  },
+  "scope": "same-agent exact rational and finite-field matrix regression; no full primal feasibility or native/kernel receipt"
+}
