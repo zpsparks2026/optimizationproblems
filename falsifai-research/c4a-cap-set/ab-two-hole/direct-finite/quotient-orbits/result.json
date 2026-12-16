@@ -1,0 +1,58 @@
+{
+  "controls": {
+    "all_extension_triangle": [
+      1,
+      2,
+      3
+    ],
+    "cross_block_swap": "rejected",
+    "nonidentity_diagonal": "rejected"
+  },
+  "edge_count": 114,
+  "ranks": [
+    {
+      "actual_subspaces": 1,
+      "canonical_orbits": 1,
+      "explicit_map_checks": 1,
+      "rank": 0,
+      "reconstructed_arcs": 6336,
+      "reconstructed_pairs": 8001,
+      "representative_arcs": 6336,
+      "representative_pairs": 8001,
+      "triangles": 0
+    },
+    {
+      "actual_subspaces": 127,
+      "canonical_orbits": 9,
+      "explicit_map_checks": 127,
+      "rank": 1,
+      "reconstructed_arcs": 182112,
+      "reconstructed_pairs": 248031,
+      "representative_arcs": 11848,
+      "representative_pairs": 17577,
+      "triangles": 0
+    },
+    {
+      "actual_subspaces": 2667,
+      "canonical_orbits": 32,
+      "explicit_map_checks": 2667,
+      "rank": 2,
+      "reconstructed_arcs": 894124,
+      "reconstructed_pairs": 1240155,
+      "representative_arcs": 8686,
+      "representative_pairs": 14880,
+      "triangles": 0
+    }
+  ],
+  "source_sha256": "735c11d69be4a5001eb8c19f93e4216a599132d0a6e5321cf35bf6804d481b52",
+  "total": {
+    "actual_subspaces": 2795,
+    "canonical_orbits": 42,
+    "explicit_map_checks": 2795,
+    "reconstructed_arcs": 1082572,
+    "reconstructed_pairs": 1496187,
+    "representative_arcs": 26870,
+    "representative_pairs": 40458,
+    "triangles": 0
+  }
+}
