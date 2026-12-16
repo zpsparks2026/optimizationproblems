@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-16",
+  "source": "actual local Python execution",
+  "known_exact": 11,
+  "strict_boundary_rejections": 11,
+  "singular": 4,
+  "exact_grid_implications": 635,
+  "radial_witness_replays": 284,
+  "symmetry": 144,
+  "interval_enclosures": 72,
+  "invalid_inputs": 4,
+  "root_isolation_controls": 7,
+  "mixed_case_nodes": [
+    355,
+    183,
+    483
+  ],
+  "singular_gram_nodes": 55,
+  "six_variable_nodes": 1,
+  "negative_controls": "passed",
+  "native_admission": false,
+  "kernel_certified": false,
+  "external_verified": false
+}
