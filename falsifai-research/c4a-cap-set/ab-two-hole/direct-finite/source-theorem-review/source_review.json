@@ -1,0 +1,38 @@
+{
+  "scope": "Original source theorem binding; not complete independent human review, native receipt or kernel certification",
+  "source_blobs": {
+    "gu": "c14a271c6da6bcf23fc3562569209aa025161328",
+    "catalogue": "509dc982b0b6b5a85083ff6f6c867ba056046114",
+    "direct": "43b0d892952ce578593b621fee7adba7b11854e3"
+  },
+  "source_row_sets_equal": true,
+  "exact_price_rows_matched": 3,
+  "exact_price_and_weight_literals_matched": 21,
+  "layouts": [
+    {
+      "ordered": 19683,
+      "compatible": 807,
+      "nonidentical": 780,
+      "constant1": 135,
+      "constant2": 180,
+      "blocker": 0,
+      "wrongScorePositive": 300,
+      "violations": 0
+    },
+    {
+      "ordered": 19683,
+      "compatible": 807,
+      "nonidentical": 780,
+      "constant1": 180,
+      "constant2": 135,
+      "blocker": 0,
+      "wrongScorePositive": 300,
+      "violations": 0
+    }
+  ],
+  "original_head_checks": 315,
+  "minimum_original_head_threshold_sum": 1,
+  "new_root_aggregate_checks": 6,
+  "new_root_relevant_threshold_sum": 4,
+  "source_mutants_rejected": 3
+}
