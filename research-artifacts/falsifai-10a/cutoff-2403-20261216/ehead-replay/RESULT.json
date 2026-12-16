@@ -1,0 +1,33 @@
+{
+  "source_blob": "047483ec8440c8ce7e9f420874a43bdddf065df3",
+  "source_verifier_blob": "cb290404ada6b733af3f0400b3331622a799d74e",
+  "code_blob": "ba8e4c30a39195ffb2a2923dbdac6e56ec39700d",
+  "code_sha256": "cff43a60944e3d6cbc8bce0895672022513411beb5163eccf2870858fd46c994",
+  "commands": [
+    "python ehead_decimal.py physical_original.json 48",
+    "python ehead_decimal.py physical_original.json 70"
+  ],
+  "replay48": {
+    "phase_upper": "7.62286094900232983306450369347237231097441665456E-17",
+    "alias_l2_upper": "7.89317626951136753029810222887319922614244963773E-17",
+    "freq_l2_upper": "7.77475200828462703365787364636004878968051706760E-21",
+    "inner_l2_upper": "1.93214086917490812881926240091037783548519240050E-61",
+    "E_head_upper": "4.87472108650187579850043004487340958768307478482E-16",
+    "elapsed_s": 12.84,
+    "RSS_KiB": 103948
+  },
+  "replay70": {
+    "phase_upper": "7.622860949002329833064503693472372310974416635369627377190106654572993E-17",
+    "alias_l2_upper": "7.893176269511367530298102228873199226142449327522110695308094777705063E-17",
+    "freq_l2_upper": "7.774752008284627033657873646360048789680516803810611925492151425462928E-21",
+    "inner_l2_upper": "1.932140869174908128819262400910377835485192325428620740251674234080730E-61",
+    "E_head_upper": "4.874721086501875798500430044873409587683074681279985152374339832354473E-16",
+    "elapsed_s": 11.39,
+    "RSS_KiB": 103820
+  },
+  "controls": [
+    "wrong manual source transcription rejected by Git hash, two CLI failures",
+    "4e-16 ceiling not met by computed upper (not a mathematical lower bound); 1e-15 ceiling passed"
+  ],
+  "scope": "source-matched directed arithmetic of Du/Peng scalar majorants only; no independent analytic premise validation, physical head engine or C4 replay; no native receipt"
+}
