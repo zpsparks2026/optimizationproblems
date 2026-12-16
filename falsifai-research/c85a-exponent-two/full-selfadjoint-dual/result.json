@@ -1,0 +1,12 @@
+{
+  "blockRecurrenceEntries": 34200,
+  "bandUnrollEntries": 34200,
+  "primalResidualEntries": 34200,
+  "toeplitzEntries": 34200,
+  "terminalIdentityEntries": 1200,
+  "weightedSeriesEntries": 3900,
+  "coefficientChecks": 9,
+  "negativeControls": 80,
+  "graphControls": 54,
+  "cases": 80
+}
