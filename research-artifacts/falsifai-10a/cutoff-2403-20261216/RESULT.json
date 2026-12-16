@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-16",
+  "scope": "conditional exact arithmetic only",
+  "archive_sha256": "612db00aed706e072c4dd32fa3c6731468e685a0fdc9923a73c277e260e751c2",
+  "head_sha256": "0aff6e7075d8783a5cb0f258c6245128c7a503ae8c966ddd85d09faae8657203",
+  "manifest_files": 14,
+  "head_lower_floor_1e18": "882635364578688691",
+  "width_ceil_1e18": "101675028",
+  "linear_bounds_1e18": [
+    "882668270481156368",
+    "882668270535483025"
+  ],
+  "negative_lower_floor_1e18": [
+    "114778703155",
+    "38789597740",
+    "14178872345",
+    "5039526542",
+    "31602808272111",
+    "731093334"
+  ],
+  "original": {
+    "tail": "0.000000324530206821",
+    "K_upper": "1.7796665144040085486971289692654",
+    "candidate": "1.7796665145"
+  },
+  "hybrid": {
+    "tail": "0.00000032322234879",
+    "K_upper": "1.7796665117669627672450743390641",
+    "candidate": "1.779666512"
+  },
+  "same_arithmetic_gu_params": "1.7796665149912754655068639452684",
+  "controls": {
+    "no_renewal": true,
+    "no_cancellation": true,
+    "overtight": true,
+    "hybrid_overtight": true,
+    "original_cap_not_hybrid": true,
+    "gu_parameters_not_new_target": true,
+    "head_decrease": true
+  },
+  "native_receipt": null
+}
