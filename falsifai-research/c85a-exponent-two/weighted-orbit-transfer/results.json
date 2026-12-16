@@ -1,0 +1,11 @@
+{
+  "graphCases": 90,
+  "markerPairs": 37826,
+  "commutatorEntries": 77672,
+  "gramEntries": 77672,
+  "gradeSeparation": 965,
+  "survivalChecks": 1771,
+  "weightedChecks": 51377,
+  "negativeControls": 98,
+  "scope": "same-agent exact finite modular and integer regression, not independent or kernel certification"
+}
