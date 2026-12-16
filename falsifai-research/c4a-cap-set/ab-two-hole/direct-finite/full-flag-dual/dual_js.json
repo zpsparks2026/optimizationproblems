@@ -1,0 +1,12 @@
+{
+  "actual_subspaces": 29212,
+  "double_duals": 29212,
+  "pivot_checks": 29212,
+  "local_block_checks": 146060,
+  "source_profiles": 200,
+  "dual_profiles": 200,
+  "source_edges": 114,
+  "dual_edges": 114,
+  "edge_direction_checks": 114,
+  "degree_swap_checks": 400
+}

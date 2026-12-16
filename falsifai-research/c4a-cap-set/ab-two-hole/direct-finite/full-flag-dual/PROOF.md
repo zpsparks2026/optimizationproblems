@@ -1,0 +1,46 @@
+# Full-flag cyclic exclusion and dual mixed-reader transport
+
+15 December 2026 Central — Zach Sparks / falsIF.ai, GPT-6.2 mathematical and computational assistance. Scoped ordinary proof supplement, not a record submission, human verification, native receipt, Governor release or compiled Lean certificate.
+
+Credits: Alex Gu, [Sections 2–3 of the 14 December proof](https://github.com/FireflySentinel/wp-open-math-problem-llm-experiment/blob/f31ea166ae713a28124b59b8f9ae6d27719db3e9/cap-set-constant/PROOF.md), and Wu/deletfsi's [FlagTable.lean](https://github.com/deletfsi/cap-set-growth-constant/blob/39a732e2b70092dc748e480d9ffdb79ef74fb9a7/versions/v4/FlagTable.lean), Git blob 57f231d7846da6195f0bce23b5779efb80757313, SHA256 735c11d69be4a5001eb8c19f93e4216a599132d0a6e5321cf35bf6804d481b52. No original third-party data bundled.
+
+## 1. Full-flag lifting
+
+In the actual finite full-column-rank binary matrix, a nonidentical equal-sum one-zero triple gives V_i=K+<u_i> of rank h, common K of rank h-1 and W_i=K+<u_i,u_(i+1)> of rank h+1, with the three special columns independent modulo K. See [the ternary reduction and common prefix proof](https://github.com/zpsparks2026/optimizationproblems/tree/074ca8054f0e3ba095226878a642d599ee52df86/falsifai-research/c4a-cap-set/ab-two-hole/direct-finite/cyclic-prefix-quotient). At each truncation through the earliest prefix endpoint, rank(V_(i+1))<=rank(W_i)=rank(V_i), so all prefix endpoints agree at rank h-3. Partition the entire row space into singleton prefix rows, the five source-window blocks, and singleton suffix rows. Full profiles list L_j(H), the image on block j of the vectors of H zero on earlier blocks. Local dimensions sum to rank(H); inclusion is componentwise. Each selected extension V_i -> W_i therefore changes precisely one full-profile block, in the seven-row window.
+
+Choose a basis of each L_j(K), lift it to K vanishing on earlier blocks, and complete the local basis with a complement C_j. The chosen lifts are independent by successive leading blocks and have total number rank(K). The block-unitriangular map taking the local basis vectors to these lifts and fixing complement vectors is invertible and preserves every local profile, since on vectors zero before j it leaves block j unchanged. Its inverse makes K the direct sum of its local images. Every quotient coset has a unique representative in the direct sum of C_j. A nonzero coset has leading type (j,v), its first nonzero block and value. The profile of the one-dimensional extension uniquely determines that type. Two different types give the actual componentwise join as their two-dimensional extension profile (different leading blocks, or two distinct nonzero independent binary vectors in the same block). Two equal types instead give a nonzero difference leading strictly later.
+
+Write a,b,c for the three types in cyclic order. If they are not all equal, all their leading blocks lie in the window: for three different types each incoming arc changes its target's block, and for two equal types the two arcs between distinct types change both types' blocks. Thus rank of K on the prefix equals h-3, and its window rank is at most (h-1)-(h-3)=2. Source condition G (no directed triangle; mutual arcs use the same block) applies to the distinct window extensions. Three different types give a forbidden triangle. If a=b!=c after cyclic rotation, the a-to-b change is strictly later than their leading block. The b-to-c and c-to-a arcs are mutual arcs in G, forcing the two types' leading blocks equal. So b-to-c changes that common block. But a,b have equal full lower profiles, and source condition R requires changes from an equal window lower profile to occur in the same block. Contradiction.
+
+If all types equal, R forces the three changes to one block I strictly later than their leading block. The differences of the three normalized coset representatives have leading block I, and their leading values in C_I sum to zero by telescoping. Since I is later than the common leading block, the lower local image there equals that of K; each selected successor identifies a unique nonzero quotient direction in C_I. R permits at most two such directions. Three vectors from two nonzero binary vectors cannot sum to zero. This handles common types leading before the window as well, without a separate prefix-rank case. No further source graph enumeration is needed.
+
+## 2. Dual endpoint transport
+
+Let E=F2^R be the entire finite row space, with ordinary coordinate dot product. Let rho reverse all R coordinates and D(V)=rho(V^perp). For a block I, rho_I reverses its coordinates. With the reversed partition we have the exact identity
+
+    L_{rho(I)}(D(V)) = rho_I(L_I(V)^perp).
+
+Indeed v in V zero before I and w in V^perp zero after I have dot product equal to their dot product on I, proving inclusion. If A is the set of preceding rows, the dimension of the image on I of w in V^perp supported on A union I is
+
+    (|A|+|I|-rank(proj_(A union I) V)) - (|A|-rank(proj_A V))
+      = |I|-dim L_I(V).
+
+Vectors supported on a set J and orthogonal to V are the orthogonal complement of proj_J(V), which justifies the dimension formula. Equality follows. For singleton blocks this gives P(D(V))=rho([R] minus P(V)). Nondegeneracy gives the involution and D(V+W)=D(V) intersect D(W), D(V intersect W)=D(V)+D(W).
+
+Transform the actual table by the local identity and reverse every selected arrow. Its widths become (1,1,2,2,1), still <=2. Original incoming/outgoing degree <=2 and common-block conditions are swapped. Perpendicular followed by reversal in a plane fixes each line and swaps zero with the whole plane. The source-matched checker verifies all 200 profile duals, 114 edges and both endpoint conditions. FlagDualTable.lean stages the corresponding finite kernel statements. The dual table need not obey a rank cutoff or G: those are not hypotheses of the upper-reader lemma.
+
+For the nozero code C_k in the original R rows, use the internal dual code of size R-k given by rho([R] minus P) for P in C_k. Complement/reversal preserve distance four, hence the unique add-one decoder in the dual is exactly the original delete-one decoder. The upper-reader argument of Gu Section 3.3 is generic: for selected edges S subset U_i with U_1+U_2=X, U_1 intersect U_2=S and P(X) in the distance-four code, its bit g(U_i) distinguishes the two upper endpoints. It uses widths <=2, both endpoint degree/common-block conditions, actual pivot charts, and unique one-row decoding. It does not require the original specific shape of the code or a probability formula. The precise inside/outside separation is the remaining reserved upper-reader review.
+
+For the other mixed pair in the original construction, S_1+S_2=U, S_1 intersect S_2=X. The first h-3 pivots of each S_i equal those of U on the accepted edges, so each S_i computes the same window from its own level h and pivot set, also when the prefix is empty. Reverse the partition. The selected edges D(U) subset D(S_i) have common lower D(U), sum D(X), and P(D(X)) in the dual code. The generic upper reader on the dual space therefore yields
+
+    f(S) = g_dual(D(S))
+
+with f(S_1) != f(S_2). This depends only on the original endpoint S and its level/window; no unknown partner, U or X is supplied. It may differ from Gu's original lower bit, but with the original upper bit its XOR separates both mixed pair kinds. Acceptance sets/rates are unchanged, as is the independent nonzero-colour swap. Thus lower correctness follows from upper correctness by the proved transport; the two independent endpoint proofs are no longer required. This is not a claim that the reserved upper-reader proof or recursive physical construction is already closed.
+
+## 3. Exact replay and release boundary
+
+Retrieve FlagTable.lean at the pin above, verify both hashes, then run node verify_dual.cjs FlagTable.lean. Its independent 128-bit subspace-mask implementation gives dual_js.json. An independent Python set implementation agrees on all ten fields; all 29,212 actual subspaces, 146,060 local block identities, 29,212 pivot complements, 200 profile duals, 114 edge reversals and 400 degree swaps pass. The complete local archive also includes the Python code, 11,466 one-error neighbor checks at three code sizes, the full-flag toy-window structural test (145,080 ordered triples, 14,196 confined configurations, 33,228 rank-gate checks, 1,960 common-leading-type configurations outside the window), full proof and staged abstract Lean case shard. The source is not distributed. No prior rate or source graph enumeration was repeated.
+
+FlagDualTable.lean is an uncompiled draft using the pinned source module and ordinary decide +kernel; compile on the independently qualified/admitted Lean 4.36.0 source project and collect transitive axioms. No local Lean/lake; compiler download DNS failed. No new native receipt/admission, Governor release or paid resources.
+
+The unchanged frozen targets 2.2297185 and 2.2297192 remain conditional above Donahue's 2.2297163382* (PR #857 merged Dec 15) and Qian's 2.229671139787. Upper-reader correctness, recursive physical/cardinality proof and whole-proof contributor review still need closure/reconciliation. No qualifying Amendment A submission, NSF increment or schedule change.
