@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "status": "conditional research integration candidate",
+  "controls": {
+    "caps": 30,
+    "point_instances": 107977,
+    "unordered_pairs": 1317793812,
+    "violations": 0,
+    "constructor_rejections": 6,
+    "verifier_rejections": 4,
+    "exact_floor_entries": 12,
+    "floor_increment_rejections": 12
+  },
+  "sha256": {
+    "archive": "5d61e28188ccd77d9e2be0f23b8b5043e34fe2371f3f8c996f978c4fc4819cf9",
+    "full_local_proof": "879da7725edd6e9c117aa64b2d60f02bd87f4fffa44e0751f8113ef5733aecfd",
+    "build_fibers": "bc819a5d88496591b396cc476b176d2c0bcda6cf8325eea363dec2ceee6aa396",
+    "verify_witness": "83730e1ea7a788b321fe8c610dc168cae70cdad6af9aa550253911511dfc7af3",
+    "optimal": "eec006a2750a59ae4b119718574de143be40d7c0ae9170b9f208a2016cbeb837",
+    "mixed": "e2dfcf217416cb2f8a1f5341e5f937319fb9048b89478d5b4a2813d334ce3b02",
+    "coefficients": "37090f8247575b546dca8797f7fb46271ae8fb1e16283401ce63dd9c0571c840",
+    "floor_binding": "ac75d39db72f4b2c36a528d01d878f23c45e0d08df76df66b40b87580c93871f",
+    "floor_result": "9f8065ae81a7879d513cdcdd63d2bf9d8f5461e0b196190fccc5d1c9ec7720c2",
+    "staged_lean": "d355627268e60f8135d2ae1636dcded51983b682722bfff873fb2a807ae7d890",
+    "generator": "db62f1be05288528b985b86a8fa702da156af60c7a299e8836df4ef5a8ac6cb5",
+    "table4_transcription": "01e78f0c9b4f24a941c41bc731f46293926611f8ecca2dbc423c0291bac93d44",
+    "row_input": "57f87eb5d98fa7c7be81ec1a4d11b73954e7e90886eefb4b519448e344114f65"
+  },
+  "native_receipt": null,
+  "upstream_pr": null
+}
