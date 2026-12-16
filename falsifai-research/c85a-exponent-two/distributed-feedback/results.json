@@ -1,0 +1,11 @@
+{
+  "results": {
+    "cases": 84,
+    "gram": 15540,
+    "cross": 2016,
+    "tail": 336,
+    "power": 420,
+    "negative": 20
+  },
+  "scope": "same-agent exact finite modular free-word Gram and rational walk checks; not independent or kernel verification"
+}
