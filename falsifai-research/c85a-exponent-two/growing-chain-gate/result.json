@@ -1,0 +1,8 @@
+{
+  "cases": 180,
+  "gram_entries": 32160,
+  "range_entries": 48000,
+  "polynomial_entries": 61440,
+  "negative_controls": 360,
+  "noncommuting_cases": 180
+}
