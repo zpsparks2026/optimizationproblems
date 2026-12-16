@@ -1,0 +1,122 @@
+{
+  "scope": "Gu/Lu cross-source finite geometry only; not human review, capacity proof or native receipt",
+  "gu_blob_expected": "da9b944b0a9221bae547a89a6f5c4e0249f93be7",
+  "input_mode": "full blob",
+  "input_sha256": "1c980f1e0afcf43015cfc838e36940fa0e349b6eae10d5f86de66468b4514c98",
+  "normalized_lu_sha256": "01e78f0c9b4f24a941c41bc731f46293926611f8ecca2dbc423c0291bac93d44",
+  "alphabet_sizes": [
+    160,
+    182,
+    200
+  ],
+  "marked_pair_exclusions_including_diagonal": 16653,
+  "U": {
+    "points": 136,
+    "lines": 80,
+    "equations": 80,
+    "rank": 72,
+    "free_bits": 56,
+    "fibres": [
+      8,
+      64,
+      64
+    ],
+    "sign_mutants_rejected": 128
+  },
+  "U_isolated": 64,
+  "C": {
+    "points": 12,
+    "lines": 8,
+    "fibres": [
+      4,
+      4,
+      4
+    ],
+    "E_isolated": 4
+  },
+  "M": {
+    "points": 182,
+    "lines": 336,
+    "equations": 468,
+    "rank": 161,
+    "free_bits": 5,
+    "fibres": [
+      16,
+      83,
+      83
+    ],
+    "sign_mutants_rejected": 166
+  },
+  "M_sign_sides": [
+    {
+      "points": 59,
+      "lines": 35,
+      "equations": 79,
+      "rank": 51,
+      "free_bits": 7,
+      "fibres": [
+        1,
+        29,
+        29
+      ],
+      "sign_mutants_rejected": 58
+    },
+    {
+      "points": 59,
+      "lines": 35,
+      "equations": 79,
+      "rank": 51,
+      "free_bits": 7,
+      "fibres": [
+        1,
+        29,
+        29
+      ],
+      "sign_mutants_rejected": 58
+    }
+  ],
+  "stars": [
+    {
+      "points": 29,
+      "isolated": 6,
+      "lines": 11,
+      "active_fibres": [
+        1,
+        11,
+        11
+      ]
+    },
+    {
+      "points": 29,
+      "isolated": 6,
+      "lines": 11,
+      "active_fibres": [
+        1,
+        11,
+        11
+      ]
+    },
+    {
+      "points": 29,
+      "isolated": 6,
+      "lines": 11,
+      "active_fibres": [
+        1,
+        11,
+        11
+      ]
+    },
+    {
+      "points": 29,
+      "isolated": 6,
+      "lines": 11,
+      "active_fibres": [
+        1,
+        11,
+        11
+      ]
+    }
+  ],
+  "sign_mutants_rejected": 410,
+  "source_mutant_rejected": true
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-16",
+  "status": "PASS",
+  "scope": "Finite source-theorem binding only",
+  "execution": "Executed exact verifySources function sliced from reviewed pinned verify_sources.cjs in V8; reproduced the original three mutations and exact JSON bytes. Not standalone Node CLI. All five full Git blob hashes independently recomputed; no third-party source copied into repository.",
+  "source_pins": {
+    "checker": "a9dba8d10933b845b815002a97f297feacde1ace",
+    "expected": "b3373de50d3bb16693540cd80236859bc5684e6e",
+    "gu": "c14a271c6da6bcf23fc3562569209aa025161328",
+    "catalogue": "509dc982b0b6b5a85083ff6f6c867ba056046114",
+    "direct": "43b0d892952ce578593b621fee7adba7b11854e3"
+  },
+  "ordered_triples": 39366,
+  "source_literals": 21,
+  "original_head_checks": 315,
+  "source_mutants_rejected": 3,
+  "violations": 0,
+  "exact_output_matches_expected": true,
+  "source_code": "https://github.com/zpsparks2026/optimizationproblems/blob/0e2c1721d387751c822f45d29be44d69f54917fb/falsifai-research/c4a-cap-set/ab-two-hole/direct-finite/source-theorem-review/verify_sources.cjs",
+  "human_review": false,
+  "native_receipt": null
+}
