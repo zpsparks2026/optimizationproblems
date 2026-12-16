@@ -1,0 +1,11 @@
+{
+  "modulus": 1009,
+  "seed": 61215,
+  "cases": 60,
+  "degree": 8,
+  "exact_inverse_coeff_entries": 7020,
+  "coefficient_extraction_entries": 780,
+  "wrong_order_negative_cases": 60,
+  "exact_disk_rescaling_grid_checks": 4160,
+  "scope": "same-agent exact finite controls, not proof of multivalent distortion or operator transfer"
+}
