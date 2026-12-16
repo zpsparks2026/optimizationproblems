@@ -1,0 +1,21 @@
+{
+  "actual_subspaces": 29212,
+  "original": {
+    "normal_charts": 358648,
+    "hyperplane_pairs": 2992374,
+    "selected_pairs": 426625,
+    "inside_pairs": 116840,
+    "outside_pairs": 309785,
+    "canonical_lift_comparisons": 619570,
+    "constant_reader_counterexamples": 309785
+  },
+  "dual": {
+    "normal_charts": 358648,
+    "hyperplane_pairs": 2992374,
+    "selected_pairs": 218260,
+    "inside_pairs": 45152,
+    "outside_pairs": 173108,
+    "canonical_lift_comparisons": 346216,
+    "constant_reader_counterexamples": 173108
+  }
+}
