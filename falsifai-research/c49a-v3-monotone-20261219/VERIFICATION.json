@@ -1,0 +1,44 @@
+{
+  "graph": {
+    "edgeCount": 152,
+    "totalWords": 7412,
+    "checks": 147586,
+    "diagonal": 152,
+    "required": 71598,
+    "visited": 5270855,
+    "pruned": 3413639
+  },
+  "arithmetic": {
+    "rows": 21,
+    "initRows": 21,
+    "oldUpperRows": 21,
+    "finite": true,
+    "strict": true
+  },
+  "negative": [
+    {
+      "name": "missing diagonal",
+      "reason": "relation diagonal"
+    },
+    {
+      "name": "forbidden endpoint",
+      "reason": "boundary relation"
+    },
+    {
+      "name": "same-edge comparable masks",
+      "reason": "nonconstant same-edge triple 0,0"
+    },
+    {
+      "name": "inflated Perron lower",
+      "reason": "integer fields"
+    },
+    {
+      "name": "inflated decimal",
+      "reason": "strict root"
+    },
+    {
+      "name": "invalid finite depth",
+      "reason": "finite Bernoulli"
+    }
+  ]
+}
