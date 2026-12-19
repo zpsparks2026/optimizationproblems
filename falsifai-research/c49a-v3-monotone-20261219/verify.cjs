@@ -52,6 +52,7 @@ function verify(raw, candidate, oldcert, controls=true){
   let init=Array.from({length:n},(_,i)=>i<2?1n:0n);for(let j=0;j<K;j++)init=mv(M,init);
   for(let i=0;i<n;i++)assert(v[i]<=L*init[i],"initial cover "+i);
   let d=P*D**15n-Q*q**15n,f=Q*q**15n;assert(d>0n,"strict root");
+  assert(U*D**15n<(q+1n)**15n*Q,"upper next digit");
   assert((f+k*d)*(v[0]+v[1])*D**BigInt(15*K+2)>f*L*q**BigInt(15*K+2),"finite Bernoulli");
   assert(BigInt(cert.finiteWalkLength)===k+BigInt(K)&&BigInt(cert.finiteCoordinates)===15n*(k+BigInt(K))+2n,"dimension");
   const ov=oldcert.match(/"subEig"\s*:\s*\[([^\]]+)\]/)[1].match(/\d+/g).map(BigInt),ow=mv(M0,ov);
