@@ -1,0 +1,43 @@
+{
+  "degree": 62,
+  "visits": 9,
+  "leaves": [
+    [
+      "0",
+      "1/2"
+    ],
+    [
+      "1/2",
+      "5/8"
+    ],
+    [
+      "5/8",
+      "11/16"
+    ],
+    [
+      "11/16",
+      "3/4"
+    ],
+    [
+      "3/4",
+      "1"
+    ]
+  ],
+  "positive_coefficients": 315,
+  "inverse_identities": 315,
+  "direct_evaluations": 45,
+  "minimum_normalized_bernstein_floor_1e15": 1154094364,
+  "other_margin_floors_1e15": {
+    "middle_endpoint": 12577113851,
+    "low_zero": 316235732373281,
+    "low_one_fifth": 89949885483657,
+    "positive_zero": 258261464746562,
+    "positive_one_third": 550718131413229
+  },
+  "uniform_numerator_slack": "1/1000000",
+  "normalized_energy_slack": "1/2000000",
+  "epsilon": "1/100000000",
+  "transfer_loss": "11/100000000",
+  "remaining_slack": "39/100000000",
+  "scope": "author-side exact CPython arithmetic; coefficient and physical/algorithm proof dependencies inherited; no native/kernel or independent human verification"
+}
