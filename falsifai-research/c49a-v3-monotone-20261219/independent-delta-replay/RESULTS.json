@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "all triples containing at least one inserted labelled word; pre-existing all-old triples rely on pinned independently replayed baseline",
+  "edges": 152,
+  "words": 7412,
+  "additions": 120,
+  "triples": 97068,
+  "diag": 120,
+  "forbidden": 96948,
+  "queries": 1483876,
+  "wordChunkQueries": 8716191,
+  "vectorRows": 21,
+  "oldUpperRows": 21,
+  "finiteStrict": true,
+  "lower": "1571689807273776363/1000000000000000000",
+  "upper": "1571689807273776364/1000000000000000000",
+  "finiteCoordinates": "4547719133983657937"
+}
