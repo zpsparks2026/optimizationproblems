@@ -1,0 +1,54 @@
+{
+  "sourceCommit": "aa55de27443cece02055c1c319b74a828cb6213d",
+  "sourceBlob": "3c0b78676eb884b600cf7275692d8cf0f5069299",
+  "execution": "author-side V8; no native or kernel execution; two separately implemented arithmetic methods",
+  "first": {
+    "lambda": "3081/50000",
+    "ideal": "62579/100000",
+    "finite": "62578/100000",
+    "cells": 2570,
+    "visited": 5139,
+    "maxDepth": 17,
+    "minMarginFloor1e15": "19815023",
+    "middleMarginFloor1e15": "12577113851",
+    "uCoefficientSum": "993231271588455",
+    "derivativeNumerator": "-7849400000",
+    "lowSigns": [
+      true,
+      true
+    ],
+    "positiveSigns": [
+      true,
+      true
+    ],
+    "controls": {
+      "overshootSufficientPolynomial62580": true,
+      "staleLambdaSufficientPolynomial": true,
+      "zeroCorrelationsAtBoundary": true
+    }
+  },
+  "second": {
+    "method": "exact rational Taylor 15/16, rational monomial sums, decimal directed arithmetic, binary integer sqrt; independent starting partition",
+    "leaves": 2674,
+    "visits": 5345,
+    "maxDepth": 16,
+    "minMarginFloor1e15": "4035373",
+    "middleMarginFloor1e15": "12577113851",
+    "lowSigns": [
+      true,
+      true
+    ],
+    "positiveSigns": [
+      true,
+      true
+    ],
+    "controls": {
+      "overshootSufficientPolynomial62580": true,
+      "staleLambdaSufficientPolynomial": true
+    }
+  },
+  "comparator": "62573/100000, Sonny, merged PR #1177, 2026-12-18",
+  "difference": "5/100000",
+  "finiteLoss": "11/10000000",
+  "bufferAtOptHalf": "1/200000"
+}
