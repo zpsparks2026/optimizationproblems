@@ -27,15 +27,18 @@ def mul(p,q):
     for i,x in enumerate(p):
         for j,y in enumerate(q): out[i+j]+=x*y
     return out
+
 def comp(p,q):
     out=[F(0)]
     for c in reversed(p): out=add(mul(out,q),[c])
     while len(out)>1 and not out[-1]:out.pop()
     return out
+
 def evalp(p,x):
     v=F(0)
     for c in reversed(p):v=v*x+c
     return v
+
 def parity(cs,odd):
     p=[F(0)]*(2*len(cs)-1+odd)
     for i,c in enumerate(cs):p[2*i+odd]=F(c,S)
