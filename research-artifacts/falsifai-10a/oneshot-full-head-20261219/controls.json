@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-19",
+  "execution": "connector V8 BigInt exact core",
+  "hashes_matched": true,
+  "controls": [
+    [
+      "wrong F",
+      "head profile"
+    ],
+    [
+      "even coefficient",
+      "parity"
+    ],
+    [
+      "reversed endpoint",
+      "reversed head"
+    ],
+    [
+      "duplicate panel",
+      "tail index"
+    ],
+    [
+      "negative interval radius",
+      "tail bound"
+    ],
+    [
+      "inflated panel",
+      "parent C4 cap"
+    ],
+    [
+      "degraded first coefficient",
+      "target not proved"
+    ]
+  ],
+  "rejected": 7,
+  "total": 7,
+  "native": false,
+  "os_cli_run": false,
+  "physical_replay": false
+}
