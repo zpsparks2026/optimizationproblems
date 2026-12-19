@@ -1,0 +1,103 @@
+{
+  "status": "conditional exact transfer only",
+  "source": {
+    "head_blob": "f62b12697ba2222d12ac68cd8a851c26a9ce0166",
+    "prior_blob": "d6099518ad9510bcb3e2b32505553afa887ad133",
+    "core_blob": "f1ed7db7eb70ad97dd639bab7fbe123cb3fd3f42"
+  },
+  "actual_reference": {
+    "width_ceil_e18": "101675028",
+    "tail_root_upper_scaled": "392342188134553025386913067317038868391112009054",
+    "base_lower_scaled": "882635554076159444680917168386100858503673678920958948648086",
+    "targets": {
+      "tight": {
+        "target": "177966647401/100000000000",
+        "required_W_scaled": "882635229541369821262311419722304847948358694095436066267505",
+        "e_max_at_original_C4_e18": "5096099",
+        "e_max_at_hybrid_C4_e18": "1312953074",
+        "C4_integer_max_at_E_head_only": "827173",
+        "C4_integer_max_at_width_plus_E": "826914",
+        "reference_width_plus_E_passes_original_cap": false,
+        "projection_passes_original_cap": null
+      },
+      "fallback": {
+        "target": "17796664744/10000000000",
+        "required_W_scaled": "882635229347947208389195518600342658732609038402613238825687",
+        "e_max_at_original_C4_e18": "198518862",
+        "e_max_at_hybrid_C4_e18": "1506375837",
+        "C4_integer_max_at_E_head_only": "827666",
+        "C4_integer_max_at_width_plus_E": "827407",
+        "reference_width_plus_E_passes_original_cap": true,
+        "projection_passes_original_cap": null
+      }
+    },
+    "fresh_projection_e18": null
+  },
+  "synthetic_same_reference_control": {
+    "width_ceil_e18": "101675028",
+    "tail_root_upper_scaled": "392342188134553025386913067317038868391112009054",
+    "base_lower_scaled": "882635554076159444680917168386100858503673678920958948648086",
+    "targets": {
+      "tight": {
+        "target": "177966647401/100000000000",
+        "required_W_scaled": "882635229541369821262311419722304847948358694095436066267505",
+        "e_max_at_original_C4_e18": "5096099",
+        "e_max_at_hybrid_C4_e18": "1312953074",
+        "C4_integer_max_at_E_head_only": "827173",
+        "C4_integer_max_at_width_plus_E": "826914",
+        "reference_width_plus_E_passes_original_cap": false,
+        "projection_passes_original_cap": true
+      },
+      "fallback": {
+        "target": "17796664744/10000000000",
+        "required_W_scaled": "882635229347947208389195518600342658732609038402613238825687",
+        "e_max_at_original_C4_e18": "198518862",
+        "e_max_at_hybrid_C4_e18": "1506375837",
+        "C4_integer_max_at_E_head_only": "827666",
+        "C4_integer_max_at_width_plus_E": "827407",
+        "reference_width_plus_E_passes_original_cap": true,
+        "projection_passes_original_cap": true
+      }
+    },
+    "fresh_projection_e18": "1000"
+  },
+  "controls": [
+    {
+      "name": "wrong F",
+      "rejected": true,
+      "error": "Error: profile"
+    },
+    {
+      "name": "missing row",
+      "rejected": true,
+      "error": "Error: profile"
+    },
+    {
+      "name": "nonzero even",
+      "rejected": true,
+      "error": "Error: parity"
+    },
+    {
+      "name": "reversed",
+      "rejected": true,
+      "error": "Error: reversed or subgrid ordering"
+    },
+    {
+      "name": "bad hex",
+      "rejected": true,
+      "error": "Error: dyadic"
+    },
+    {
+      "name": "large fresh shift",
+      "rejected": true,
+      "projection_e18": "976447706660338"
+    },
+    {
+      "name": "prior target mismatch",
+      "rejected": true,
+      "error": "Error: prior profile"
+    }
+  ],
+  "physical_fresh_input": null,
+  "physical_derivative_receipt": null
+}
