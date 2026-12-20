@@ -1,0 +1,11 @@
+{
+  "factorizations": 15050,
+  "returns": 800,
+  "cycleCases": 280,
+  "stable": 58,
+  "unstable": 222,
+  "boundary": 10,
+  "tailChecks": 1738,
+  "negative": 3,
+  "scope": "exact integer algebra and rational induced-norm controls only; not native, independent, or a proof of the actual infinite-dimensional candidate"
+}
