@@ -1,0 +1,13 @@
+{
+  "field": 1009,
+  "geometry": 2736,
+  "uniqueForward": 2736,
+  "otherPartition": 2736,
+  "mixedSupport": 2736,
+  "transfer": 2736,
+  "wrongGapNegative": 2736,
+  "samePartitionNegative": 2736,
+  "scalarMargin": 57,
+  "outerBalance": 22800,
+  "scope": "finite-field sparse coefficient algebra and exact rational margins only; not complex chord or operator norm proof"
+}
