@@ -1,0 +1,57 @@
+{
+  "checks": 278,
+  "pathChecks": 1064,
+  "controls": 38,
+  "strongerCount": 46,
+  "examples": [
+    {
+      "m": 3,
+      "momentUpper": "41048",
+      "PSDlower": "41052",
+      "PSDupper": "41053",
+      "scale": "10000"
+    },
+    {
+      "m": 4,
+      "momentUpper": "48965",
+      "PSDlower": "48990",
+      "PSDupper": "48991",
+      "scale": "10000"
+    },
+    {
+      "m": 5,
+      "momentUpper": "56917",
+      "PSDlower": "56972",
+      "PSDupper": "56973",
+      "scale": "10000"
+    },
+    {
+      "m": 8,
+      "momentUpper": "80713",
+      "PSDlower": "80858",
+      "PSDupper": "80859",
+      "scale": "10000"
+    },
+    {
+      "m": 16,
+      "momentUpper": "143548",
+      "PSDlower": "143829",
+      "PSDupper": "143830",
+      "scale": "10000"
+    },
+    {
+      "m": 32,
+      "momentUpper": "267880",
+      "PSDlower": "268257",
+      "PSDupper": "268258",
+      "scale": "10000"
+    },
+    {
+      "m": 48,
+      "momentUpper": "391488",
+      "PSDlower": "391901",
+      "PSDupper": "391902",
+      "scale": "10000"
+    }
+  ]
+}
