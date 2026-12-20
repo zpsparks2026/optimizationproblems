@@ -1,0 +1,56 @@
+{
+  "source": {
+    "repo": "math-optimization-problems/c10a-real-grothendieck-constant",
+    "blob": "047483ec8440c8ce7e9f420874a43bdddf065df3"
+  },
+  "positive": {
+    "schema": "phase-gap-v1",
+    "scale": "1000000000000",
+    "count": 81,
+    "nonzero": 80,
+    "mass": "1000000000000",
+    "sum": "811319048236",
+    "A": "905641383092",
+    "B": "94297926793",
+    "C": "444480",
+    "gapNum": "151834554403392294468755051520",
+    "gapDen": "94309038793000000000000000000000000",
+    "rhoNum": "9999992",
+    "rhoDen": "10000000",
+    "strictMarginNumerator": "94015269237712198875505152000000000000000000000000000000000000000",
+    "gapFloorE18": "1609968210328"
+  },
+  "controls": [
+    {
+      "name": "phase sign reversed",
+      "rejected": true,
+      "error": "Error: phase signs"
+    },
+    {
+      "name": "l1 exceeds one",
+      "rejected": true,
+      "error": "Error: P l1"
+    },
+    {
+      "name": "wrong Q",
+      "rejected": true,
+      "error": "Error: Q profile"
+    },
+    {
+      "name": "even degree",
+      "rejected": true,
+      "error": "Error: P parity"
+    },
+    {
+      "name": "collective term changed",
+      "rejected": true,
+      "error": "Error: physical profile"
+    },
+    {
+      "name": "unsupported tighter rho",
+      "rejected": true,
+      "error": "Error: rho too tight"
+    }
+  ],
+  "scope": "Exact rational phase gap; no physical head or derivative panel execution."
+}
