@@ -1,0 +1,35 @@
+{
+  "source_blobs": [
+    "d8ab188b7e425dcc09719b8be9857bd4403b2031",
+    "92a0bc0c3877f113d5c90440c4bd3b289ce3c15e"
+  ],
+  "execution": "V8 on authenticated parsed source; raw Node wrapper not executed",
+  "initial_failed_assumption": "Every lower window contains exactly four pivots; 242 of 400 have fewer. Corrected cycle test includes all ranks 0..4 and requires equal lower sizes, as source Section 6.2 does.",
+  "old_edges": 400,
+  "all_edges": 423,
+  "old_ordered_cycles": 4342,
+  "all_ordered_cycles": 4896,
+  "old_distinct_edge_hist": [
+    400,
+    2256,
+    1686
+  ],
+  "new_cycle_classes": {
+    "eef": 69,
+    "efg": 105,
+    "eff": 69,
+    "fgg": 183,
+    "ffg": 105,
+    "fff": 23
+  },
+  "common_endpoint_checks": 426,
+  "reading_order_checks": 426,
+  "constant_f_cycles": 23,
+  "window_lower_rank_hist": {
+    "0": 5,
+    "1": 30,
+    "2": 77,
+    "3": 139,
+    "4": 172
+  }
+}
