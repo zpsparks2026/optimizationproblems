@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-20",
+  "source_commit": "48ea993beb8a38dcec575664af9aea521b6c5704",
+  "zip_blob": "248190d67fbe5b5b3e34ff7d844570686ca3df50",
+  "zip_sha256": "612db00aed706e072c4dd32fa3c6731468e685a0fdc9923a73c277e260e751c2",
+  "zip_bytes": 45205,
+  "crc_checked": 16,
+  "manifest_checked": 14,
+  "mirror_byte_identical": true,
+  "rows": [
+    {
+      "name": "NIGHTFALL_10a_upper_1.77966652/",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "crc_ok": true
+    },
+    {
+      "name": "NIGHTFALL_10a_upper_1.77966652/recompute_head.sh",
+      "size": 1645,
+      "sha256": "1ee9f9bfd4ef8c71f1e2eef94f225194480001dd35ccafe3ceb760ee44731182",
+      "crc_ok": true
+    },
+    {
+      "name": "NIGHTFALL_10a_upper_1.77966652/SHA256SUMS.txt",
+      "size": 1157,
+      "sha256": "97449b8578b34bfc50525610b4e5c2861707fdfa4278a7362f302e960dccb562",
+      "crc_ok": true
+    },
+    {
+      "name": "NIGHTFALL_10a_upper_1.77966652/README.md",
+      "size": 7845,
+      "sha256": "9c0ad16bb9f4b41abeda4c986208016138c2cc0c9d7dde717bd086050f354df7",
+      "crc_ok": true
+    },
+    {
+      "name": "NIGHTFALL_10a_upper_1.77966652/ehead_2403.py",
+      "size": 1146,
+      "sha256": "468f32964177356574b510bb64d4c2c38468eab151cf0c68e71df6a3b8a03541",
+      "crc_ok": true
+    },
+    {
+      "name": "NIGHTFALL_10a_upper_1.77966652/close_10a.py",
+      "size": 5399,
+      "sha256": "d6d76bc1a27dbcefa9f117c0142cdd8a4c2a67eb0346e6bd4338122334d1be47",
+      "crc_ok": true
+    },
+    {
+      "name": "NIGHTFALL_10a_upper_1.77966652/engine_run_2403_mpfr1024_rejected.log",
+      "size": 225,
+      "sha256": "70adfd670cea2d540ddc4431ccd6f1c8392ddd1abb3ceae9f83e3fb78c859ac5",
+      "crc_ok": true
+    },
+    {
+      "name": "NIGHTFALL_10a_upper_1.77966652/gu_verify.patch",
+      "size": 3384,
+      "sha256": "9e56e66ab2d7c7ee37305659515c54000a1da878c741e6271f36ee5b73597196",
+      "crc_ok": true
+    },
+    {
+      "name": "NIGHTFALL_10a_upper_1.77966652/verify_gu_patched.py",
+      "size": 6089,
+      "sha256": "78290f854d02f33083bb2455045d0390f65478336c40c04df9e1fce2272cf172",
+      "crc_ok": true
+    },
+    {
+      "name": "NIGHTFALL_10a_upper_1.77966652/laurent_sha256.txt",
+      "size": 78,
+      "sha256": "c865e96b7e08ace3d3e7f4f476e5b4112bc99f94e78088c11535acd6eec9c91e",
+      "crc_ok": true
+    },
+    {
+      "name": "NIGHTFALL_10a_upper_1.77966652/mkinputs.py",
+      "size": 1889,
+      "sha256": "ecd5738cedfd73b3880ed868fe83a0df509f8a94585d57c4f356da0158a6e6a5",
+      "crc_ok": true
+    },
+    {
+      "name": "NIGHTFALL_10a_upper_1.77966652/controls.py",
+      "size": 2152,
+      "sha256": "1b24c2cf3256e94d06592119eebe1191242fc5fc683051ba2a7768701b207f75",
+      "crc_ok": true
+    },
+    {
+      "name": "NIGHTFALL_10a_upper_1.77966652/engine_run_2403.log",
+      "size": 315,
+      "sha256": "80c4a73d0d0453fd3c9f57f25120373c7bf4ea2b50defeb3a766754b7a47002c",
+      "crc_ok": true
+    },
+    {
+      "name": "NIGHTFALL_10a_upper_1.77966652/head_2403.json",
+      "size": 99341,
+      "sha256": "0aff6e7075d8783a5cb0f258c6245128c7a503ae8c966ddd85d09faae8657203",
+      "crc_ok": true
+    },
+    {
+      "name": "NIGHTFALL_10a_upper_1.77966652/rat_params.txt",
+      "size": 2488,
+      "sha256": "08eb4e1ee5c43ee80f2a35ed0a9e537fd248531a0f4edd52ce721524739ce8f8",
+      "crc_ok": true
+    },
+    {
+      "name": "NIGHTFALL_10a_upper_1.77966652/replay.sh",
+      "size": 1831,
+      "sha256": "a8093a31eae20866506bd5fcf53530c7df7e97d4bb8a90dacfece25c84d48c26",
+      "crc_ok": true
+    }
+  ],
+  "head_profile": {
+    "N": 2403,
+    "F": 1792,
+    "threads": 4,
+    "wall_seconds": 7566.21
+  },
+  "direct_test": [
+    {
+      "schema": "direct-mixture-ingress-v1",
+      "F": 1792,
+      "cap": [
+        "823827",
+        "1"
+      ],
+      "scale": "1000000000000000000000000000000000000000000000000000000000000",
+      "exact": {
+        "directB": "882635554093752310758096196454224573015529784336320110781063",
+        "directWR": "882635230871913745667203647436500811613050588654402246945965",
+        "E": "1000000000000000000000000000000000000000000000",
+        "tau": "323222087824324415245424431508594179830044633082929658",
+        "tailSlope": "392342188134553025386913067317038868391112009054",
+        "stopTail": "32075673666277862331723694992984526974200050078548024329"
+      },
+      "targets": [
+        {
+          "target": "1.77966647401",
+          "strict": true,
+          "maximumTotalHeadErrorE18": "1330545954",
+          "maximumAdditionalErrorE18": "1330544954",
+          "integerCapAtCurrentError": "827218"
+        },
+        {
+          "target": "1.7796664744",
+          "strict": true,
+          "maximumTotalHeadErrorE18": "1523968717",
+          "maximumAdditionalErrorE18": "1523967717",
+          "integerCapAtCurrentError": "827711"
+        }
+      ]
+    },
+    {
+      "schema": "direct-mixture-ingress-v1",
+      "F": 1792,
+      "cap": [
+        "847012311",
+        "1024"
+      ],
+      "scale": "1000000000000000000000000000000000000000000000000000000000000",
+      "exact": {
+        "directB": "882635554093752310758096196454224573015529784336320110781063",
+        "directWR": "882635229564057783160661087204568424952455965790799206087805",
+        "E": "1000000000000000000000000000000000000000000000",
+        "tau": "324529944799457555649424713187796544524199838524102992",
+        "tailSlope": "392342188134553025386913067317038868391112009054",
+        "stopTail": "32075673666277862331723694992984526974200050078548024329"
+      },
+      "targets": [
+        {
+          "target": "1.77966647401",
+          "strict": true,
+          "maximumTotalHeadErrorE18": "22688979",
+          "maximumAdditionalErrorE18": "22687979",
+          "integerCapAtCurrentError": "827218"
+        },
+        {
+          "target": "1.7796664744",
+          "strict": true,
+          "maximumTotalHeadErrorE18": "216111742",
+          "maximumAdditionalErrorE18": "216110742",
+          "integerCapAtCurrentError": "827711"
+        }
+      ]
+    }
+  ],
+  "scope": "Original author output and log recovered; not independent pair replay or historical host qualification; direct verifier V8 pure function executed against exact archived file."
+}
