@@ -1,0 +1,138 @@
+{
+  "source_blob": "d8ab188b7e425dcc09719b8be9857bd4403b2031",
+  "own_label_source_blob": "c85b81d911bb35110a0671c54c03f213fdd8001a",
+  "execution": "V8 same actor on exact connector source blob; standalone Node wrapper not run",
+  "alphabet": {
+    "n": 629292,
+    "counts": {
+      "OOO": 680,
+      "OOM": 5452,
+      "OOT": 2176,
+      "OMO": 5452,
+      "OMM": 0,
+      "OMT": 0,
+      "OTO": 2176,
+      "OTM": 0,
+      "OTT": 0,
+      "MOO": 5452,
+      "MOM": 0,
+      "MOT": 0,
+      "MMO": 0,
+      "MMM": 2745,
+      "MMT": 1703,
+      "MTO": 0,
+      "MTM": 1703,
+      "MTT": 1119,
+      "TOO": 2176,
+      "TOM": 0,
+      "TOT": 0,
+      "TMO": 0,
+      "TMM": 1703,
+      "TMT": 1119,
+      "TTO": 0,
+      "TTM": 1119,
+      "TTT": 867
+    },
+    "bad_count": 0
+  },
+  "row": {
+    "all": 110592,
+    "zero": 36846,
+    "allowed": 1272,
+    "marked": 88,
+    "ordinary": 209,
+    "mixed": 975,
+    "labelCases": 143,
+    "types": {
+      "AAA": 1,
+      "AAE": 30,
+      "AAZ": 9,
+      "ABC": 120,
+      "ACC": 6,
+      "ACD": 72,
+      "BBB": 20,
+      "BBD": 180,
+      "BBZ": 90,
+      "BBE": 360,
+      "BCC": 60,
+      "BCE": 120,
+      "CCC": 2,
+      "CCD": 36,
+      "CCE": 60,
+      "CCZ": 18,
+      "DDD": 12,
+      "DDZ": 18,
+      "EEE": 10,
+      "EEZ": 45,
+      "ZZZ": 3
+    },
+    "bad": null
+  },
+  "controls": [
+    {
+      "bad_count": 28,
+      "first": [
+        "ordinary_sign",
+        304,
+        1034,
+        1761
+      ]
+    },
+    {
+      "bad_count": 476,
+      "first": [
+        "special_sign",
+        277,
+        278,
+        276
+      ]
+    },
+    {
+      "bad_count": 219,
+      "first": [
+        "two_marked",
+        "OMM",
+        277,
+        277,
+        277
+      ]
+    },
+    {
+      "first": {
+        "kind": "label nonzero",
+        "rs": [
+          {
+            "type": "E",
+            "mask": 56,
+            "s": 0,
+            "marked": true,
+            "id": 35,
+            "read": 0
+          },
+          {
+            "type": "E",
+            "mask": 56,
+            "s": 0,
+            "marked": true,
+            "id": 35,
+            "read": 0
+          },
+          {
+            "type": "E",
+            "mask": 56,
+            "s": 0,
+            "marked": true,
+            "id": 35,
+            "read": 0
+          }
+        ],
+        "v": [
+          1,
+          -1,
+          -1
+        ]
+      }
+    }
+  ],
+  "scope": "exact ordered source-alphabet and signed-row interface, including repeated points; not full capacity theorem"
+}
