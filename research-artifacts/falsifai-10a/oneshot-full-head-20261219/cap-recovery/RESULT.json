@@ -1,0 +1,90 @@
+{
+  "nearRows": 544,
+  "farRows": 960,
+  "coveredOriginalPanels": 2048,
+  "M": "820486840641416542445405529825988194",
+  "scale": "1208925819614629174706176",
+  "strictCap": "823827",
+  "capSlack": "143252311362089906166128849310",
+  "tauFixed": "323222087824324415245424431508594179830044633082929658",
+  "piHi": "3141592653589793238462643383279502884197169399375105820975348",
+  "rows": [
+    {
+      "F": 1792,
+      "target": "1.77966647401",
+      "strict": true,
+      "additionalErrorE18": "1330544954",
+      "totalErrorE18": "1330545954",
+      "marginW_E18": "1330543924",
+      "Wfixed": "882635230871913745667203647436500811613050588654402246945965"
+    },
+    {
+      "F": 1792,
+      "target": "1.7796664744",
+      "strict": true,
+      "additionalErrorE18": "1523967717",
+      "totalErrorE18": "1523968717",
+      "marginW_E18": "1523966537",
+      "Wfixed": "882635230871913745667203647436500811613050588654402246945965"
+    },
+    {
+      "F": 1424,
+      "target": "1.77966647401",
+      "strict": true,
+      "additionalErrorE18": "1315595954",
+      "totalErrorE18": "1330545954",
+      "marginW_E18": "1315594935",
+      "Wfixed": "882635230856964757241676467467500811613050588654402246945965"
+    },
+    {
+      "F": 1424,
+      "target": "1.7796664744",
+      "strict": true,
+      "additionalErrorE18": "1509018717",
+      "totalErrorE18": "1523968717",
+      "marginW_E18": "1509017548",
+      "Wfixed": "882635230856964757241676467467500811613050588654402246945965"
+    },
+    {
+      "F": 1408,
+      "target": "1.77966647401",
+      "strict": true,
+      "additionalErrorE18": "1294525954",
+      "totalErrorE18": "1330545954",
+      "marginW_E18": "1294524952",
+      "Wfixed": "882635230835894773555419347797500811613050588654402246945965"
+    },
+    {
+      "F": 1408,
+      "target": "1.7796664744",
+      "strict": true,
+      "additionalErrorE18": "1487948717",
+      "totalErrorE18": "1523968717",
+      "marginW_E18": "1487947565",
+      "Wfixed": "882635230835894773555419347797500811613050588654402246945965"
+    }
+  ],
+  "conditional": "Archived reference B is not an authenticated physical head; numerical cap inherited from source-linked Dec15 hybrid proof; no recomputation of physical panel enclosures.",
+  "controls": [
+    {
+      "kind": "near gap",
+      "rejected": true,
+      "reason": "Error: near cover"
+    },
+    {
+      "kind": "far gap",
+      "rejected": true,
+      "reason": "Error: far cover"
+    },
+    {
+      "kind": "false aggregate",
+      "rejected": true,
+      "reason": "Error: aggregate mismatch"
+    }
+  ],
+  "sources": {
+    "nearBlob": "66c8cc26a70606703b0e5ab760b0d4d345041105",
+    "farBlob": "1d1bb338e46248c13f7ce85453d02e2776a2011b",
+    "referenceBlob": "5a905bf60f06bd937dfc18e355f4fad74a83cc28"
+  }
+}
