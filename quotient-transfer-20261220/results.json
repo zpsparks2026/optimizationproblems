@@ -1,0 +1,78 @@
+{
+  "source_commit": "0c4f130cb88b9bfa58fbc0debd7bf68dd48b31d9",
+  "source_blob": "4e7a406913158fff0ab145b176b07569080a8f89",
+  "execution": "V8 isolated JavaScript; substituted strict equality and order-insensitive structural equality for Node assert import; no external table file or other actor code used",
+  "initial_failure": "First adapter used JSON object insertion order for deepEqual; expected object had a different key order, same values. Corrected adapter and full rerun passed. Not a mathematical failure.",
+  "results": {
+    "rows": 48,
+    "totalUnordered": 19600,
+    "zeroSumCompatible": 312,
+    "nonzeroCompatible": {
+      "1": 300,
+      "2": 300
+    },
+    "baseDeficit": {
+      "1": 88,
+      "2": 88
+    },
+    "exceptionBBE": {
+      "1": 30,
+      "2": 30
+    },
+    "constantZero": 48,
+    "ordinaryProper": {
+      "ABC": 20,
+      "ACC": 1,
+      "BCC": 20
+    },
+    "markedProper": {
+      "DDZ": 3,
+      "EEZ": 15
+    },
+    "ancestor": {
+      "1,1": 50,
+      "1,0": 156,
+      "2,1": 20
+    },
+    "weights": [
+      0,
+      3,
+      5
+    ],
+    "hContradictionPairs": 567,
+    "alternatingTransitions": 16,
+    "tagAffineChecks": 17496,
+    "alternatingStates": [
+      [
+        0,
+        0,
+        0,
+        false
+      ],
+      [
+        1,
+        1,
+        1,
+        false
+      ],
+      [
+        1,
+        0,
+        0,
+        true
+      ],
+      [
+        0,
+        1,
+        0,
+        true
+      ],
+      [
+        0,
+        0,
+        1,
+        true
+      ]
+    ]
+  }
+}
