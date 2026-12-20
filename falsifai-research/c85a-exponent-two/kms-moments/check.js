@@ -23,4 +23,6 @@ for(let n=3;n<=40;n++){
  if(!reach.has(n)||Math.ceil((n-1)/2)>=n-1)throw Error("negative control");controls++;
 }
 if(stronger.length!==46)throw Error("missing strictly stronger rational bound");
-console.log(JSON.stringify({checks,pathChecks,controls,strongerCount:stronger.length,examples:stronger.filter(x=>[3,4,5,8,16,32,48].includes(x.m))},null,2));
+const q=[1n,1n],qp=[one];for(let i=1;i<=128;i++)qp.push(mul(q,qp[i-1]));let wrapChecks=0,wrapNegative=0;
+for(let m=2;m<=128;m++){let sum=zero,geo=zero;for(let j=0;j<m;j++)geo=add(geo,qp[j]);for(let d=1;d<m;d++)sum=add(sum,sc(qp[d],BigInt(m-d)));const coeff=sub(sum,mul(a,geo));if(sign(add(coeff,sc(a,BigInt(m))))!==0)throw Error("wrap coeff");wrapChecks++;let naive=sub(sum,geo);if(sign(add(naive,sc(a,BigInt(m))))===0)throw Error("negative control");wrapNegative++}
+console.log(JSON.stringify({checks,pathChecks,controls,strongerCount:stronger.length,wrapChecks,wrapNegative,examples:stronger.filter(x=>[3,4,5,8,16,32,48].includes(x.m))},null,2));

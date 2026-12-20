@@ -3,6 +3,8 @@
   "pathChecks": 1064,
   "controls": 38,
   "strongerCount": 46,
+  "wrapChecks": 127,
+  "wrapNegative": 127,
   "examples": [
     {
       "m": 3,
