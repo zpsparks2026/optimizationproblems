@@ -1,0 +1,268 @@
+{
+  "comparisons": 22515,
+  "nonempty": 10929,
+  "strict": 7321,
+  "zero": 1606,
+  "delta": 10712,
+  "rankGain": 1212,
+  "subsetGain": 0,
+  "profiles": 122776,
+  "dropHist": {
+    "1": 4332,
+    "2": 2587,
+    "3": 402
+  },
+  "byPair": [
+    {
+      "h": "1125",
+      "k": "1200",
+      "strict": 316,
+      "total": 1501,
+      "maxDrop": 2,
+      "example": {
+        "t": "13",
+        "old": 4,
+        "refined": 2
+      }
+    },
+    {
+      "h": "1125",
+      "k": "1300",
+      "strict": 622,
+      "total": 1501,
+      "maxDrop": 2,
+      "example": {
+        "t": "-50",
+        "old": 3,
+        "refined": 1
+      }
+    },
+    {
+      "h": "1125",
+      "k": "1400",
+      "strict": 828,
+      "total": 1501,
+      "maxDrop": 3,
+      "example": {
+        "t": "13",
+        "old": 4,
+        "refined": 1
+      }
+    },
+    {
+      "h": "1125",
+      "k": "1440",
+      "strict": 856,
+      "total": 1501,
+      "maxDrop": 3,
+      "example": {
+        "t": "13",
+        "old": 4,
+        "refined": 1
+      }
+    },
+    {
+      "h": "1125",
+      "k": "1460",
+      "strict": 868,
+      "total": 1501,
+      "maxDrop": 3,
+      "example": {
+        "t": "13",
+        "old": 4,
+        "refined": 1
+      }
+    },
+    {
+      "h": "1200",
+      "k": "1300",
+      "strict": 373,
+      "total": 1501,
+      "maxDrop": 2,
+      "example": {
+        "t": "153",
+        "old": 4,
+        "refined": 2
+      }
+    },
+    {
+      "h": "1200",
+      "k": "1400",
+      "strict": 580,
+      "total": 1501,
+      "maxDrop": 2,
+      "example": {
+        "t": "81",
+        "old": 3,
+        "refined": 1
+      }
+    },
+    {
+      "h": "1200",
+      "k": "1440",
+      "strict": 649,
+      "total": 1501,
+      "maxDrop": 3,
+      "example": {
+        "t": "153",
+        "old": 4,
+        "refined": 1
+      }
+    },
+    {
+      "h": "1200",
+      "k": "1460",
+      "strict": 686,
+      "total": 1501,
+      "maxDrop": 3,
+      "example": {
+        "t": "153",
+        "old": 4,
+        "refined": 1
+      }
+    },
+    {
+      "h": "1300",
+      "k": "1400",
+      "strict": 347,
+      "total": 1501,
+      "maxDrop": 2,
+      "example": {
+        "t": "353",
+        "old": 4,
+        "refined": 2
+      }
+    },
+    {
+      "h": "1300",
+      "k": "1440",
+      "strict": 453,
+      "total": 1501,
+      "maxDrop": 2,
+      "example": {
+        "t": "353",
+        "old": 4,
+        "refined": 2
+      }
+    },
+    {
+      "h": "1300",
+      "k": "1460",
+      "strict": 484,
+      "total": 1501,
+      "maxDrop": 2,
+      "example": {
+        "t": "268",
+        "old": 3,
+        "refined": 1
+      }
+    },
+    {
+      "h": "1400",
+      "k": "1440",
+      "strict": 96,
+      "total": 1501,
+      "maxDrop": 1,
+      "example": {
+        "t": "-19",
+        "old": 1,
+        "refined": 0
+      }
+    },
+    {
+      "h": "1400",
+      "k": "1460",
+      "strict": 129,
+      "total": 1501,
+      "maxDrop": 1,
+      "example": {
+        "t": "-19",
+        "old": 1,
+        "refined": 0
+      }
+    },
+    {
+      "h": "1440",
+      "k": "1460",
+      "strict": 34,
+      "total": 1501,
+      "maxDrop": 1,
+      "example": {
+        "t": "37",
+        "old": 1,
+        "refined": 0
+      }
+    }
+  ],
+  "example": {
+    "h": "1125",
+    "k": "1200",
+    "t": "13",
+    "old": 4,
+    "refined": 2,
+    "profiles": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ]
+    ]
+  },
+  "controls": 2250,
+  "mixedControl": {
+    "t": "1/2",
+    "h": "9/16",
+    "k": "73/100",
+    "actualHeights": [
+      "563/1000",
+      "731/1000"
+    ],
+    "old": 6,
+    "refined": 4
+  }
+}
