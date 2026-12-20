@@ -1,0 +1,13 @@
+{
+  "cases": 290,
+  "geodesicSteps": 15530,
+  "rankEdges": 61670,
+  "rankOffPathEdges": 5384920,
+  "twoStepPaths": 7620,
+  "finiteFieldCoefficients": 7620,
+  "loopCoefficients": 7620,
+  "wrongWNegative": 3810,
+  "shortcutNegative": 290,
+  "factorialChecks": 29,
+  "constantChecks": 29
+}
