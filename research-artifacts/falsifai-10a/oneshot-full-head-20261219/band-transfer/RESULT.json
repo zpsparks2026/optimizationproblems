@@ -1,0 +1,50 @@
+{
+  "scope": "Exact necessary compatibility of archival data; not physical proof. Low E<=2e-15, high E<=1e-15, conditional on inherited analytical bounds. Separate reported GPU provenance unverified.",
+  "inputs": [
+    {
+      "sha": "cc3c48376b87887d3dc40b27882af8cf54092ef0",
+      "url": "https://github.com/math-optimization-problems/c10a-real-grothendieck-constant/blob/ed68015ea7e61bdfcbac35adeb7af9b971d92245/upper-bound-exact/certificate/c10a_v2_eng1_p181.json"
+    },
+    {
+      "sha": "451c5042befaf4e5eff96d778aa75af1d9beaa5b",
+      "url": "https://github.com/math-optimization-problems/c10a-real-grothendieck-constant/blob/ed68015ea7e61bdfcbac35adeb7af9b971d92245/upper-bound-exact/certificate/c10a_v2_eng2_p181.json"
+    },
+    {
+      "sha": "f62b12697ba2222d12ac68cd8a851c26a9ce0166",
+      "url": "https://github.com/theslyprofessor/real-grothendieck-c10a/blob/83b3035a648c7351fb87e0da286871b6cf574eaa/nw_cert/head_2403.json"
+    }
+  ],
+  "cpu": {
+    "odd": 802,
+    "overlap": 802,
+    "low_inside_high": 802,
+    "disjoint": [],
+    "gap_E18": "0",
+    "worst_cross_distance_E18": "59821066",
+    "low_width_E18": "18134512",
+    "compat_3e15": true
+  },
+  "reported_gpu": {
+    "odd": 802,
+    "overlap": 802,
+    "low_inside_high": 0,
+    "disjoint": [],
+    "gap_E18": "0",
+    "worst_cross_distance_E18": "183727005",
+    "low_width_E18": "265873225",
+    "compat_3e15": true
+  },
+  "intersection": {
+    "odd": 802,
+    "overlap": 802,
+    "low_inside_high": 802,
+    "disjoint": [],
+    "gap_E18": "0",
+    "worst_cross_distance_E18": "59821066",
+    "low_width_E18": "18134512",
+    "compat_3e15": true
+  },
+  "high_width_E18": "101675028",
+  "high_odd_extension_l1_E18": "3279909",
+  "controls_rejected": 6
+}

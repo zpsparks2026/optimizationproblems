@@ -1,0 +1,174 @@
+[
+  {
+    "cap": [
+      "847012311",
+      "1024"
+    ],
+    "zero_box_exact": {
+      "directB": "882635554136131137197093901341689713213700300985194663233700",
+      "directWR": "882635229606436609599658792092033565150626482439673758540442",
+      "E": "1000000000000000000000000000000000000000000000",
+      "tau": "324529944799457555649424713187796544524199838524102992",
+      "tailSlope": "392342188134553025386913067317038868391112009054",
+      "stopTail": "32075673666277862331723694992984526974200050078548024329"
+    },
+    "hybrid_box_exact": {
+      "directB": "882635554135416454996678596634459524211116215833725479828341",
+      "directWR": "882635229605721927399243487384803376148042397288204575135083",
+      "E": "1000000000000000000000000000000000000000000000",
+      "tau": "324529944799457555649424713187796544524199838524102992",
+      "tailSlope": "392342188134553025386913067317038868391112009054",
+      "stopTail": "32075673666277862331723694992984526974200050078548024329"
+    },
+    "zero_direct_low_valid": [
+      {
+        "target": "1.77966647401",
+        "additional_budget_E18": "65065838",
+        "at_budget_pass": true,
+        "at_next_unit_fails": true,
+        "strict_at_zero": true
+      },
+      {
+        "target": "1.7796664744",
+        "additional_budget_E18": "258488601",
+        "at_budget_pass": true,
+        "at_next_unit_fails": true,
+        "strict_at_zero": true
+      }
+    ],
+    "zero_low_overlap_proxy": [
+      {
+        "target": "1.77966647401",
+        "additional_budget_E18": "52065838",
+        "at_budget_pass": true,
+        "at_next_unit_fails": true,
+        "strict_at_zero": true
+      },
+      {
+        "target": "1.7796664744",
+        "additional_budget_E18": "245488601",
+        "at_budget_pass": true,
+        "at_next_unit_fails": true,
+        "strict_at_zero": true
+      }
+    ],
+    "hybrid_direct_low_and_high_valid": [
+      {
+        "target": "1.77966647401",
+        "additional_budget_E18": "64350155",
+        "at_budget_pass": true,
+        "at_next_unit_fails": true,
+        "strict_at_zero": true
+      },
+      {
+        "target": "1.7796664744",
+        "additional_budget_E18": "257772918",
+        "at_budget_pass": true,
+        "at_next_unit_fails": true,
+        "strict_at_zero": true
+      }
+    ],
+    "hybrid_low_overlap_proxy_and_high_valid": [
+      {
+        "target": "1.77966647401",
+        "additional_budget_E18": "51350155",
+        "at_budget_pass": true,
+        "at_next_unit_fails": true,
+        "strict_at_zero": true
+      },
+      {
+        "target": "1.7796664744",
+        "additional_budget_E18": "244772918",
+        "at_budget_pass": true,
+        "at_next_unit_fails": true,
+        "strict_at_zero": true
+      }
+    ]
+  },
+  {
+    "cap": [
+      "823827",
+      "1"
+    ],
+    "zero_box_exact": {
+      "directB": "882635554136131137197093901341689713213700300985194663233700",
+      "directWR": "882635230914292572106201352323965951811221105303276799398602",
+      "E": "1000000000000000000000000000000000000000000000",
+      "tau": "323222087824324415245424431508594179830044633082929658",
+      "tailSlope": "392342188134553025386913067317038868391112009054",
+      "stopTail": "32075673666277862331723694992984526974200050078548024329"
+    },
+    "hybrid_box_exact": {
+      "directB": "882635554135416454996678596634459524211116215833725479828341",
+      "directWR": "882635230913577889905786047616735762808637020151807615993243",
+      "E": "1000000000000000000000000000000000000000000000",
+      "tau": "323222087824324415245424431508594179830044633082929658",
+      "tailSlope": "392342188134553025386913067317038868391112009054",
+      "stopTail": "32075673666277862331723694992984526974200050078548024329"
+    },
+    "zero_direct_low_valid": [
+      {
+        "target": "1.77966647401",
+        "additional_budget_E18": "1372922813",
+        "at_budget_pass": true,
+        "at_next_unit_fails": true,
+        "strict_at_zero": true
+      },
+      {
+        "target": "1.7796664744",
+        "additional_budget_E18": "1566345576",
+        "at_budget_pass": true,
+        "at_next_unit_fails": true,
+        "strict_at_zero": true
+      }
+    ],
+    "zero_low_overlap_proxy": [
+      {
+        "target": "1.77966647401",
+        "additional_budget_E18": "1359922813",
+        "at_budget_pass": true,
+        "at_next_unit_fails": true,
+        "strict_at_zero": true
+      },
+      {
+        "target": "1.7796664744",
+        "additional_budget_E18": "1553345576",
+        "at_budget_pass": true,
+        "at_next_unit_fails": true,
+        "strict_at_zero": true
+      }
+    ],
+    "hybrid_direct_low_and_high_valid": [
+      {
+        "target": "1.77966647401",
+        "additional_budget_E18": "1372207131",
+        "at_budget_pass": true,
+        "at_next_unit_fails": true,
+        "strict_at_zero": true
+      },
+      {
+        "target": "1.7796664744",
+        "additional_budget_E18": "1565629893",
+        "at_budget_pass": true,
+        "at_next_unit_fails": true,
+        "strict_at_zero": true
+      }
+    ],
+    "hybrid_low_overlap_proxy_and_high_valid": [
+      {
+        "target": "1.77966647401",
+        "additional_budget_E18": "1359207131",
+        "at_budget_pass": true,
+        "at_next_unit_fails": true,
+        "strict_at_zero": true
+      },
+      {
+        "target": "1.7796664744",
+        "additional_budget_E18": "1552629893",
+        "at_budget_pass": true,
+        "at_next_unit_fails": true,
+        "strict_at_zero": true
+      }
+    ]
+  }
+]

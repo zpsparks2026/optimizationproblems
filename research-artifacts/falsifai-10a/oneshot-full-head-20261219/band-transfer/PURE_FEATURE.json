@@ -1,0 +1,101 @@
+{
+  "polynomial_matches": 4,
+  "dominance_inequalities": 6,
+  "mutation_rejected": true,
+  "rows": [
+    {
+      "p": 2,
+      "j": 1,
+      "shift_power": [
+        "0",
+        "2"
+      ],
+      "scaled_bernstein": [
+        "0",
+        "2"
+      ],
+      "scale": "2"
+    },
+    {
+      "p": 3,
+      "j": 1,
+      "shift_power": [
+        "15",
+        "6",
+        "6"
+      ],
+      "scaled_bernstein": [
+        "30",
+        "36",
+        "54"
+      ],
+      "scale": "18"
+    },
+    {
+      "p": 3,
+      "j": 2,
+      "shift_power": [
+        "15",
+        "12",
+        "0"
+      ],
+      "scaled_bernstein": [
+        "30",
+        "42",
+        "54"
+      ],
+      "scale": "18"
+    },
+    {
+      "p": 4,
+      "j": 1,
+      "shift_power": [
+        "504",
+        "360",
+        "72",
+        "24"
+      ],
+      "scaled_bernstein": [
+        "3024",
+        "3744",
+        "4608",
+        "5760"
+      ],
+      "scale": "384"
+    },
+    {
+      "p": 4,
+      "j": 2,
+      "shift_power": [
+        "588",
+        "300",
+        "84",
+        "-12"
+      ],
+      "scaled_bernstein": [
+        "3528",
+        "4128",
+        "4896",
+        "5760"
+      ],
+      "scale": "384"
+    },
+    {
+      "p": 4,
+      "j": 3,
+      "shift_power": [
+        "588",
+        "324",
+        "36",
+        "12"
+      ],
+      "scaled_bernstein": [
+        "3528",
+        "4176",
+        "4896",
+        "5760"
+      ],
+      "scale": "384"
+    }
+  ]
+}
