@@ -1,0 +1,53 @@
+{
+  "formal": {
+    "normal_order": 12912,
+    "word_values": 12912,
+    "cyclic": 12912,
+    "swaps": 40382,
+    "sorted_recurrence": 50,
+    "recovered_K": 50,
+    "two_defect_paths": 245,
+    "two_defect_rotations": 25,
+    "negative": 15
+  },
+  "actual_even": [
+    {
+      "n": 4,
+      "systems": 3,
+      "rows": 8,
+      "maxdim": 5,
+      "K_display": "1.09581227005739508",
+      "root_bracket": [
+        "4.968",
+        "4.969"
+      ]
+    },
+    {
+      "n": 6,
+      "systems": 6,
+      "rows": 40,
+      "maxdim": 16,
+      "K_display": "2.37619028710366065",
+      "root_bracket": [
+        "5.717",
+        "5.718"
+      ]
+    },
+    {
+      "n": 8,
+      "systems": 10,
+      "rows": 154,
+      "maxdim": 44,
+      "K_display": "3.99330174530449015",
+      "root_bracket": [
+        "6.836",
+        "6.837"
+      ]
+    }
+  ],
+  "scope": "same-agent local exact; no native/external replay",
+  "sha256": {
+    "check": "9b0e369b538b27556f399abe105094ef3c2c337f43c6247a61554fee59dfcd7c",
+    "even": "fc43a7ace1b52072435f336d4da31973aa96556f8453b7c572337aa62ebbecee"
+  }
+}
