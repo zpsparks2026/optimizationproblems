@@ -1,0 +1,13 @@
+{
+  "PROOF.md": "69dba73572072faa027d5138f12caa7544c6459e",
+  "lambda-refinement-20261219/PROOF.md": "a2396471af5f0b800ac6512b1e67dffd633ca463",
+  "lambda-refinement-20261219/BERNSTEIN.md": "e8b68a9cfd6ffdd15c5057c4802b0d8aaa21a54e",
+  "uniform-slack-20261219/PROOF.md": "89e3d9cae67d38a276f41641a34ceaf211e6dba0",
+  "uniform-slack-20261219/check.py": "53531df63bb2f4148feb86719e57c0a2baee3bb0",
+  "uniform-slack-20261219/RESULT.json": "b79bae4beb0449b06527cba027dde08da8a03b0e",
+  "bitmodel-compiler/PROOF.md": "b4484699fd4bfdad1901897ae558659e8ff64a05",
+  "gls-contract/PROOF.md": "2b9fd1fb2cf1d8b4bb4b31e964621b38f97a94c8",
+  "current-review-20261220/angular/PROOF.md": "58aa28ae7da682ea3f7801b2b62c55f08d395bc9",
+  "current-review-20261220/angular/verify.cjs": "55d33a81a3cab928b964cd7004f1cda53e4d77cc",
+  "current-review-20261220/angular/RESULT.json": "a421664c90a3e582cfa48b3c439b50523d18c1c9"
+}
