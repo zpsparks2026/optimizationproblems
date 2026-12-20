@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "budgetChecks": 5010,
+  "framePoints": 213,
+  "frameChecks": 136746,
+  "selectionChecks": 2601,
+  "negativeControls": 2,
+  "loss": "211/10000000000",
+  "remainingNormalizedEnergySlack": "4789/10000000000",
+  "conservativeSlack": "47/100000000",
+  "scope": "author-side exact rational diagnostics; not a full quadrature implementation, independent review, Lean or native validation"
+}
