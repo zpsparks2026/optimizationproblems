@@ -1,0 +1,18 @@
+{
+  "primary": {
+    "cap": "667/2000",
+    "intervals": 500,
+    "bernstein_coefficients": 2500,
+    "minimum_coefficient": "11348882669/7500000000000",
+    "minimum_decimal": 0.0015131843558666667,
+    "spectral_tail_excluded": "1/100000000",
+    "transfer_cap": "62525502601/187500000000",
+    "negative_control_margin": "-147466831/29296875000"
+  },
+  "independent": {
+    "nodes": 87,
+    "leaves": 46,
+    "minimum_margin": "4062994973887/23040000000000000",
+    "max_depth": 9
+  }
+}
