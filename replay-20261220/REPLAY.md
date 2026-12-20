@@ -1,0 +1,18 @@
+# Supplementary replay of proposed C4 > 2.2304324 (20 December 2026)
+Zach Sparks, falsIF.ai; GPT-6.2 automated research and separately implemented checks under owner's direction. **Same research actor, not independent third-party confirmation.** The owner has authorized publication but has not yet personally reviewed this new replay. No full Lean proof, native falsIF.ai certification or Governor release.
+
+Original proof: [immutable package](https://github.com/zpsparks2026/optimizationproblems/tree/f6680074b0938a4e4277363f0073d8ab125160e1). The proposed strict rational bound is unchanged, 5576081/2500000.
+
+- Authenticated both upstream input contents directly through GitHub; SHA-256 matches the original proof's pins. Compact extraction SHA-256 c15f1a40ec55469bc6a6cd5b1d83f5ed02ba1a6cc88cc3c6d8fa115b13a29500. Source data are not redistributed.
+- Independently implemented lexicographically canonical C++ table state enumeration through 12 tagged conditions (102056 states at depth 12). All 1456 entries of the seven-row cache (including constant row) agree exactly. Negative control relocating depth-3 zero-minimum mass changes the first-moment floor from 275082372453975437 to 411241473704646195.
+- Full original packet computation rerun using that independently checked cache: 155346 retained histograms, 151681 improved by sixth-moment calculation, result byte-identical to the posted packet2tag_result.json. SHA-256 6c3f8ecee5a30e3e51698e4cb3efef7729d68b98ccf2489b5b180c381f110348. Exact G = 6389890582256500735739023979702211386752761457/3802951800684688204490109616128000000000000000000.
+- Separately implemented fixed-point (10^-30) directed integer rate checker gives exact rational margin:
+34990076461605132797071684834119638958029027585150796138120325454776965047778623199955937/21886018826469025044383932556849809957073525796398274969600000000000000000000000000000000000
+= 1.5987410382416384e-6 (rounded display).
+At 2.2304326 the lower estimate is negative (-1.622349173705529e-6), so this certificate does not establish that higher endpoint.
+- The 55-mask and special alphabet checks were separately repeated against the authenticated source data. No contradiction found in reviewed modular transfer steps, which explicitly rely on Lu v2; independent mathematical review of those dependencies and their modified use is still needed.
+
+## Replay
+Run the root packet2tag.py in a clean directory. It produces discount_cache.json and packet6_result.json; copy the former to old_discount_cache.json. Compile independent_tag.cpp with C++17 and Boost multiprecision headers, then run it to produce independent_tag_bins.txt, and run independent_tag_compare.py in the directory containing the cache and bins. Obtain tables.json and c4a_v3_cert.json by the exact pinned links in the original PROOF.md, run extract_compact.py tables.json c4a_v3_cert.json compact.json, then independent_rate.py compact.json packet6_result.json. Python 3; do not use -O. The source files were authenticated through GitHub, and their compact extraction reconstructed locally and checked against the hash. Direct raw-file network access from the local runtime was blocked, so the helper was not locally exercised on the raw files. The exact calculation on the authenticated compact extraction was executed.
+
+No catalogue acceptance or asterisk removal claimed. The upstream compare shows only the three required Markdown changes; PR creation returned HTTP 403 Resource not accessible by integration on December 20, 2026. Prepared proposal remains at https://github.com/teorth/optimizationproblems/compare/main...zpsparks2026:optimizationproblems:cap-set-2-2304324-20261220?expand=1 .
