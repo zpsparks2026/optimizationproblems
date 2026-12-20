@@ -30,7 +30,8 @@ function directDual(inputs){
     records[typ][id]={K:Number(h[1]),pts,dir:typ==="min"?[nums(h[2])[0],nums(h[3])[0]]:null};samples+=pts.length;
    }
  }
- assert(records.cap.length===10&&records.cap.every(Boolean)&&records.min.length===223&&records.min.every(Boolean),"witness counts");
+ const dense=(a,n)=>a.length===n&&Array.from({length:n},(_,i)=>Object.hasOwn(a,i)&&Boolean(a[i])).every(Boolean);
+ assert(dense(records.cap,10)&&dense(records.min,223),"witness counts");
  function modes(rec){
    let {K,pts,dir}=rec;assert(K>=4&&K<=112,"degree");
    const M=Array.from({length:K+1},()=>[0n,0n,0n]),W=[];

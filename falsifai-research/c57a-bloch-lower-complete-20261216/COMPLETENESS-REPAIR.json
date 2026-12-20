@@ -1,0 +1,49 @@
+{
+  "schema": "bloch-witness-completeness-repair.v1",
+  "date": "2026-12-20",
+  "parent": "ed457e91e9e3f02ad752d218a728324f9d6cf424",
+  "originalVerifierBlob": "a77d5aec50bbc07b1e34ad5934227be41479506a",
+  "originalResultBlob": "c599a3b2c4a99303b31409ea22ffc2fce92a53b9",
+  "sourceCommit": "7a8ab628ac24e9163af2b1da3bd5ecbca03a5081",
+  "sourceBlobs": {
+    "Tables": "0a1a6beb702d375d3b987c96594667bad1dd73ac",
+    "Shards/CapShard_0001": "6b322c4fd9c7e72167a542f1582a772ba78f1aae",
+    "Shards/MinShard_0001": "5ac286a9a9a380e2db692984bfbfd0c13f205899",
+    "Shards/MinShard_0002": "408ade7078462a52f125d94fd9b57b526a8da08f",
+    "Shards/MinShard_0003": "10c2e9750a191c29c00e91898c33330b0aa210e0",
+    "Shards/MinShard_0004": "42d0aebd9b6a9b1a89eb2789e5d05af422aaccac",
+    "Shards/MinShard_0005": "ca00c637e9e1f4c8dcb350bce0fb3a8f7a968886",
+    "Shards/MinShard_0006": "9b5af5a16e5f4d45a241ea026bda6d3cd6f1d97c",
+    "Shards/MinShard_0007": "838788ff96ec3b2a842d79de49202bea4c86c902",
+    "Shards/MinShard_0008": "f4cd574920a39df6be1ea8fa4475fb8b645d64d4"
+  },
+  "cleanReplay": {
+    "exactJsonMatch": true,
+    "capCount": 10,
+    "minorantCount": 223,
+    "samples": 11140,
+    "elapsedMs": 2120,
+    "originalControls": {
+      "zeroCapRhs": true,
+      "inflatedMinorant": true,
+      "outOfDisk": true
+    }
+  },
+  "newControls": [
+    {
+      "typ": "cap",
+      "id": 5,
+      "legacyPassedCountGate": true,
+      "patchedRejected": true,
+      "error": "Error: witness counts"
+    },
+    {
+      "typ": "min",
+      "id": 145,
+      "legacyPassedCountGate": true,
+      "patchedRejected": true,
+      "error": "Error: witness counts"
+    }
+  ],
+  "scope": "Author-side BigInt dual replay in JavaScript; not native falsIF.ai, independent human or kernel verification. No source data redistributed. Geometry and mathematical transfer unchanged; no new bound."
+}

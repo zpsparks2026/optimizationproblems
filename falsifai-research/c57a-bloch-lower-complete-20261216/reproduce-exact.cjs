@@ -12,7 +12,19 @@ const norm=v=>JSON.parse(JSON.stringify(v,(_,x)=>typeof x==='bigint'?x.toString(
   inputs[k]={content:b.toString('utf8'),sha:s};
  }
  const pick=p=>Object.fromEntries(Object.keys(p).map(k=>[k,inputs[k]]));
- const rd=norm(require('./direct-dual.cjs')(pick(d.sourceBlobs)));
+ function missingWitness(inputs,typ,id){
+ const prefix='def '+typ+'Pts_'+id+' : List (List DualSample) :=';
+ const hits=Object.keys(inputs).filter(k=>inputs[k].content.includes(prefix));
+ if(hits.length!==1)throw Error('missing or ambiguous control source '+typ+id);
+ const k=hits[0], s=inputs[k].content, start=s.indexOf(prefix), header=s.indexOf('theorem '+typ+'Valid_'+id+' : ',start);
+ if(header<0)throw Error('missing theorem header');
+ const end=s.indexOf('\n',header);
+ if(end<0)throw Error('missing theorem header newline');
+ return {...inputs,[k]:{...inputs[k],content:s.slice(0,start)+s.slice(end+1)}};
+}
+ const dual=require('./direct-dual.cjs'), dualInputs=pick(d.sourceBlobs);
+ for(const [typ,id] of [['cap',5],['min',145]]) assert.throws(()=>dual(missingWitness(dualInputs,typ,id)),/witness counts/);
+ const rd=norm(dual(dualInputs));
  const rg=norm(require('./exact-geometry.cjs')(pick(g.sourceBlobs)));
  const rr=norm(require('./rational-cover.cjs')(Object.fromEntries(Object.keys(g.sourceBlobs).map(k=>[k,inputs[k].content]))));
  assert.deepEqual(rd,d); assert.deepEqual(rg,g);
