@@ -1,0 +1,51 @@
+{
+  "layers": [
+    67,
+    244
+  ],
+  "weights_at_2pow16": [
+    51479,
+    43958
+  ],
+  "cycles": [
+    {
+      "arcs": 184,
+      "cycles": 67
+    },
+    {
+      "arcs": 877,
+      "cycles": 244
+    }
+  ],
+  "cross": 16348,
+  "nested": 129,
+  "patterns": 219,
+  "accepted": 165,
+  "rejected": 54,
+  "categories": {
+    "equal-empty": 9,
+    "mixed-low-hole": 126,
+    "mixed-reciprocal": 18,
+    "equal-positive-cycle": 12
+  },
+  "maxTotal": 3,
+  "product_lower": "28878807/100000000",
+  "guard_bound_numerator": "2756106703659",
+  "guard_bound_denominator": "26214400000000",
+  "controls": [
+    [
+      "wrong exponent",
+      "exponent"
+    ],
+    [
+      "duplicate lower endpoint",
+      "endpoint injection"
+    ],
+    [
+      "guard weight",
+      "size"
+    ]
+  ],
+  "source_blob": "d8ab188b7e425dcc09719b8be9857bd4403b2031",
+  "execution": "V8 exact integer/BigInt on pinned connector source; raw standalone Node wrapper unexecuted"
+}
