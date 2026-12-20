@@ -1,0 +1,16 @@
+{
+  "source_blob": "047483ec8440c8ce7e9f420874a43bdddf065df3",
+  "source_bytes": 4100,
+  "old_param_sha256": "08eb4e1ee5c43ee80f2a35ed0a9e537fd248531a0f4edd52ce721524739ce8f8",
+  "reduced_param_sha256": "6e675b31d19c44fe606c7a8c29ce5aced20e71d106e461fea5dec804d184e8a4",
+  "param_bytes": 2488,
+  "changed_header_only": true,
+  "laurent_sha256_unchanged": "11805c7722feb6decaac3f10c530eda27ba0e3d76aefb54f025a2aff9f871907",
+  "laurent_bytes": 28540381,
+  "laurent_scope": "inherited exact source reconstruction; not regenerated",
+  "engine_blob": "b85b1f21fe63503ed88449bc7b738b61030f18b3",
+  "engine_scope": "reads N,F dynamically; pair and composition loops indexed by N,F; no proof of executed physical outputs",
+  "negative_control": "mutating old F changes pinned parameter SHA256",
+  "execution": "V8 exact rational serialization and SHA256; verified known abc digest and old source-linked parameter digest; fresh physical execution not performed",
+  "repair": "initial q parser used string default denominator for integer zero; corrected to 1n before execution"
+}

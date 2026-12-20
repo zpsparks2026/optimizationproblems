@@ -1,0 +1,6 @@
+import {readFileSync,writeFileSync} from "node:fs";import {createHash} from "node:crypto";import {bind,sha256} from "./bind.mjs";
+const [physical,laurent,out]=process.argv.slice(2);if(!physical||!laurent||!out)throw Error("usage: node bind_run.mjs original_physical.json laurent.txt rat_params.txt");
+const raw=readFileSync(physical);const blob=createHash("sha1").update(Buffer.from("blob "+raw.length+"\0")).update(raw).digest("hex");if(blob!=="047483ec8440c8ce7e9f420874a43bdddf065df3")throw Error("physical Git blob");
+const la=readFileSync(laurent);if(la.length!==28540381||createHash("sha256").update(la).digest("hex")!=="11805c7722feb6decaac3f10c530eda27ba0e3d76aefb54f025a2aff9f871907")throw Error("Laurent digest");
+const x=JSON.parse(raw),old=bind(x,1792),fresh=bind(x,1408);if(sha256(old)!=="08eb4e1ee5c43ee80f2a35ed0a9e537fd248531a0f4edd52ce721524739ce8f8"||sha256(fresh)!=="6e675b31d19c44fe606c7a8c29ce5aced20e71d106e461fea5dec804d184e8a4"||createHash("sha256").update(fresh).digest("hex")!=="6e675b31d19c44fe606c7a8c29ce5aced20e71d106e461fea5dec804d184e8a4")throw Error("parameter binding");
+writeFileSync(out,fresh,{flag:"wx"});console.log(JSON.stringify({physical_blob:blob,rat_params_sha256:sha256(fresh),laurent_sha256:createHash("sha256").update(la).digest("hex"),classification:"input correspondence only"},null,2));

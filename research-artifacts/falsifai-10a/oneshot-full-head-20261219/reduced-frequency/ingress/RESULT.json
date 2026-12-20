@@ -1,0 +1,202 @@
+{
+  "source_pins": {
+    "head": "f62b12697ba2222d12ac68cd8a851c26a9ce0166",
+    "prior": "d6099518ad9510bcb3e2b32505553afa887ad133"
+  },
+  "execution": "actual V8 BigInt gate on source-pinned reference; synthetic fresh inputs only; no physical replay",
+  "baseline": {
+    "classification": "C only; numerical implications conditional on independent physical head and global C4 proof; cap argument not authenticated",
+    "reference_width_ceil_e18": "101675028",
+    "fresh_F": null,
+    "fresh_error_e18": null,
+    "fresh_distance_ceil_e18": null,
+    "fresh_total_e_ceil_e18": null,
+    "supplied_cap": null,
+    "targets": {
+      "tight": {
+        "target": "177966647401/100000000000",
+        "old_cap_total_e_max_e18": "5096099",
+        "hybrid_cap_total_e_max_e18": "1312953074",
+        "old_cap_distance_max_1792_e18": "5095099",
+        "old_cap_distance_max_1408_e18": "-30923901",
+        "hybrid_cap_distance_max_1408_e18": "1276933074",
+        "C4_max_reference_width_plus_E1408": "826822",
+        "C4_max_fresh": null,
+        "passes_old_cap": null,
+        "passes_supplied_cap": null
+      },
+      "fallback": {
+        "target": "17796664744/10000000000",
+        "old_cap_total_e_max_e18": "198518862",
+        "hybrid_cap_total_e_max_e18": "1506375837",
+        "old_cap_distance_max_1792_e18": "198517862",
+        "old_cap_distance_max_1408_e18": "162498862",
+        "hybrid_cap_distance_max_1408_e18": "1470355837",
+        "C4_max_reference_width_plus_E1408": "827315",
+        "C4_max_fresh": null,
+        "passes_old_cap": null,
+        "passes_supplied_cap": null
+      }
+    }
+  },
+  "synthetic1792": {
+    "classification": "C only; numerical implications conditional on independent physical head and global C4 proof; cap argument not authenticated",
+    "reference_width_ceil_e18": "101675028",
+    "fresh_F": 1792,
+    "fresh_error_e18": "1000",
+    "fresh_distance_ceil_e18": "0",
+    "fresh_total_e_ceil_e18": "1000",
+    "supplied_cap": "847012311/1024",
+    "targets": {
+      "tight": {
+        "target": "177966647401/100000000000",
+        "old_cap_total_e_max_e18": "5096099",
+        "hybrid_cap_total_e_max_e18": "1312953074",
+        "old_cap_distance_max_1792_e18": "5095099",
+        "old_cap_distance_max_1408_e18": "-30923901",
+        "hybrid_cap_distance_max_1408_e18": "1276933074",
+        "C4_max_reference_width_plus_E1408": "826822",
+        "C4_max_fresh": "827173",
+        "passes_old_cap": true,
+        "passes_supplied_cap": true
+      },
+      "fallback": {
+        "target": "17796664744/10000000000",
+        "old_cap_total_e_max_e18": "198518862",
+        "hybrid_cap_total_e_max_e18": "1506375837",
+        "old_cap_distance_max_1792_e18": "198517862",
+        "old_cap_distance_max_1408_e18": "162498862",
+        "hybrid_cap_distance_max_1408_e18": "1470355837",
+        "C4_max_reference_width_plus_E1408": "827315",
+        "C4_max_fresh": "827666",
+        "passes_old_cap": true,
+        "passes_supplied_cap": true
+      }
+    }
+  },
+  "synthetic1408": {
+    "classification": "C only; numerical implications conditional on independent physical head and global C4 proof; cap argument not authenticated",
+    "reference_width_ceil_e18": "101675028",
+    "fresh_F": 1408,
+    "fresh_error_e18": "36020000",
+    "fresh_distance_ceil_e18": "0",
+    "fresh_total_e_ceil_e18": "36020000",
+    "supplied_cap": "847012311/1024",
+    "targets": {
+      "tight": {
+        "target": "177966647401/100000000000",
+        "old_cap_total_e_max_e18": "5096099",
+        "hybrid_cap_total_e_max_e18": "1312953074",
+        "old_cap_distance_max_1792_e18": "5095099",
+        "old_cap_distance_max_1408_e18": "-30923901",
+        "hybrid_cap_distance_max_1408_e18": "1276933074",
+        "C4_max_reference_width_plus_E1408": "826822",
+        "C4_max_fresh": "827081",
+        "passes_old_cap": false,
+        "passes_supplied_cap": false
+      },
+      "fallback": {
+        "target": "17796664744/10000000000",
+        "old_cap_total_e_max_e18": "198518862",
+        "hybrid_cap_total_e_max_e18": "1506375837",
+        "old_cap_distance_max_1792_e18": "198517862",
+        "old_cap_distance_max_1408_e18": "162498862",
+        "hybrid_cap_distance_max_1408_e18": "1470355837",
+        "C4_max_reference_width_plus_E1408": "827315",
+        "C4_max_fresh": "827574",
+        "passes_old_cap": true,
+        "passes_supplied_cap": true
+      }
+    }
+  },
+  "hybrid1408": {
+    "classification": "C only; numerical implications conditional on independent physical head and global C4 proof; cap argument not authenticated",
+    "reference_width_ceil_e18": "101675028",
+    "fresh_F": 1408,
+    "fresh_error_e18": "36020000",
+    "fresh_distance_ceil_e18": "0",
+    "fresh_total_e_ceil_e18": "36020000",
+    "supplied_cap": "823827/1",
+    "targets": {
+      "tight": {
+        "target": "177966647401/100000000000",
+        "old_cap_total_e_max_e18": "5096099",
+        "hybrid_cap_total_e_max_e18": "1312953074",
+        "old_cap_distance_max_1792_e18": "5095099",
+        "old_cap_distance_max_1408_e18": "-30923901",
+        "hybrid_cap_distance_max_1408_e18": "1276933074",
+        "C4_max_reference_width_plus_E1408": "826822",
+        "C4_max_fresh": "827081",
+        "passes_old_cap": false,
+        "passes_supplied_cap": true
+      },
+      "fallback": {
+        "target": "17796664744/10000000000",
+        "old_cap_total_e_max_e18": "198518862",
+        "hybrid_cap_total_e_max_e18": "1506375837",
+        "old_cap_distance_max_1792_e18": "198517862",
+        "old_cap_distance_max_1408_e18": "162498862",
+        "hybrid_cap_distance_max_1408_e18": "1470355837",
+        "C4_max_reference_width_plus_E1408": "827315",
+        "C4_max_fresh": "827574",
+        "passes_old_cap": true,
+        "passes_supplied_cap": true
+      }
+    }
+  },
+  "tests": [
+    "fallback 1408 distance budget",
+    "tight hybrid 1408 distance budget",
+    "same reference 1792 both pass old cap",
+    "same reference relabelled 1408 tight fails old cap fallback passes",
+    "same reference relabelled 1408 tight passes hypothetical hybrid",
+    "different textual equal tiny dyadics accepted exactly",
+    "fresh huge perturbation no false zero cap"
+  ],
+  "negatives": [
+    {
+      "name": "wrong reference F",
+      "error": "Error: profile"
+    },
+    {
+      "name": "wrong fresh F",
+      "error": "Error: profile"
+    },
+    {
+      "name": "string F",
+      "error": "Error: profile"
+    },
+    {
+      "name": "wrong N",
+      "error": "Error: profile"
+    },
+    {
+      "name": "parity tiny nonzero",
+      "error": "Error: parity"
+    },
+    {
+      "name": "reversed subgrid",
+      "error": "Error: reversed interval"
+    },
+    {
+      "name": "short rows",
+      "error": "Error: profile"
+    },
+    {
+      "name": "negative cap",
+      "error": "Error: cap rational"
+    },
+    {
+      "name": "zero denominator",
+      "error": "Error: cap rational"
+    },
+    {
+      "name": "float cap",
+      "error": "Error: cap rational"
+    },
+    {
+      "name": "prior mismatch",
+      "error": "Error: prior profile"
+    }
+  ]
+}
