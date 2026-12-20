@@ -1,0 +1,16 @@
+{
+  "positive_checks": 1072,
+  "negative_controls_rejected": 4,
+  "K_Qsqrt5": [
+    "-7797",
+    "-19167",
+    "136004"
+  ],
+  "moment2_Qsqrt5": [
+    "216812",
+    "101327",
+    "34001"
+  ],
+  "field_order": "[a,b,d] means (a+b*sqrt(5))/d",
+  "scope": "same-agent exact scalar/cylinder controls; no operator-kernel or native validation"
+}
