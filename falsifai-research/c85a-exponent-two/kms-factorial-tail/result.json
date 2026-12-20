@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-20",
+  "command": "python check.py",
+  "actual_output": "{'gibbs': 816, 'recurrence': 1632, 'envelope': 1632, 'paths': 5772, 'tail': 960, 'negative': 1028}",
+  "counts": {
+    "gibbs": 816,
+    "recurrence": 1632,
+    "envelope": 1632,
+    "paths": 5772,
+    "tail": 960,
+    "negative": 1028
+  },
+  "scope": "same-agent exact local arithmetic; not independent, Lean or native verification"
+}
