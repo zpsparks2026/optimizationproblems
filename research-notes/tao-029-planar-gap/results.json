@@ -1,0 +1,24 @@
+{
+  "primary": {
+    "gap_max_degrees": 48,
+    "grid_subdivisions_per_degree": 16,
+    "nodes": 18811,
+    "leaves": 9406,
+    "empty": 0,
+    "maximum_certified_leaf_upper": "1862483046480367929/12500000000000000000",
+    "deficit_upper": "149/1000",
+    "projection_cap": "3/10",
+    "minimum_scalar_penalty": "54675/150094",
+    "contradiction_margin": "10571/10721000",
+    "cos_48_lower": "334565303/500000000"
+  },
+  "independent": {
+    "nodes": 18745,
+    "closed": 9373,
+    "empty": 0,
+    "max_leaf_upper": "4656167962728787/31250000000000000",
+    "cap_cos_squared_lower": "8345653/10000000",
+    "negative_control_50deg_deficit_lower": "351886869868393/1953125000000000",
+    "example_outside_frozen_vector_ball": true
+  }
+}
