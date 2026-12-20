@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-20",
+  "scope": "Author-side OS replay of unchanged pinned public verifier; not external, Lean or native certification",
+  "proofCommit": "8845a7b9d16049a26fc3196b823b005023e67fdd",
+  "command": "/usr/bin/time -v node run.mjs source.json",
+  "node": "v22.16.0",
+  "exit": 0,
+  "wallSeconds": 21.17,
+  "peakRSSKiB": 59876,
+  "inputs": [
+    {
+      "path": "source.json",
+      "bytes": 67242,
+      "git": "67ec97602b6d7ab2c6a1a65f6b82af3ee1a47c1a",
+      "sha256": "b61b86a2b145fddbeb813c46ebedf6a82b4f403e3be7646de286940365eb577f"
+    },
+    {
+      "path": "run.mjs",
+      "git": "08cbb32fcaa1d1c9980b7f0440854c2906ccb773",
+      "sha256": "67850bab756bdd2835c0dc3caa2ec6e9cbd82e2c1fddcdc5dd5a691914b19b3f"
+    },
+    {
+      "path": "verify.mjs",
+      "git": "cc26270de4e46c6913112ed6d378d9af49df8735",
+      "sha256": "2b32d0a0b078328b752cdf4f005c77dbfcf9f31b8971985e4f79686c1c636359"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "replay.stdout.json",
+      "git": "9d80a365eb3dbdc6b1da25c30909bc5e1a33d8f0",
+      "sha256": "ce18a838d5786771ffda18432d5cc32a369cbac06c1e4b5b3669a12ff6930aab"
+    },
+    {
+      "path": "replay.time.txt",
+      "git": "7e38cdbc7eac0fa2dbe3c84553c0495091bfc199",
+      "sha256": "a3fedf6f9c11bde7f762a9dcc3e178fe9e317121c0a5e3230fc67749123557c4"
+    }
+  ],
+  "pinControl": {
+    "mutation": "append newline to source bytes",
+    "exit": 1,
+    "diagnostic": "Error: source Git blob mismatch",
+    "stderrSHA256": "bb7736b11798d822d6e2ccb0b9f28bebc65985bd2c45df8e7abd4a194d234020"
+  },
+  "transport": "Connector-fetched pinned source privately reconstructed via symmetric-difference delta varints (7951 bytes), byte-exact Git SHA1 and SHA256 matched; no inherited data republished."
+}

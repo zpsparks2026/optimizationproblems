@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "sourceBlob": "67ec97602b6d7ab2c6a1a65f6b82af3ee1a47c1a",
+  "delta": {
+    "src": 15,
+    "dst": 17,
+    "word": 10695
+  },
+  "states": 26,
+  "edges": 218,
+  "words": 8606,
+  "reachableSortedTriples": 980,
+  "edgeTripleVisits": 359183,
+  "exactQueries": 183692,
+  "pairProbes": 49290797,
+  "sameDestinationChecks": 2190,
+  "oldStrictUpperNumerator": "1571689854470080130",
+  "numerator": "1571689854470080843",
+  "denominator": "1000000000000000000",
+  "blockPower": 64,
+  "minRow": 17,
+  "D": "1741792704301170",
+  "h": "2685914918333789",
+  "walkLength": "171898554773362499",
+  "dimension": "2578478321600437487",
+  "strictRows": 26,
+  "controls": {
+    "raisedDigitRejected": true,
+    "missingWordRejected": true
+  },
+  "scope": "Author-side exact computational proof; not independent external verification, Lean, or native receipt",
+  "negativeControls": {
+    "duplicate": "Error: duplicate delta",
+    "outOfRange": "Error: delta shape",
+    "zeroWord": "Error: same destination violation"
+  },
+  "rawSourceBytes": 67242,
+  "rawSourceGitHash": "67ec97602b6d7ab2c6a1a65f6b82af3ee1a47c1a"
+}
