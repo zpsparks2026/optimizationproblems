@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-20",
+  "actor": "GPT-6.2 / author-side",
+  "scope": "Standalone local Linux x86_64 Node v22.16.0 CLI, no native falsIF.ai receipt or independent reviewer",
+  "publicProof": "3803d2637cb715b78271d37e4ff17cfa792f7830",
+  "inputColumns": [
+    "gitBlobSHA1",
+    "SHA256",
+    "bytes"
+  ],
+  "inputs": {
+    "automaton.txt": [
+      "7d3caca28a86bf673a0fb9f4abc5d0522870a11b",
+      "10a23b7880a8375a2c594ce02b30414b04b961a87f08a1a7e8985060490c257c",
+      64147
+    ],
+    "old-certificate.json": [
+      "5f70ab7cca2fa43c16c5cd8c715493889a3ea47e",
+      "2297d57c52af9a68a5464d1eae91652753796f10360a408c00ed9345fc4afaca",
+      809
+    ],
+    "CANDIDATE.json": [
+      "75d530d128164d6112ebc4a689dbfa24fc0aab8f",
+      "21843f905dc9a692d79c9e66343e3d9b1c4553e6bd31f47420e6464f8b610b8f",
+      7680
+    ],
+    "verify.cjs": [
+      "5cc2aad1cf8072f839f7e6d272ee53482b6189bf",
+      "f03ee271428984ef5646bd89fd15d8a38f0557a47e948b725e17e8632cb2f120",
+      7116
+    ]
+  },
+  "command": "/usr/bin/time -v -o time.log timeout 90s node --max-old-space-size=512 verify.cjs automaton.txt CANDIDATE.json old-certificate.json",
+  "exit": 0,
+  "wallSeconds": 4.72,
+  "maxRSSKiB": 154416,
+  "logSHA256": {
+    "replay.json": "63c9ed140b43f64778e2fc2231645a1aff3b21bbef433de949885f4d05c6b4c0",
+    "time.log": "c13692d33d06b536dc4e80956dc0a05d08e5232912b2fecf6370aa90bb268377",
+    "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "pinNegativeControls": [
+    {
+      "mutation": "append one space to automaton",
+      "exit": 1,
+      "stdoutBytes": 0,
+      "reason": "source pin mismatch"
+    },
+    {
+      "mutation": "append newline to old certificate",
+      "exit": 1,
+      "stdoutBytes": 0,
+      "reason": "source pin mismatch"
+    }
+  ],
+  "sourceTransport": "Connector fetched exact pinned upstream blobs; privately reconstructed original bytes locally via lossless transport, then SHA1 and SHA256 matched all four inputs. No inherited raw or encoded source committed.",
+  "nativeAdmission": false,
+  "kernelCertified": false,
+  "independentThirdParty": false
+}
