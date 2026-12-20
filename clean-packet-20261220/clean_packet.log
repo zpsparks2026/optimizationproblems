@@ -1,0 +1,54 @@
+tag 1 2
+tag 2 9
+tag 3 34
+tag 4 117
+tag 5 355
+tag 6 1002
+tag 7 2545
+tag 8 6009
+tag 9 13224
+tag 10 27476
+tag 11 54139
+tag 12 102056
+packet 40 202 202
+packet 50 3384 3384
+packet 60 12673 12673
+packet 70 29536 29536
+packet 80 53772 53772
+packet 90 82904 82904
+packet 100 113184 113184
+packet 110 138583 138042
+packet 120 153034 150163
+{
+  "histograms": 155346,
+  "improved_histograms": 151681,
+  "mass_num": "1267650248635346405091696989566",
+  "mass_den": "1267650600228229401496703205376",
+  "G5_num": "440884771309095709188234228355830105138228510654",
+  "G6_num": "440902450175698550765992654599452585685940540533",
+  "G_den": "262403674247243486109817563512832000000000000000000",
+  "delta_num": "17678866602841577758426243622480547712029879"
+}
+	Command being timed: "python -u packet2tag.py"
+	User time (seconds): 38.19
+	System time (seconds): 0.56
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 193880
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 55247
+	Voluntary context switches: 11
+	Involuntary context switches: 597
+	Swaps: 0
+	File system inputs: 1384
+	File system outputs: 864
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
