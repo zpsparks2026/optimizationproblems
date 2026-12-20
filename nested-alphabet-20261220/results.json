@@ -1,0 +1,104 @@
+{
+  "sourceBlob": "d8ab188b7e425dcc09719b8be9857bd4403b2031",
+  "ordinary": {
+    "points": 200,
+    "lines": 80,
+    "isolated": 64,
+    "fibres": [
+      64,
+      8,
+      64
+    ],
+    "signs": [
+      100,
+      100
+    ]
+  },
+  "marked": {
+    "points": 183,
+    "lines": 427,
+    "outer": [
+      83,
+      17,
+      83
+    ],
+    "inner": [
+      29,
+      1,
+      29
+    ],
+    "isolatedPerOuter": 24,
+    "fans": [
+      {
+        "points": 29,
+        "lines": 11,
+        "isolated": 6,
+        "endpoints": 22,
+        "centers": 1
+      },
+      {
+        "points": 29,
+        "lines": 11,
+        "isolated": 6,
+        "endpoints": 22,
+        "centers": 1
+      },
+      {
+        "points": 29,
+        "lines": 11,
+        "isolated": 6,
+        "endpoints": 22,
+        "centers": 1
+      },
+      {
+        "points": 29,
+        "lines": 11,
+        "isolated": 6,
+        "endpoints": 22,
+        "centers": 1
+      }
+    ],
+    "middle": {
+      "fibres": [
+        9,
+        4,
+        4
+      ],
+      "lines": 16,
+      "innerLines": 4,
+      "inactiveEndpoints": 4,
+      "activeEndpoints": 4,
+      "activeCenter": 1
+    }
+  },
+  "formula": {
+    "ordinary": "64+B182(128,8)",
+    "fanPair": "12+B250(44,2)",
+    "markedOuterSum": "48+2*B639(c,1)",
+    "markedMiddle": "8*beta+B107(4+4*beta,beta)",
+    "marked": "B141(n,markedMiddle)"
+  },
+  "negativeControls": [
+    {
+      "name": "ordinary duplicate",
+      "rejected": "Error: alphabet sizes/sign domain"
+    },
+    {
+      "name": "ordinary sign flip preserving cardinality",
+      "rejected": "Error: ordinary sign constancy"
+    },
+    {
+      "name": "ordinary colour",
+      "rejected": "Error: ordinary counts"
+    },
+    {
+      "name": "marked outer colour",
+      "rejected": "Error: marked outer zero sum"
+    },
+    {
+      "name": "marked inner colour",
+      "rejected": "Error: marked inner zero sum"
+    }
+  ],
+  "environment": "V8 same-actor execution of check and negatives on authenticated GitHub connector response; raw Node wrapper staged only"
+}
