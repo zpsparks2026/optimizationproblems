@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-20",
+  "theorem": {
+    "pairCap": "317/625",
+    "poleCap": "31/50",
+    "minimumDisjointPairsExcluded": 10,
+    "defect": "1/245000",
+    "h": "1/700",
+    "scope": "remaining four singles unrestricted; not unrestricted pole configurations or density"
+  },
+  "binary": {
+    "nodes": 58599,
+    "leaves": 29300,
+    "counts": {
+      "negative_B": 140,
+      "adjacent": 8233,
+      "good_selection": 29,
+      "bad_pole": 178,
+      "harmonic": 20720
+    },
+    "minimumSquaredGap": 1.387836768514886e-9,
+    "exactMinimumSquaredGap": "157225891368781084291179589603688109399782484629852960628672250800558866079289981711346569283862691833724785442152035717266891807255959694296879848966353486931288097491617763456644551/113288460815912348530753837011020164924273387352178762202569011634658314593239040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "open": 0
+  },
+  "octree": {
+    "nodes": 79001,
+    "leaves": 69126,
+    "depth": 16,
+    "counts": {
+      "energy": 396,
+      "triangle": 23809,
+      "selection": 110,
+      "pole": 450,
+      "strict": 44361,
+      "outside": 0
+    },
+    "minDirectedRootGap": 8.390385693130718e-9,
+    "exactMinimumGap": "34759465361888677342482259299831722718348720690468311631573924596218264582375811/4142773244661035913407712206331784527833778160545274529736305165335527424000000000000000",
+    "open": 0
+  },
+  "additionalPrimaryRuns": [
+    {
+      "h": "1/1000",
+      "nodes": 4409,
+      "leaves": 2205
+    },
+    {
+      "h": "1/800",
+      "nodes": 8251,
+      "leaves": 4126
+    },
+    {
+      "h": "1/750",
+      "nodes": 12109,
+      "leaves": 6055
+    }
+  ],
+  "inflatedControl": {
+    "h": "1/600",
+    "passed": false,
+    "reason": "depth",
+    "nodes": 24102,
+    "gap": -8.107897447941235e-9,
+    "notCounterexample": true
+  },
+  "sources": {
+    "primary": {
+      "blob": "602d46b657901a27c89db3ac87261dbe3e227a4f",
+      "sha256": "c2530f7bd7a5ea725768673135781127217e29c0195a15bdcbb5ce9970c2ac13",
+      "stdoutSha256": "80ee7482d06b4479230a4a3a1ec63828ff3e6fca9c9efdc2f68499e5296f114f"
+    },
+    "independent": {
+      "blob": "00dd2ae3ccdf29d731ee2e80cc4f1ae6b59b8681",
+      "sha256": "f59a0d58dc74c289f99d5987820b8f94f2fef6bc7c4d449d6761011592cb400a",
+      "stdoutSha256": "40f3ee59c8987a7f054a96270e0f1e5cd01bb3049745fb1a0de86618e3ad2886"
+    }
+  },
+  "native": {
+    "admitted": false,
+    "executed": false,
+    "governorRelease": false
+  },
+  "limitations": "Two exact local implementations, shared mathematical enclosure; no independently verified full density theorem. No external source data included."
+}
