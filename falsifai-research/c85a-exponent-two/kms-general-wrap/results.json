@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-20",
+  "scope": "same-agent local exact algebraic computation; no native or independent replay",
+  "runs": [
+    {
+      "n": 3,
+      "systems": 1,
+      "rows": 1,
+      "maxdim": 1,
+      "K": "-0.37245753746021050198",
+      "moment": "13.040382928623310802",
+      "root_bracket": [
+        "3.611",
+        "3.612"
+      ]
+    },
+    {
+      "n": 5,
+      "systems": 3,
+      "rows": 10,
+      "maxdim": 5,
+      "K": "-0.29718536324495019838",
+      "moment": "-66.824929505443950210",
+      "root_bracket": [
+        "4.058",
+        "4.059"
+      ]
+    },
+    {
+      "n": 7,
+      "systems": 6,
+      "rows": 43,
+      "maxdim": 16,
+      "K": "-0.30675868654149021993",
+      "moment": "578.04715377956256130",
+      "root_bracket": [
+        "4.903",
+        "4.904"
+      ]
+    },
+    {
+      "n": 9,
+      "systems": 10,
+      "rows": 158,
+      "maxdim": 44,
+      "K": "-0.36653806490094840314",
+      "moment": "-5967.9707383905626507",
+      "root_bracket": [
+        "5.690",
+        "5.691"
+      ]
+    }
+  ],
+  "checker_local_sha256": "1b2f5d6fb2bdc8ff4ecb648e8e7f37df87d170063894542863a79949c9d93039",
+  "stdout_local_sha256": "4fc0b2e83e935705bb8af34bd318628c57ccb5cb22ba4260201df3108149b216",
+  "universal_exponent_improvement": false,
+  "native_executed": false,
+  "governor_release": false
+}
