@@ -1,0 +1,10 @@
+{
+  "stable": 143,
+  "unstable": 216,
+  "boundary": 1,
+  "word": 14760,
+  "identity": 143,
+  "spacing": 297,
+  "negative": 218,
+  "scope": "same-agent finite integer checks; no actual C030 return bound or native validation"
+}
