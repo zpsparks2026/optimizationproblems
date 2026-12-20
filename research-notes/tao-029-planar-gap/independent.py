@@ -29,7 +29,7 @@ def squares(j):
     return down(S*a*a),up(S*b*b)
 C=[squares(j) for j in range(2*D+1)]
 def sqrange(l,u):
-    a=min(C[l][0],C[u][0]);b=max(C[l][1],C[u][1])
+    a=min(C[l][0],C[u][0]);b=max(C[l][1],C[u][1]);
     if l<=90*M<=u:a=0
     return a,b
 # For y=cos(theta)^2, 4*S^2 f = 4*y_int^2-S*y_int.
