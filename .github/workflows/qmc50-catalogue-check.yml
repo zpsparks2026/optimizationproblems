@@ -1,0 +1,46 @@
+name: QMC 50 current catalogue author-side checker
+on:
+  push:
+    branches:
+      - 'evidence/qmc50-catalogue-check-20261219-1956'
+    paths:
+      - '.github/workflows/qmc50-catalogue-check.yml'
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - name: Check exact pinned baseline and draft
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -V
+          git init upstream
+          git -C upstream fetch --depth=1 https://github.com/teorth/optimizationproblems.git 4d32733ba08a705586ffdb36f1e308fc08c9a052
+          git -C upstream checkout --detach FETCH_HEAD
+          git init draft
+          git -C draft fetch --depth=1 https://github.com/zpsparks2026/optimizationproblems.git 3bb6cfc90df9ce81fa49fb122f75ef8ce4356fb8
+          git -C draft checkout --detach FETCH_HEAD
+          test "$(git -C upstream rev-parse HEAD)" = 4d32733ba08a705586ffdb36f1e308fc08c9a052
+          test "$(git -C draft rev-parse HEAD)" = 3bb6cfc90df9ce81fa49fb122f75ef8ce4356fb8
+          for dir in upstream draft; do
+            test "$(git -C "$dir" hash-object scripts/check_pages.py)" = c76da03cec0dad337d77c1288b5516ea6123f5b5
+            test "$(git -C "$dir" hash-object scripts/bounds.py)" = a8a5f93134e1ea6c8625358a112f1b462567a168
+          done
+          test "$(git -C draft hash-object constants/50a.md)" = e5026588c86ccbee91dcd7cc258fc5bc06b3aa89
+          test "$(git -C draft hash-object README.md)" = 93a915ee436dc424a321d250bde57fbfd6d2c567
+          test "$(git -C draft hash-object progress.md)" = 0d6a05f8a02ef31289034a5c210d99dbdc6c0d68
+          set +e
+          (cd upstream && python3 scripts/check_pages.py) > baseline.txt 2>&1
+          a=$?
+          (cd draft && python3 scripts/check_pages.py) > draft.txt 2>&1
+          b=$?
+          set -e
+          echo "BASELINE_STATUS=$a"
+          cat baseline.txt
+          echo "DRAFT_STATUS=$b"
+          cat draft.txt
+          echo "DIAGNOSTIC_DIFF"
+          diff -u baseline.txt draft.txt || true
+          test "$a" = 0 && test "$b" = 0
