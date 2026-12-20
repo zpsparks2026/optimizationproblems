@@ -1,0 +1,24 @@
+# A cited-scalar corollary for the one-shot Grothendieck bound (conditional)
+
+2026-12-20 UTC. Zach Sparks, falsIF.ai; GPT-6.2 derivation and exact arithmetic. Category C, not an established record, native verification or catalogue submission.
+
+## Proposition
+Let D be the identical Du physical kernel, scaled by pi/2. Assume the published intermediate lemma W(D) >= 0.882635040047688 from Nakul Tiruviluamala's [v2 certificate](https://github.com/theslyprofessor/opt-certs-2026-12/blob/059163751e408b5b9ebebb0ce750ddda023480d0/C_10a_v2/cert_c10a_v2.json), and valid degree-1603 Du CPU approximate head intervals with total physical head error E <= 2e-15, as in [Du's pinned proof](https://github.com/math-optimization-problems/c10a-real-grothendieck-constant/tree/ed68015ea7e61bdfcbac35adeb7af9b971d92245). The latter must be genuine enclosures, not just overlapping archive values. No new degree-2403 coefficients or derivative contraction are used in the *corollary*, although the published scalar lemma itself depends on Wright's archived high-degree computation and Du's derivative proof.
+
+For p=774264019/10^15, use the odd a(x) of the prior one-shot note: for x>=0, x/(423/1000) until 423/1000, 1 until 163/50, 1/4 until 38223/10000, then 1. Let L=(pi/2) E[a(X)a(Y)] and R=(1-p)D+pL. All odd L_k are nonnegative by Hermite expansion, and the one-shot independent randomized signs are a valid rounding scheme. Write W(F)=F_1-sum_{odd k>=3}|F_k|. The exact scalar identity
+```
+W(R)=(1-p)W(D)+p(2L_1-L(1))+2 sum_{odd k>=3} min((1-p)max(0,-D_k),p L_k)
+```
+follows from |u+v|=|u|+v-2 min(max(0,-u),v) for v>=0. All sums converge absolutely by the Hermite norm and ||P||_1=1.
+
+For each retained odd k<=J, let b_k be the upper endpoint of the stored approximation to D_k and l_k a lower bound on L_k. The function g_k(x)=min((1-p)max(0,-x),p L_k) is nonincreasing and (1-p)-Lipschitz, so its physical sum over k<=J is at least max(0,M-(1-p)E), where M=sum min((1-p)max(0,-b_k),p l_k). This charges the aggregate physical head error exactly once to M rather than once per degree; W(D) is already bounded independently by the cited scalar lemma. All omitted cancellation contributions are nonnegative.
+
+For standard Gaussian phi and I(x)=int_0^x phi(t)dt, set a=423/1000,b=163/50,c=38223/10000,d=-3/4. Integration by parts gives the first half-moment I(a)/a+d(phi(b)-phi(c)), and for odd k>=3 gives -phi(a)He_{k-2}(a)/a+d(phi(b)He_{k-1}(b)-phi(c)He_{k-1}(c)). Multiply the squares by 2pi/k! to obtain L_k. Also L(1)=(pi/2)[2(I(a)-a phi(a))/a^2+1-2I(a)+2((d+1)^2-1)(I(c)-I(b))]. These follow by partitioning the Gaussian integral at the three breakpoints and using (phi He_j)'=-phi He_{j+1}. The checker uses exact integer Hermite recurrences, integer sqrt, Machin pi and alternating Gaussian series with the remainder enclosed, at outward 10^-60 scale. The universal Krivine tensor/sign argument gives K_G^R <= pi/(2W(R)) for W(R)>0.
+
+## Results, December 20
+J=221 suffices for conditional K_G^R < 1.7796664744, and J=1603 for conditional K_G^R < 1.77966647401. The lower W values are 0.882635229363725288... and 0.882635229556868128..., respectively. The margins over pi/(2 target) are >1.5778e-11 and >1.5498e-11. J=1603 also gives >2.0892e-10 margin for the fallback. J=801 fails the stronger endpoint; no new digits. Both beat the current catalogue 1.7796664745* and the prior source's tighter printed 1.7796664744144. This is a source-dependent implication, not independent verification of the published W(D) premise.
+
+## Reproduce
+Download the exact [Du CPU head](https://github.com/math-optimization-problems/c10a-real-grothendieck-constant/blob/ed68015ea7e61bdfcbac35adeb7af9b971d92245/upper-bound-exact/certificate/c10a_v2_eng1_p181.json) (Git blob cc3c48376b87887d3dc40b27882af8cf54092ef0) and the Tiruviluamala certificate linked above (blob 7ed71eb7260d1078ae3bc61f5ef99ede96d83aa3). Run `node cited.mjs DU_CPU.json TIR_CERT.json`. The CLI checks the published SHA256s; the arithmetic core ran on the actual pinned GitHub file contents, not the standalone OS wrapper. RESULT.json contains exact integer bounds; no source data are redistributed. The reported source hashes are Git blobs; the CLI's SHA256 file check has not been OS-executed.
+
+Credit G. Du, Devin Wright, Nakul Tiruviluamala, Alex Gu, Bo Peng, Junyu Ren and the Krivine/BMMN lineage. New contribution is the cited scalar + aggregate-Lipschitz low-head corollary, not the underlying physical kernel, high-head witness, stopping-rule method or previously published scalar. The historical execution profile, validity of the cited high-head scalar and low-head enclosures, and human contributor review remain outstanding under the campaign standard. The full proof is not independently native/kernel certified, no Governor release, no A submission, no NSF record count.
