@@ -1,0 +1,95 @@
+{
+  "source_blob": "f881d630ad310183033aebe5ee2f80457a622568",
+  "head_blob": "f62b12697ba2222d12ac68cd8a851c26a9ce0166",
+  "reference": {
+    "schema": "direct-mixture-ingress-v1",
+    "F": 1792,
+    "cap": [
+      "847012311",
+      "1024"
+    ],
+    "scale": "1000000000000000000000000000000000000000000000000000000000000",
+    "exact": {
+      "directB": "882635554093752310758096196454224573015529784336320110781063",
+      "directWR": "882635229564057783160661087204568424952455965790799206087805",
+      "E": "1000000000000000000000000000000000000000000000",
+      "tau": "324529944799457555649424713187796544524199838524102992",
+      "tailSlope": "392342188134553025386913067317038868391112009054",
+      "stopTail": "32075673666277862331723694992984526974200050078548024329"
+    },
+    "targets": [
+      {
+        "target": "1.77966647401",
+        "strict": true,
+        "maximumTotalHeadErrorE18": "22688979",
+        "maximumAdditionalErrorE18": "22687979",
+        "integerCapAtCurrentError": "827218"
+      },
+      {
+        "target": "1.7796664744",
+        "strict": true,
+        "maximumTotalHeadErrorE18": "216111742",
+        "maximumAdditionalErrorE18": "216110742",
+        "integerCapAtCurrentError": "827711"
+      }
+    ]
+  },
+  "reduced_synthetic": {
+    "schema": "direct-mixture-ingress-v1",
+    "F": 1408,
+    "cap": [
+      "847012311",
+      "1024"
+    ],
+    "scale": "1000000000000000000000000000000000000000000000000000000000000",
+    "exact": {
+      "directB": "882635554093752310758096196454224573015529784336320110781063",
+      "directWR": "882635229528038811048876787565568424952455965790799206087805",
+      "E": "36020000000000000000000000000000000000000000000000",
+      "tau": "324529944799457555649424713187796544524199838524102992",
+      "tailSlope": "392342188134553025386913067317038868391112009054",
+      "stopTail": "32075673666277862331723694992984526974200050078548024329"
+    },
+    "targets": [
+      {
+        "target": "1.77966647401",
+        "strict": false,
+        "maximumTotalHeadErrorE18": "22688979",
+        "maximumAdditionalErrorE18": "-13331021",
+        "integerCapAtCurrentError": "827126"
+      },
+      {
+        "target": "1.7796664744",
+        "strict": true,
+        "maximumTotalHeadErrorE18": "216111742",
+        "maximumAdditionalErrorE18": "180091742",
+        "integerCapAtCurrentError": "827619"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "name": "reversed exact interval below fixed grid",
+      "rejected": true,
+      "error": "Error: reversed head"
+    },
+    {
+      "name": "nonzero parity below fixed grid",
+      "rejected": true,
+      "error": "Error: parity"
+    },
+    {
+      "name": "wrong F",
+      "rejected": true,
+      "error": "Error: head profile"
+    },
+    {
+      "name": "nonpositive cap",
+      "rejected": true,
+      "error": "Error: cap domain"
+    }
+  ],
+  "lowered_first_reject": true,
+  "inflated_cap_reject": true,
+  "limitations": "Reference and modified profiles are synthetic ingress checks, not physical proof; Git blob pins checked via connector, not independent SHA256 recomputation here. Original source core adapted and executed in V8. No native receipt."
+}
