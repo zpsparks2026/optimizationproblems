@@ -1,0 +1,39 @@
+{
+  "weights": 10880,
+  "cyclic": 61464,
+  "corner": 136,
+  "negativeSign": 56008,
+  "finite": 11,
+  "examples": [
+    {
+      "n": 128,
+      "x": "2272/25",
+      "excludedByNewUpper": false,
+      "oldTailAtLeastOne": true
+    },
+    {
+      "n": 256,
+      "x": "4544/25",
+      "excludedByNewUpper": false,
+      "oldTailAtLeastOne": true
+    },
+    {
+      "n": 512,
+      "x": "9088/25",
+      "excludedByNewUpper": true,
+      "oldTailAtLeastOne": true
+    },
+    {
+      "n": 1024,
+      "x": "18176/25",
+      "excludedByNewUpper": true,
+      "oldTailAtLeastOne": true
+    },
+    {
+      "n": 2048,
+      "x": "36352/25",
+      "excludedByNewUpper": true,
+      "oldTailAtLeastOne": true
+    }
+  ]
+}
