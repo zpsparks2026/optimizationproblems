@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-20",
+  "classification": "same-agent exact Q(sqrt5) arithmetic, not native or independent",
+  "checker_git_blob": "59f78d70cc4190335b2bc624d68d75c5e3751a00",
+  "checker_sha256": "128e7046e374097c58de47f181d00bc178e2d6eaf78dd1e75783b0a76896e9dd",
+  "stdout_sha256": "a48d05f4ec6d079c77f2eca504e22bc0d67619c8bf39567026220a1d6ce609b9",
+  "counts": {
+    "words": 1272,
+    "cyclic": 1272,
+    "swap": 3578,
+    "sharp": 5,
+    "actual_max": 348,
+    "negative": 5,
+    "robust": 15,
+    "inherited_exact_rows": 212,
+    "inherited_pivots": 212
+  },
+  "strict_root_brackets_thousandths": [
+    [
+      3,
+      4032,
+      4033
+    ],
+    [
+      5,
+      4696,
+      4697
+    ],
+    [
+      7,
+      5804,
+      5805
+    ],
+    [
+      9,
+      6818,
+      6819
+    ]
+  ],
+  "universal_improvement": false,
+  "governor_release": false,
+  "native_execution": false
+}
