@@ -1,0 +1,12 @@
+{
+  "parameterRows": 1105,
+  "expRational": 1105,
+  "radialKernelChecks": 33215,
+  "noncommutativeCoefficientEntries": 37376,
+  "topDegreeCancellationEntries": 1024,
+  "negative": {
+    "wrongDerivativeRejected": 256,
+    "omittedTailRejected": 256,
+    "wrongTailRejected": 256
+  }
+}
