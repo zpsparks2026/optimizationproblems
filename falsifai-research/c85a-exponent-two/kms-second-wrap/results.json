@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-20",
+  "n": 5,
+  "scope": "actual C030 nonlinear fixed point, same-agent analytical and local SymPy controls",
+  "K": "1707445131534738645/11088957525767281324 - 24611117181575045205*sqrt(5)/121978532783440094564",
+  "moment": "-1027048634044459996587/30494633195860023641 - 904045037748278474981*sqrt(5)/60989266391720047282",
+  "strict_lower": "2029/500",
+  "moment_root_upper": "4059/1000",
+  "negative": "zero-wrap magnitude overstates n=5 moment",
+  "native": false,
+  "independent": false,
+  "record": false
+}
