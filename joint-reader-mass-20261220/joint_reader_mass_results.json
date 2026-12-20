@@ -1,0 +1,30 @@
+{
+  "counts": [
+    {
+      "stars": 139,
+      "edges": 288,
+      "labels": 1025
+    },
+    {
+      "stars": 48,
+      "edges": 112,
+      "labels": 256
+    }
+  ],
+  "window_old_ranks": {
+    "0": 5,
+    "1": 30,
+    "2": 75,
+    "3": 132,
+    "4": 158
+  },
+  "minimum_scaled_mass": "496",
+  "denominator": "1125899906842624",
+  "controls": [
+    "skip nonpivot in lower arm sequence",
+    "reverse upper order",
+    "skip upper pivot"
+  ],
+  "source_blob": "d8ab188b7e425dcc09719b8be9857bd4403b2031",
+  "execution": "same function executed in V8 on pinned parsed GitHub blob; Node raw hash guard not executed here"
+}
