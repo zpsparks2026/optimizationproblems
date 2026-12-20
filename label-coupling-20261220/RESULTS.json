@@ -1,0 +1,57 @@
+{
+  "source_blob": "d8ab188b7e425dcc09719b8be9857bd4403b2031",
+  "execution": "connector JavaScript on parsed pinned tables; CLI adds raw SHA256 check",
+  "width": 16,
+  "k": 8,
+  "scope": "normalized reader checks; full universal proof separately; not physical cap or native receipt",
+  "results": [
+    {
+      "mode": "R",
+      "a": -4,
+      "b": -3,
+      "star": 18,
+      "checked": 320
+    },
+    {
+      "mode": "R",
+      "a": -3,
+      "b": -2,
+      "star": 16,
+      "checked": 1088
+    },
+    {
+      "mode": "R",
+      "a": -2,
+      "b": 1,
+      "star": 1,
+      "checked": 4160
+    },
+    {
+      "mode": "L",
+      "a": -2,
+      "b": -1,
+      "star": 18,
+      "checked": 8192
+    },
+    {
+      "mode": "L",
+      "a": -1,
+      "b": 0,
+      "star": 64,
+      "checked": 2048
+    },
+    {
+      "mode": "L",
+      "a": 0,
+      "b": 3,
+      "star": 69,
+      "checked": 256
+    }
+  ],
+  "total": 16064,
+  "controls": {
+    "R18_ell_only_fails": true,
+    "L18_v_only_fails": true,
+    "R1_omit_extra_zero_fails": true
+  }
+}
