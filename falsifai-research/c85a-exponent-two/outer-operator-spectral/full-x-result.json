@@ -1,0 +1,8 @@
+{
+  "cases": 78,
+  "coefficientChecks": 72942,
+  "supportChecks": 19896,
+  "companionPowerChecks": 3054,
+  "vanishingLongEndpoints": 78,
+  "shortTruncationNonzero": 78
+}
