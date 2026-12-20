@@ -1,0 +1,11 @@
+{
+  "supervectorRows": 8256,
+  "exactRecurrenceCases": 256,
+  "prefixProducts": 8256,
+  "transferColumns": 16640,
+  "exactEnvelopeCases": 64,
+  "wrongQRejected": 64,
+  "omittedResidualRejected": 64,
+  "noncommutativeResidualEntries": 5888,
+  "wrongResidualSignRejected": 128
+}
