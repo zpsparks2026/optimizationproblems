@@ -1,0 +1,14 @@
+Fresh tail guard output (19 Dec 2026 Central):
+curve guards PASS; height cap 135632660 width bits cap 393138294 tail seam 2700000000
+separation guards PASS; 13 open bands; tail height 118142989
+filter/benchmark PASS; A > 3*2^0.435618 (direct Woods span-conversion limit)
+tail_guards.py SHA256 401bf713d09e28ec0ec51b0a62343bb7ab0d79189e8e8f6ea27382568f2d6e8b
+
+Earlier executed distinct same-actor local implementations, 19 Dec Central:
+replay.cpp SHA256 5fc56a94ca13ef0a242c5546f1cc2dd4ec3050139572fd99521858f14903f9d2
+enclose.py SHA256 91742739c52f06323d9261d4f32c164997ec8f9e1b2603f51583eb1685fb5ab8
+derivative.py SHA256 a4e279ba1a4dc49df007f21cb576b501fcd72f9c24ec0a6135cba5fb491edc45
+K=3000000 primes=216816 point_orders=218774 literal_initial=164 literal_fallback=0 literal_controls=614
+{"K":3000000,"Lhi":6253736027982644931409717935198753,"Llo":6245881880453780124744540153541438,"Q":5192296858534827628530496329220096,"coeff_sha256":"a6935b51274c310fb7b4b2640d191278dae6cdaa533d3633102b651047f022d0","nested":true,"tail":3927073764432403332588783541466,"zhi":5192262575283933408880513930299855,"zlo":5192262575283933408880513930299854}
+{"K":24000,"Lhi":64175091514919463470697280121768935,"Llo":54385647273853060264193502975605908,"Q":5192296858534827628530496329220096,"coefficient_text_sha256":"6410281ca6dbbf09a336fb6b8b7534a115709783bf1bb1e25a5effdade8e087a","old_range_replayed":true,"tail":589648277379735392264633}
+These are local checks, not fresh native receipts or an external referee attestation.
