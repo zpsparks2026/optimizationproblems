@@ -1,0 +1,13 @@
+# Exact endpoint supplement — 19 December 2026
+
+Zach Sparks (falsIF.ai); research and author-side replay assisted by GPT-6.2. This is a computational proof supplement, not a catalogue submission, independently verified result, Lean certificate, native falsIF.ai receipt, or Governor release. No named human review of this supplement is asserted.
+
+**Claim:** Bloch's constant B >= 7766701509/17179869184 = 0.4520815278519876... .
+
+The parent proof [PROOF.md](PROOF.md) uses the same normalized holomorphic class, Bonk distortion theorem, dual cap and minorant verification, coefficient-box partition and full-circle bound. Its actual certified integer minimum is 31066806036 in units of 2^-36. Thus the exact endpoint above is equal to that minimum divided by 2^36, rather than the weaker decimal printed in the parent statement.
+
+The transfer in Section 4 is valid at this endpoint: for every normalized G, a surviving coefficient box supplies a center c with |c| < 4268/10000, and on the entire circle |z|=1/sqrt(3) the verified estimate is |G(z)-c| >= R. The initial Rouché comparison G versus G-c gives a zero inside. For each y with |y-c| < R, the second comparison is strict, because |y-c| < R <= |G(z)-c|. Bonk's theorem gives injectivity inside the circle, so the open disk of radius R is covered schlichtly. The dilation and automorphism reduction in Section 4 works unchanged and taking rho up to 1 proves B >= R. No strict boundary inequality at R itself is necessary. The exact endpoint beats 452015/1000000 by cross multiplication.
+
+Run `node reproduce-exact.cjs` in this directory with Node 18+ and network access. It checks all 15 original source blob identities, both previous full output objects, and the new rational geometry replay which sums rational endpoints before rounding. On 19 Dec 2026 the three pinned verifier functions were actually executed in the research JavaScript environment on connector-fetched inputs matching all 15 pins. Both original outputs matched byte-equivalent JSON serialization; the alternative formula gave conservative integer floor 31066806038. We retain 31066806036. The new standalone network loader itself has not been executed in Node here; no claim of native or third-party replay. See [exact-endpoint-result.json](exact-endpoint-result.json).
+
+All source data remain at G. Du's original CC BY-NC-SA 4.0 repository, pinned at 7a8ab628ac24e9163af2b1da3bd5ecbca03a5081; none are redistributed. The parent proof and source credit Du's underlying construction; this supplement adds only our arithmetic corroboration and exact endpoint transfer. The existing public proof remains unchanged.

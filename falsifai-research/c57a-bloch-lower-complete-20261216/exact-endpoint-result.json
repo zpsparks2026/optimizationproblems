@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-19 CST",
+  "source": "7a8ab628ac24e9163af2b1da3bd5ecbca03a5081",
+  "parent": "73eec32d9b2c6148f2c08282ded88b59695c852d",
+  "actual_execution": "connector-fetched pinned inputs; three pure JS verifier functions, not Node network loader and not native falsIF.ai",
+  "checks": {
+    "dual_identical": true,
+    "geometry_identical": true,
+    "exact_endpoint_identity": true,
+    "rational_independent_formula": true,
+    "beats_catalogue": true,
+    "old_rejected": true
+  },
+  "code_pins": {
+    "directDual": "a77d5aec50bbc07b1e34ad5934227be41479506a",
+    "geometry": "bdd833dce6ed63b7c92a646bb1708a92fefee5fd",
+    "rational": "db8acc817a085e91a59c2e62eed7d49d433af5ea"
+  },
+  "counts": {
+    "caps": 10,
+    "minorants": 223,
+    "samples": 11140,
+    "arcs": 25740,
+    "uniqueSourceBlobs": 15
+  },
+  "endpoint": {
+    "numerator": "7766701509",
+    "denominator": "17179869184",
+    "floor": "31066806036",
+    "alternativeFloor": "31066806038"
+  },
+  "rationalWorst": {
+    "id": 32,
+    "i": 183,
+    "ref": 291,
+    "value": [
+      "81756902647932599442506442633692995085994789703611211004057",
+      "2631648150354881253677272664593259553225703424000"
+    ]
+  },
+  "controls": {
+    "zeroCapRhs": true,
+    "inflatedMinorant": true,
+    "outOfDisk": true,
+    "oldWitnessFails": true,
+    "invalidReferenceRejected": true,
+    "missingLeafRejected": true
+  },
+  "limitations": [
+    "No named human or independent third-party review",
+    "No native or Lean certification",
+    "No new catalogue submission",
+    "Node network loader not executed"
+  ]
+}
