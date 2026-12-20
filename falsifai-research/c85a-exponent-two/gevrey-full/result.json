@@ -1,0 +1,19 @@
+{
+  "weights": {
+    "prefix": 2139,
+    "supermultiplicative": 762104,
+    "derivative": 8494,
+    "integration": 8432,
+    "factorial": 6541,
+    "flatNegative": 6355
+  },
+  "formal": {
+    "cases": 128,
+    "leftRightInverseEntries": 27648,
+    "inverseDerivativeEntries": 13824,
+    "reverseResidualEntries": 13824,
+    "forwardRecurrenceEntries": 12800,
+    "reverseRecurrenceEntries": 12800,
+    "wrongSignRejected": 128
+  }
+}
