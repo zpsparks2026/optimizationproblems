@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-20",
+  "scope": "GPT-authored local code-mode exact public-source replay, no falsIF.ai native admission/receipt, no human independent reviewer, no new hosted job",
+  "source": {
+    "repo": "theslyprofessor/opt-certs-2026-12",
+    "pin": "059163751e408b5b9ebebb0ce750ddda023480d0",
+    "path": "C_59a_lb_v2/cert_c59a_lb_v2.json.gz",
+    "git_blob": "685387d2da9be6a61f5ad2e75555a4d4274b4161",
+    "compressed_bytes": 3821229,
+    "uncompressed_bytes": 8111641,
+    "sha256": "375c112bce79bffb876776064887a8997c7ba43f615ac5ba297b8d9775796c2f",
+    "gzip_crc": "9f2dca42"
+  },
+  "result": {
+    "cubeCount": 228,
+    "mainCount": 1,
+    "dimension": 231,
+    "cubeRows": "7861",
+    "allResidualRows": "8092",
+    "lowerEntries": "270627",
+    "supportCells": "12166308",
+    "minCubeResidual": "4932637642059789706294653353984",
+    "mainMinResidual": "15550808439612463208161556723695175641980003963853153220027119304704"
+  },
+  "controls": [
+    {
+      "name": "omitted cube",
+      "error": "Error: cube coverage count"
+    },
+    {
+      "name": "broken swap",
+      "error": "Error: Z0 swap"
+    },
+    {
+      "name": "corrupted Gram witness",
+      "error": "Error: cube 3 residual DD row 0"
+    }
+  ],
+  "scalar_candidate": "302825279371436/1000000000000000",
+  "qualification": "complete underlying exact matrix feasibility replay; analytical transfer is classical cited Agler/Newman + Kirschenman, source and attribution retained; human review and native integration still pending"
+}
