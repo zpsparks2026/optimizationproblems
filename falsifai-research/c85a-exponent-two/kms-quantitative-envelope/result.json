@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-20",
+  "checks": {
+    "row_frobenius": 130305,
+    "terminal_psd": 510,
+    "consumption": 520710,
+    "uniform_cap": 1533,
+    "recurrences": 3456,
+    "negative_controls": 3
+  },
+  "scope": "same-agent JS BigInt exact scalar controls; no native or independent replay"
+}
