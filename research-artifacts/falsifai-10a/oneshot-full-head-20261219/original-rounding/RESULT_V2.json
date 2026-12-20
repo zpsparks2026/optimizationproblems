@@ -1,0 +1,145 @@
+{
+  "a": {
+    "checks": 85,
+    "stages": {
+      "feature": {
+        "M": "450672",
+        "E": "594065",
+        "magnitude_strict_power": 19,
+        "deficit_units_strict_power": 20
+      },
+      "K": {
+        "M": "549755813890",
+        "E": "622923350022",
+        "magnitude_strict_power": 40,
+        "deficit_units_strict_power": 40
+      },
+      "K2": {
+        "M": "11626239607318480799744080522",
+        "E": "3100340912278489602015216366",
+        "magnitude_strict_power": 94,
+        "deficit_units_strict_power": 92
+      },
+      "K4": {
+        "M": "5199698302844050839626530536486317712111174425800626977332234",
+        "E": "823272626485414205232668661201399596443648090477523222482878",
+        "magnitude_strict_power": 202,
+        "deficit_units_strict_power": 200
+      },
+      "W": {
+        "M": "147573952589676412938",
+        "E": "36893488233318449171",
+        "magnitude_strict_power": 68,
+        "deficit_units_strict_power": 66
+      },
+      "S": {
+        "M": "4931025257602368030512663344466580487950984127283189168013763234078040145707202150798170",
+        "E": "503372428362773916226242672443724222607535787156686493424343116683510980470393265893788",
+        "magnitude_strict_power": 292,
+        "deficit_units_strict_power": 289
+      },
+      "P_pow": {
+        "M": "2",
+        "E": "68719476736",
+        "magnitude_strict_power": 2,
+        "deficit_units_strict_power": 37
+      },
+      "Q": {
+        "M": "227979680521117815678618177623638187370033077473128346966494629620764438869707151881017609353058",
+        "E": "1958330544015774167454287959331192017329918470045657337830828561512007840691816826900284495446652405300432",
+        "magnitude_strict_power": 317,
+        "deficit_units_strict_power": 350
+      },
+      "aa": {
+        "M": "148873535528993775299603561397981630490",
+        "E": "233853257005115109691020013135762633261",
+        "magnitude_strict_power": 127,
+        "deficit_units_strict_power": 128
+      },
+      "bb": {
+        "M": "148873535528452243162053339101085880346",
+        "E": "239124733849162349415103050141236000301",
+        "magnitude_strict_power": 127,
+        "deficit_units_strict_power": 128
+      },
+      "prim": {
+        "M": "10230511461390757195189918367585133270107741487130",
+        "E": "3287598115962684606365444791534135736507642487072",
+        "magnitude_strict_power": 163,
+        "deficit_units_strict_power": 162
+      },
+      "aux": {
+        "M": "81844091690828347120493916115375818264558918697170",
+        "E": "23562030490360108408089837628689860419192101045411",
+        "magnitude_strict_power": 166,
+        "deficit_units_strict_power": 165
+      },
+      "corr": {
+        "M": "393670081034315741450026007923025317737953286398391514",
+        "E": "1690097088102114580403011136089715324211126497856237264206037275",
+        "magnitude_strict_power": 179,
+        "deficit_units_strict_power": 211
+      },
+      "d24": {
+        "M": "34",
+        "E": "73",
+        "magnitude_strict_power": 6,
+        "deficit_units_strict_power": 7
+      },
+      "C": {
+        "M": "31005236550872022932292072156814793482324499323685617256074752528475979532330808131724967668798922",
+        "E": "66583238513406818052008508977478273733366455537031885321374249169940005265173664802094499940618749078378298",
+        "magnitude_strict_power": 324,
+        "deficit_units_strict_power": 355
+      }
+    },
+    "total_deficit_units": "80033052693114995298514227790928885027506479555512326156291847502267886328738745092117588928623736392210716600",
+    "total_deficit_strict_power": -656,
+    "eta": "2^-1022",
+    "scope": "exact scalar propagation conditional on MPFR primitive bounds, ordinary directed normal semantics, correct compiler and source profile; FTZ/DAZ allowed only as subnormal flushing"
+  },
+  "controls": [
+    {
+      "mutation": {
+        "F": 1408
+      },
+      "rejected": true,
+      "reason": "Error: archived source shape"
+    },
+    {
+      "mutation": {
+        "T": 3
+      },
+      "rejected": true,
+      "reason": "Error: archived source shape"
+    },
+    {
+      "mutation": {
+        "nonzero": 81
+      },
+      "rejected": true,
+      "reason": "Error: archived source shape"
+    },
+    {
+      "mutation": {
+        "primitive": 0
+      },
+      "rejected": true,
+      "reason": "Error: normal rounding and subnormal deficit profile"
+    },
+    {
+      "mutation": {
+        "underflow": false
+      },
+      "rejected": true,
+      "reason": "Error: normal rounding and subnormal deficit profile"
+    },
+    {
+      "mutation": {
+        "margin": 0
+      },
+      "rejected": true,
+      "reason": "Error: strict extra-error allowance inherited cap"
+    }
+  ]
+}
