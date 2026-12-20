@@ -1,0 +1,99 @@
+{
+  "reference": {
+    "schema": "direct-mixture-ingress-v1",
+    "F": 1792,
+    "cap": [
+      "847012311",
+      "1024"
+    ],
+    "scale": "1000000000000000000000000000000000000000000000000000000000000",
+    "exact": {
+      "directB": "882635554093752310758096196454224573015529784336320110781063",
+      "directWR": "882635229564057783160661087204568424952455965790799206087805",
+      "E": "1000000000000000000000000000000000000000000000",
+      "tau": "324529944799457555649424713187796544524199838524102992",
+      "tailSlope": "392342188134553025386913067317038868391112009054",
+      "stopTail": "32075673666277862331723694992984526974200050078548024329"
+    },
+    "targets": [
+      {
+        "target": "1.77966647401",
+        "strict": true,
+        "maximumTotalHeadErrorE18": "22688979",
+        "maximumAdditionalErrorE18": "22687979",
+        "integerCapAtCurrentError": "827218"
+      },
+      {
+        "target": "1.7796664744",
+        "strict": true,
+        "maximumTotalHeadErrorE18": "216111742",
+        "maximumAdditionalErrorE18": "216110742",
+        "integerCapAtCurrentError": "827711"
+      }
+    ]
+  },
+  "reduced_synthetic": {
+    "schema": "direct-mixture-ingress-v1",
+    "F": 1408,
+    "cap": [
+      "847012311",
+      "1024"
+    ],
+    "scale": "1000000000000000000000000000000000000000000000000000000000000",
+    "exact": {
+      "directB": "882635554093752310758096196454224573015529784336320110781063",
+      "directWR": "882635229528038811048876787565568424952455965790799206087805",
+      "E": "36020000000000000000000000000000000000000000000000",
+      "tau": "324529944799457555649424713187796544524199838524102992",
+      "tailSlope": "392342188134553025386913067317038868391112009054",
+      "stopTail": "32075673666277862331723694992984526974200050078548024329"
+    },
+    "targets": [
+      {
+        "target": "1.77966647401",
+        "strict": false,
+        "maximumTotalHeadErrorE18": "22688979",
+        "maximumAdditionalErrorE18": "-13331021",
+        "integerCapAtCurrentError": "827126"
+      },
+      {
+        "target": "1.7796664744",
+        "strict": true,
+        "maximumTotalHeadErrorE18": "216111742",
+        "maximumAdditionalErrorE18": "180091742",
+        "integerCapAtCurrentError": "827619"
+      }
+    ]
+  },
+  "boundary_checks": [
+    {
+      "F": 1792,
+      "target": "1.77966647401",
+      "cap": "827218",
+      "pass": true,
+      "nextRejected": true
+    },
+    {
+      "F": 1408,
+      "target": "1.77966647401",
+      "cap": "827126",
+      "pass": true,
+      "nextRejected": true
+    },
+    {
+      "F": 1408,
+      "target": "1.7796664744",
+      "cap": "827619",
+      "pass": true,
+      "nextRejected": true
+    }
+  ],
+  "favorable_shift_synthetic": {
+    "shift": "2^-25 added to both first-coefficient endpoints",
+    "direct_accepts_both": true,
+    "note": "Not physical evidence; favorable displacement larger than previous projection budgets demonstrates direct gate avoids rejecting improvements solely due to distance."
+  },
+  "strict_budget": "subtract one 10^-60 grid unit before division, so reported sufficient integer cap or budget is strict even at boundary",
+  "prior_controls": "4 input rejection controls and 2 degraded acceptance cases remain unchanged",
+  "source_blob": "f62b12697ba2222d12ac68cd8a851c26a9ce0166"
+}
