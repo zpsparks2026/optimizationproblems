@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-20 UTC",
+  "method": "same-agent exact BigInt controls executed in connector JS isolate; standalone Node checker uses identical function",
+  "counts": {
+    "minimization": 93636,
+    "endpointCases": 6936,
+    "strictWrongEndpoint": 136,
+    "phaseHermitian": 5328,
+    "energy": 666,
+    "phaseNegative": 1,
+    "tailNegative": 1,
+    "rationalCap": 4
+  },
+  "classification": "supplementary exact controls only; no native or independent kernel validation"
+}
