@@ -1,0 +1,10 @@
+{
+  "cases": 54,
+  "intertwiningEntries": 31302,
+  "commutationBasis": 61986,
+  "cutoffWords": 6480,
+  "cutoffNonzero": 0,
+  "shortTruncationNegative": 54,
+  "omitVNegative": 108,
+  "nontrivialBeforeCutoff": 6318
+}
