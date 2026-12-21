@@ -1,0 +1,8 @@
+{
+  "exact": 15966,
+  "negative": 2,
+  "trees": 78,
+  "internal_nodes": 3895,
+  "max_group": 12,
+  "scope": "same-agent exact BigInt scalar/cylinder controls; not native or independent proof replay"
+}
