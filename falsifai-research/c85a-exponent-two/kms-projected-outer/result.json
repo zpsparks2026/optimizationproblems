@@ -1,0 +1,9 @@
+{
+  "exact_checks": 3095,
+  "negative_controls": 3,
+  "dimensions": [
+    3,
+    512
+  ],
+  "scope": "formal Cuntz block algebra and integer counterexamples, same-agent; no native/kernel/independent replay"
+}
