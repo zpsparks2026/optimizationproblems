@@ -1,0 +1,79 @@
+{
+  "schema": "falsifai.1b-sparse-reconstruction.v1",
+  "sourceCompressedSha256": "0bb323bf33e7def6eb487d5ebcebcf29e1e72c3d133b58b691600746783ce2f5",
+  "sourceRawSha256": "fbdabc2de36de44a896987e2be948242271499f9be8ee92aef5c40afc6c0a615",
+  "candidateRawSha256": "bf7f65d8e1fcea4ea84cd24361ff3a044d592406c8f5c3d003da647bd2265459",
+  "n": 219136,
+  "D": "9007199254740992",
+  "oldM": "3385499465470244961797830882387828228",
+  "newM": "3385499465470244958419211169194852949",
+  "numerator": "3385499465470244958419211169194852949",
+  "denominator": "8889212221811624900044209715624804352",
+  "upperDecimal": "0.3808548362883250923",
+  "sourceGap": "3415276241451242214",
+  "candidateGap": "1829680372459623849",
+  "sourceLag": -47600,
+  "candidateLag": -47600,
+  "knots": 438271,
+  "independentPerturbationIdentityChecks": 438271,
+  "primes": [
+    {
+      "p": 40370177,
+      "root": 18125890
+    },
+    {
+      "p": 37224449,
+      "root": 35053206
+    },
+    {
+      "p": 36175873,
+      "root": 7103308
+    },
+    {
+      "p": 29884417,
+      "root": 12493404
+    },
+    {
+      "p": 28311553,
+      "root": 18429575
+    }
+  ],
+  "crtModulus": "45995615253114360231066220502427107329",
+  "coefficientBound": "8889212221811624900044209715624804352",
+  "mass": "986900807943461011456",
+  "patch": [
+    {
+      "index": 215976,
+      "delta": "189"
+    },
+    {
+      "index": 48299,
+      "delta": "-189"
+    }
+  ],
+  "exactGainNumerator": "3378619713192975279",
+  "negativeControls": [
+    {
+      "label": "one-bit compressed source tamper",
+      "error": "Error: compressed source digest"
+    },
+    {
+      "label": "one-unit mass defect",
+      "error": "Error: mass"
+    },
+    {
+      "label": "negative height",
+      "error": "Error: height"
+    },
+    {
+      "label": "one-unit overclaim",
+      "error": "Error: claimed upper bound too tight"
+    },
+    {
+      "label": "wrong peak",
+      "error": "Error: claimed lag does not attain maximum"
+    }
+  ],
+  "toyProfiles": 4,
+  "scope": "Exact conventional computational proof; model-authored candidate reconstructed and replayed outside native falsIF.ai, no new native receipt, kernel proof, Governor release or human independent review."
+}
