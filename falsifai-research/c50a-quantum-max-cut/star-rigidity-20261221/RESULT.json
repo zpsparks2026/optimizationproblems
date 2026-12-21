@@ -1,0 +1,75 @@
+{
+  "alpha": "62583/100000",
+  "middle_and_other_floors": [
+    13490683378849,
+    35600202309,
+    316288302253368,
+    90009698634062,
+    258406604506736,
+    550903271173403
+  ],
+  "other_pass": true,
+  "low_rigid": {
+    "degree": 62,
+    "leaves": [
+      [
+        "0",
+        "1/2"
+      ]
+    ],
+    "coefficients": 63,
+    "min_floor": 34600202309
+  },
+  "low_old": {
+    "degree": 62,
+    "leaves": [
+      [
+        "1/2",
+        "707107/1000000"
+      ]
+    ],
+    "coefficients": 63,
+    "min_floor": 10192137921
+  },
+  "high_left": {
+    "degree": 62,
+    "leaves": [
+      [
+        "707/1000",
+        "363/500"
+      ]
+    ],
+    "coefficients": 63,
+    "min_floor": 75456301981
+  },
+  "high_rigid": {
+    "degree": 62,
+    "leaves": [
+      [
+        "363/500",
+        "4/5"
+      ]
+    ],
+    "coefficients": 63,
+    "min_floor": 16810662188
+  },
+  "high_right": {
+    "degree": 62,
+    "leaves": [
+      [
+        "4/5",
+        "1"
+      ]
+    ],
+    "coefficients": 63,
+    "min_floor": 4155834518423
+  },
+  "finite_residual": "39/100000000",
+  "negative_controls_floors": [
+    -15733884156,
+    -20752767967,
+    -19494296904
+  ],
+  "positive_coefficients": 315,
+  "inverse_binomial_identities": 315
+}
