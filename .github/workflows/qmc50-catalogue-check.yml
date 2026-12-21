@@ -1,0 +1,47 @@
+name: QMC 50 current catalogue author-side checker
+# Isolated one-shot public standard runner. No native admission or human review.
+on:
+  push:
+    branches:
+      - 'evidence/qmc50-catalogue-check-20261221-0400'
+    paths:
+      - '.github/workflows/qmc50-catalogue-check.yml'
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - name: Compare pinned baseline and proposed draft using current exact upstream checker
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -V
+          git init upstream
+          git -C upstream fetch --depth=1 https://github.com/teorth/optimizationproblems.git 5196f84308a2b310d3465a5ce19979576fbfdc22
+          git -C upstream checkout --detach FETCH_HEAD
+          git init draft
+          git -C draft fetch --depth=1 https://github.com/zpsparks2026/optimizationproblems.git ec94b14f0df87341ae432783d2fb286773fd45f3
+          git -C draft checkout --detach FETCH_HEAD
+          test "$(git -C upstream rev-parse HEAD)" = 5196f84308a2b310d3465a5ce19979576fbfdc22
+          test "$(git -C draft rev-parse HEAD)" = ec94b14f0df87341ae432783d2fb286773fd45f3
+          for d in upstream draft; do
+            test "$(git -C "$d" hash-object scripts/check_pages.py)" = c76da03cec0dad337d77c1288b5516ea6123f5b5
+            test "$(git -C "$d" hash-object scripts/bounds.py)" = a8a5f93134e1ea6c8625358a112f1b462567a168
+          done
+          test "$(git -C draft hash-object constants/50a.md)" = be48608073ec21096b38603bace5552ffe67bd74
+          test "$(git -C draft hash-object README.md)" = 7c384bf72d47f328e6def9c54627e8fd74be30a9
+          test "$(git -C draft hash-object progress.md)" = 0c5034c0a44c0811dae16f49e1ba9794dc3056ac
+          set +e
+          (cd upstream && python3 scripts/check_pages.py) > baseline.txt 2>&1
+          a=$?
+          (cd draft && python3 scripts/check_pages.py) > draft.txt 2>&1
+          b=$?
+          set -e
+          echo "BASELINE_STATUS=$a"
+          cat baseline.txt
+          echo "DRAFT_STATUS=$b"
+          cat draft.txt
+          echo "DIAGNOSTIC_DIFF"
+          diff -u baseline.txt draft.txt || true
+          test "$a" = 0 && test "$b" = 0
