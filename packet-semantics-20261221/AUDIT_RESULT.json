@@ -1,0 +1,21 @@
+{
+  "source_sha256": "f732d35fe91bb157f3986c508b5fcd7f37dc9fb98ff823b6b9a2a3ec5501e189",
+  "cache_sha256": "e654558355bc62667312a20b891470c0dbda7a1cec182567f456bfbb51a238c2",
+  "tag_steps": 5,
+  "tag_state_counts": [
+    2,
+    9,
+    34,
+    117,
+    355
+  ],
+  "exact_cache_moment_checks": 36,
+  "dyadic_score_pairs": 43,
+  "dyadic_score_moment_checks": 688,
+  "direct_channel_checks": 128,
+  "orientation_mutation_distinguishing_cases": 42,
+  "affine_map_mutation_rejected": true,
+  "native": false,
+  "production_replay": false,
+  "independent_person": false
+}
