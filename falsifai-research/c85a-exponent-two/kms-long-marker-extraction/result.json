@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-21",
+  "parent": "391ade35eed8cacd76f7b1dbd76ad42c164af831",
+  "counts": {
+    "right": 32385,
+    "left": 36850,
+    "rank": 32385,
+    "sharpness_controls": 508,
+    "free_polynomial": 10,
+    "balanced_terms": 14014,
+    "cost_coefficients": 55,
+    "total": 116207
+  },
+  "scope": "Same-agent exact structural checks, no independent/native execution",
+  "record": false
+}
