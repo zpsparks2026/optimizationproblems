@@ -6,7 +6,7 @@ const add=(x,y)=>Q(x[0]*y[1]+y[0]*x[1],x[1]*y[1]);
 const neg=x=>Q(-x[0],x[1]), sub=(x,y)=>add(x,neg(y));
 const mul=(x,y)=>Q(x[0]*y[0],x[1]*y[1]), div=(x,y)=>Q(x[0]*y[1],x[1]*y[0]);
 const cmp=(x,y)=>x[0]*y[1]-y[0]*x[1];
-const str=x=>x[0]+"/"+x[1], approx=x=>Number(x[0])/Number(x[1]);
+const str=x=>x[0]+"/"+x[1], approx=x=>Number(x[0]*1000000000000000000n/x[1])/1e18;
 const must=(b,msg)=>{if(!b)throw Error(msg)};
 function logbounds(x,K=24){
   const u=div(sub(x,Q(1)),add(x,Q(1))),u2=mul(u,u);
