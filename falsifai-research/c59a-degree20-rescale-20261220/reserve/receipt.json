@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-21 UTC",
+  "scope": "author-side independent main row reconstruction and exact Fraction scalar computation; previous full matrix replay; no new native run",
+  "source": {
+    "blob": "685387d2da9be6a61f5ad2e75555a4d4274b4161",
+    "compressed": 3821229,
+    "uncompressed": 8111641,
+    "crc": "9f2dca42"
+  },
+  "row0": {
+    "t": 44,
+    "k0": 1,
+    "sh": 166,
+    "margin": "15580395271732641828471031935195166382827645249266427681087665733632",
+    "matrixScale": "55751862996326557853839295681620903764951040000000000",
+    "perturbationScale": "69017463467905637874347558622770254524511089721703865551625242237992960000000000",
+    "delta": "1/2500000000000"
+  },
+  "scalar": {
+    "new": "302825279371511/1000000000000000",
+    "slack": "8.0111469163671160447002643728135833e-17",
+    "nextSlack": "-5.2990348706858374426022953483841898e-15",
+    "noReserveSlackApprox": "-3.9991988855925007e-13"
+  },
+  "limitations": [
+    "augmented Node wrapper not executed",
+    "no new complete matrix replay",
+    "no native receipt",
+    "no human review",
+    "no upstream submission"
+  ]
+}
