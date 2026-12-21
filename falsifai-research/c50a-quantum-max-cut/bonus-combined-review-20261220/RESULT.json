@@ -1,0 +1,11 @@
+{
+  "pinned_files": 4,
+  "byte_identical_outputs": 2,
+  "coefficient_matches": 33,
+  "binding_negative_controls": 3,
+  "positive_bernstein_coefficients": 315,
+  "other_regions": 5,
+  "alpha": "31291/50000",
+  "finite_residual": "39/100000000",
+  "scope": "author-side arithmetic replay only"
+}
