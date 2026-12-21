@@ -1,0 +1,27 @@
+{
+  "min_join_width": 271,
+  "min_balanced_blocks": 2300,
+  "elementary_weight_floor": "31/1125899906842624",
+  "guard_probability": "2756106703659/26214400000000",
+  "relative_factor": "1-2^-40",
+  "E_window_error": "2^-92",
+  "strict_and_guard_error": "2^-100",
+  "eta_loss_exponent": "273/271",
+  "xi_loss_exponent_upper": "627900/623029",
+  "leaf_exponents": {
+    "O": "1/91",
+    "M": "2037016/80338275",
+    "T": "13964/179265"
+  },
+  "weighted_L_loss_exponent": "2247097323473088762029924352015096110800065/23433193767376079270818307318773487757617183",
+  "weighted_L_loss_exponent_approx": 0.09589377127933452,
+  "log_L_loss_upper": "1/549755813888",
+  "log_L_loss_upper_approx": 1.8189894035458565e-12,
+  "count_reserve_remaining": "2499/10000000000",
+  "controls": [
+    true,
+    true,
+    true,
+    true
+  ]
+}
