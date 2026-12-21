@@ -1,0 +1,6 @@
+group 1125 1300 29 (4926, 5000)
+group 1125 1400 39 (4926, 5000)
+group 1300 1400 73 (-878, -688)
+Schur minor: 125991/6250000 signed upper numerator: -832
+Direct compiler: 576/576 identical, 26 nonzero.
+Local verifier SHA256 fa9c0182adf60de34304caff88944efc3a54c30296994664ee0578bc6cd5485d
