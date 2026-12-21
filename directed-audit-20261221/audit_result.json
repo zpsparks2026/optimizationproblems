@@ -1,0 +1,38 @@
+{
+  "packet_source_sha256": "f732d35fe91bb157f3986c508b5fcd7f37dc9fb98ff823b6b9a2a3ec5501e189",
+  "tag_raw_vs_packed": [
+    {
+      "n": 1,
+      "raw_states": 30,
+      "canonical_states": 2
+    },
+    {
+      "n": 2,
+      "raw_states": 357,
+      "canonical_states": 9
+    },
+    {
+      "n": 3,
+      "raw_states": 2578,
+      "canonical_states": 34
+    },
+    {
+      "n": 4,
+      "raw_states": 13488,
+      "canonical_states": 117
+    }
+  ],
+  "orientation_moment_convolution_checks": 576,
+  "log_bounds": {
+    "checked": 104,
+    "strict": 103
+  },
+  "adversarial_controls_rejected": 3,
+  "finite_packet_error_bound": {
+    "range_upper": "495184/3125",
+    "per_chain_level_coefficient": "51003952/3125",
+    "at_N_1e11": "3187747/19531250000000"
+  },
+  "finite_auxiliary_relative_error_b100": "1/136339441844224",
+  "scope": "same-actor independent algorithm audit; not full packet replay, native receipt or kernel proof"
+}
