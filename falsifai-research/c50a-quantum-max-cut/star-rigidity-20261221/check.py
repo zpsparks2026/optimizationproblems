@@ -6,7 +6,7 @@ T=[720495566241476,135591426336315,46948152385052,23959632099996,14549249078194,
 R=[785398163397448,98174770424681,36815538909255,19174759848570,11744540407249,7927564774893,5709734153345,4307790499622,3365461327830,2701717565952,2216636457520]
 S=10**15
 l=F(614153,10**7); m=F(1,10000); L=l+m; delta=F(1,10**6)
-def exp_lo(t): return sum(((-t)**j/factorial(j) for j in range(16)), F(0))
+def exp_lo(t): return sum(((-t)**j/factorial(j) for j in range(16)),F(0))
 def floor(v): return v.numerator*S//v.denominator
 def add(*ps):
     out=[F(0)]*max(map(len,ps))
