@@ -1,0 +1,58 @@
+{
+  "schema": "falsifai.author-side-exact-replay.v1",
+  "date": "2026-12-21 UTC",
+  "claim": "K2 >= 302825279371511/10^15 (unchanged endpoint)",
+  "decision": "CONTINUE publication and scoped native review; no new record",
+  "source": {
+    "repository": "theslyprofessor/opt-certs-2026-12",
+    "commit": "059163751e408b5b9ebebb0ce750ddda023480d0",
+    "path": "C_59a_lb_v2/cert_c59a_lb_v2.json.gz",
+    "blob": "685387d2da9be6a61f5ad2e75555a4d4274b4161",
+    "sha256": "375c112bce79bffb876776064887a8997c7ba43f615ac5ba297b8d9775796c2f",
+    "compressedBytes": 3821229,
+    "uncompressedBytes": 8111641,
+    "crc32": "9f2dca42"
+  },
+  "verifier": {
+    "commit": "3479676e34039b93b8115a03c9f0902c30cd907e",
+    "path": "falsifai-research/c59a-degree20-rescale-20261220/reserve/replay-reserve.cjs",
+    "blob": "b09b8a0c437c40186097e8742d93f0a13cee6407",
+    "execution": "Exact pinned pure parseExactAscii and audit functions executed in model orchestration JavaScript isolate, using separately implemented base64 decode, SHA-256 (abc control passed), DEFLATE/gzip and CRC32. The Node I/O wrapper itself was NOT executed; raw public download via local curl failed DNS. Reproduction: node replay-reserve.cjs <lawfully retrieved pinned gzip>; python3 scalar-reserve.py."
+  },
+  "fullAudit": {
+    "cubeCount": 228,
+    "mainCount": 1,
+    "dimension": 231,
+    "cubeRows": "7861",
+    "allResidualRows": "8092",
+    "lowerEntries": "270627",
+    "supportCells": "12166308",
+    "minCubeResidual": "4932637642059789706294653353984",
+    "mainMinResidual": "15550808439612463208161556723695175641980003963853153220027119304704",
+    "reserve": {
+      "row0Margin": "15580395271732641828471031935195166382827645249266427681087665733632",
+      "perturbationScale": "69017463467905637874347558622770254524511089721703865551625242237992960000000000",
+      "delta": "1/2500000000000",
+      "residualNumeratorOver2DeltaDen": "8884512890757571268007601053205577389627136524628272853813086430167040000000000"
+    }
+  },
+  "negativeControls": [
+    {
+      "name": "omitted cube",
+      "error": "Error: cube coverage count"
+    },
+    {
+      "name": "broken swap",
+      "error": "Error: Z0 swap"
+    },
+    {
+      "name": "corrupted Gram witness",
+      "error": "Error: cube 3 residual DD row 0"
+    },
+    {
+      "name": "oversized reserve",
+      "result": "asserted negative by exact margin inequality within audit"
+    }
+  ],
+  "limits": "Author-side computational replay of unchanged full matrix witness plus reserve. Does not constitute independent human review, native falsIF.ai receipt, Lean kernel proof, new scalar replay, new bound, catalogue submission or Governor release. Prior exact scalar result is in pinned receipt.json; all attribution and original source rights remain unchanged; no certificate bytes redistributed."
+}
