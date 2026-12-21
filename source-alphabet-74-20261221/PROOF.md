@@ -1,0 +1,30 @@
+# Explicit 74-point special alphabet and original O/M rate audit
+
+20 December 2026 (local date). Zach Sparks, falsIF.ai; GPT-6.2 same-actor mathematical review and exact computation. Supplement to the unified proposed proof at c3f1a7cf33df892239e114995a051e9ab035b3e9. No new numerical endpoint, independent human verification, catalogue submission, native receipt, kernel proof or Governor release.
+
+## New witness
+
+The previous unified proof uses the original special-alphabet rate from Lu, arXiv:2611.30110v2, Proposition 2.3, but the original ancillary special selection was not available. We now supply a distinct explicit witness attaining **the identical rate**, using the independently authored 75-point selection at f6680074b0938a4e4277363f0073d8ab125160e1 (CHECK_SPECIAL.cjs). Delete the point at zero-based index 58 of the numerically sorted 88-point eligible pool V. The index is in the original M, so the count of 22 points outside M is preserved. The 88-entry label vector in special74.cjs directly defines the new selection; it is not a claim that the selection is identical to Lu's.
+
+The input is the original table at https://github.com/0thernes/erdos142-capset-4a-lu-v2-record/blob/a20b61c283e2d6ea4ece61b7f72f9f00ebe46764/tables.json (Git blob d8ab188b7e425dcc09719b8be9857bd4403b2031; SHA256 d16da24a2cca4162cc6371b3d47009007a584d21e3bf7f8b7e1f9d9999afee8f). Credit ZeHua Lu for the original alphabet geometry, sparse-word construction and source proof, and Alexander Stephen Donahue for the pinned source mirror. No original table is redistributed.
+
+Enumerate all proper ternary lines by taking each unordered distinct pair, computing its digitwise negative sum and retaining the third point only when it exceeds both pair members. The 74-point alphabet has 126 proper lines, 100 transversal across the three outer colours. Every other line is monochromatic in the outer colour, hence that label preserves zero sums (including constant triples). In each monochromatic class, every proper line meets all three inner colours. Their sizes, line counts, isolated counts, and nonisolated inner fibre counts are:
+- 28, 10, 11, (7,8,2)
+- 28, 10, 11, (8,7,2)
+- 18, 6, 6, (5,5,2).
+
+Map inner colour 2 to zero, the other two to opposite signs; map outer colour 2 to zero likewise. The nonisolated inner fibres are caps because every proper line is transversal. In the first two outer classes, the rate is at least 11+B_85(15,2) each, by the already established general sparse-word filling lemma and the isolated-point addition rule (any zero-sum triple meeting an isolated point is constant there). Their sum is 22+B_85(30,4) by homogeneity. The third outer class has rate at least 6+B_57(10,2). Applying the strict 37-position one-hole code to the outer labels gives exactly
+t0 = B_37(22+B_85(30,4),6+B_57(10,2)).
+Thus the numerical rate, all downstream entropy and packet terms, and the endpoint 5576081/2500000 are unchanged. No new claim about a larger T is needed. The general sparse-word lemma, the source row proof and the rest of the unified transfer are still required.
+
+For the two cross-alphabet implications used by the physical chain, we checked all 42,025 ordered pairs of the 205-point union M∪T against O, including repetitions; none sums to the negative of an O point. All 40,000 ordered ordinary pairs were also checked; a pair whose negative sum is T has opposite original signs. The replacement therefore satisfies exactly the same physical compatibility conditions as the original alphabet; no change to the source signed-row/ancestor argument or stationary law.
+
+## Original ordinary and marked alphabet rates
+
+A fresh implementation, alphabet_source_audit.cjs, enumerates the actual proper lines and verifies the source geometry, not merely the aggregate pair counts. The ordinary alphabet has 80 proper lines, all transversal in the three-valued colouring on its 136 nonisolated points, and the separate ordinary two-valued sign is constant on every line. Its 64 other points are isolated. The outer marked colouring of 183 points preserves zero sums on all 427 proper lines. Each 83-point nonzero fibre has 24 isolated points and a 59-point zero-sum-preserving inner colouring, with two 29-point nonzero fibres and one zero point. Each 29-point fibre has exactly eleven disjoint pairs through a common centre and six isolated points. These facts reproduce the ordinary and marked rate formulas of Proposition 2.3 with arbitrary eligible block lengths. In the 17-point middle marked fibre, the linear label x1+x6 has sizes (9,4,4); lines involving the four exempt points are monochromatic, the outer fibres are caps, and the nine-point fibre comprises four pairs through the origin, two wholly exempt. This verifies the active-weight formula 8 beta+B_107(4+4 beta,beta).
+
+## Reproduction and scope
+
+Download the raw pinned input from the link above, verify its SHA256, and run node alphabet_source_audit.cjs tables.json and node special74.cjs tables.json. Both mathematical checker functions actually executed in the available V8 environment against the pinned Git blob; standalone Node raw retrieval failed DNS, and the wrappers are supplied for independent replay. The three O/M mutations and three special mutations were each rejected. An initial O/M test mistakenly demanded transversal instead of zero-sum-preserving inner colouring, which would forbid the very monochromatic lines handled by the nested fibres; the corrected test passed.
+
+The 74-point witness closes the missing original-special ancillary dependency in the proposed proof by explicit same-rate substitution. It is not a full independent review of the unified proof or of Lu's paper. The public comparison remains 2.230432325* (20 December 2026); our proposed bound is 2.2304324. The original older 2.2296496060029718 candidate is overtaken. The catalogue's named human review requirement remains unmet, and native admission, formal certification and independent review are outstanding. No new record count.
