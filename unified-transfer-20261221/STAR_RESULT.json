@@ -1,0 +1,21 @@
+{
+  "stars_ordered": 187,
+  "arm_weight_ratios": 213,
+  "nonzero_label_bounds": 1281,
+  "old_cycle_count": 4342,
+  "extra_cycle_counts": {
+    "eef": 69,
+    "efg": 105,
+    "eff": 69,
+    "fgg": 183,
+    "ffg": 105,
+    "fff": 23
+  },
+  "joined_endpoint_order_checks": 426,
+  "joined_widths": 23,
+  "rank_constant_verified": true,
+  "reversed_arm_control": {
+    "rejected": true,
+    "error": "Error: nonconsecutive arm order"
+  }
+}
