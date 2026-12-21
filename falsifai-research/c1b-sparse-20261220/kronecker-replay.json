@@ -1,0 +1,61 @@
+{
+  "schema": "falsifai.1b-independent-kronecker-replay.v1",
+  "date": "2026-12-20 CST / 2026-12-21 UTC",
+  "publicProofCommit": "e718977931e1a0dffd6227f6f8c5fecd69f8290b",
+  "sourceCommit": "fe2c00328f700e918dc24972cebde44234f5e412",
+  "sourceBlob": "40acc9c784155d69d862f5ef25ed00d2162968a1",
+  "decoderBlob": "01eaa66b59dc9ffba44340f627c2afdb8334f3b7",
+  "sourceCompressedSha256": "0bb323bf33e7def6eb487d5ebcebcf29e1e72c3d133b58b691600746783ce2f5",
+  "publicComparatorPR": 1365,
+  "result": {
+    "sourceRawSha256": "fbdabc2de36de44a896987e2be948242271499f9be8ee92aef5c40afc6c0a615",
+    "candidateRawSha256": "bf7f65d8e1fcea4ea84cd24361ff3a044d592406c8f5c3d003da647bd2265459",
+    "algorithm": "carry-free base 2^128 packed integer multiplication, no modular transform or CRT",
+    "old": {
+      "max": "3385499465470244961797830882387828228",
+      "runner": "3385499465470244958382554640936586014",
+      "gap": "3415276241451242214",
+      "peak": -47600,
+      "ties": 1,
+      "total": "973973204719456117048043970121578563239936",
+      "mass": "986900807943461011456",
+      "ceiling": "8889212221811624900044209715624804352",
+      "knots": 438271
+    },
+    "candidate": {
+      "max": "3385499465470244958419211169194852949",
+      "runner": "3385499465470244956589530796735229100",
+      "gap": "1829680372459623849",
+      "peak": -47600,
+      "ties": 1,
+      "total": "973973204719456117048043970121578563239936",
+      "mass": "986900807943461011456",
+      "ceiling": "8889212221811624900044209715624804352",
+      "knots": 438271
+    },
+    "denominator": "8889212221811624900044209715624804352",
+    "exactGainNumerator": "3378619713192975279",
+    "strictCompetitor": true,
+    "strictEndpoint": true,
+    "negativeControls": [
+      {
+        "name": "one-unit mass error",
+        "error": "Error: mass"
+      },
+      {
+        "name": "negative height",
+        "error": "Error: height range"
+      },
+      {
+        "name": "overclaim by one exact numerator unit",
+        "error": "Error: overclaim"
+      },
+      {
+        "name": "wrong peak",
+        "error": "Error: wrong peak"
+      }
+    ],
+    "toyProfiles": 4,
+    "scope": "Model-executed independent correlation implementation, shares pinned source decoder/hash routine. Not native falsIF.ai, Lean, or independent human review."
+  }
+}
