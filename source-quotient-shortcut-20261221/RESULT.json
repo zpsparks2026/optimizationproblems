@@ -1,0 +1,15 @@
+{
+  "input_blob": "7681d71c8143f25cd84becb3214a9b37e4e9b478",
+  "margin_lower_floor_1e15": 1000849510,
+  "finite_slack_lower_floor_1e9": 7592095924,
+  "gamma_margin_lower_floor_1e15": 179345575,
+  "height": 20000000,
+  "N_min_for_sampling_overhead": 1000000000000,
+  "group_log2_bound": 33,
+  "controls": {
+    "larger_target_fails": true,
+    "short_height_fails": true,
+    "large_count_loss_fails": true,
+    "inflated_gamma_fails": true
+  }
+}
