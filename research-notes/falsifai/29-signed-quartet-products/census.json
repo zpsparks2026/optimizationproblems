@@ -1,0 +1,17 @@
+{
+  "necessary_labelled_cells": 8366,
+  "exact_coefficient_comparisons": 543790,
+  "control_first_moments": [
+    534,
+    578,
+    590,
+    892,
+    398,
+    442,
+    960,
+    1100,
+    398,
+    84
+  ],
+  "control_product_0_1": -12836
+}
