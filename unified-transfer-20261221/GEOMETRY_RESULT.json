@@ -1,0 +1,167 @@
+{
+  "edges": 423,
+  "active_unpaired": [
+    1,
+    16,
+    18,
+    64,
+    69
+  ],
+  "normalized_R_pairs": 15,
+  "normalized_L_pairs": 15,
+  "R": [
+    [
+      -4,
+      -3,
+      18
+    ],
+    [
+      -3,
+      -2,
+      16
+    ],
+    [
+      -2,
+      1,
+      1
+    ]
+  ],
+  "L": [
+    [
+      -2,
+      -1,
+      18
+    ],
+    [
+      -1,
+      0,
+      64
+    ],
+    [
+      0,
+      3,
+      69
+    ]
+  ],
+  "guard_delay_checks": 311,
+  "guard_low_high_comparisons": 16348,
+  "guard_low_upper_checks": 16348,
+  "guard_high_extension_checks": 129,
+  "guard_nontrivial_edges_checked_for_2cycles": 750,
+  "guard_two_step_paths_checked_for_3cycles": 1922,
+  "guard_mass": "95437/65536",
+  "layouts": [
+    {
+      "j": 57,
+      "B": 2319,
+      "short": 56,
+      "short_count": 57,
+      "long": 57,
+      "long_count": 2262,
+      "holes": 2318,
+      "placements_digits": 4074
+    },
+    {
+      "j": 85,
+      "B": 2313,
+      "short": 84,
+      "short_count": 85,
+      "long": 85,
+      "long_count": 2228,
+      "holes": 2312,
+      "placements_digits": 4464
+    },
+    {
+      "j": 107,
+      "B": 2310,
+      "short": 106,
+      "short_count": 107,
+      "long": 107,
+      "long_count": 2203,
+      "holes": 2309,
+      "placements_digits": 4689
+    },
+    {
+      "j": 141,
+      "B": 2307,
+      "short": 140,
+      "short_count": 141,
+      "long": 141,
+      "long_count": 2166,
+      "holes": 2306,
+      "placements_digits": 4960
+    },
+    {
+      "j": 182,
+      "B": 2305,
+      "short": 181,
+      "short_count": 182,
+      "long": 182,
+      "long_count": 2123,
+      "holes": 2304,
+      "placements_digits": 5211
+    },
+    {
+      "j": 250,
+      "B": 2303,
+      "short": 249,
+      "short_count": 250,
+      "long": 250,
+      "long_count": 2053,
+      "holes": 2302,
+      "placements_digits": 5523
+    },
+    {
+      "j": 639,
+      "B": 2301,
+      "short": 638,
+      "short_count": 639,
+      "long": 639,
+      "long_count": 1662,
+      "holes": 2300,
+      "placements_digits": 6456
+    },
+    {
+      "j": 3327,
+      "B": 2300,
+      "short": 3325,
+      "short_count": 1027,
+      "long": 3326,
+      "long_count": 1273,
+      "holes": 2299,
+      "placements_digits": 8101
+    }
+  ],
+  "controls": [
+    {
+      "name": "active star joined",
+      "rejected": true,
+      "failure": "Error: joined width or active star overlap"
+    },
+    {
+      "name": "guard delay altered",
+      "rejected": true,
+      "failure": "Error: delay mismatch"
+    },
+    {
+      "name": "invalid B",
+      "rejected": true,
+      "failure": "Error: B invalid"
+    },
+    {
+      "name": "six-intersection competing edge",
+      "rejected": true,
+      "failure": "Error: R intersection ambiguity"
+    }
+  ],
+  "sources": [
+    {
+      "sha": "d8ab188b7e425dcc09719b8be9857bd4403b2031",
+      "url": "https://github.com/0thernes/erdos142-capset-4a-lu-v2-record/blob/a20b61c283e2d6ea4ece61b7f72f9f00ebe46764/tables.json"
+    },
+    {
+      "sha": "92a0bc0c3877f113d5c90440c4bd3b289ce3c15e",
+      "url": "https://github.com/theslyprofessor/opt-certs-2026-12/blob/059163751e408b5b9ebebb0ce750ddda023480d0/C_4a_v3/c4a_v3_cert.json"
+    }
+  ]
+}
