@@ -1,0 +1,11 @@
+{
+  "neutral": 25449,
+  "token": 25449,
+  "cross": 243470,
+  "turns": 25398,
+  "peak": 542,
+  "reachable": 21,
+  "ineq": 34238,
+  "negative": 3,
+  "scope": "same-agent exact finite supplemental controls; universal path proof is analytical; not native or independent"
+}
