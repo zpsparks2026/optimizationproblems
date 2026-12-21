@@ -1,0 +1,46 @@
+{
+  "T": 75,
+  "proper_lines": 132,
+  "transversal": 104,
+  "stats": [
+    [
+      28,
+      10,
+      11,
+      7,
+      8,
+      2
+    ],
+    [
+      28,
+      10,
+      11,
+      8,
+      7,
+      2
+    ],
+    [
+      19,
+      8,
+      4,
+      6,
+      6,
+      3
+    ]
+  ],
+  "unpaired": 141,
+  "unpaired_sum_num": "4767132895343017984",
+  "unpaired_sum_den": "18446744073709551616",
+  "unpaired_sum_strict_lower": "1/4",
+  "eta_strict_lower": "1/6",
+  "p_F_strict_lower": "1/100",
+  "B57": 2319,
+  "short_blocks": 57,
+  "xi57_strict_lower": "28/171",
+  "needed": "5/57",
+  "old_middle_rate": "6+B57(10,2)",
+  "new_middle_rate": "4+B57(12,3)",
+  "monotone_dominance": true,
+  "packet_recalculation": false,
+  "scope": "same frozen target; source-geometry construction still needed, no original T point list dependency"
+}

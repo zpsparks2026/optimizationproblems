@@ -1,0 +1,41 @@
+{
+  "source": {
+    "O": 200,
+    "M": 183,
+    "U": 229,
+    "V": 88,
+    "V_intersect_M": 56
+  },
+  "checks": {
+    "ordered_U_pairs": 52441,
+    "ordered_O_pairs": 40000,
+    "opposite_sign_pairs_summing_with_V": 2640,
+    "ordinary_proper_lines": 80,
+    "rows": 48,
+    "unordered_row_triples": 19600,
+    "compatible_zero_sum_row_triples": 312,
+    "ordinary": 64,
+    "marked": 43,
+    "mixed": 205,
+    "ordinaryNonconstant": {
+      "ABC": 20,
+      "ACC": 1,
+      "BCC": 20
+    },
+    "markedNonconstant": {
+      "DDZ": 3,
+      "EEZ": 15
+    },
+    "auxCases": 68,
+    "automaton_states": [
+      "000|0",
+      "001|1",
+      "010|1",
+      "100|1",
+      "111|0"
+    ],
+    "automaton_transitions": 16,
+    "controls": 3
+  },
+  "limits": "All V checked; exact 74-point special subset and its internal colouring not present in table; imported source rate lemma. No independent ancestor proof or physical cap enumeration."
+}
