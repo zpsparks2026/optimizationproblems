@@ -1,0 +1,35 @@
+{
+  "mask_counts": {
+    "0": [
+      28,
+      28,
+      0
+    ],
+    "1": [
+      21,
+      1501,
+      0
+    ],
+    "2": [
+      357,
+      2920292,
+      0
+    ],
+    "3": [
+      56,
+      30849379,
+      0
+    ]
+  },
+  "active_tuples": 33771172,
+  "local_options": 74399,
+  "two_anchor_path_endpoint_evaluations": 80364,
+  "distinct_flag_contexts": 588,
+  "negative_controls": 1,
+  "global_sweep": {
+    "cells": 342,
+    "contexts": 588,
+    "exact_vector_upper_comparisons": 50195,
+    "discrepancies": 0
+  }
+}
