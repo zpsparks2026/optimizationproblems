@@ -1,0 +1,95 @@
+{
+  "scope": "Exhaustive normalized f-position class configurations at any positive group width; class-level reduction only, geometric pivot contradictions imported from Lu Lemma 7.1.",
+  "total": 181,
+  "adjacent": 127,
+  "counts": {
+    "equal_empty": 7,
+    "low_upper_equals_high_lower": 90,
+    "high_cross": 18,
+    "residue": 54,
+    "equal_three_cycle": 12
+  },
+  "examples": {
+    "equal_empty": {
+      "f": [
+        0,
+        0,
+        0
+      ],
+      "G": [
+        [],
+        [],
+        []
+      ],
+      "h": [
+        0,
+        0,
+        0
+      ]
+    },
+    "low_upper_equals_high_lower": {
+      "f": [
+        0,
+        0,
+        1
+      ],
+      "G": [
+        [],
+        [],
+        [
+          0
+        ]
+      ],
+      "h": [
+        0,
+        0,
+        1
+      ]
+    },
+    "high_cross": {
+      "f": [
+        0,
+        1,
+        2
+      ],
+      "G": [
+        [],
+        [
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "h": [
+        0,
+        1,
+        1
+      ]
+    },
+    "equal_three_cycle": {
+      "f": [
+        0,
+        1,
+        2
+      ],
+      "G": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "h": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "bad": []
+}
