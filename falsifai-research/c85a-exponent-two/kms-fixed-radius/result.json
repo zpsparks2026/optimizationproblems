@@ -1,0 +1,96 @@
+{
+  "counts": {
+    "universal_scalar_inequalities": 9,
+    "degree_determinant_checks": 384,
+    "geometric_sum_checks": 381,
+    "consumption_checks": 3,
+    "negative_controls": 3
+  },
+  "rows": [
+    {
+      "R": 3,
+      "W": [
+        "7",
+        "6"
+      ],
+      "radius": [
+        "21",
+        "20"
+      ],
+      "L": 18,
+      "Q": [
+        "7203",
+        "25600"
+      ],
+      "d1_threshold": [
+        "55",
+        "192"
+      ],
+      "d2_threshold": [
+        "57035",
+        "110592"
+      ],
+      "C_squared": [
+        "4905",
+        "256"
+      ]
+    },
+    {
+      "R": 4,
+      "W": [
+        "3",
+        "2"
+      ],
+      "radius": [
+        "9",
+        "8"
+      ],
+      "L": 22,
+      "Q": [
+        "19683",
+        "65536"
+      ],
+      "d1_threshold": [
+        "1305",
+        "4096"
+      ],
+      "d2_threshold": [
+        "9428625",
+        "16777216"
+      ],
+      "C_squared": [
+        "7369",
+        "256"
+      ]
+    },
+    {
+      "R": 8,
+      "W": [
+        "17",
+        "6"
+      ],
+      "radius": [
+        "5",
+        "4"
+      ],
+      "L": 38,
+      "Q": [
+        "21675",
+        "65536"
+      ],
+      "d1_threshold": [
+        "5985",
+        "16384"
+      ],
+      "d2_threshold": [
+        "167777505",
+        "268435456"
+      ],
+      "C_squared": [
+        "22345",
+        "256"
+      ]
+    }
+  ],
+  "scope": "same-agent exact scalar controls; universal operator-word argument in PROOF.md; not native or independent"
+}
