@@ -1,0 +1,8 @@
+{
+  "local": 123370,
+  "boundaries": 12300,
+  "paths": 40,
+  "signchecks": 50244,
+  "negative": 3,
+  "scope": "same-agent finite checks; not independent, native or kernel certification"
+}
