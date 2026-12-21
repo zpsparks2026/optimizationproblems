@@ -1,0 +1,83 @@
+{
+  "result": {
+    "ordinary": {
+      "points": 200,
+      "proper_lines": 80,
+      "isolated": 64,
+      "signs": 100
+    },
+    "marked": {
+      "points": 183,
+      "proper_lines": 427,
+      "outer_fibres": [
+        {
+          "sign": 1,
+          "lines": 35,
+          "isolated": 24,
+          "pairs": [
+            {
+              "sign": -1,
+              "lines": 11,
+              "isolated": 6
+            },
+            {
+              "sign": 1,
+              "lines": 11,
+              "isolated": 6
+            }
+          ]
+        },
+        {
+          "sign": -1,
+          "lines": 35,
+          "isolated": 24,
+          "pairs": [
+            {
+              "sign": -1,
+              "lines": 11,
+              "isolated": 6
+            },
+            {
+              "sign": 1,
+              "lines": 11,
+              "isolated": 6
+            }
+          ]
+        }
+      ],
+      "middle": {
+        "proper_lines": 16,
+        "zero_lines": 4,
+        "active_exempt": 4
+      }
+    },
+    "interfaces": {
+      "U": 229,
+      "V": 88,
+      "V_intersect_M": 56,
+      "UUO_pair_checks": 52441,
+      "OO_sign_pair_checks": 40000
+    },
+    "original_special": "not in supplied tables; still imported"
+  },
+  "rejects": [
+    [
+      "ordinary_colour",
+      true,
+      "Error: O transversal"
+    ],
+    [
+      "marked_inner_colour",
+      true,
+      "Error: inner zero-sum colouring"
+    ],
+    [
+      "ordinary_sign",
+      true,
+      "Error: O sign"
+    ]
+  ],
+  "source_blob": "d8ab188b7e425dcc09719b8be9857bd4403b2031",
+  "execution": "connector JS, not native or standalone node",
+  "initial_error": "Incorrectly required every inner 59-point line to be transversal; source permits monochromatic triples in fibres. Corrected to zero-sum colouring."
+}
