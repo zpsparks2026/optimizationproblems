@@ -1,0 +1,8 @@
+{
+  "capacityChecks": 130304,
+  "thresholdChecks": 129287,
+  "negativeControls": 508,
+  "wordChecks": 1023,
+  "termChecks": 34255,
+  "scope": "exact Q(t), t^2=1-t, and finite algebraic rewrite controls; not native or independent"
+}
