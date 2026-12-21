@@ -1,0 +1,42 @@
+{
+  "exact": 24553,
+  "negative": 2,
+  "scope": "same-agent exact rational majorants at t=5/8 (strict upper bound), sampled n and invariant set; symbolic argument supplies universal claims",
+  "cases": [
+    {
+      "n": 4,
+      "jump": [
+        "19",
+        "2"
+      ]
+    },
+    {
+      "n": 5,
+      "jump": [
+        "15",
+        "1"
+      ]
+    },
+    {
+      "n": 8,
+      "jump": [
+        "81",
+        "2"
+      ]
+    },
+    {
+      "n": 32,
+      "jump": [
+        "1461",
+        "2"
+      ]
+    },
+    {
+      "n": 512,
+      "jump": [
+        "391941",
+        "2"
+      ]
+    }
+  ]
+}
