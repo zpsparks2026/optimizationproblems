@@ -1,0 +1,10 @@
+{
+  "checks": 329331,
+  "negative": 2,
+  "dimensions": [
+    4,
+    512
+  ],
+  "grid_denominator": 256,
+  "scope": "same-agent exact sampled controls; universal proof analytical"
+}
