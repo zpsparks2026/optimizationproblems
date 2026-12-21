@@ -1,0 +1,13 @@
+{
+  "subspaces": 464,
+  "prefix_rank": 2662,
+  "representatives": 13192,
+  "prefix_representatives": 77748,
+  "extensions": 13192,
+  "pairs_same_lead": 5340,
+  "common_upper_duals": 5340,
+  "lower_triples": 19344,
+  "upper_triples": 35364,
+  "guard_cycles": 19344,
+  "controls": 4
+}
