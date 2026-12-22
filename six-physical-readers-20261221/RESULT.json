@@ -1,0 +1,173 @@
+{
+  "source_stars": [
+    [
+      1,
+      [
+        0,
+        15,
+        [
+          4,
+          5
+        ]
+      ]
+    ],
+    [
+      16,
+      [
+        0,
+        135,
+        [
+          3
+        ]
+      ]
+    ],
+    [
+      18,
+      [
+        0,
+        147,
+        [
+          2
+        ]
+      ]
+    ],
+    [
+      64,
+      [
+        1,
+        157,
+        [
+          4,
+          3
+        ]
+      ]
+    ],
+    [
+      69,
+      [
+        1,
+        217,
+        [
+          7,
+          6
+        ]
+      ]
+    ]
+  ],
+  "cases": [
+    {
+      "mode": "R",
+      "k": 8,
+      "a_relative": -4,
+      "b_relative": -3,
+      "star": 18,
+      "physical_pairs": 4096,
+      "active_pairs": 0
+    },
+    {
+      "mode": "R",
+      "k": 8,
+      "a_relative": -3,
+      "b_relative": -2,
+      "star": 16,
+      "physical_pairs": 8192,
+      "active_pairs": 0
+    },
+    {
+      "mode": "R",
+      "k": 8,
+      "a_relative": -2,
+      "b_relative": 1,
+      "star": 1,
+      "physical_pairs": 8192,
+      "active_pairs": 8192
+    },
+    {
+      "mode": "L",
+      "k": 8,
+      "a_relative": -2,
+      "b_relative": -1,
+      "star": 18,
+      "physical_pairs": 131072,
+      "active_pairs": 0
+    },
+    {
+      "mode": "L",
+      "k": 8,
+      "a_relative": -1,
+      "b_relative": 0,
+      "star": 64,
+      "physical_pairs": 65536,
+      "active_pairs": 65536
+    },
+    {
+      "mode": "L",
+      "k": 8,
+      "a_relative": 0,
+      "b_relative": 3,
+      "star": 69,
+      "physical_pairs": 131072,
+      "active_pairs": 131072
+    },
+    {
+      "mode": "R",
+      "k": 9,
+      "a_relative": -4,
+      "b_relative": -3,
+      "star": 18,
+      "physical_pairs": 16384,
+      "active_pairs": 0
+    },
+    {
+      "mode": "R",
+      "k": 9,
+      "a_relative": -3,
+      "b_relative": -2,
+      "star": 16,
+      "physical_pairs": 32768,
+      "active_pairs": 0
+    },
+    {
+      "mode": "R",
+      "k": 9,
+      "a_relative": -2,
+      "b_relative": 1,
+      "star": 1,
+      "physical_pairs": 32768,
+      "active_pairs": 32768
+    },
+    {
+      "mode": "L",
+      "k": 9,
+      "a_relative": -2,
+      "b_relative": -1,
+      "star": 18,
+      "physical_pairs": 524288,
+      "active_pairs": 0
+    },
+    {
+      "mode": "L",
+      "k": 9,
+      "a_relative": -1,
+      "b_relative": 0,
+      "star": 64,
+      "physical_pairs": 262144,
+      "active_pairs": 262144
+    },
+    {
+      "mode": "L",
+      "k": 9,
+      "a_relative": 0,
+      "b_relative": 3,
+      "star": 69,
+      "physical_pairs": 524288,
+      "active_pairs": 524288
+    }
+  ],
+  "total": 1740800,
+  "active": 1024000,
+  "controls": 3,
+  "scope": "exhaustive specified canonical coefficient patterns in physical representatives at ranks 8 and 9, arbitrary-rank proof separately; not full cap enumeration",
+  "source_blob": "d8ab188b7e425dcc09719b8be9857bd4403b2031",
+  "execution": "connector V8 on authenticated source; standalone wrapper not executed"
+}
