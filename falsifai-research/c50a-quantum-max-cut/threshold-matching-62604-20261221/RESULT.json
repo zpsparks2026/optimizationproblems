@@ -1,0 +1,58 @@
+{
+  "alpha": "62604/100000",
+  "scale": "1000000000000000000",
+  "lambda": "3031/50000",
+  "mu": "53/40000",
+  "p": "115/256",
+  "covers": [
+    {
+      "name": "no_bonus",
+      "cells": 156,
+      "evals": 311,
+      "maxDepth": 16,
+      "minMargin": "1330142101524"
+    },
+    {
+      "name": "low_threshold",
+      "cells": 193,
+      "evals": 385,
+      "maxDepth": 12,
+      "minMargin": "242820338823"
+    },
+    {
+      "name": "high_threshold",
+      "cells": 1766,
+      "evals": 3531,
+      "maxDepth": 13,
+      "minMargin": "7955332006"
+    },
+    {
+      "name": "isolated",
+      "cells": 51,
+      "evals": 101,
+      "maxDepth": 8,
+      "minMargin": "55939613839479"
+    },
+    {
+      "name": "middle",
+      "cells": 14,
+      "evals": 27,
+      "maxDepth": 13,
+      "minMargin": "1102624193923"
+    }
+  ],
+  "endpoints": [
+    "315697509004945994",
+    "89164721324970637",
+    "257436018009891988",
+    "550142684676558654"
+  ],
+  "negativeControls": [
+    "-12288596392170",
+    "-3820481397932406",
+    "-852302274314621"
+  ],
+  "totalCells": 2180,
+  "totalEvaluations": 4355,
+  "finiteResidual": "39/100000000"
+}
