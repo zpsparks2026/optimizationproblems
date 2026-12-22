@@ -1,0 +1,12 @@
+{
+  "sectors": 6,
+  "characteristicCoefficients": 38,
+  "eigenRows": 10,
+  "uniformEdges": 4,
+  "c4Edges": 4,
+  "rejected": 3,
+  "exactUpper": "sqrt(13)-1",
+  "rationalUpper": "2605552/1000000",
+  "sharpUniform": "(sqrt(13)-1)/6",
+  "graphThreshold": "87/200"
+}
